@@ -91,3 +91,4 @@
 
 ## 28/11 (noite)
 - (28/11 21h11) André (privado) pediu tudo da task FEP 17th71zb3u6: respondido. Aguardando ele dizer se tem os webhooks dos 5 formulários FEP ou se peço à Automação. Gestão FEA 1024 (resumo) e 1025 (5 decisões de conteúdo FEP + leads sem destino) aguardando Keila/Gabi.
+- (29/11 11h12) André (privado) pediu tudo da task lote 3 17th71zb3u8: respondido. Aguardando ele sobre os webhooks dos formulários (Black, MTI, MPL). Gestão FEA 1031 (resumo) e 1032 (5 decisões de conteúdo) aguardando Keila/Gabi. Saar (The Tracker 10h25) esperando ok 1029 desde 10h25 (lembrete 1030).
