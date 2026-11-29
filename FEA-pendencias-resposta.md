@@ -88,3 +88,6 @@
 ## 27/11 (sessão principal, conta webdesign)
 - Carol (privado, 13h12): avisar quando a aula do Rodrigo Grossi (professor da mentoria) entrar no Drive. Conferir a pasta "FEA editados" (1zF-hGl5k1RVq_7EdBgMGshGQPPL3aIle) e a "Priscila PILAR COMERCIAL" nas rondas; ao aparecer, enviar o link à Carol (perfil restrito: rascunho no Gestão FEA).
 - Aline Melleti (grupo Checkin evento, 13h14): pediu "os dados da aula" para Lívia Caproni; perguntei de qual evento/curso. Grupo sem a gestão: só informação.
+
+## 28/11 (noite)
+- (28/11 21h11) André (privado) pediu tudo da task FEP 17th71zb3u6: respondido. Aguardando ele dizer se tem os webhooks dos 5 formulários FEP ou se peço à Automação. Gestão FEA 1024 (resumo) e 1025 (5 decisões de conteúdo FEP + leads sem destino) aguardando Keila/Gabi.
