@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS e Suporte · Agentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --roxo:#5B4599; --azul:#3846BB; --lav:#D0D1E9; --off:#F9F9F9; --cinza:#E9E9E9;
+  --verm:#BB3838; --texto:#1F1B2E; --suave:#5E5873; --card:#FFFFFF; --bg:#F9F9F9;
+  --alta:#3846BB; --media:#5B4599; --baixa:#994545;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15121F; --card:#1F1A2E; --texto:#EEEBF7; --suave:#B7B1CC; --cinza:#2E2842; --lav:#2C2545; --off:#15121F;
+    --alta:#8E98F0; --media:#B3A3E6; --baixa:#E39A9A;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15121F; --card:#1F1A2E; --texto:#EEEBF7; --suave:#B7B1CC; --cinza:#2E2842; --lav:#2C2545; --off:#15121F;
+  --alta:#8E98F0; --media:#B3A3E6; --baixa:#E39A9A;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--texto);font-family:Montserrat,Arial,sans-serif;font-size:15px;line-height:1.6}
+h1,h2,h3{font-family:Sora,Montserrat,sans-serif;line-height:1.25;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(120deg,#5B4599 0%,#3846BB 100%);color:#fff;padding:48px 0 56px}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(26px,4.4vw,40px);font-weight:800;margin:16px 0 12px}
+.hero p{max-width:760px;margin:0;opacity:.95;font-size:16px}
+section{padding:36px 0 8px}
+h2{font-size:clamp(20px,3vw,26px);font-weight:700;color:var(--roxo);margin-bottom:6px}
+:root[data-theme="dark"] h2{color:#B3A3E6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) h2{color:#B3A3E6}}
+.sub{color:var(--suave);margin:0 0 18px;max-width:820px}
+.card{background:var(--card);border:1px solid var(--cinza);border-radius:12px;padding:20px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:1fr}}
+@media (max-width:640px){.g2{grid-template-columns:1fr}}
+.kpi .num{font-family:Sora,sans-serif;font-size:34px;font-weight:800;color:var(--azul);line-height:1.1}
+:root[data-theme="dark"] .kpi .num{color:#8E98F0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kpi .num{color:#8E98F0}}
+.kpi .lbl{font-weight:600;margin-top:4px}
+.kpi .src{font-size:12px;color:var(--suave);margin-top:6px}
+.tese{background:var(--lav);border-radius:12px;padding:22px;border-left:5px solid var(--roxo)}
+.tese h3{font-size:18px;margin-bottom:8px;color:var(--roxo)}
+.compare h3{font-size:16px;margin-bottom:8px}
+.compare .hoje h3{color:var(--suave)}
+.compare .prop h3{color:var(--azul)}
+.split{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:12px 0 10px;background:var(--cinza)}
+.split span{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{border:1px solid var(--roxo);background:transparent;color:var(--texto);border-radius:999px;padding:6px 14px;font:600 13px Montserrat,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--roxo);color:#fff}
+.tablewrap{overflow-x:auto;border-radius:12px;border:1px solid var(--cinza);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:880px;font-size:13.5px}
+th{background:#5B4599;color:#fff;text-align:left;font-weight:600;padding:12px;position:sticky;top:0}
+td{padding:12px;border-top:1px solid var(--cinza);vertical-align:top}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--lav) 35%,transparent)}
+td.atv{font-weight:600;min-width:150px}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;color:#fff;white-space:nowrap}
+.p-Alta{background:#3846BB}.p-Média{background:#5B4599}.p-Baixa{background:#994545}
+.yes{color:#2E7D5B;font-weight:600}
+:root[data-theme="dark"] .yes{color:#7FD1A8}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .yes{color:#7FD1A8}}
+.no{color:var(--suave)}
+ul.clean{margin:0;padding-left:18px}
+ul.clean li{margin:6px 0}
+.risk{border-left:4px solid #994545}
+.gain{border-left:4px solid #3846BB}
+.crit{font-size:13px;color:var(--suave);margin-top:12px}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--roxo);color:#fff;font:700 14px Sora,sans-serif;display:flex;align-items:center;justify-content:center}
+.steps strong{display:block}
+footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
+.note{font-size:13px;color:var(--suave)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">FEA · CS e Suporte</span>
+    <h1>Agentes atuando onde as analistas atuam</h1>
+    <p>A análise das entregas da Grazi e da Carol já foi feita. Esta página mostra o que o time de CS e Suporte faz hoje, onde a automação e o agente entram, o que se ganha, o que se arrisca e o que precisa ser liberado para começar.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>Contexto</h2>
+  <p class="sub">Base da análise: materiais, áreas de membros e formulários entregues em 30/11/2026, a Árvore de motivo de contato usada pelo atendimento e a proposta da Grazi para uma central de inteligência do CS (documento de 25/11).</p>
+  <div class="grid g4">
+    <div class="card kpi"><div class="num">15</div><div class="lbl">materiais entregues</div><div class="src">Carol e Grazi, 26 a 30/11</div></div>
+    <div class="card kpi"><div class="num">13</div><div class="lbl">formulários</div><div class="src">7 de matrícula e 6 de certificado, todos abertos em 30/11</div></div>
+    <div class="card kpi"><div class="num">10</div><div class="lbl">áreas de membros</div><div class="src">Hotmart Club, links da Carol</div></div>
+    <div class="card kpi"><div class="num">109</div><div class="lbl">motivos de contato</div><div class="src">Árvore de motivo de contato, 4 abas</div></div>
+    <div class="card kpi"><div class="num">25</div><div class="lbl">pedidos da proposta da Grazi</div><div class="src">Documento de 25/11, 60 seções</div></div>
+    <div class="card kpi"><div class="num">566</div><div class="lbl">perguntas nos registros médicos</div><div class="src">4 documentos de suporte médico, diagnóstico de 25/11</div></div>
+    <div class="card kpi"><div class="num">264</div><div class="lbl">aulas conferidas com a Hotmart</div><div class="src">Controle de aulas, 10 cursos, 30/11</div></div>
+    <div class="card kpi"><div class="num">1</div><div class="lbl">médica respondendo hoje</div><div class="src">Uma vez por semana, às segundas (Carol, 30/11)</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>A tese da gestão</h2>
+  <div class="tese">
+    <h3>O agente no canal, não ao lado da analista</h3>
+    <p style="margin:0">Automação nos fluxos repetitivos e agente atuando nas mesmas ferramentas do time (Hotmart, Clint, WhatsApp e e-mail do suporte): ele responde, consulta, registra e encaminha. As analistas ficam com o que exige pessoa: decisão, negociação, financeiro, reclamação e orientação clínica nova.</p>
+  </div>
+  <div class="grid g2 compare" style="margin-top:14px">
+    <div class="card hoje">
+      <h3>Proposta da Grazi</h3>
+      <p style="margin:0">O agente apoia as analistas: a analista pergunta, o agente sugere a resposta com fonte e grau de aderência, e a analista envia ao aluno. Hotmart, Clint e WhatsApp entram como fontes de consulta.</p>
+    </div>
+    <div class="card prop">
+      <h3>Proposta da gestão</h3>
+      <p style="margin:0">O agente atua direto no que é informativo e de conferência, com usuário próprio em cada ferramenta, e passa à analista, já triado, tudo o que envolve decisão humana.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>O que a Árvore de contato mostra</h2>
+  <p class="sub">Cada um dos 109 motivos foi classificado pelo que o agente consegue assumir.</p>
+  <div class="card">
+    <div class="split" role="img" aria-label="24 motivos só precisam do canal, 30 dependem de outro acesso, 55 ficam com humano">
+      <span style="width:22.0%;background:#3846BB"></span>
+      <span style="width:27.5%;background:#5B4599"></span>
+      <span style="width:50.5%;background:#994545"></span>
+    </div>
+    <div class="legend">
+      <span><i style="background:#3846BB"></i><strong>24</strong> o agente responde só com o canal de atendimento</span>
+      <span><i style="background:#5B4599"></i><strong>30</strong> dependem de outro acesso (Hotmart na maioria)</span>
+      <span><i style="background:#994545"></i><strong>55</strong> ficam com humano (reembolso, renovação, financeiro, reclamação)</span>
+    </div>
+    <p class="note" style="margin:12px 0 0">Hoje o agente não está em nenhum canal de atendimento ao aluno, então nenhum desses motivos é executado ainda.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Frente a frente: hoje x proposta</h2>
+  <p class="sub">23 atividades das analistas, agrupadas a partir da Árvore de contato, dos materiais entregues e da proposta da Grazi. Onde o material não traz volume, aparece "sem dado ainda".</p>
+  <div class="chips" role="group" aria-label="Filtrar por efetividade">
+    <button class="chip" aria-pressed="true" data-f="todas">Todas</button>
+    <button class="chip" aria-pressed="false" data-f="Alta">Alta</button>
+    <button class="chip" aria-pressed="false" data-f="Média">Média</button>
+    <button class="chip" aria-pressed="false" data-f="Baixa">Baixa</button>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Atividade</th><th>Hoje</th><th>Volume</th><th>Proposta da gestão</th><th>Acesso já liberado?</th><th>Continua humano</th><th>Efetividade</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <p class="crit"><strong>Critério da efetividade.</strong> Alta: atividade informativa ou de conferência, com regra clara e sem decisão humana. Média: o agente resolve a maior parte, mas depende de base revisada, de acesso ainda não liberado ou de validação por amostra. Baixa: predomina decisão humana; o agente tria, registra e encaminha.</p>
+</section>
+
+<section>
+  <h2>Efetividade estimada</h2>
+  <div class="grid g3">
+    <div class="card kpi"><div class="num" style="color:var(--alta)">7</div><div class="lbl">atividades de efetividade alta</div><div class="src">Boas-vindas, acesso, registro médico, consulta presencial, conferência de aulas, tasks e base de respostas</div></div>
+    <div class="card kpi"><div class="num" style="color:var(--media)">11</div><div class="lbl">de efetividade média</div><div class="src">Dependem de Hotmart, Clint, canal de atendimento ou da revisão da Árvore</div></div>
+    <div class="card kpi"><div class="num" style="color:var(--baixa)">5</div><div class="lbl">de efetividade baixa</div><div class="src">Reembolso, renovação, financeiro, retenção e reclamação</div></div>
+  </div>
+  <p class="note" style="margin-top:12px">A maior parte do ganho está nas atividades de efetividade média. Elas destravam com quatro movimentos: Hotmart, Clint, canal de atendimento ao aluno e Árvore revisada.</p>
+</section>
+
+<section>
+  <h2>Ganhos e perdas</h2>
+  <div class="grid g2">
+    <div class="card gain">
+      <h3 style="font-size:17px;margin-bottom:8px;color:var(--azul)">Ganhos</h3>
+      <ul class="clean">
+        <li><strong>Resposta no primeiro contato</strong> nos 24 motivos informativos, sem fila.</li>
+        <li><strong>Acesso resolvido na hora</strong>, com consulta e reenvio pela Hotmart.</li>
+        <li><strong>Fila médica menor</strong>: dúvida já respondida e validada sai da fila; só o inédito vai à médica.</li>
+        <li><strong>Conferência contínua das 264 aulas</strong>, com task automática para cada divergência.</li>
+        <li><strong>Analistas focadas</strong> nos 55 motivos que exigem pessoa, recebendo o caso já triado.</li>
+        <li><strong>Base única de respostas</strong> para analistas e agente, a partir da Árvore revisada.</li>
+        <li><strong>Medição do atendimento</strong>: tempo de resposta, resolvidos sem humano e escalonamentos.</li>
+      </ul>
+    </div>
+    <div class="card risk">
+      <h3 style="font-size:17px;margin-bottom:8px;color:var(--baixa)">Perdas e riscos</h3>
+      <ul class="clean">
+        <li><strong>Responsabilidade clínica</strong>: nunca conduta nova, diagnóstico ou dose; suspeita de intercorrência vascular vai sempre para avaliação presencial. Travas aprovadas pela direção científica antes de qualquer resposta direta.</li>
+        <li><strong>LGPD</strong>: registros médicos, formulários e dados de compra têm dados pessoais; a base do agente sai anonimizada.</li>
+        <li><strong>Erro em escala</strong>: a Árvore atual tem canal antigo, turmas antigas e respostas de certificado em conflito.</li>
+        <li><strong>Toque humano</strong> em renovação e retenção, que por isso ficam com as analistas.</li>
+        <li><strong>Mensagem dobrada</strong> se não houver alinhamento com as réguas do ActiveCampaign.</li>
+        <li><strong>Rastreio</strong>: sem usuário próprio do agente em cada ferramenta, não se sabe quem fez a ação.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Próximos passos</h2>
+  <div class="grid g2">
+    <div class="card">
+      <h3 style="font-size:17px;margin-bottom:12px">Acessos a liberar</h3>
+      <ol class="steps">
+        <li><strong>Hotmart</strong>Usuário de colaborador do agente para consultar compra e reenviar acesso, e login de leitura nas 10 áreas de membros.</li>
+        <li><strong>Clint</strong>Usuário próprio do agente com leitura do histórico de atendimento.</li>
+        <li><strong>Canal de atendimento ao aluno</strong>Definir qual número e ferramenta o Suporte usa e a decisão da gestão sobre o agente falar com aluno.</li>
+        <li><strong>E-mail do suporte e conta Claude do CS</strong>Leitura da caixa e acesso à ferramenta de suporte médico e à planilha que a alimenta.</li>
+        <li><strong>Planilhas de respostas dos formulários</strong>Leitura das respostas dos 13 formulários.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3 style="font-size:17px;margin-bottom:12px">Tempo de tela a medir</h3>
+      <p style="margin-top:0">Para comparar o antes e o depois, a gestão vai medir o tempo de tela das analistas por ferramenta. Hoje: <strong>sem dado ainda</strong>, porque a medição depende dos acessos.</p>
+      <p style="margin-bottom:6px"><strong>Opções a verificar</strong></p>
+      <ul class="clean">
+        <li>Relatórios de atividade por usuário da Clint, se existirem.</li>
+        <li>Registro de ações por colaborador na Hotmart, se existir.</li>
+        <li>Estatísticas do WhatsApp Business ou da ferramenta de atendimento.</li>
+        <li>Extensão de produtividade no navegador, com consentimento das analistas.</li>
+        <li>Registro manual por uma semana, como linha de base.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">FEA · Formação Especialista em Anatomia · análise da gestão de projetos, 30/11/2026. Sem dados pessoais de alunos. Fontes: materiais entregues pelo CS e Suporte, Árvore de motivo de contato e proposta da Grazi.</div>
+</footer>
+
+<script>
+const D=[
+["Boas-vindas e saudação","Mensagem manual copiada da Árvore","Sem dado ainda (3 motivos)","Automação no evento de compra; agente responde a saudação","Não","Aprovação do texto","Alta"],
+["Acesso à área de membros","Consulta manual na Hotmart e resposta","Sem dado ainda (2 motivos)","Agente confere compra e status e reenvia o acesso","Não","Pagamento pendente, estorno, exceção","Alta"],
+["Certificado","Modelos da Árvore e formulário do desafio final","6 formulários; 12 motivos","Agente responde o informativo e envia o formulário certo","Não","Direito por data de compra e exceções","Média"],
+["Matrícula (onboarding)","Formulário por produto","7 formulários","Lembrete automático e registro das respostas no CRM","Não","Correção de cadastro","Média"],
+["Dúvida de caso clínico","Ferramenta de suporte médico e fila da médica","566 perguntas registradas","Agente responde o que já tem resposta validada e abre a fila do resto","Não","Validação médica do inédito, intercorrência","Média"],
+["Registro das respostas médicas","4 documentos atualizados à mão","566 perguntas; cerca de 450 registros na ferramenta","Leitura diária, anonimização e base única","Sim (leitura)","Validação dos médicos","Alta"],
+["Consulta presencial e paciente modelo","Modelos da Árvore","Sem dado ainda (4 motivos)","Agente responde com a informação oficial","Não","Nada na rotina","Alta"],
+["Informação de curso e conteúdo","Controle de aulas e área de membros","264 aulas, 10 cursos","Agente responde com o índice de aulas e o link","Não","Conteúdo faltando vira demanda da Edição","Média"],
+["FEP Experience (inscrição)","WhatsApp do CS e formulário externo","Sem dado ainda (8 motivos)","Sequência automática de inscrição e registro na planilha do evento","Não","Contrato e exceções da turma","Média"],
+["Reembolso","Hotmart e WhatsApp do Suporte","Sem dado ainda (9 motivos)","Agente registra o motivo e encaminha com histórico","Não","Toda a decisão","Baixa"],
+["Renovação","WhatsApp do CS","Sem dado ainda (20 motivos)","Aviso de vencimento com roteiro aprovado e registro no CRM","Não","Negociação, desconto e prazo","Baixa"],
+["Compra, pagamento e financeiro","WhatsApp do CS; boleto parcelado vai à TMB","Sem dado ainda (3 motivos)","Agente só encaminha","Não","Toda informação financeira","Baixa"],
+["Feedback e depoimentos","WhatsApp do CS e pasta por produto","Sem dado ainda (6 motivos)","Agente agradece, pede autorização, salva e registra no banco","Não","Autorização de uso pela Grazi","Média"],
+["Instagram (direct)","Modelos na voz do Dr. João","Sem dado ainda (21 motivos)","Agente responde o informativo com texto aprovado","Não","Parcerias, oferta e tema sensível","Média"],
+["Conferência de aulas","Planilha .xlsx conferida à mão","264 aulas em 30/11","Cruzamento semanal com a Hotmart e task por divergência","Não (ClickUp sim)","Edição produz e publica","Alta"],
+["Áreas de membros e jornada","Sem dado ainda","10 áreas","Auditoria com login de colaborador e task do que corrigir","Não","Mudança estrutural","Média"],
+["Comentários das aulas","Sem dado ainda","Sem dado ainda","Agente responde acesso e localização de conteúdo","Não","Resposta clínica","Média"],
+["Pesquisa de satisfação","Uma pesquisa localizada (setembro de 2026)","1 pesquisa","Envio mensal automático e relatório do agente","Não","O que muda no produto","Média"],
+["Retenção e reativação","Sem dado ainda","Sem dado ainda","Sinais de risco em agregado e roteiro aprovado","Não","Abordagem comercial","Baixa"],
+["Reclamações","WhatsApp do Suporte ou do CS","Sem dado ainda (3 motivos)","Agente identifica e passa na hora, com prioridade","Não","Toda a conversa","Baixa"],
+["Pedidos de demanda e tasks","Grupos com a gestão e ClickUp","Sem dado ainda","Task criada e acompanhada pelo agente","Sim","Priorização da gestão","Alta"],
+["Base de respostas","Árvore em .xlsx, editada em 11/09/2026","109 motivos","Árvore revisada vira FAQ oficial por produto","Sim (leitura)","Aprovação do FAQ","Alta"],
+["Relatórios e indicadores","Sem dado ainda","Sem dado ainda","Resumo diário, relatório semanal e indicadores do próprio agente","Não","Metas da gestão","Média"]
+];
+const tb=document.getElementById('tb');
+function render(f){
+  tb.innerHTML='';
+  D.filter(r=>f==='todas'||r[6]===f).forEach(r=>{
+    const tr=document.createElement('tr');
+    const yes=r[4].startsWith('Sim');
+    tr.innerHTML=`<td class="atv">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="${yes?'yes':'no'}">${r[4]}</td><td>${r[5]}</td><td><span class="pill p-${r[6]}">${r[6]}</span></td>`;
+    tb.appendChild(tr);
+  });
+}
+render('todas');
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));
+  b.setAttribute('aria-pressed','true');render(b.dataset.f);
+}));
+</script>
+</body>
+</html>
