@@ -150,3 +150,4 @@
 - 30/11 20h38 · Copy (Adri+Matheus): 21 tasks revisão ebooks Latam até 03/12 enviadas · 1198 Keila decisões: preço USD, upsell C3, presente Intercorrências Latam (task nova 17th71zbtc4); links aulas ES-01/03 com Gabriela (17th71zac4j sem prazo).
 - 30/11 20h40 · 1199 dash v3 com custo (PDF 1-g8YfPQtTLtJhz9yVJMjAjppAlNVACNo; v2 renomeado SUBSTITUÍDO); aba Custo na planilha interna.
 - 30/11 20h50 · 1200 Gabi thumb · 1201 Gabi fluxo 'eu quero' Zhou: rascunho não existia, reenviadas as 4 perguntas da 1109 · Adri (Copy): obrigada 20 criativos CTX + 20 MTB Latam; perguntas remarketing (fazer Brasil + 2 Latam?) e upsell comunicação 3 · 1202 recebido · agente refazendo dash só em pessoas. Pendente: linha de produção dos 40 criativos da Adri (CTX e MTB Latam) amanhã 8h.
+- 30/11 20h50 · 1203 dash v4 para o Luca só em pessoas (PDF 1sA5LUqwHyc7BpvsjscgrOOAso1wvB6g9; v3 SUBSTITUÍDO). Envio ao Luca: só com ok da Keila + revisor Luca.
