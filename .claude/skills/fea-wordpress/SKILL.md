@@ -78,6 +78,9 @@ Nunca: desativar plugin, mudar tema, apagar conteúdo, mexer em usuário ou senh
 | 30/11/2026 | feb | /mtb-latam/ (page 7), countdown 45398db: data e rótulo | 2026-07-07 21:00, "dias" | 2026-12-01 21:05 (UTC-3), "días" | Keila (ok 1059) |
 | 30/11/2026 | feb, iff, pl | _elementor_data das pages feb 1156, iff 4139, iff 5000, pl 388 | tres pontinhos | três pontinhos | Keila (ok 1059) |
 | 30/11/2026 | feb, pl | Webhook do formulário: feb 1116 (/pesquisa/) e pl 346 (/pesquisa-mpl/) | .../webhook/mtb-1126-pesquisa, .../mpl-1126-pesquisa | .../webhook/mtb-0127-pesquisa, .../mpl-0127-pesquisa | Keila (ok 1059) |
+| 30/11/2026 | eb | Condições do Custom Code 755 "Script Vendas \| VK Digital" (pixel de vendas VK Metrics no head) | só ebook-pto-a a h (322, 431 a 434, 480, 481, 494) | + intercorrencias 208, intercorrencias-l 152, ebook-pto 8, ebook-pto-l 93 | Keila (30/11, "VK Metrics: você consegue resolver") |
+
+Pixel VK no eb: fica no Elementor Pro > Custom Code (post type `elementor_snippet`, id 755), com condição de exibição por página. Ler condições: `GET /wp-json/elementor/v1/site-editor/templates-conditions/755`; gravar: `PUT` no mesmo endpoint com `{"conditions":[...]}` (lista inteira). Depois limpar o cache e conferir no público.
 
 Aprendizados de 30/11/2026: (1) `_elementor_data` aceita gravação pela REST (`POST /wp/v2/pages/<id>` com `{"meta":{"_elementor_data":"..."}}`), trocando o texto exato na string bruta e conferindo depois por leitura. (2) O countdown do Elementor guarda `due_date` no horário do site (feb = UTC-3). (3) `_yoast_wpseo_title` NÃO está registrado na REST: a gravação é ignorada em silêncio, e o título SEO por página só se muda no painel. (4) O og:description do Yoast vem do `post_content` (cópia em texto que o Elementor só refaz quando a página é salva no editor), então trocar o `_elementor_data` não muda a prévia de link.
 
