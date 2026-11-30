@@ -158,3 +158,6 @@ Recebido imediato (sem validação, para todos): "Recebido! Já estou verificand
 ## Atualização
 
 Toda regra nova, erro apontado ou padrão aprovado sobre gestão de demandas entra aqui na hora, com data e autor (ex.: "Keila, 26/11 15h09"), e também no `CLAUDE.md`, com commit. Regra nova que substitui outra: dizer qual substitui.
+
+## Datas do ClickUp em BRT (erro 30/11, 1174)
+A API devolve due_date em milissegundos UTC. Sempre converter para BRT (UTC-3) antes de citar data: 23h59 BRT aparece como 02h59 do dia seguinte em UTC.
