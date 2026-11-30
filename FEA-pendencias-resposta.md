@@ -122,3 +122,4 @@
 - 30/11 13h21 · 1117 nova versão (Luca criando o produto, sem checkout) aguardando ok da Keila.
 - 30/11 13h19 · Vivi (faixa de renda gracias Intercorrências Latam) respondida; Jaqueline: enviar link da thumb Toxina masculina quando o Leo entregar.
 - 30/11 13h30 · 1117a (Intercorrências Latam) e 1117b (Olheiras Latam) aguardando ok da Keila; 1121 perguntas (PDF Olheiras Latam, ID Hotmart). 1120 patrocínio 2027 enviado à Keila.
+- 30/11 13h46 · PR-ELITE-PATROCINIO-13 merge (ok Keila 13h28), aguardando deploy. 1117a/1117b sem data (tasks 17th71zac4x e 86akbf6n4 sem data, comentário). 1124 (Grazi/Carol) e 1125 (panorama) enviados.
