@@ -135,3 +135,4 @@
 - 30/11 18h50 · 1163 enviada à Carol (✅). 1164: anotados áudios da Keila 18h32/18h39 (proposta Grazi intacta + 2ª proposta; só ferramentas citadas; execução x construção de processo; árvore de contato; pedir cargo/função/responsabilidade). Agente rodando; depois rascunho do pedido de cargo/função à Keila.
 - 30/11 19h00 · 1165 enviado (análise Central de CS pronta). 1166 rascunho pedido de cargo/função/responsabilidade a Grazi e Carol (prazo 02/12), aguardando ok da Keila (lembrar).
 - 30/11 19h00 · Keila apontou marcação errada na 1163 (régua registrada, 1167). Sabrina enviou no Claude comercial o doc da sessão estratégica da Mentoria: recebido e perguntei o que fazer.
+- 30/11 19h08 · 1168 · Keila (áudios 18h59/19h04): separar planilha CS (limpa, filtro Sim/Não) e planilha interna da gestão (frente a frente, ganhos, perdas, efetividade, tempo de tela) + dash para o Luca + análise no grupo. Agente rodando. 1166 suspenso (planilha muda).
