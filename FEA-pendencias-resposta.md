@@ -143,3 +143,4 @@
 - 30/11 20h17 · 1180 tradução ebooks Latam: copy ok, falta design (Leo) e preço USD (Keila).
 - 30/11 20h22 · Linha de produção copies Adri: 17 comentários no ClickUp, criativos MTB/MPL já enviados ao Leo em 26-27/11; imagens API MPL ao Leo amanhã 8h07 (send_later). 1182 capa grupo MTB/MPL (decisão Keila) · 1183 Elite Mentoring task automação 985y pausar? (decisão Keila). Pendente nosso: conferir páginas de captura MTB e MPL 01/27 no ar contra o doc final da Adri.
 - 30/11 20h12 · Latam revisões Ebook Intercorrências: 03/12 e 05/12 (+1 dia, Keila 20h00), Adri avisada · 1184 André (Gabi conferir 2 feitos) · 1185 explicação Adri · 1186 Ads 030 Master Bio aguardando ok Gabi · Leo: placa sem previsão.
+- 30/11 20h12 · 1187 dash v2 (acessos liberados): PDF 1bKECtLPkbLKXa0DKTBPVGR9BI4_6Nqfi, artefato v2 mesmo link; v1 renomeado SUBSTITUÍDO.
