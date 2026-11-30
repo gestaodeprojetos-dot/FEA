@@ -92,3 +92,8 @@
 ## 28/11 (noite)
 - (28/11 21h11) André (privado) pediu tudo da task FEP 17th71zb3u6: respondido. Aguardando ele dizer se tem os webhooks dos 5 formulários FEP ou se peço à Automação. Gestão FEA 1024 (resumo) e 1025 (5 decisões de conteúdo FEP + leads sem destino) aguardando Keila/Gabi.
 - (29/11 11h12) André (privado) pediu tudo da task lote 3 17th71zb3u8: respondido. Aguardando ele sobre os webhooks dos formulários (Black, MTI, MPL). Gestão FEA 1031 (resumo) e 1032 (5 decisões de conteúdo) aguardando Keila/Gabi. Saar (The Tracker 10h25) esperando ok 1029 desde 10h25 (lembrete 1030).
+
+## 30/11 (segunda)
+- (8h06) 1033 enviada à Grazi (grupo Elite). Grazi respondeu 8h22 que vai pedir ajustes ao Leo no Manual do Aluno · Elite Experience: acompanhar e passar ao Leo.
+- (8h55) Ronda de retornos 1037. Rascunhos aguardando ok: 1038 (Luca, Elite Mentoring perpétuo), 1039 (Luca, Ebook Intercorrências Latam), 1040 (Grazi, certificado Elite Experience + Central de CS), 1041 (Sabrina, fonte do faturamento), 1042 (André, webhooks FEP/lote 3 + merge). Seguem 1013, 1018, 1025, 1032.
+- Obs.: números 1035 e 1036 foram usados duas vezes (29/11 e 30/11); próximos seguem de 1043.
