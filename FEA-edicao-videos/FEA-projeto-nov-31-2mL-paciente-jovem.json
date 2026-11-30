@@ -1,0 +1,213 @@
+{
+ "ffmpeg": "/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+ "fontsdir": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/trab/fonts",
+ "videos": [
+  {
+   "entrada": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/brutos/IMG_9997.MOV",
+   "transcricao": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/tr/IMG_9997.json",
+   "saida": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/out/1- Planejamento 2mL em paciente jovem.mp4",
+   "titulo": "Planejamento 2mL em paciente jovem",
+   "titulo_origem": "imagem",
+   "parte": null,
+   "cartela_final": null,
+   "manter": [
+    [
+     3.4,
+     32.3
+    ]
+   ],
+   "correcoes": [
+    [
+     "\\bgelinh[ao]\\b",
+     "G'"
+    ],
+    [
+     "\\biminência\\b",
+     "eminência"
+    ],
+    [
+     "\\bazigomático\\b",
+     "zigomático"
+    ],
+    [
+     "(\\d) ?\\.(\\d)",
+     "\\1,\\2"
+    ]
+   ],
+   "remover_legenda": [
+    [
+     5.7,
+     6.0
+    ],
+    [
+     27.6,
+     27.9
+    ]
+   ]
+  },
+  {
+   "entrada": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/brutos/IMG_9998.MOV",
+   "transcricao": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/tr/IMG_9998.json",
+   "saida": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/out/2- Anestesia apenas para o mento.mp4",
+   "titulo": "Anestesia apenas para o mento",
+   "titulo_origem": "imagem",
+   "parte": null,
+   "cartela_final": null,
+   "manter": [
+    [
+     0.0,
+     22.95
+    ]
+   ],
+   "correcoes": [
+    [
+     "\\bgelinh[ao]\\b",
+     "G'"
+    ],
+    [
+     "\\biminência\\b",
+     "eminência"
+    ],
+    [
+     "\\bazigomático\\b",
+     "zigomático"
+    ],
+    [
+     "(\\d) ?\\.(\\d)",
+     "\\1,\\2"
+    ]
+   ]
+  },
+  {
+   "entrada": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/brutos/IMG_9999.MOV",
+   "transcricao": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/tr/IMG_9999.json",
+   "saida": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/out/3- Olheiras em paciente jovem: devo fazer?.mp4",
+   "titulo": "Olheiras em paciente jovem: devo fazer?",
+   "titulo_origem": "imagem",
+   "parte": null,
+   "cartela_final": null,
+   "manter": [
+    [
+     0.0,
+     1.45
+    ],
+    [
+     3.75,
+     121.8
+    ]
+   ],
+   "correcoes": [
+    [
+     "\\bgelinh[ao]\\b",
+     "G'"
+    ],
+    [
+     "\\biminência\\b",
+     "eminência"
+    ],
+    [
+     "\\bazigomático\\b",
+     "zigomático"
+    ],
+    [
+     "(\\d) ?\\.(\\d)",
+     "\\1,\\2"
+    ]
+   ]
+  },
+  {
+   "entrada": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/brutos/IMG_0001.MOV",
+   "transcricao": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/tr/IMG_0001.json",
+   "saida": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/out/4- Arco zigomático é sobre continuidade.mp4",
+   "titulo": "Arco zigomático é sobre continuidade",
+   "titulo_origem": "imagem",
+   "parte": null,
+   "cartela_final": null,
+   "manter": [
+    [
+     17.8,
+     24.3
+    ],
+    [
+     33.4,
+     55.2
+    ]
+   ],
+   "correcoes": [
+    [
+     "\\bgelinh[ao]\\b",
+     "G'"
+    ],
+    [
+     "\\biminência\\b",
+     "eminência"
+    ],
+    [
+     "\\bazigomático\\b",
+     "zigomático"
+    ],
+    [
+     "(\\d) ?\\.(\\d)",
+     "\\1,\\2"
+    ]
+   ]
+  },
+  {
+   "entrada": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/prep/IMG_0002_semmarca.mov",
+   "transcricao": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/tr/IMG_0002.json",
+   "saida": "/tmp/claude-0/-home-user/c0ddb4d4-26ca-5c94-b103-46e0e9833aa9/scratchpad/out/5- Mento e full face com 2mL.mp4",
+   "titulo": "Mento e full face com 2mL",
+   "titulo_origem": "inventado",
+   "parte": null,
+   "cartela_final": null,
+   "manter": [
+    [
+     0.0,
+     2.6
+    ],
+    [
+     5.45,
+     10.6
+    ],
+    [
+     41.2,
+     50.0
+    ],
+    [
+     51.7,
+     61.55
+    ],
+    [
+     62.1,
+     64.35
+    ],
+    [
+     91.5,
+     119.2
+    ]
+   ],
+   "correcoes": [
+    [
+     "\\bgelinh[ao]\\b",
+     "G'"
+    ],
+    [
+     "\\biminência\\b",
+     "eminência"
+    ],
+    [
+     "\\bazigomático\\b",
+     "zigomático"
+    ],
+    [
+     "(\\d) ?\\.(\\d)",
+     "\\1,\\2"
+    ],
+    [
+     "não dá para nada\\b(?!\\?)",
+     "não dá para nada?"
+    ]
+   ]
+  }
+ ]
+}
