@@ -121,3 +121,4 @@
 - 30/11 13h20 · 1119 Ebook Intercorrências Brasil: PDF v6.1 público como leitor; v6 e v3_small não podem ir para a lixeira pelo meu acesso (Keila apaga). URL enviada à reserva para PR #3.
 - 30/11 13h21 · 1117 nova versão (Luca criando o produto, sem checkout) aguardando ok da Keila.
 - 30/11 13h19 · Vivi (faixa de renda gracias Intercorrências Latam) respondida; Jaqueline: enviar link da thumb Toxina masculina quando o Leo entregar.
+- 30/11 13h30 · 1117a (Intercorrências Latam) e 1117b (Olheiras Latam) aguardando ok da Keila; 1121 perguntas (PDF Olheiras Latam, ID Hotmart). 1120 patrocínio 2027 enviado à Keila.
