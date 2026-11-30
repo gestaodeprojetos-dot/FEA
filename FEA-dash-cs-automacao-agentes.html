@@ -99,18 +99,19 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
 .mini{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:8px 0 6px;background:var(--cinza)}
 .mini span{display:block;height:100%}
 h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
-.cen .num{font-size:28px}
-.cen-tag{display:inline-block;background:var(--roxo);color:#fff;border-radius:999px;padding:2px 10px;font:600 12px Montserrat,sans-serif;margin-bottom:10px}
-.cen-tag.teto{background:var(--azul)}
-.cen .eco{margin-top:10px;padding-top:10px;border-top:1px solid var(--cinza);font-weight:600;font-size:13px;color:var(--azul)}
-:root[data-theme="dark"] .cen .eco{color:#8E98F0}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cen .eco{color:#8E98F0}}
-table.custo td{white-space:nowrap}
-table.custo td.atv,table.custo tr.agcost td{white-space:normal}
-table.custo td.ec{font-weight:700;color:var(--azul)}
-:root[data-theme="dark"] table.custo td.ec{color:#8E98F0}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) table.custo td.ec{color:#8E98F0}}
-table.custo tr.agcost td{background:var(--lav);font-weight:600}
+.destaque{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,#5B4599 0%,#3846BB 100%);color:#fff;border-radius:12px;padding:26px 28px}
+.destaque>div{display:flex;flex-direction:column}
+.d-k{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
+.d-n{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:4px 0}
+.d-s{font-size:13px;opacity:.9;max-width:340px}
+.d-seta{font-family:Sora,sans-serif;font-size:40px;font-weight:700;opacity:.9}
+.red-row{display:flex;align-items:center;gap:16px;padding:12px 0;border-top:1px solid var(--cinza);flex-wrap:wrap}
+.red-lbl{min-width:150px;display:flex;flex-direction:column}
+.red-lbl span{font-size:13px;color:var(--suave)}
+.red-pe{display:flex;flex-wrap:wrap;gap:6px}
+.pe svg{width:30px;height:30px;display:block}
+.pe.pf svg{fill:#5B4599}
+.pe.pa svg{fill:var(--lav);stroke:#5B4599;stroke-width:1}
 </style>
 </head>
 <body>
@@ -119,7 +120,7 @@ table.custo tr.agcost td{background:var(--lav);font-weight:600}
   <div class="wrap">
     <span class="tag">FEA · CS e Suporte</span>
     <h1>Agentes atuando onde as analistas atuam</h1>
-    <p>Com os acessos a Hotmart, Clint e ActiveCampaign liberados, o agente deixa de só sugerir e passa a executar dentro das ferramentas do time. Esta página mostra o que ele executa em cada ferramenta, quantos motivos de contato e atividades assume, o que se ganha, o que se arrisca, o que continua com as analistas e quanto custa o time hoje x com agentes.</p>
+    <p>Com os acessos a Hotmart, Clint e ActiveCampaign liberados, o agente deixa de só sugerir e passa a executar dentro das ferramentas do time. Esta página mostra o que ele executa em cada ferramenta, quantos motivos de contato e atividades assume, o que se ganha, o que se arrisca, o que continua com as analistas e de quantas pessoas o time passa a precisar com agentes.</p>
   </div>
 </header>
 
@@ -276,54 +277,33 @@ table.custo tr.agcost td{background:var(--lav);font-weight:600}
   <p class="note" style="margin-top:12px">Com os acessos liberados, o gargalo deixa de ser acesso e passa a ser decisão: textos aprovados, travas clínicas, FAQ revisado a partir da Árvore e os 13 motivos que dependem da base. A participação do agente no volume real do atendimento fica a medir.</p>
 </section>
 
-<section id="custo">
-  <h2>Custo: time hoje x com agentes</h2>
-  <p class="sub">Premissas da Keila (30/11): custo médio de R$&nbsp;2.000 a R$&nbsp;2.500 por pessoa por mês; time de CS e Suporte com 8 pessoas (grupo Claude/Suporte/CS) ou 11 (grupo Equipe suporte|cs fea), número que a Carol ainda vai confirmar. Por isso aparecem os dois tamanhos e as duas pontas de custo.</p>
-
-  <h3 class="bloco">Time hoje</h3>
-  <div class="grid g4">
-    <div class="card kpi"><div class="num">R$&nbsp;16.000</div><div class="lbl">por mês · 8 pessoas a R$&nbsp;2.000</div><div class="src">R$&nbsp;192.000 por ano</div></div>
-    <div class="card kpi"><div class="num">R$&nbsp;20.000</div><div class="lbl">por mês · 8 pessoas a R$&nbsp;2.500</div><div class="src">R$&nbsp;240.000 por ano</div></div>
-    <div class="card kpi"><div class="num">R$&nbsp;22.000</div><div class="lbl">por mês · 11 pessoas a R$&nbsp;2.000</div><div class="src">R$&nbsp;264.000 por ano</div></div>
-    <div class="card kpi"><div class="num">R$&nbsp;27.500</div><div class="lbl">por mês · 11 pessoas a R$&nbsp;2.500</div><div class="src">R$&nbsp;330.000 por ano</div></div>
+<section id="reducao">
+  <h2>Redução do time com agentes</h2>
+  <div class="destaque">
+    <div class="d-hoje"><span class="d-k">Time hoje</span><span class="d-n">8 a 11 pessoas</span><span class="d-s">número que a Carol ainda vai confirmar</span></div>
+    <div class="d-seta" aria-hidden="true">→</div>
+    <div class="d-dep"><span class="d-k">Com agentes</span><span class="d-n">4 a 6 pessoas</span><span class="d-s">cenário base: o agente executa 58 dos 109 motivos de contato (53%)</span></div>
   </div>
 
-  <h3 class="bloco">Com agentes: redução possível de pessoas</h3>
-  <p class="note" style="margin:0 0 12px">Duas fatias de carga do agente. <strong>Base</strong>: 58 dos 109 motivos (53,2%). <strong>Teto</strong>: 17 das 23 atividades (73,9%), que conta a atividade inteira mesmo com alguma parte humana residual. Pessoas equivalentes = pessoas do time x fatia; a redução usa só pessoas inteiras (arredonda para baixo). Estimativa por contagem de motivos e atividades, não por volume de atendimento.</p>
-  <div class="grid g4">
-    <div class="card kpi cen"><span class="cen-tag">Base · 8 pessoas</span><div class="num">4 pessoas</div><div class="lbl">equivalentes à carga do agente (4,26)</div><div class="src">Time remanescente: 4 pessoas, R$&nbsp;8.000 a R$&nbsp;10.000 por mês</div><div class="eco">Economia bruta: R$&nbsp;8.000 a R$&nbsp;10.000 por mês · R$&nbsp;96.000 a R$&nbsp;120.000 por ano</div></div>
-    <div class="card kpi cen"><span class="cen-tag">Base · 11 pessoas</span><div class="num">5 pessoas</div><div class="lbl">equivalentes à carga do agente (5,85)</div><div class="src">Time remanescente: 6 pessoas, R$&nbsp;12.000 a R$&nbsp;15.000 por mês</div><div class="eco">Economia bruta: R$&nbsp;10.000 a R$&nbsp;12.500 por mês · R$&nbsp;120.000 a R$&nbsp;150.000 por ano</div></div>
-    <div class="card kpi cen"><span class="cen-tag teto">Teto · 8 pessoas</span><div class="num">5 pessoas</div><div class="lbl">equivalentes à carga do agente (5,91)</div><div class="src">Time remanescente: 3 pessoas, R$&nbsp;6.000 a R$&nbsp;7.500 por mês</div><div class="eco">Economia bruta: R$&nbsp;10.000 a R$&nbsp;12.500 por mês · R$&nbsp;120.000 a R$&nbsp;150.000 por ano</div></div>
-    <div class="card kpi cen"><span class="cen-tag teto">Teto · 11 pessoas</span><div class="num">8 pessoas</div><div class="lbl">equivalentes à carga do agente (8,13)</div><div class="src">Time remanescente: 3 pessoas, R$&nbsp;6.000 a R$&nbsp;7.500 por mês</div><div class="eco">Economia bruta: R$&nbsp;16.000 a R$&nbsp;20.000 por mês · R$&nbsp;192.000 a R$&nbsp;240.000 por ano</div></div>
-  </div>
-
-  <div class="tablewrap" style="margin-top:14px">
-    <table class="custo">
-      <thead><tr><th>Fatia do agente</th><th>Pessoas hoje</th><th>Custo por pessoa</th><th>Custo do time hoje (mês)</th><th>Redução possível</th><th>Time remanescente</th><th>Custo remanescente (mês)</th><th>Economia bruta (mês)</th><th>Economia bruta (ano)</th></tr></thead>
-      <tbody>
-        <tr><td class="atv">Base (motivos, 53,2%)</td><td>8</td><td>R$&nbsp;2.000</td><td>R$&nbsp;16.000</td><td>4</td><td>4</td><td>R$&nbsp;8.000</td><td class="ec">R$&nbsp;8.000</td><td class="ec">R$&nbsp;96.000</td></tr>
-        <tr><td class="atv">Base (motivos, 53,2%)</td><td>8</td><td>R$&nbsp;2.500</td><td>R$&nbsp;20.000</td><td>4</td><td>4</td><td>R$&nbsp;10.000</td><td class="ec">R$&nbsp;10.000</td><td class="ec">R$&nbsp;120.000</td></tr>
-        <tr><td class="atv">Base (motivos, 53,2%)</td><td>11</td><td>R$&nbsp;2.000</td><td>R$&nbsp;22.000</td><td>5</td><td>6</td><td>R$&nbsp;12.000</td><td class="ec">R$&nbsp;10.000</td><td class="ec">R$&nbsp;120.000</td></tr>
-        <tr><td class="atv">Base (motivos, 53,2%)</td><td>11</td><td>R$&nbsp;2.500</td><td>R$&nbsp;27.500</td><td>5</td><td>6</td><td>R$&nbsp;15.000</td><td class="ec">R$&nbsp;12.500</td><td class="ec">R$&nbsp;150.000</td></tr>
-        <tr><td class="atv">Teto (atividades, 73,9%)</td><td>8</td><td>R$&nbsp;2.000</td><td>R$&nbsp;16.000</td><td>5</td><td>3</td><td>R$&nbsp;6.000</td><td class="ec">R$&nbsp;10.000</td><td class="ec">R$&nbsp;120.000</td></tr>
-        <tr><td class="atv">Teto (atividades, 73,9%)</td><td>8</td><td>R$&nbsp;2.500</td><td>R$&nbsp;20.000</td><td>5</td><td>3</td><td>R$&nbsp;7.500</td><td class="ec">R$&nbsp;12.500</td><td class="ec">R$&nbsp;150.000</td></tr>
-        <tr><td class="atv">Teto (atividades, 73,9%)</td><td>11</td><td>R$&nbsp;2.000</td><td>R$&nbsp;22.000</td><td>8</td><td>3</td><td>R$&nbsp;6.000</td><td class="ec">R$&nbsp;16.000</td><td class="ec">R$&nbsp;192.000</td></tr>
-        <tr><td class="atv">Teto (atividades, 73,9%)</td><td>11</td><td>R$&nbsp;2.500</td><td>R$&nbsp;27.500</td><td>8</td><td>3</td><td>R$&nbsp;7.500</td><td class="ec">R$&nbsp;20.000</td><td class="ec">R$&nbsp;240.000</td></tr>
-        <tr class="agcost"><td class="atv">Custo dos agentes e ferramentas (assinaturas, uso de API)</td><td colspan="8">A definir pela gestão. Toda economia acima é bruta, antes do custo dos agentes; a economia líquida sai quando esse custo for definido.</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="grid g2" style="margin-top:14px">
-    <div class="card risk">
-      <h3 style="font-size:16px;margin-bottom:8px;color:var(--baixa)">O que continua humano, em qualquer cenário</h3>
-      <p class="note" style="margin:0">Reembolso, exceção de preço e negociação, financeiro, reclamação e contrato, decisão clínica e LGPD. O time remanescente fica com esses casos e com os 38 motivos em que o agente faz a parte operacional e a analista decide. Por isso nenhum cenário zera o time.</p>
+  <div class="card" style="margin-top:14px">
+    <h3 class="bloco" style="margin-top:0">Antes x depois, cenário base</h3>
+    <div class="red-row">
+      <div class="red-lbl"><strong>Time de 8</strong><span>fica com 4 pessoas</span></div>
+      <div class="red-pe" role="img" aria-label="Time de 8 pessoas: 4 continuam, 4 com a carga assumida pelo agente"><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span></div>
     </div>
-    <div class="card gain">
-      <h3 style="font-size:16px;margin-bottom:8px;color:var(--azul)">Como ler e calibrar</h3>
-      <p class="note" style="margin:0">É estimativa por contagem de motivos e atividades, não por volume: o material não traz volume de atendimento por motivo. O tempo de tela das analistas ainda será medido para calibrar a fatia com volume real antes de qualquer decisão sobre o time. Na planilha interna, a aba Custo · pessoas x agentes recalcula tudo ao trocar pessoas, custo por pessoa ou % executado pelo agente.</p>
+    <div class="red-row">
+      <div class="red-lbl"><strong>Time de 11</strong><span>fica com 6 pessoas</span></div>
+      <div class="red-pe" role="img" aria-label="Time de 11 pessoas: 6 continuam, 5 com a carga assumida pelo agente"><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span></div>
+    </div>
+    <div class="legend" style="margin-top:10px">
+      <span><i style="background:#5B4599"></i>continua no time</span>
+      <span><i style="background:var(--lav);border:1px solid #5B4599"></i>carga assumida pelo agente</span>
     </div>
   </div>
+
+  <p class="note" style="margin:14px 0 0"><strong>Limite superior (cenário teto):</strong> o agente executa 17 das 23 atividades e ficam 3 pessoas, com 8 ou com 11 hoje.</p>
+  <p class="note" style="margin:8px 0 0"><strong>Próximo passo:</strong> medir o tempo de tela das analistas para mostrar também a redução de tempo.</p>
+  <p class="note" style="margin:8px 0 0">Nenhum cenário zera o time: reembolso, negociação, financeiro, reclamação, contrato, decisão clínica e LGPD continuam com as analistas. Estimativa por contagem de motivos e atividades, não por volume de atendimento.</p>
 </section>
 
 <section>
