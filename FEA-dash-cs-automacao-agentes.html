@@ -84,6 +84,20 @@ ul.clean li{margin:6px 0}
 .steps strong{display:block}
 footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
 .note{font-size:13px;color:var(--suave)}
+.premissa{background:var(--card);border:1px solid var(--roxo);border-radius:12px;padding:16px 20px;margin-top:24px;display:flex;gap:14px;align-items:flex-start}
+.premissa .pt{background:var(--roxo);color:#fff;border-radius:999px;padding:3px 12px;font:600 12px Montserrat,sans-serif;white-space:nowrap}
+.tool h3{font-size:16px;margin-bottom:8px;color:var(--azul)}
+:root[data-theme="dark"] .tool h3{color:#8E98F0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tool h3{color:#8E98F0}}
+.tool .faz{margin:0 0 8px}
+.tool .nao{font-size:13px;color:var(--suave);margin:0}
+.before{font-size:13px;color:var(--suave);margin-top:4px}
+.sit{font-weight:600;white-space:nowrap}
+.s-Executa{color:#2E7D5B}.s-Parte{color:#5B4599}.s-Tria{color:#994545}
+:root[data-theme="dark"] .s-Executa{color:#7FD1A8}:root[data-theme="dark"] .s-Parte{color:#B3A3E6}:root[data-theme="dark"] .s-Tria{color:#E39A9A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .s-Executa{color:#7FD1A8}:root:not([data-theme="light"]) .s-Parte{color:#B3A3E6}:root:not([data-theme="light"]) .s-Tria{color:#E39A9A}}
+.mini{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:8px 0 6px;background:var(--cinza)}
+.mini span{display:block;height:100%}
 </style>
 </head>
 <body>
@@ -92,15 +106,20 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
   <div class="wrap">
     <span class="tag">FEA · CS e Suporte</span>
     <h1>Agentes atuando onde as analistas atuam</h1>
-    <p>A análise das entregas da Grazi e da Carol já foi feita. Esta página mostra o que o time de CS e Suporte faz hoje, onde a automação e o agente entram, o que se ganha, o que se arrisca e o que precisa ser liberado para começar.</p>
+    <p>Com os acessos a Hotmart, Clint e ActiveCampaign liberados, o agente deixa de só sugerir e passa a executar dentro das ferramentas do time. Esta página mostra o que ele executa em cada ferramenta, quantos motivos de contato e atividades assume, o que se ganha, o que se arrisca e o que continua com as analistas.</p>
   </div>
 </header>
 
 <main class="wrap">
 
+<div class="premissa">
+  <span class="pt">Premissa</span>
+  <p style="margin:0">Acessos Hotmart, Clint e ActiveCampaign liberados (Keila, 30/11). Vale também para o que mais o agente precisar: canal de atendimento ao aluno, e-mail do suporte, Instagram do Dr. João, planilhas de respostas dos formulários e informação oficial de turmas e cursos.</p>
+</div>
+
 <section>
   <h2>Contexto</h2>
-  <p class="sub">Base da análise: materiais, áreas de membros e formulários entregues em 30/11/2026, a Árvore de motivo de contato usada pelo atendimento e a proposta da Grazi para uma central de inteligência do CS (documento de 25/11).</p>
+  <p class="sub">Base da análise: materiais, áreas de membros e formulários entregues em 30/11/2026, a Árvore de motivo de contato usada pelo atendimento, a proposta da Grazi para uma central de inteligência do CS (documento de 25/11) e as réguas do Funil Eterno no ActiveCampaign.</p>
   <div class="grid g4">
     <div class="card kpi"><div class="num">15</div><div class="lbl">materiais entregues</div><div class="src">Carol e Grazi, 26 a 30/11</div></div>
     <div class="card kpi"><div class="num">13</div><div class="lbl">formulários</div><div class="src">7 de matrícula e 6 de certificado, todos abertos em 30/11</div></div>
@@ -116,8 +135,8 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
 <section>
   <h2>A tese da gestão</h2>
   <div class="tese">
-    <h3>O agente no canal, não ao lado da analista</h3>
-    <p style="margin:0">Automação nos fluxos repetitivos e agente atuando nas mesmas ferramentas do time (Hotmart, Clint, WhatsApp e e-mail do suporte): ele responde, consulta, registra e encaminha. As analistas ficam com o que exige pessoa: decisão, negociação, financeiro, reclamação e orientação clínica nova.</p>
+    <h3>O agente dentro das ferramentas, não ao lado da analista</h3>
+    <p style="margin:0">Automação nos fluxos repetitivos e agente com usuário próprio em cada ferramenta do time: ele consulta, executa, registra e encaminha. As analistas ficam com o que exige pessoa: reembolso, exceção de preço, decisão clínica, financeiro, negociação e reclamação.</p>
   </div>
   <div class="grid g2 compare" style="margin-top:14px">
     <div class="card hoje">
@@ -125,32 +144,99 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
       <p style="margin:0">O agente apoia as analistas: a analista pergunta, o agente sugere a resposta com fonte e grau de aderência, e a analista envia ao aluno. Hotmart, Clint e WhatsApp entram como fontes de consulta.</p>
     </div>
     <div class="card prop">
-      <h3>Proposta da gestão</h3>
-      <p style="margin:0">O agente atua direto no que é informativo e de conferência, com usuário próprio em cada ferramenta, e passa à analista, já triado, tudo o que envolve decisão humana.</p>
+      <h3>Proposta da gestão, com os acessos</h3>
+      <p style="margin:0">O agente executa direto o que é informativo, de conferência e operacional (reenviar acesso, mover etapa, aplicar tag, disparar follow-up) e passa à analista, já triado e registrado, tudo o que envolve decisão humana.</p>
     </div>
+  </div>
+</section>
+
+<section>
+  <h2>Com os acessos, o que o agente assume</h2>
+  <div class="grid g3">
+    <div class="card kpi"><div class="num">58</div><div class="lbl">dos 109 motivos executados direto</div><div class="src">53% dos motivos. Estimativa por contagem de motivos, não por volume de atendimento (o material não traz volume por motivo).</div></div>
+    <div class="card kpi"><div class="num">17</div><div class="lbl">das 23 atividades executadas pelo agente</div><div class="src">Mais 3 em que ele faz a parte operacional e a analista decide, e 3 em que só tria, registra e encaminha.</div></div>
+    <div class="card kpi"><div class="num">13</div><div class="lbl">atividades de efetividade alta</div><div class="src">Eram 7 antes da premissa. Média caiu de 11 para 7; baixa, de 5 para 3.</div></div>
   </div>
 </section>
 
 <section>
   <h2>O que a Árvore de contato mostra</h2>
-  <p class="sub">Cada um dos 109 motivos foi classificado pelo que o agente consegue assumir.</p>
+  <p class="sub">Os 109 motivos reclassificados com os acessos liberados. O que continua humano continua humano por decisão, não por falta de acesso.</p>
   <div class="card">
-    <div class="split" role="img" aria-label="24 motivos só precisam do canal, 30 dependem de outro acesso, 55 ficam com humano">
-      <span style="width:22.0%;background:#3846BB"></span>
-      <span style="width:27.5%;background:#5B4599"></span>
-      <span style="width:50.5%;background:#994545"></span>
+    <p style="margin:0;font-weight:600">Com os acessos liberados</p>
+    <div class="split" role="img" aria-label="58 motivos o agente executa direto, 38 o agente faz a parte operacional e o humano decide, 13 dependem de decisão da gestão sobre a base">
+      <span style="width:53.2%;background:#3846BB"></span>
+      <span style="width:34.9%;background:#5B4599"></span>
+      <span style="width:11.9%;background:#994545"></span>
     </div>
     <div class="legend">
-      <span><i style="background:#3846BB"></i><strong>24</strong> o agente responde só com o canal de atendimento</span>
-      <span><i style="background:#5B4599"></i><strong>30</strong> dependem de outro acesso (Hotmart na maioria)</span>
-      <span><i style="background:#994545"></i><strong>55</strong> ficam com humano (reembolso, renovação, financeiro, reclamação)</span>
+      <span><i style="background:#3846BB"></i><strong>58</strong> o agente executa direto</span>
+      <span><i style="background:#5B4599"></i><strong>38</strong> o agente consulta, registra e encaminha; a analista decide</span>
+      <span><i style="background:#994545"></i><strong>13</strong> dependem de decisão da gestão sobre a base</span>
     </div>
-    <p class="note" style="margin:12px 0 0">Hoje o agente não está em nenhum canal de atendimento ao aluno, então nenhum desses motivos é executado ainda.</p>
+    <p style="margin:22px 0 0;font-weight:600;color:var(--suave)">Antes da premissa</p>
+    <div class="mini" role="img" aria-label="24 só com o canal, 30 com outro acesso, 55 humano">
+      <span style="width:22.0%;background:#3846BB;opacity:.55"></span>
+      <span style="width:27.5%;background:#5B4599;opacity:.55"></span>
+      <span style="width:50.5%;background:#994545;opacity:.55"></span>
+    </div>
+    <p class="note" style="margin:0">24 só com o canal, 30 dependiam de outro acesso, 55 com humano. Executados hoje: 0, porque o agente ainda não está em nenhum canal de atendimento ao aluno.</p>
+  </div>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card">
+      <h3 style="font-size:16px;margin-bottom:8px;color:var(--azul)">58 executa direto</h3>
+      <p class="note" style="margin:0">Os 24 informativos; 29 que dependiam de acesso (Hotmart, Clint, Instagram e informação oficial de turmas e cursos); e 5 de acompanhamento de renovação que saem do humano: aluno que não quer a oferta, que vai analisar a proposta, que não responde (2 motivos) e a pergunta se viu a proposta. Nesses 5, o agente registra no Clint e dispara follow-up com roteiro aprovado, sem negociar.</p>
+    </div>
+    <div class="card">
+      <h3 style="font-size:16px;margin-bottom:8px;color:var(--media)">38 a analista decide</h3>
+      <p class="note" style="margin:0">Reembolso (9), renovação com negociação, exceção ou reclamação (12), financeiro e preço (6), reclamação (2), oferta de curso presencial (3), direito a certificado (2), caso clínico, escopo regulatório, contrato e exceção de acesso (1 cada).</p>
+    </div>
+    <div class="card">
+      <h3 style="font-size:16px;margin-bottom:8px;color:var(--baixa)">13 dependem da base</h3>
+      <p class="note" style="margin:0">Não é falta de acesso: canal antigo (3), certificado em conflito (2), modelos que citam marca (3), urgência fabricada a retirar (2) e um programa de benefício que precisa ser confirmado (3).</p>
+    </div>
   </div>
 </section>
 
 <section>
-  <h2>Frente a frente: hoje x proposta</h2>
+  <h2>O que o agente executa em cada ferramenta</h2>
+  <p class="sub">Cada ferramenta com usuário próprio do agente e permissão mínima, para que toda ação tenha rastro.</p>
+  <div class="grid g2">
+    <div class="card tool">
+      <h3>Hotmart</h3>
+      <p class="faz">Consulta compra e status, reenvia acesso, libera bônus da FEP Experience, checa o progresso do aluno, confere aulas publicadas contra o Controle de aulas, audita as 10 áreas e responde comentário de acesso ou de localização de aula.</p>
+      <p class="nao">Não executa: reembolso, cancelamento, estorno, exceção de acesso e mudança estrutural na área.</p>
+    </div>
+    <div class="card tool">
+      <h3>Clint</h3>
+      <p class="faz">Registra todo atendimento, move a etapa, dispara follow-up com roteiro aprovado, registra quem não vai renovar, marca prioridade de reclamação e abre o caso para a analista com o histórico.</p>
+      <p class="nao">Não executa: negociação, desconto, prazo e qualquer condição comercial.</p>
+    </div>
+    <div class="card tool">
+      <h3>ActiveCampaign</h3>
+      <p class="faz">Aplica e lê tags, coloca o contato nas automações de onboarding, reativação (14 dias sem login) e renovação (D-60 a D-7), envia a pesquisa mensal e confere se a régua já falou antes de responder, o que evita mensagem dobrada.</p>
+      <p class="nao">Não executa: oferta nova, disparo em massa fora da régua aprovada e edição de automação sem a equipe de Automação.</p>
+    </div>
+    <div class="card tool">
+      <h3>Canal de atendimento (WhatsApp do Suporte e do CS, e-mail do suporte)</h3>
+      <p class="faz">Responde os motivos informativos da Árvore, envia formulários e links oficiais e encaminha o resto, já registrado no Clint.</p>
+      <p class="nao">Não executa: financeiro, reembolso, reclamação e caso clínico inédito.</p>
+    </div>
+    <div class="card tool">
+      <h3>Instagram do Dr. João</h3>
+      <p class="faz">Responde 18 motivos informativos com texto aprovado na voz do Dr. João e encaminha consulta, parceria e curso ao canal certo.</p>
+      <p class="nao">Não executa: oferta, curso presencial, parceria com decisão e programa de benefício.</p>
+    </div>
+    <div class="card tool">
+      <h3>Suporte médico, formulários e ClickUp</h3>
+      <p class="faz">Responde só a dúvida clínica que já tem resposta validada e abre a fila do médico para o inédito; lê as respostas de matrícula, certificado e inscrição e registra no local oficial; cria task para cada demanda e divergência.</p>
+      <p class="nao">Não executa: conduta nova, diagnóstico, dose, intercorrência e priorização da gestão.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Frente a frente: hoje x com os acessos</h2>
   <p class="sub">23 atividades das analistas, agrupadas a partir da Árvore de contato, dos materiais entregues e da proposta da Grazi. Onde o material não traz volume, aparece "sem dado ainda".</p>
   <div class="chips" role="group" aria-label="Filtrar por efetividade">
     <button class="chip" aria-pressed="true" data-f="todas">Todas</button>
@@ -160,21 +246,33 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
   </div>
   <div class="tablewrap">
     <table>
-      <thead><tr><th>Atividade</th><th>Hoje</th><th>Volume</th><th>Proposta da gestão</th><th>Acesso já liberado?</th><th>Continua humano</th><th>Efetividade</th></tr></thead>
+      <thead><tr><th>Atividade</th><th>Hoje</th><th>Volume</th><th>Com os acessos, o agente</th><th>Ferramentas</th><th>Situação</th><th>Continua humano</th><th>Efetividade</th></tr></thead>
       <tbody id="tb"></tbody>
     </table>
   </div>
-  <p class="crit"><strong>Critério da efetividade.</strong> Alta: atividade informativa ou de conferência, com regra clara e sem decisão humana. Média: o agente resolve a maior parte, mas depende de base revisada, de acesso ainda não liberado ou de validação por amostra. Baixa: predomina decisão humana; o agente tria, registra e encaminha.</p>
+  <p class="crit"><strong>Critério da efetividade.</strong> Alta: o agente executa ponta a ponta com o acesso liberado, regra clara e sem decisão humana no meio. Média: executa a maior parte, mas depende de base revisada, de texto aprovado ou de validação por amostra; ou faz a parte operacional e a analista decide. Baixa: predomina decisão humana; o agente tria, registra e encaminha.</p>
 </section>
 
 <section>
   <h2>Efetividade estimada</h2>
   <div class="grid g3">
-    <div class="card kpi"><div class="num" style="color:var(--alta)">7</div><div class="lbl">atividades de efetividade alta</div><div class="src">Boas-vindas, acesso, registro médico, consulta presencial, conferência de aulas, tasks e base de respostas</div></div>
-    <div class="card kpi"><div class="num" style="color:var(--media)">11</div><div class="lbl">de efetividade média</div><div class="src">Dependem de Hotmart, Clint, canal de atendimento ou da revisão da Árvore</div></div>
-    <div class="card kpi"><div class="num" style="color:var(--baixa)">5</div><div class="lbl">de efetividade baixa</div><div class="src">Reembolso, renovação, financeiro, retenção e reclamação</div></div>
+    <div class="card kpi"><div class="num" style="color:var(--alta)">13</div><div class="lbl">atividades de efetividade alta</div><div class="before">Antes da premissa: 7</div><div class="src">Boas-vindas, acesso, matrícula, registro médico, consulta presencial, informação de curso, FEP Experience, conferência de aulas, áreas de membros, pesquisa, tasks, base de respostas e relatórios</div></div>
+    <div class="card kpi"><div class="num" style="color:var(--media)">7</div><div class="lbl">de efetividade média</div><div class="before">Antes da premissa: 11</div><div class="src">Certificado, caso clínico, renovação, depoimentos, Instagram, comentários e retenção: dependem de base revisada, texto aprovado ou decisão da analista</div></div>
+    <div class="card kpi"><div class="num" style="color:var(--baixa)">3</div><div class="lbl">de efetividade baixa</div><div class="before">Antes da premissa: 5</div><div class="src">Reembolso, financeiro e reclamações</div></div>
   </div>
-  <p class="note" style="margin-top:12px">A maior parte do ganho está nas atividades de efetividade média. Elas destravam com quatro movimentos: Hotmart, Clint, canal de atendimento ao aluno e Árvore revisada.</p>
+  <p class="note" style="margin-top:12px">Com os acessos liberados, o gargalo deixa de ser acesso e passa a ser decisão: textos aprovados, travas clínicas, FAQ revisado a partir da Árvore e os 13 motivos que dependem da base. A participação do agente no volume real do atendimento fica a medir.</p>
+</section>
+
+<section>
+  <h2>O que continua humano</h2>
+  <div class="grid g3">
+    <div class="card risk"><strong>Reembolso</strong><p class="note" style="margin:6px 0 0">Toda a decisão e a conversa de retenção. O agente só consulta compra e garantia e passa o caso com histórico.</p></div>
+    <div class="card risk"><strong>Exceção de preço e negociação</strong><p class="note" style="margin:6px 0 0">Desconto, juros, prazo, extensão de acesso e qualquer condição comercial de renovação.</p></div>
+    <div class="card risk"><strong>Decisão clínica</strong><p class="note" style="margin:6px 0 0">Conduta nova, diagnóstico, dose e intercorrência ficam com a equipe médica; suspeita vascular vai sempre para avaliação presencial.</p></div>
+    <div class="card risk"><strong>Financeiro</strong><p class="note" style="margin:6px 0 0">Formas de pagamento, dados bancários, boleto parcelado e valor de prova.</p></div>
+    <div class="card risk"><strong>LGPD</strong><p class="note" style="margin:6px 0 0">Uso de depoimento e de foto de paciente, dado pessoal em relatório e qualquer exceção de privacidade.</p></div>
+    <div class="card risk"><strong>Reclamação e contrato</strong><p class="note" style="margin:6px 0 0">Toda a conversa de reclamação e a assinatura de contrato da FEP Experience.</p></div>
+  </div>
 </section>
 
 <section>
@@ -183,24 +281,24 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
     <div class="card gain">
       <h3 style="font-size:17px;margin-bottom:8px;color:var(--azul)">Ganhos</h3>
       <ul class="clean">
-        <li><strong>Resposta no primeiro contato</strong> nos 24 motivos informativos, sem fila.</li>
-        <li><strong>Acesso resolvido na hora</strong>, com consulta e reenvio pela Hotmart.</li>
-        <li><strong>Fila médica menor</strong>: dúvida já respondida e validada sai da fila; só o inédito vai à médica.</li>
-        <li><strong>Conferência contínua das 264 aulas</strong>, com task automática para cada divergência.</li>
-        <li><strong>Analistas focadas</strong> nos 55 motivos que exigem pessoa, recebendo o caso já triado.</li>
-        <li><strong>Base única de respostas</strong> para analistas e agente, a partir da Árvore revisada.</li>
-        <li><strong>Medição do atendimento</strong>: tempo de resposta, resolvidos sem humano e escalonamentos.</li>
+        <li><strong>Resposta no primeiro contato</strong> em 58 dos 109 motivos, sem fila.</li>
+        <li><strong>Acesso resolvido na hora</strong>: consulta de compra e reenvio pela Hotmart, sem a analista abrir o painel.</li>
+        <li><strong>Todo atendimento registrado no Clint</strong>, com etapa movida e follow-up disparado; reembolso e reclamação chegam triados.</li>
+        <li><strong>Atendimento ligado às réguas do ActiveCampaign</strong>: onboarding, reativação e renovação acionadas pelo próprio atendimento.</li>
+        <li><strong>Fila médica menor</strong>: dúvida já validada sai da fila; só o inédito vai à médica.</li>
+        <li><strong>Conferência contínua</strong> das 264 aulas e das 10 áreas, com task automática para cada divergência.</li>
+        <li><strong>Medição do atendimento</strong>: tempo de resposta, resolvidos sem humano e escalonamentos, com usuário próprio do agente.</li>
       </ul>
     </div>
     <div class="card risk">
       <h3 style="font-size:17px;margin-bottom:8px;color:var(--baixa)">Perdas e riscos</h3>
       <ul class="clean">
-        <li><strong>Responsabilidade clínica</strong>: nunca conduta nova, diagnóstico ou dose; suspeita de intercorrência vascular vai sempre para avaliação presencial. Travas aprovadas pela direção científica antes de qualquer resposta direta.</li>
-        <li><strong>LGPD</strong>: registros médicos, formulários e dados de compra têm dados pessoais; a base do agente sai anonimizada.</li>
-        <li><strong>Erro em escala</strong>: a Árvore atual tem canal antigo, turmas antigas e respostas de certificado em conflito.</li>
-        <li><strong>Toque humano</strong> em renovação e retenção, que por isso ficam com as analistas.</li>
-        <li><strong>Mensagem dobrada</strong> se não houver alinhamento com as réguas do ActiveCampaign.</li>
-        <li><strong>Rastreio</strong>: sem usuário próprio do agente em cada ferramenta, não se sabe quem fez a ação.</li>
+        <li><strong>Responsabilidade clínica</strong>: travas aprovadas pela direção científica antes de qualquer resposta direta.</li>
+        <li><strong>LGPD</strong>: o agente passa a ler compra, progresso e CRM; acesso mínimo, nada individual em relatório, base anonimizada.</li>
+        <li><strong>Erro em escala com poder de ação</strong>: reenviar acesso, mover etapa e acionar automação repetem um erro de regra em muitos alunos; começar com validação por amostra.</li>
+        <li><strong>Permissão além do necessário</strong>: perfil sem reembolso, estorno ou disparo em massa fora da régua.</li>
+        <li><strong>Toque humano</strong> em renovação e retenção: o agente só lembra, registra e faz follow-up.</li>
+        <li><strong>Regra de quem fala primeiro</strong> entre agente e réguas do ActiveCampaign.</li>
       </ul>
     </div>
   </div>
@@ -210,18 +308,18 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
   <h2>Próximos passos</h2>
   <div class="grid g2">
     <div class="card">
-      <h3 style="font-size:17px;margin-bottom:12px">Acessos a liberar</h3>
+      <h3 style="font-size:17px;margin-bottom:12px">Para ligar o agente com os acessos</h3>
       <ol class="steps">
-        <li><strong>Hotmart</strong>Usuário de colaborador do agente para consultar compra e reenviar acesso, e login de leitura nas 10 áreas de membros.</li>
-        <li><strong>Clint</strong>Usuário próprio do agente com leitura do histórico de atendimento.</li>
-        <li><strong>Canal de atendimento ao aluno</strong>Definir qual número e ferramenta o Suporte usa e a decisão da gestão sobre o agente falar com aluno.</li>
-        <li><strong>E-mail do suporte e conta Claude do CS</strong>Leitura da caixa e acesso à ferramenta de suporte médico e à planilha que a alimenta.</li>
-        <li><strong>Planilhas de respostas dos formulários</strong>Leitura das respostas dos 13 formulários.</li>
+        <li><strong>Usuário próprio em cada ferramenta</strong>Hotmart, Clint e ActiveCampaign com permissão mínima: consulta e reenvio na Hotmart, registro e etapa no Clint, tags e automações aprovadas no ActiveCampaign.</li>
+        <li><strong>Canal de atendimento ao aluno</strong>Definir o número e a ferramenta do Suporte e do CS e a decisão da gestão sobre o agente falar com aluno.</li>
+        <li><strong>Textos e travas aprovados</strong>FAQ oficial a partir da Árvore revisada, textos na voz do Dr. João e travas clínicas da direção científica.</li>
+        <li><strong>Decisão sobre os 13 motivos da base</strong>Canal atual de dúvidas, regra de certificado, modelos com marca, urgência fabricada e programa de benefício.</li>
+        <li><strong>Regra com a Automação</strong>Quem fala primeiro, régua ou agente, em onboarding, reativação e renovação.</li>
       </ol>
     </div>
     <div class="card">
-      <h3 style="font-size:17px;margin-bottom:12px">Tempo de tela a medir</h3>
-      <p style="margin-top:0">Para comparar o antes e o depois, a gestão vai medir o tempo de tela das analistas por ferramenta. Hoje: <strong>sem dado ainda</strong>, porque a medição depende dos acessos.</p>
+      <h3 style="font-size:17px;margin-bottom:12px">Tempo de tela: a medir</h3>
+      <p style="margin-top:0">Para comparar o antes e o depois, a gestão vai medir o tempo de tela das analistas por ferramenta. Hoje: <strong>a medir</strong>.</p>
       <p style="margin-bottom:6px"><strong>Opções a verificar</strong></p>
       <ul class="clean">
         <li>Relatórios de atividade por usuário da Clint, se existirem.</li>
@@ -237,42 +335,42 @@ footer{padding:28px 0 40px;color:var(--suave);font-size:12.5px}
 </main>
 
 <footer>
-  <div class="wrap">FEA · Formação Especialista em Anatomia · análise da gestão de projetos, 30/11/2026. Sem dados pessoais de alunos. Fontes: materiais entregues pelo CS e Suporte, Árvore de motivo de contato e proposta da Grazi.</div>
+  <div class="wrap">FEA · Formação Especialista em Anatomia · análise da gestão de projetos, 30/11/2026, com a premissa de acessos Hotmart, Clint e ActiveCampaign liberados (Keila, 30/11). Sem dados pessoais de alunos. Fontes: materiais entregues pelo CS e Suporte, Árvore de motivo de contato, proposta da Grazi e Funil Eterno ActiveCampaign.</div>
 </footer>
 
 <script>
 const D=[
-["Boas-vindas e saudação","Mensagem manual copiada da Árvore","Sem dado ainda (3 motivos)","Automação no evento de compra; agente responde a saudação","Não","Aprovação do texto","Alta"],
-["Acesso à área de membros","Consulta manual na Hotmart e resposta","Sem dado ainda (2 motivos)","Agente confere compra e status e reenvia o acesso","Não","Pagamento pendente, estorno, exceção","Alta"],
-["Certificado","Modelos da Árvore e formulário do desafio final","6 formulários; 12 motivos","Agente responde o informativo e envia o formulário certo","Não","Direito por data de compra e exceções","Média"],
-["Matrícula (onboarding)","Formulário por produto","7 formulários","Lembrete automático e registro das respostas no CRM","Não","Correção de cadastro","Média"],
-["Dúvida de caso clínico","Ferramenta de suporte médico e fila da médica","566 perguntas registradas","Agente responde o que já tem resposta validada e abre a fila do resto","Não","Validação médica do inédito, intercorrência","Média"],
-["Registro das respostas médicas","4 documentos atualizados à mão","566 perguntas; cerca de 450 registros na ferramenta","Leitura diária, anonimização e base única","Sim (leitura)","Validação dos médicos","Alta"],
-["Consulta presencial e paciente modelo","Modelos da Árvore","Sem dado ainda (4 motivos)","Agente responde com a informação oficial","Não","Nada na rotina","Alta"],
-["Informação de curso e conteúdo","Controle de aulas e área de membros","264 aulas, 10 cursos","Agente responde com o índice de aulas e o link","Não","Conteúdo faltando vira demanda da Edição","Média"],
-["FEP Experience (inscrição)","WhatsApp do CS e formulário externo","Sem dado ainda (8 motivos)","Sequência automática de inscrição e registro na planilha do evento","Não","Contrato e exceções da turma","Média"],
-["Reembolso","Hotmart e WhatsApp do Suporte","Sem dado ainda (9 motivos)","Agente registra o motivo e encaminha com histórico","Não","Toda a decisão","Baixa"],
-["Renovação","WhatsApp do CS","Sem dado ainda (20 motivos)","Aviso de vencimento com roteiro aprovado e registro no CRM","Não","Negociação, desconto e prazo","Baixa"],
-["Compra, pagamento e financeiro","WhatsApp do CS; boleto parcelado vai à TMB","Sem dado ainda (3 motivos)","Agente só encaminha","Não","Toda informação financeira","Baixa"],
-["Feedback e depoimentos","WhatsApp do CS e pasta por produto","Sem dado ainda (6 motivos)","Agente agradece, pede autorização, salva e registra no banco","Não","Autorização de uso pela Grazi","Média"],
-["Instagram (direct)","Modelos na voz do Dr. João","Sem dado ainda (21 motivos)","Agente responde o informativo com texto aprovado","Não","Parcerias, oferta e tema sensível","Média"],
-["Conferência de aulas","Planilha .xlsx conferida à mão","264 aulas em 30/11","Cruzamento semanal com a Hotmart e task por divergência","Não (ClickUp sim)","Edição produz e publica","Alta"],
-["Áreas de membros e jornada","Sem dado ainda","10 áreas","Auditoria com login de colaborador e task do que corrigir","Não","Mudança estrutural","Média"],
-["Comentários das aulas","Sem dado ainda","Sem dado ainda","Agente responde acesso e localização de conteúdo","Não","Resposta clínica","Média"],
-["Pesquisa de satisfação","Uma pesquisa localizada (setembro de 2026)","1 pesquisa","Envio mensal automático e relatório do agente","Não","O que muda no produto","Média"],
-["Retenção e reativação","Sem dado ainda","Sem dado ainda","Sinais de risco em agregado e roteiro aprovado","Não","Abordagem comercial","Baixa"],
-["Reclamações","WhatsApp do Suporte ou do CS","Sem dado ainda (3 motivos)","Agente identifica e passa na hora, com prioridade","Não","Toda a conversa","Baixa"],
-["Pedidos de demanda e tasks","Grupos com a gestão e ClickUp","Sem dado ainda","Task criada e acompanhada pelo agente","Sim","Priorização da gestão","Alta"],
-["Base de respostas","Árvore em .xlsx, editada em 11/09/2026","109 motivos","Árvore revisada vira FAQ oficial por produto","Sim (leitura)","Aprovação do FAQ","Alta"],
-["Relatórios e indicadores","Sem dado ainda","Sem dado ainda","Resumo diário, relatório semanal e indicadores do próprio agente","Não","Metas da gestão","Média"]
+["Boas-vindas e saudação","Mensagem manual copiada da Árvore","Sem dado ainda (3 motivos)","Tag de produto e boas-vindas da régua de onboarding no evento de compra; responde a saudação","ActiveCampaign, Hotmart, canal","Executa","Aprovação do texto","Alta"],
+["Acesso à área de membros","Consulta manual na Hotmart e resposta","Sem dado ainda (2 motivos)","Consulta compra e status, reenvia o acesso e registra o atendimento","Hotmart, Clint, canal","Executa","Pagamento pendente, estorno, exceção","Alta"],
+["Certificado","Modelos da Árvore e formulário do desafio final","6 formulários; 12 motivos","Confirma o produto comprado, responde o informativo e envia o formulário certo","Hotmart, Google Forms, ActiveCampaign, canal","Executa","Direito por data de compra e exceções","Média"],
+["Matrícula (onboarding)","Formulário por produto","7 formulários","Lembrete pela régua, leitura das respostas, registro e tag de matrícula concluída","ActiveCampaign, Clint, Google Forms","Executa","Correção de cadastro","Alta"],
+["Dúvida de caso clínico","Ferramenta de suporte médico e fila da médica","566 perguntas registradas","Responde só o que já tem resposta validada e abre a fila do médico para o inédito","Suporte médico, Clint, canal","Parte","Decisão clínica e intercorrência","Média"],
+["Registro das respostas médicas","4 documentos atualizados à mão","566 perguntas; cerca de 450 registros na ferramenta","Leitura diária, anonimização e base única","Google Docs, suporte médico","Executa","Validação dos médicos","Alta"],
+["Consulta presencial e paciente modelo","Modelos da Árvore","Sem dado ainda (4 motivos)","Responde com a informação oficial","Canal","Executa","Nada na rotina","Alta"],
+["Informação de curso e conteúdo","Controle de aulas e área de membros","264 aulas, 10 cursos","Responde com índice e link, lendo a área direto na Hotmart","Hotmart Club, canal","Executa","Conteúdo faltando vira demanda da Edição","Alta"],
+["FEP Experience (inscrição)","WhatsApp do CS e formulário externo","Sem dado ainda (8 motivos)","Sequência de inscrição, registro na planilha oficial e liberação dos bônus","Hotmart, planilha do evento, canal do CS","Executa","Contrato e exceções da turma","Alta"],
+["Reembolso","Hotmart e WhatsApp do Suporte","Sem dado ainda (9 motivos)","Consulta compra e garantia, registra o motivo e encaminha com histórico","Hotmart (só consulta), Clint","Tria","Toda a decisão","Baixa"],
+["Renovação","WhatsApp do CS","Sem dado ainda (20 motivos)","Régua de renovação, registro de quem não renova ou não responde, etapa e follow-up","ActiveCampaign, Clint, Hotmart","Parte","Negociação, desconto e prazo","Média"],
+["Compra, pagamento e financeiro","WhatsApp do CS; boleto parcelado vai à TMB","Sem dado ainda (3 motivos)","Só encaminha e registra","Clint, canal do CS","Tria","Toda informação financeira","Baixa"],
+["Feedback e depoimentos","WhatsApp do CS e pasta por produto","Sem dado ainda (6 motivos)","Agradece, pede autorização, salva, registra no banco e aplica a tag","Canal do CS, Drive, ActiveCampaign","Executa","Autorização de uso pela Grazi","Média"],
+["Instagram (direct)","Modelos na voz do Dr. João","Sem dado ainda (21 motivos)","Responde o informativo com texto aprovado e encaminha o resto","Instagram","Executa","Parcerias, oferta e tema sensível","Média"],
+["Conferência de aulas","Planilha .xlsx conferida à mão","264 aulas em 30/11","Cruzamento semanal com a Hotmart e task por divergência","Hotmart, ClickUp","Executa","Edição produz e publica","Alta"],
+["Áreas de membros e jornada","Sem dado ainda","10 áreas","Auditoria com login de colaborador, correção do simples aprovado e task do resto","Hotmart Club, ClickUp","Executa","Mudança estrutural","Alta"],
+["Comentários das aulas","Sem dado ainda","Sem dado ainda","Responde acesso e localização de conteúdo","Hotmart","Executa","Resposta clínica","Média"],
+["Pesquisa de satisfação","Uma pesquisa localizada (setembro de 2026)","1 pesquisa","Envio mensal pela régua e relatório consolidado","ActiveCampaign, Google Forms, Clint","Executa","O que muda no produto","Alta"],
+["Retenção e reativação","Sem dado ainda","Sem dado ainda","Checa progresso, aplica tag de risco que aciona a reativação e cria follow-up","Hotmart, ActiveCampaign, Clint","Parte","Abordagem comercial","Média"],
+["Reclamações","WhatsApp do Suporte ou do CS","Sem dado ainda (3 motivos)","Identifica, marca prioridade e passa na hora com histórico","Canal, Clint","Tria","Toda a conversa","Baixa"],
+["Pedidos de demanda e tasks","Grupos com a gestão e ClickUp","Sem dado ainda","Task criada e acompanhada","ClickUp","Executa","Priorização da gestão","Alta"],
+["Base de respostas","Árvore em .xlsx, editada em 11/09/2026","109 motivos","Árvore revisada vira FAQ oficial por produto","Drive","Executa","Aprovação do FAQ","Alta"],
+["Relatórios e indicadores","Sem dado ainda","Sem dado ainda","Resumo diário, relatório semanal e indicadores do próprio agente","Hotmart, Clint, ActiveCampaign","Executa","Metas da gestão","Alta"]
 ];
+const SIT={Executa:"Executa",Parte:"Executa em parte",Tria:"Só tria e encaminha"};
 const tb=document.getElementById('tb');
 function render(f){
   tb.innerHTML='';
-  D.filter(r=>f==='todas'||r[6]===f).forEach(r=>{
+  D.filter(r=>f==='todas'||r[7]===f).forEach(r=>{
     const tr=document.createElement('tr');
-    const yes=r[4].startsWith('Sim');
-    tr.innerHTML=`<td class="atv">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="${yes?'yes':'no'}">${r[4]}</td><td>${r[5]}</td><td><span class="pill p-${r[6]}">${r[6]}</span></td>`;
+    tr.innerHTML=`<td class="atv">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td class="sit s-${r[5]}">${SIT[r[5]]}</td><td>${r[6]}</td><td><span class="pill p-${r[7]}">${r[7]}</span></td>`;
     tb.appendChild(tr);
   });
 }
