@@ -104,3 +104,5 @@
 - 12h0x · 1071 enviada ao André no Web (✅). Saar respondeu "só GTM"; obrigado/upsells já têm GTM-PFCMG8V3; perguntei se tiro o sales_pixel das 4 vendas (aguardando Saar).
 - Aguardando ok: 1074 (métricas para o Luca), 1077 (Grazi Central CS, Keila envia), 1078 (depoimentos), 1079 (Carol, 2 artes Leo; recebido já enviado à Carol).
 - 12h07 · 1080: PR-INTERCORRENCIAS-LATAM-39 em prévia (reserva). Faltam Luca (preço/checkout USD), Grazi (links), Automação (webhook pesquisa), Copy, capa ES. Sessão Estratégica salva no Drive (1GfrGojli8fRRY_M9u8m4abaX4hnUpZOK) e enviada ao Leo no Artes.
+- 12h1x · Keila no Tracker: Olheiras mantém a página atual (tráfego do Saar resolvido). Saar: VK "confirmar com o pessoal" (descobrir quem cuida da VK; sales_pixel nas 4 vendas mantido). Adri: prioriza páginas Intercorrências Latam, revisa hoje à tarde.
+- Aguardando ok: 1077, 1078, 1079/1084 (Carol placa+EU VOU), 1082 (nova 1074 para Luca), 1083 (Jaqueline privado, títulos YouTube). 1081 enviada (msgs Grazi de 26/11).
