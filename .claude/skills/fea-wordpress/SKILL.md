@@ -75,6 +75,11 @@ Nunca: desativar plugin, mudar tema, apagar conteúdo, mexer em usuário ou senh
 | Data | Site | O que mudou | Antes | Depois | Pedido por |
 |------|------|-------------|-------|--------|-----------|
 | 26/11/2026 | iff | Título do site | Inmersión Avanzada en Full Face con menos de 5 ml | IFF5 \| Dr. João Pithon | André Vivas, via Keila |
+| 30/11/2026 | feb | /mtb-latam/ (page 7), countdown 45398db: data e rótulo | 2026-07-07 21:00, "dias" | 2026-12-01 21:05 (UTC-3), "días" | Keila (ok 1059) |
+| 30/11/2026 | feb, iff, pl | _elementor_data das pages feb 1156, iff 4139, iff 5000, pl 388 | tres pontinhos | três pontinhos | Keila (ok 1059) |
+| 30/11/2026 | feb, pl | Webhook do formulário: feb 1116 (/pesquisa/) e pl 346 (/pesquisa-mpl/) | .../webhook/mtb-1126-pesquisa, .../mpl-1126-pesquisa | .../webhook/mtb-0127-pesquisa, .../mpl-0127-pesquisa | Keila (ok 1059) |
+
+Aprendizados de 30/11/2026: (1) `_elementor_data` aceita gravação pela REST (`POST /wp/v2/pages/<id>` com `{"meta":{"_elementor_data":"..."}}`), trocando o texto exato na string bruta e conferindo depois por leitura. (2) O countdown do Elementor guarda `due_date` no horário do site (feb = UTC-3). (3) `_yoast_wpseo_title` NÃO está registrado na REST: a gravação é ignorada em silêncio, e o título SEO por página só se muda no painel. (4) O og:description do Yoast vem do `post_content` (cópia em texto que o Elementor só refaz quando a página é salva no editor), então trocar o `_elementor_data` não muda a prévia de link.
 
 Detalhe da alteração de 26/11/2026: 85 páginas publicadas. 83 passaram a terminar em "IFF5 | Dr. João Pithon". 2 têm título de SEO próprio e ficaram iguais ("Masterclass em Intercorrências · 17 de novembro, 20h", em `/mti/` e na cópia dela). Depois da limpeza de cache, 0 páginas com o título antigo.
 
