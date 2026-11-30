@@ -101,3 +101,5 @@
 - (11h55) 1059 feita (contador MTB Latam, Zoom com acento, webhooks pesquisas MTB/MPL jan); título Yoast e og:description ficam com o André. 1064: diagnóstico ebooks perpétuos. Prazos na revisão Copy Intercorrências Latam (02/12 e 04/12), avisado no Copy. Webhook obrigado Intercorrências BR pedido à Automação (17th71zb285, agora arquivada; revisão em 17th71zbkah). 1065 (Grazi, 3 links do obrigado Intercorrências BR) aguardando ok. 1062 (acesso Active, Gabi). Reserva montando PR-OLHEIRAS-LATAM e PR-INTERCORRENCIAS-LATAM em rascunho. Task única de revisão do André: 17th71zbkah (prazo 03/12 18h), 10 tasks arquivadas. Pendente: VK Metrics nas páginas eb (Intercorrências/Olheiras BR) sem ok explícito.
 
 - 11h55 · 1073 enviada ao Gestão FEA: métricas de páginas 16 a 30/11 por produto (pedido da Keila, 30/11). Item resolvido.
+- 12h0x · 1071 enviada ao André no Web (✅). Saar respondeu "só GTM"; obrigado/upsells já têm GTM-PFCMG8V3; perguntei se tiro o sales_pixel das 4 vendas (aguardando Saar).
+- Aguardando ok: 1074 (métricas para o Luca), 1077 (Grazi Central CS, Keila envia), 1078 (depoimentos), 1079 (Carol, 2 artes Leo; recebido já enviado à Carol).
