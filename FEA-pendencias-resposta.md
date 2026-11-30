@@ -118,3 +118,6 @@
 - 13h08 · 1114: obrigado Intercorrências BR atualizado (PR #3, commit 61cfc53). Faltam webhook (Automação 01/12) e URL_PDF (buscar PDF final BR no Drive).
 - 13h1x · 1115: qual PDF no download do obrigado Intercorrências BR (v6.1 26/11 / v6 / v3 small); recomendação: só área de membros.
 - 13h2x · Íris: 1110 no GERAL (todos+Luca); apresentação 1112 em 20 grupos; 1111 regra. Sabrina: Concierge Elite enviado no IA para Clínica. 1116/1117: CS nunca foi avisado do Ebook Intercorrências Latam pronto; rascunho 1117 (Carol/Grazi) aguardando ok. 1118 pergunta sobre reforço à Erika.
+- 30/11 13h20 · 1119 Ebook Intercorrências Brasil: PDF v6.1 público como leitor; v6 e v3_small não podem ir para a lixeira pelo meu acesso (Keila apaga). URL enviada à reserva para PR #3.
+- 30/11 13h21 · 1117 nova versão (Luca criando o produto, sem checkout) aguardando ok da Keila.
+- 30/11 13h19 · Vivi (faixa de renda gracias Intercorrências Latam) respondida; Jaqueline: enviar link da thumb Toxina masculina quando o Leo entregar.
