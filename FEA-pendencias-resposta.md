@@ -260,3 +260,4 @@
 - 01/12 16h50 · Luca "Estúdio Wender": Keila mandou desconsiderar (as meninas respondem) · resolvido
 - 01/12 17h08 · GERAL-1291 · Gabi: aprovar thumbs YouTube semana 30/11 (Leo entregou 16h57) · aguardando
 - 01/12 17h08 · Isa: CAX ainda não subiu; procurando aula 01 do CAF; total de aulas sem resposta · aguardando
+- 01/12 17h55 · GERAL-1292 ronda de retornos enviada · rascunhos 1293 (André), 1294 (Grazi), 1295 (Carol) aguardando ok da Keila/Gabi
