@@ -24,3 +24,6 @@ MOUTH: medium, even lips; at rest the lips are closed with the corners lifted a 
 BUILD: slim, athletic, broad shoulders, upright posture; hands of average size.
 PERMANENT: a plain gold band on the left ring finger; a large square steel watch with a steel link bracelet on the left wrist.
 AGE READ: mid-to-late thirties.
+
+Fotos sérias e espontâneas (01/12/2026), preferir em cena sem sorriso: 0P6A0842, 0P6A0859, 0P6A0835 + recortes reais FEA-elite-v4-drjoao-real-05, -19, -23, -40 (pasta FEA-elite-v4-kit-dr-joao-escritorio). Excluir nelas: jaqueta preta com letras brancas, gola branca, microfone de cabeça bege, telas.
+Em cena sem sorriso largo, trocar a última frase do MOUTH por "at rest the lips are closed and relaxed, the corners level" e não anexar fotos sorrindo.

@@ -150,3 +150,10 @@ It is night and the clinic is closed: the gold pendant lights glow warm and dim,
 - Regra de produção (Keila, 26/11): "não pode errar". Só rascunhos até tudo aprovado; 1080p só onde tem rosto (opção B). Protocolo: kit conferido por imagem antes, print do painel de anexos antes de cada geração, gesto difícil simplificado antes de gerar (cordão já solto na v3 das cenas 1 e 2), defeito pequeno resolvido na edição em vez de regerar
 - Doc ativo: FEA-Elite-missao-v2-prompts-cena-a-cena (v3), id 1Ni412TTvh_9ZJLyBPa7PsGSJGSG-RKbmPv0N52lAMSY
 - Cenário biblioteca estava na lixeira do Drive (26/11). Cópia nova na pasta de materiais: 1EWyfoGuhROUIRb93A4EK2kx94sqEyrxr; cópia local FEA-elite-experience-video-ia/FEA-elite-v2-cenario-biblioteca.png
+
+## v4 (01/12/2026) · refação das cenas do Dr. João após feedback do Luca
+- Diagnóstico: v3 (outra sessão) quebrou o método: quadro inicial gerado em 480p com ele de terno azul como @Image1/Start Frame, Identity Card encurtado, fotos sorrindo nos anexos, "half smile", tudo em rascunho 480p aumentado na edição
+- Fotos novas: pasta "Dr. João" (1wLKu5QFcbQ8HlWh6GyFOTV1UkrohC_GN), ~83 fotos do Elite Injectors (nov/2026), espontâneas e sérias. Recortes sem paciente na pasta FEA-elite-v4-kit-dr-joao-escritorio (1fMlamHhz02aR1_8ku4dIDhlwXBwy1aGd): real-05, 19, 23, 40
+- Áudios reais do Dr. João: pasta ÁUDIOS DR JOÃO (1He03TBkNsr7aCVePqpoArl1dbgm2MxS0), FRASE 1 a 5, várias tomadas em .ogg
+- Clipe A (cenas 1 e 2, 10 s) e Clipe B (cena 3, 7 s, voz real). Doc: FEA-Elite-missao-v4-prompts-dr-joao-escritorio
+- Créditos em 01/12: 453
