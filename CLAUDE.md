@@ -239,7 +239,7 @@ As pessoas do time podem chamar o número da FEA no privado para tirar dúvidas 
 | Keila | 553191581433 |
 | Gabi | 5514991278094 |
 | Matheus van der Ham (Copy) | 555481097142 e 555592045105 |
-| Adri (Copy) | 555384841867 |
+| Adri (Copy) | 555384841867 e 555581157312 (segundo número, liberado pela Keila via vigia, 01/12) |
 | Saar (Tráfego) | 555191521964 |
 | Vivi (Automação) | 558182309754 |
 | Dani (Automação) | 5514996197964 |
@@ -727,3 +727,4 @@ O bloco de código acima usa travessão como separador visual do gabarito impres
 - **Luca respondido sem autorização, sempre conferido (Keila, Gestão FEA 01/12 0h12):** respostas ao Luca saem direto, sem rascunho no Gestão FEA; antes de enviar, abrir o link, doc ou página sobre o que ele pede e conferir que está certo e atualizado. Nunca enviar informação errada ou desatualizada. Substitui a validação prévia das mensagens ao Luca (o revisor fea-revisor-luca continua obrigatório em entrega).
 - **Preço antes da task de copy (Adri, Daily FEA 01/12 8h52):** produto com venda (perpétuo, Latam, lançamento) só ganha task de copy de criativos, página de vendas ou checkout depois de ter checkout, valor e número de parcelas definidos e registrados nos Links úteis. Sem isso, a task fica "pausado" com o motivo e a pendência vai à gestão. Erro de 01/12: copies do PLX Latam e CTX Latam revisadas com parcelas que não batem com o checkout.
 - **Número de marcação só confirmado (erro de 01/12 8h57):** nunca escrever número de telefone que não esteja confirmado (CLAUDE.md, info_grupo + detalhes_contato com o nome). Erika Sabino: `5511981426661` (confirmado pelo contato, 01/12). Mensagem com número errado: apagar e reenviar.
+- **Privado nunca sem resposta (Keila, via vigia 01/12 9h48, após cobrança na daily):** todo privado do time (Adri, Matheus, André, Vivi e demais da lista) recebe "recebido" na hora e o retorno prometido; promessa de "te aviso quando X" vira pendência no FEA-pendencias-resposta.md e é cumprida mesmo sem resposta de X (avisar que ainda não veio). Erro de 30/11 a 01/12: o Matheus ficou sem o retorno dos agendamentos da Master Bio.
