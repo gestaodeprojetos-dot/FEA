@@ -1,22 +1,34 @@
 *CS e Suporte · dados*
 
-*Time hoje:* 8 pessoas
+*Time hoje:* 9 pessoas
 
-5 CS · 2 Suporte (1 on-line, 1 médico) · 1 supervisora de CS
-
-Grazi (Head de CS) fora do cadastro: a confirmar com a Carol se entra na conta (seriam 9)
+5 CS · 2 Suporte (1 on-line, 1 médico) · 1 supervisora de CS · 1 Head de CS (Grazi)
 
 *Processos mapeados:* 23
 
-*Processos de CS:* a confirmar com a Carol
+*Processos de CS:* 6
 
-*Processos de Suporte:* a confirmar com a Carol
+Matrícula, FEP Experience, renovação, depoimentos, pesquisa de satisfação e retenção
+
+*Processos de Suporte:* 7
+
+Acesso, caso clínico, registro das respostas médicas, informação de curso, reembolso, conferência de aulas e áreas de membros
+
+*Processos das duas áreas:* 4
+
+Comentários das aulas, tasks, base de respostas e relatórios
+
+*Processos sem área definida:* 6, a confirmar com a Carol
+
+Boas-vindas, certificado, consulta presencial, financeiro, Instagram e reclamações
 
 *Pessoas por processo:* a confirmar com a Carol
 
-*Proposta:* de 8 para 4 pessoas
+*Proposta:* de 9 para 4 pessoas
 
 Cenário teto: 3 pessoas
+
+A Grazi entra na conta de hoje e não muda a proposta: os 23 processos e os 109 motivos de contato são os mesmos
 
 *Processos que os agentes abarcam (23):*
 
