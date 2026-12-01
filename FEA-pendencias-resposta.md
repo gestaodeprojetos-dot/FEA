@@ -240,3 +240,5 @@
 - 01/12 15h28 · ELITE-1278 · Gabi: vídeo de check-in do Dr. João (pasta 1QJUYhzc...) entra em qual mensagem; depois alinhar com Adri/Matheus e Automação
 - 01/12 15h55 · GERAL-1282 · Keila: situação do CAF entregue; aguardando se monto o backlog no ClickUp e definição do CAX (Anestesias ou Avaliação Express)
 - 01/12 15h50 · BRUTOS: sem credencial FEA_GDRIVE_* nesta sessão (já avisado REELS-1256); pastas clínicas pendentes: Toxina e refinamento, Toxina para enxaqueca, 2ml artfiller
+- 01/12 15h58 · Keila (privado 15h52): rediagramar doc "Como a Sabrina define as metas" e reenviar no privado · agente gerando PDF
+- 01/12 15h58 · 1283 · Keila: rascunho à Isa sobre aulas do CAF, aguardando ok
