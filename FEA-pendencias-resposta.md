@@ -230,3 +230,6 @@
 - 01/12 14h30 · Matheus (Copy): conferir briefing Elite x copys dias 3 e 4, prometido até 15h · agente rodando
 - 01/12 14h30 · Carol: liberar hoje acessos Clint e Claude para os agentes (pedido da Keila)
 - 01/12 14h30 · GERAL-1274 · Keila: msg Luca diagramada (substitui 1273)
+- 01/12 14h45 · 1276 · Leo (privado 14h36): lista de tarefas da semana, rascunho aguardando ok da Keila
+- 01/12 14h45 · BIO-1275 · Gabi: 3 pastas de vídeos com CTA Master Bio, perguntei se vão ao Saar
+- 01/12 14h44 · Luca (privado 14h28): link diagnóstico enviado (lp.joaopithon.com.br/elite-mentoring/diagnostico/)
