@@ -246,3 +246,6 @@
 - 01/12 16h08 · Keila: rascunho 1283a (CAF, Isa: nome, mais aulas, aulas 1 e 2) aguardando ok · substitui 1283
 - 01/12 16h20 · 1283a enviada à Isa (grupo Ebooks) · aguardando resposta da Isa (nome CAF/CAX, mais aulas, aulas 1 e 2)
 - 01/12 16h20 · ELITE-1285 · Gabi: onde fica o fluxo de foto automática do "Eu Vou" (pedido da Keila no grupo Elite 16h08) · aguardando
+- 01/12 16h30 · Isa: CAX = curso de avaliação (outro curso); aula 01 do CAF faltando · perguntado se as aulas do CAX estão gravadas (grupo Ebooks) · aguardando
+- 01/12 16h30 · Grazi: ferramenta, fluxo e próximos passos do "Eu Vou" (pedido da Keila 16h21, grupo Elite) · aguardando
+- 01/12 16h30 · GERAL-1286 ronda de prazos de hoje enviada à Keila
