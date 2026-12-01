@@ -237,4 +237,4 @@
 - 01/12 15h · GERAL-1277 · Keila: quais acessos pedir à Carol (Clint não é usada no Suporte; Claude é pelo Google)
 - 01/12 15h12 · Matheus aprovou; mensagem enviada à Vivi (resolvido)
 - 01/12 15h12 · Carol: enviar à Keila no privado login/senha do Claude e dizer qual ferramenta o Suporte usa no lugar da Clint
-- 01/12 15h22 · Dr. João (grupo Elite, 15h08): vídeo do check-in dos alunos; perguntei se vai pela Automação ou pelo CS · depois passar ao responsável
+- 01/12 15h28 · ELITE-1278 · Gabi: vídeo de check-in do Dr. João (pasta 1QJUYhzc...) entra em qual mensagem; depois alinhar com Adri/Matheus e Automação
