@@ -160,3 +160,4 @@
 - 30/11 22h · ok 1204b → enviada no Automações (✅), 1212. 1213 Elite Mentoring perpétuo (Vivi via Gabi): checkout do perpétuo e grupo das mentoradas; agente buscando fonte, depois rascunho à Vivi. send_later 8h05 (1204) ficou redundante: só conferir.
 - 30/11 22h10 · 1214 Elite Mentoring perpétuo: checkout e grupo não definidos (Luca sem resposta desde 27/11 12h44) · 1215 rascunho à Vivi aguardando ok da Gabi.
 - 30/11 22h20 · 1215 enviada à Vivi no privado (✅, Gabi pediu) · Luca privado 22h09: link Reology Map → recebido enviado; 1216 rascunho (https://reology.joaopithon.com.br, deduzido, login) aguardando ok; 1217 fonte. Registrar o link na planilha de links quando validado. Dr. João no Edição: pasta 'CURSO DE AVALIACAO' (só informativo).
+- 30/11 22h45 · Vivi privado: dúvida PLX Latam task 86ak4v8m9 (remover compradores: listas de e-mail, grupo do webinário ou ambos?) + pediu lista de pendências por urgência. Madrugada: tratar às 8h03 (send_later).
