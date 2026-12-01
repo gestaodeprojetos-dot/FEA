@@ -230,3 +230,4 @@ Lido no início de toda ronda. Histórico completo e motivos: CLAUDE.md. Regra n
 ## Vigia durável (28/11)
 A sessão principal reinicia mais ou menos de hora em hora e perde os agendamentos internos (CronCreate). A vigia passou para 5 agendamentos duráveis da conta (trig_017UDU4vUo9nJqspmrkrK7Pk :07, trig_01Mopha2om9idkkgWd2azGQS :17, trig_01FKyqxs59a8oH2NQwnUWu3e :27, trig_01QMzMLWg5G5RUp6qV4MhV5i :47, trig_016pf2YdvvC2T5dSJRA1GCGt :57, todos 8h a 23h BRT) + o Plano B (:37), ou seja, leitura de 10 em 10 minutos que sobrevive à reinicialização. Ao trocar de sessão principal, apontar esses agendamentos para a nova sessão (update_trigger) ou desligá-los.
 - Sem 💜 no fim de toda mensagem (Keila, 01/12 16h42).
+- Prazo ao time sem horário: 'vence hoje' (Keila, 01/12 18h04).

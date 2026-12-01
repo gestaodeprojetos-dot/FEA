@@ -261,3 +261,6 @@
 - 01/12 17h08 · GERAL-1291 · Gabi: aprovar thumbs YouTube semana 30/11 (Leo entregou 16h57) · aguardando
 - 01/12 17h08 · Isa: CAX ainda não subiu; procurando aula 01 do CAF; total de aulas sem resposta · aguardando
 - 01/12 17h55 · GERAL-1292 ronda de retornos enviada · rascunhos 1293 (André), 1294 (Grazi), 1295 (Carol) aguardando ok da Keila/Gabi
+- 01/12 18h10 · 1294 enviada à Grazi (ok Keila) · aguardando resposta da Grazi
+- 01/12 18h10 · 1293a (André, sem horário) e 1295a (Carol: nome da ferramenta + login) aguardando ok · substituem 1293 e 1295
+- 01/12 18h10 · GERAL-1299 status automação e GERAL-1300 contexto planilha revisor enviados à Keila
