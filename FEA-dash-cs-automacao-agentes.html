@@ -112,6 +112,14 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
 .pe svg{width:30px;height:30px;display:block}
 .pe.pf svg{fill:#5B4599}
 .pe.pa svg{fill:var(--lav);stroke:#5B4599;stroke-width:1}
+.cob{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;white-space:nowrap;border:1px solid transparent}
+.c-Maior{background:#3846BB;color:#fff}.c-Parte{background:#5B4599;color:#fff}.c-Humana{background:#994545;color:#fff}.c-Conf{background:transparent;color:var(--texto);border-color:var(--roxo);border-style:dashed}
+.conf{display:inline-block;border:1px dashed var(--roxo);border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:600;color:var(--roxo);white-space:nowrap}
+:root[data-theme="dark"] .conf{color:#B3A3E6;border-color:#B3A3E6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .conf{color:#B3A3E6;border-color:#B3A3E6}}
+.obs{background:var(--lav);border-radius:12px;padding:16px 20px;border-left:5px solid var(--roxo);margin-top:14px}
+table.time{min-width:960px}
+td.nome{font-weight:600;min-width:170px}
 </style>
 </head>
 <body>
@@ -120,7 +128,8 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
   <div class="wrap">
     <span class="tag">FEA · CS e Suporte</span>
     <h1>Agentes atuando onde as analistas atuam</h1>
-    <p>Com os acessos a Hotmart, Clint e ActiveCampaign liberados, o agente deixa de só sugerir e passa a executar dentro das ferramentas do time. Esta página mostra o que ele executa em cada ferramenta, quantos motivos de contato e atividades assume, o que se ganha, o que se arrisca, o que continua com as analistas e de quantas pessoas o time passa a precisar com agentes.</p>
+    <p>Com os acessos a Hotmart, Clint e ActiveCampaign liberados, o agente deixa de só sugerir e passa a executar dentro das ferramentas do time. Esta página mostra o time real (cadastro da Carol, 01/12), o que o agente executa em cada função e em cada ferramenta, o que se ganha, o que se arrisca, o que continua com as analistas e de quantas pessoas o time passa a precisar com agentes.</p>
+    <p style="margin-top:10px;font-size:13px;opacity:.85">Atualizada em 01/12/2026 com o cadastro do time enviado pela Carol (Supervisora de CS).</p>
   </div>
 </header>
 
@@ -133,7 +142,7 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
 
 <section>
   <h2>Contexto</h2>
-  <p class="sub">Base da análise: materiais, áreas de membros e formulários entregues em 30/11/2026, a Árvore de motivo de contato usada pelo atendimento, a proposta da Grazi para uma central de inteligência do CS (documento de 25/11) e as réguas do Funil Eterno no ActiveCampaign.</p>
+  <p class="sub">Base da análise: cadastro do time enviado pela Carol em 01/12/2026 (8 pessoas, com cargo e função), materiais, áreas de membros e formulários entregues em 30/11/2026, a Árvore de motivo de contato usada pelo atendimento, a proposta da Grazi para uma central de inteligência do CS (documento de 25/11) e as réguas do Funil Eterno no ActiveCampaign.</p>
   <div class="grid g4">
     <div class="card kpi"><div class="num">15</div><div class="lbl">materiais entregues</div><div class="src">Carol e Grazi, 26 a 30/11</div></div>
     <div class="card kpi"><div class="num">13</div><div class="lbl">formulários</div><div class="src">7 de matrícula e 6 de certificado, todos abertos em 30/11</div></div>
@@ -143,6 +152,45 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
     <div class="card kpi"><div class="num">566</div><div class="lbl">perguntas nos registros médicos</div><div class="src">4 documentos de suporte médico, diagnóstico de 25/11</div></div>
     <div class="card kpi"><div class="num">264</div><div class="lbl">aulas conferidas com a Hotmart</div><div class="src">Controle de aulas, 10 cursos, 30/11</div></div>
     <div class="card kpi"><div class="num">1</div><div class="lbl">médica respondendo hoje</div><div class="src">Uma vez por semana, às segundas (Carol, 30/11)</div></div>
+  </div>
+</section>
+
+<section id="time">
+  <h2>O time de CS e Suporte hoje</h2>
+  <p class="sub">Cadastro enviado pela Carol em 01/12/2026, com cargo, função e responsabilidade de cada pessoa. Substitui a estimativa de "8 a 11 pessoas" da versão de 30/11.</p>
+  <div class="grid g4">
+    <div class="card kpi"><div class="num">8</div><div class="lbl">pessoas no cadastro</div><div class="src">Carol, 01/12/2026</div></div>
+    <div class="card kpi"><div class="num">5</div><div class="lbl">CS</div><div class="src">Thamyres, Danielle, Thaiana, Daniela e Jay</div></div>
+    <div class="card kpi"><div class="num">2</div><div class="lbl">Suporte</div><div class="src">Ícaro (Suporte) e Aline (Suporte Médico)</div></div>
+    <div class="card kpi"><div class="num">1</div><div class="lbl">Supervisão</div><div class="src">Carol, Supervisora de CS</div></div>
+  </div>
+
+  <h3 class="bloco">Cada função e o que o agente assume</h3>
+  <p class="sub" style="margin-bottom:12px">Função como está no cadastro. A cobertura cruza a função com as 23 atividades da tabela "Frente a frente". Onde o cadastro não traz detalhe suficiente para cruzar, aparece <span class="conf">a confirmar</span>.</p>
+  <div class="tablewrap">
+    <table class="time">
+      <thead><tr><th>Pessoa</th><th>Cargo</th><th>Função (cadastro)</th><th>O agente automatiza</th><th>Continua com a pessoa</th><th>Cobertura</th></tr></thead>
+      <tbody>
+        <tr><td class="nome">Thamyres Barbosa de Oliveira Dario</td><td>CS</td><td>Experiência, engajamento, satisfação e retenção dos alunos</td><td>Pesquisa de satisfação mensal pela régua e relatório; checagem de progresso e tag de risco que aciona a reativação; follow-up registrado no Clint</td><td>Abordagem de retenção e conversa com o aluno em risco; o que muda no produto</td><td><span class="cob c-Parte">Em parte</span></td></tr>
+        <tr><td class="nome">Danielle Santos Freitas de Oliveira</td><td>CS</td><td>Acompanhar clientes e alunos na jornada</td><td>Boas-vindas, matrícula pela régua de onboarding, acesso e informação de curso e conteúdo</td><td>Exceções de acesso e correção de cadastro. Etapas da jornada além dessas: <span class="conf">a confirmar</span></td><td><span class="cob c-Maior">Maior parte</span></td></tr>
+        <tr><td class="nome">Aline Tavares</td><td>Suporte Médico</td><td>Casos clínicos dos alunos, encaminha à equipe médica</td><td>Resposta da dúvida que já tem resposta validada; abertura da fila do médico para o inédito; registro e base única das respostas médicas</td><td>Triagem clínica do inédito e a ponte com a equipe médica; decisão clínica e intercorrência ficam com os médicos</td><td><span class="cob c-Parte">Em parte</span></td></tr>
+        <tr><td class="nome">Thaiana Rebouças Cardoso Cruz</td><td>CS</td><td>Setor de Pós-Graduação</td><td>As atividades gerais de CS (acesso, informação de curso, certificado) valem para a Pós. Atividades específicas do setor: <span class="conf">a confirmar</span></td><td><span class="conf">a confirmar</span> (o cadastro não detalha a rotina da Pós)</td><td><span class="cob c-Conf">A confirmar</span></td></tr>
+        <tr><td class="nome">Daniela Dantas</td><td>CS</td><td>Jornada do mentorado: onboarding, agendamentos e grupos</td><td>Onboarding pela régua, lembretes e registro da matrícula</td><td>Agendamentos e gestão dos grupos de mentorados: <span class="conf">a confirmar</span> (não estão nas 23 atividades mapeadas)</td><td><span class="cob c-Parte">Em parte</span></td></tr>
+        <tr><td class="nome">Jay Moraes da Costa</td><td>CS</td><td>Certificados, FEPEXP, depoimentos e apoio ao suporte</td><td>Certificado (confirma o produto, responde o informativo, envia o formulário certo); depoimentos (agradece, pede autorização, salva e registra); inscrição da FEP Experience e liberação de bônus</td><td>Direito a certificado por data e exceções; autorização de uso de depoimento; contrato da FEP Experience. Se FEPEXP é a FEP Experience da análise: <span class="conf">a confirmar</span></td><td><span class="cob c-Maior">Maior parte</span></td></tr>
+        <tr><td class="nome">Ícaro Oliveira Moraes de Souza</td><td>Suporte</td><td>Suporte on-line, acesso, pagamentos e dúvidas clínicas à equipe médica</td><td>Acesso (consulta compra, reenvia e registra); dúvida clínica já validada; registro de todo atendimento no Clint</td><td>Pagamentos e financeiro (o agente só tria e encaminha); reembolso e reclamação</td><td><span class="cob c-Parte">Em parte</span></td></tr>
+        <tr><td class="nome">Caroline (Carol)</td><td>Supervisora de CS</td><td>Supervisiona o time e administra as áreas de membros da Hotmart</td><td>Auditoria das 10 áreas de membros, conferência de aulas contra a Hotmart e task para cada divergência; relatórios e indicadores</td><td>Supervisão do time, decisões e mudança estrutural nas áreas</td><td><span class="cob c-Humana">Predomina humano</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="legend" style="margin-top:12px">
+    <span><span class="cob c-Maior">Maior parte</span> 2 funções</span>
+    <span><span class="cob c-Parte">Em parte</span> 4 funções</span>
+    <span><span class="cob c-Humana">Predomina humano</span> 1 função</span>
+    <span><span class="cob c-Conf">A confirmar</span> 1 função</span>
+  </div>
+  <div class="obs">
+    <strong>Observação: a Grazi não está no cadastro.</strong>
+    <p class="note" style="margin:6px 0 0">A Grazi (Graziele, Head de CS e Suporte nos documentos de 25/11) não aparece na lista enviada pela Carol. Fica <span class="conf">a confirmar</span> se ela entra na conta do time (seriam 9 pessoas) ou se a liderança fica fora do comparativo.</p>
   </div>
 </section>
 
@@ -280,20 +328,16 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
 <section id="reducao">
   <h2>Redução do time com agentes</h2>
   <div class="destaque">
-    <div class="d-hoje"><span class="d-k">Time hoje</span><span class="d-n">8 a 11 pessoas</span><span class="d-s">número que a Carol ainda vai confirmar</span></div>
+    <div class="d-hoje"><span class="d-k">Time hoje</span><span class="d-n">8 pessoas</span><span class="d-s">cadastro da Carol, 01/12 (antes: estimativa de 8 a 11)</span></div>
     <div class="d-seta" aria-hidden="true">→</div>
-    <div class="d-dep"><span class="d-k">Com agentes</span><span class="d-n">4 a 6 pessoas</span><span class="d-s">cenário base: o agente executa 58 dos 109 motivos de contato (53%)</span></div>
+    <div class="d-dep"><span class="d-k">Com agentes</span><span class="d-n">4 pessoas</span><span class="d-s">cenário base: o agente executa 58 dos 109 motivos de contato (53%); antes: 4 a 6</span></div>
   </div>
 
   <div class="card" style="margin-top:14px">
     <h3 class="bloco" style="margin-top:0">Antes x depois, cenário base</h3>
     <div class="red-row">
-      <div class="red-lbl"><strong>Time de 8</strong><span>fica com 4 pessoas</span></div>
+      <div class="red-lbl"><strong>Time de 8 (cadastro)</strong><span>fica com 4 pessoas</span></div>
       <div class="red-pe" role="img" aria-label="Time de 8 pessoas: 4 continuam, 4 com a carga assumida pelo agente"><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span></div>
-    </div>
-    <div class="red-row">
-      <div class="red-lbl"><strong>Time de 11</strong><span>fica com 6 pessoas</span></div>
-      <div class="red-pe" role="img" aria-label="Time de 11 pessoas: 6 continuam, 5 com a carga assumida pelo agente"><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pf" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span><span class="pe pa" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-4.8 3.8-8.2 8.5-8.2s8.5 3.4 8.5 8.2z"/></svg></span></div>
     </div>
     <div class="legend" style="margin-top:10px">
       <span><i style="background:#5B4599"></i>continua no time</span>
@@ -301,7 +345,9 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
     </div>
   </div>
 
-  <p class="note" style="margin:14px 0 0"><strong>Limite superior (cenário teto):</strong> o agente executa 17 das 23 atividades e ficam 3 pessoas, com 8 ou com 11 hoje.</p>
+  <p class="note" style="margin:14px 0 0"><strong>Limite superior (cenário teto):</strong> o agente executa 17 das 23 atividades e ficam 3 pessoas.</p>
+  <p class="note" style="margin:8px 0 0"><strong>Pelas funções do cadastro:</strong> das 8 funções, 2 têm a maior parte coberta pelo agente, 4 em parte, 1 (supervisão) predomina humano e 1 (Pós-Graduação) está a confirmar. O que continua em todas é decisão: clínica, financeira, comercial, de exceção e de supervisão. Quais funções se juntam nas 4 pessoas do cenário base é decisão da gestão, não desta análise.</p>
+  <p class="note" style="margin:8px 0 0"><strong>A confirmar:</strong> se a Grazi (Head) entra na conta, o time de hoje passa a 9 pessoas.</p>
   <p class="note" style="margin:8px 0 0"><strong>Próximo passo:</strong> medir o tempo de tela das analistas para mostrar também a redução de tempo.</p>
   <p class="note" style="margin:8px 0 0">Nenhum cenário zera o time: reembolso, negociação, financeiro, reclamação, contrato, decisão clínica e LGPD continuam com as analistas. Estimativa por contagem de motivos e atividades, não por volume de atendimento.</p>
 </section>
@@ -378,7 +424,7 @@ h3.bloco{font-size:16px;color:var(--texto);margin:18px 0 10px}
 </main>
 
 <footer>
-  <div class="wrap">FEA · Formação Especialista em Anatomia · análise da gestão de projetos, 30/11/2026, com a premissa de acessos Hotmart, Clint e ActiveCampaign liberados (Keila, 30/11). Sem dados pessoais de alunos. Fontes: materiais entregues pelo CS e Suporte, Árvore de motivo de contato, proposta da Grazi e Funil Eterno ActiveCampaign.</div>
+  <div class="wrap">FEA · Formação Especialista em Anatomia · análise da gestão de projetos, 30/11/2026, atualizada em 01/12/2026 com o cadastro do time enviado pela Carol, com a premissa de acessos Hotmart, Clint e ActiveCampaign liberados (Keila, 30/11). Sem dados pessoais de alunos. Fontes: cadastro do time de CS e Suporte (Carol, 01/12), materiais entregues pelo CS e Suporte, Árvore de motivo de contato, proposta da Grazi e Funil Eterno ActiveCampaign.</div>
 </footer>
 
 <script>
