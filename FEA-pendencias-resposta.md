@@ -244,3 +244,5 @@
 - 01/12 15h58 · 1283 · Keila: rascunho à Isa sobre aulas do CAF, aguardando ok
 - 01/12 16h08 · Leo entregou "Eu Vou" (Elite) · resolvido; aguardando aprovação da Grazi no grupo Elite (ClickUp 17th71zbkn6 em revisão)
 - 01/12 16h08 · Keila: rascunho 1283a (CAF, Isa: nome, mais aulas, aulas 1 e 2) aguardando ok · substitui 1283
+- 01/12 16h20 · 1283a enviada à Isa (grupo Ebooks) · aguardando resposta da Isa (nome CAF/CAX, mais aulas, aulas 1 e 2)
+- 01/12 16h20 · ELITE-1285 · Gabi: onde fica o fluxo de foto automática do "Eu Vou" (pedido da Keila no grupo Elite 16h08) · aguardando
