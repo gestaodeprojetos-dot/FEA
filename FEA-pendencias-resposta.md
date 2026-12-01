@@ -227,3 +227,6 @@
 - 01/12 14h10 · GERAL-1272 · Keila: mensagem de convencimento para o Luca, aguardando ok/encaminhamento
 - 01/12 14h20 · Carol respondeu áreas: boas-vindas CS/automação, certificado CS, reclamações Suporte; consulta presencial, financeiro e Instagram fora de CS/Suporte (20 de 23 são do setor) · falta atualizar dash/msg se a Keila optar por 20
 - 01/12 14h20 · GERAL-1273 · Keila: mensagem ao Luca ajustada (substitui 1272), aguardando
+- 01/12 14h30 · Matheus (Copy): conferir briefing Elite x copys dias 3 e 4, prometido até 15h · agente rodando
+- 01/12 14h30 · Carol: liberar hoje acessos Clint e Claude para os agentes (pedido da Keila)
+- 01/12 14h30 · GERAL-1274 · Keila: msg Luca diagramada (substitui 1273)
