@@ -177,3 +177,6 @@
 - 01/12 10h10 · André liberou /upsell/cac/ para publicar (9h57) → PR-UPSELL-CAC-43 criada só com ela; 1233 pede ok da Gabi/Keila. Depois do merge: conferir no ar e avisar o André no privado.
 - 01/12 10h10 · Matheus: disparos Master Bio já estão 'Agendado' na planilha (fechado; regra registrada). Gabi no Edição 10h06: automação do artigo Zhou (Instagram EU QUERO) ok (1204b fechado).
 - 01/12 10h30 · ELITE-1234 (Gestão FEA): aviso do briefing Elite Experience 12/26 atualizado pela reserva. Pendentes de confirmação: checkout/QR pré-matrícula, termos Anikka, Hugo 16k, Rodrigo Grossi e Vitor Natal na programação, pré-matrícula no grupo das mentoradas.
+- 01/12 10h20 · BIO-1235: Saar (The Tracker) report + melhores criativos Master Bio, pedido da Gabi. Esperando Saar; trazer ao Gestão FEA.
+- 01/12 10h20 · ELITE-1236: Matheus (privado) conferir briefing Elite Experience. Esperando Matheus.
+- 01/12 10h17 · Automações: Vivi pediu ao Luca ativar o Redmi 2 no SendFlow (MTB comprometida). Acompanhar; se 30 min sem retorno, uma linha no Gestão FEA.
