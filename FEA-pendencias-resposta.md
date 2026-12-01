@@ -225,3 +225,5 @@
 - 01/12 14h10 · Copy (Matheus e Adri): liberar revisão das copys Elite (API 07, API 08, "É amanhã", 04/12) · depois passar à Vivi
 - 01/12 14h10 · Carol: área dos 6 processos sem área · depois atualizar msg Luca e dash
 - 01/12 14h10 · GERAL-1272 · Keila: mensagem de convencimento para o Luca, aguardando ok/encaminhamento
+- 01/12 14h20 · Carol respondeu áreas: boas-vindas CS/automação, certificado CS, reclamações Suporte; consulta presencial, financeiro e Instagram fora de CS/Suporte (20 de 23 são do setor) · falta atualizar dash/msg se a Keila optar por 20
+- 01/12 14h20 · GERAL-1273 · Keila: mensagem ao Luca ajustada (substitui 1272), aguardando
