@@ -264,3 +264,5 @@
 - 01/12 18h10 · 1294 enviada à Grazi (ok Keila) · aguardando resposta da Grazi
 - 01/12 18h10 · 1293a (André, sem horário) e 1295a (Carol: nome da ferramenta + login) aguardando ok · substituem 1293 e 1295
 - 01/12 18h10 · GERAL-1299 status automação e GERAL-1300 contexto planilha revisor enviados à Keila
+- 01/12 18h25 · 1293a enviada ao André · formulários matrícula MBC e Elite Mentoring passados ao André (entrega 02/12) · task copys Elite 03/04 criada 17th71zbzr9 (02/12)
+- 01/12 18h25 · 1295b (Carol) e 1302 (Grazi) aguardando ok · planilha revisor neutra em andamento (agente) · mensagem neutra com link a enviar
