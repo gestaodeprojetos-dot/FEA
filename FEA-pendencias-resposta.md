@@ -194,3 +194,8 @@
 - 01/12 11h30 · PR 43: Keila deu "publica 43" (áudio 11h25), merge bloqueado de novo pelo sistema; André acionado no privado para dar o merge. Conferir no ar depois.
 - 01/12 11h30 · MTB Latam: task 17th71zbwck ao André (Web), entrega 02/12 18h. Depois avisar Vivi para testar.
 - 01/12 11h30 · 1249: rascunho à Grazi (pausa das demandas de processo do CS), esperando ok da Keila.
+- 01/12 11h43 · Erro: 2 áudios da Keila (11h30, 11h33) e o checklist da Vivi (11h31) ficaram 12 min sem recebido; a vigia reserva avisou. Respondidos 11h43.
+- 01/12 11h43 · 1250: nova versão do rascunho à Grazi (pausa CS, texto da Keila), esperando ok. 1249 substituída.
+- 01/12 11h43 · ELITE-1251: dossiê das copys da placa (agente) para a Keila.
+- 01/12 11h43 · GERAL-1252: checklist da Automação (Vivi) com Keila e Gabi para ajustar; depois entra na skill fea-organizacao.
+- 01/12 11h43 · Copies da Adri entregues no ClickUp (11h38): levantamento da próxima etapa (agente), depois passar adiante.
