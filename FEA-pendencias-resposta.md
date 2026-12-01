@@ -213,3 +213,4 @@
 - 01/12 12h05 · Adri pediu o link da task: enviado (17th71zbtqw e 86akb8thm); esperando link do doc de remarketing Intercorrências Brasil.
 - 01/12 12h10 · Placa Elite Mentoring aprovada pela Grazi (12h05); task 17th71zbkn8 em "aprovado"; pasta enviada à Erika. 1261 (versão final da 1259 com acréscimo da Keila) esperando ok.
 - 01/12 12h10 · Vivi respondeu prazos e demanda x aviso; registrado na skill fea-organizacao. Falta: incluir no modelo "Doc para captação - Automação" (MPL 11/26) os itens que faltam (ID do produto, públicos de fora, palavra-chave) e criar lembretes por evento com esses prazos.
+- 01/12 12h20 · 1262 (nova versão da placa, ordem da Keila + desculpa) esperando ok. Gabi converteu os arquivos do CTX Latam: agente corrigindo preço; depois mandar à Adri e Matheus no grupo Copy com links (e link das tasks).
