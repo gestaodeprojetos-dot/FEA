@@ -175,3 +175,4 @@
 - 01/12 9h25 · André privado: prévias das páginas da task 17th71zbkah enviadas + checklist de 37 itens criada na task (ed2a29c1). Adri Daily 9h10: pediu 'documento de revisão de copy' para inclusão; perguntei qual produto. 1230 Keila: número novo da Adri (555581157312).
 - 01/12 9h55 · Keila (via vigia): responder privados. Adri nº novo respondida; Matheus avisado (agendamentos Master Bio sem confirmação da Automação; reforçado no Automações); Vivi 1223 enviada (✅); 1232 relato. Pendente: confirmação Vivi/Dani dos disparos Master Bio → avisar Matheus.
 - 01/12 10h10 · André liberou /upsell/cac/ para publicar (9h57) → PR-UPSELL-CAC-43 criada só com ela; 1233 pede ok da Gabi/Keila. Depois do merge: conferir no ar e avisar o André no privado.
+- 01/12 10h10 · Matheus: disparos Master Bio já estão 'Agendado' na planilha (fechado; regra registrada). Gabi no Edição 10h06: automação do artigo Zhou (Instagram EU QUERO) ok (1204b fechado).
