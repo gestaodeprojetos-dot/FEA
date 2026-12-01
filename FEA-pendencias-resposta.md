@@ -153,3 +153,4 @@
 - 30/11 20h50 · 1203 dash v4 para o Luca só em pessoas (PDF 1sA5LUqwHyc7BpvsjscgrOOAso1wvB6g9; v3 SUBSTITUÍDO). Envio ao Luca: só com ok da Keila + revisor Luca.
 - 30/11 21h10 · Gabi respondeu 1201 (Instagram feed/reels/stories, comentário → recebe artigo, pronto amanhã manhã). 1204 rascunho Automações (Vivi/Dani) aguardando ok da Gabi; 1205 3 pontos (palavra, texto direct, PDF 1fI3xIP8jR6M66erhjpNpmstfGOqRCszh aberto?). Ao enviar amanhã trocar 'amanhã' por 'hoje'.
 - 30/11 21h20 · Gabi 1205: palavras 'eu quero' e 'quero', enviar hoje à Automação perguntando se dá para amanhã cedo, rascunho antes → 1204b aguardando ok (PDF restrito, sugerido anexar no direct). Keila: prévia análise comercial da Sabrina amanhã 12h (1206), completa quarta 02/12; agente rodando.
+- 01/12 · 1207 prévia comercial enviada (FEA-analise-comercial-previa.md); completa quarta 02/12 · 1208 alertas segurança + confirmar equipe comercial atual.
