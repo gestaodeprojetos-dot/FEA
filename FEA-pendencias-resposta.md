@@ -180,3 +180,5 @@
 - 01/12 10h20 · BIO-1235: Saar (The Tracker) report + melhores criativos Master Bio, pedido da Gabi. Esperando Saar; trazer ao Gestão FEA.
 - 01/12 10h20 · ELITE-1236: Matheus (privado) conferir briefing Elite Experience. Esperando Matheus.
 - 01/12 10h17 · Automações: Vivi pediu ao Luca ativar o Redmi 2 no SendFlow (MTB comprometida). Acompanhar; se 30 min sem retorno, uma linha no Gestão FEA.
+- 01/12 10h49 · BIO-1237: report do Saar entregue à Gabi (resolve BIO-1235).
+- 01/12 10h49 · ELITE-1238: Luca, 4 mentoradas + placa nomeada? Briefing atualizado. Esperando Erika responder sobre nomeado; depois demanda ao Leo com os 4 nomes. "15k + 100 ml" (Anikka?) sem confirmação.
