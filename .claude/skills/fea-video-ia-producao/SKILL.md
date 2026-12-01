@@ -62,3 +62,17 @@ próxima. Enquanto a Keila gera uma cena, o Claude prepara o kit e o prompt da s
 
 Registrar no projeto o que foi aprovado (prompt, voz, imagem) e levar para esta skill só o que
 vale para o próximo vídeo: uma linha na tabela certa, nunca um diário.
+
+## Padrão de qualidade do avatar (feedback do Luca, 01/12/2026)
+
+Referência aprovada: reel "A última vez" do @drjoaopithon (30/09/2026). O vídeo "A missão Elite"
+foi reprovado ("não ficou o nível top", final "muito Claude"). Diferenças que pesam, em ordem:
+
+| # | O reel aprovado | O que saiu errado | Regra |
+|---|---|---|---|
+| 1 | Atuação contida: tensão, olhar, boca que mal abre | Testa franzida forte e sorriso enorme com dentes | Em cena sem sorriso largo, **não anexar fotos sorrindo**; descrever a expressão por sinal pequeno; nunca "smile" sem "closed-lip, barely" |
+| 2 | Pele com poros, barba por fazer, brilho natural, grão | Pele lisa, cara de render, contorno com nitidez artificial | Cenário fotográfico e imperfeito; LOOK com grão de filme e cor contida; finalizar em 1080p pelo próprio Higgsfield em vez de aumentar a resolução de fora |
+| 3 | Luz motivada, cor dessaturada, um mundo só (galpão) | Laranja saturado, brilho de comercial | O cenário gerado no ChatGPT define a cor do vídeo inteiro: pedir "muted colours, practical light only, shot on film, imperfect, lived-in" |
+| 4 | Muitos closes grandes de rosto, perfil, olho, mãos, câmera por cima do ombro | Plano médio frontal e parado na maior parte | Rosto grande = rosto fiel: pelo menos metade dos takes do protagonista em close ou extreme close, com ângulos variados |
+| 5 | Quase nenhum grafismo: só legenda e o CTA final | Cartão datilografado longo, contador, calendário, lâmina final com números | Grafismo mínimo e curto. Lâmina final em template limpo = "muito Claude": cortar ou trocar por imagem do próprio vídeo com logo |
+| 6 | História com conflito e fala | Sequência de momentos sem tensão | Conferir no roteiro se há conflito e reação do protagonista |
