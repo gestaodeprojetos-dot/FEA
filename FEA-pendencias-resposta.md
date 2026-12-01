@@ -200,3 +200,4 @@
 - 01/12 11h43 · GERAL-1252: checklist da Automação (Vivi) com Keila e Gabi para ajustar; depois entra na skill fea-organizacao.
 - 01/12 11h43 · Copies da Adri entregues no ClickUp (11h38): levantamento da próxima etapa (agente), depois passar adiante.
 - 01/12 11h50 · ELITE-1251 dossiê entregue à Keila. 1253: rascunho à Grazi (copy do Luca vale; 4 ou 8 mentoradas; nomes), esperando ok.
+- 01/12 11h55 · COPY-1254: entregas da Adri conferidas; Gabi confere quem marcou 'feito' sem revisão do Matheus. Agente completando descrições das tasks do Leo (17th71z9eb8, 17th71z9edc, 17th71z9eb7, 86akb8thm). Depois da revisão do Matheus: mensagem ao Leo (MTB e MPL 01/27, entrega 10/12). Páginas Zoom/obrigado MTB e MPL (claude-design) precisam de descrição. Vendas MTB e remarketing Ebook Latam travados por preço.
