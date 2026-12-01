@@ -199,3 +199,4 @@
 - 01/12 11h43 · ELITE-1251: dossiê das copys da placa (agente) para a Keila.
 - 01/12 11h43 · GERAL-1252: checklist da Automação (Vivi) com Keila e Gabi para ajustar; depois entra na skill fea-organizacao.
 - 01/12 11h43 · Copies da Adri entregues no ClickUp (11h38): levantamento da próxima etapa (agente), depois passar adiante.
+- 01/12 11h50 · ELITE-1251 dossiê entregue à Keila. 1253: rascunho à Grazi (copy do Luca vale; 4 ou 8 mentoradas; nomes), esperando ok.
