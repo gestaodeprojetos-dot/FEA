@@ -176,3 +176,4 @@
 - 01/12 9h55 · Keila (via vigia): responder privados. Adri nº novo respondida; Matheus avisado (agendamentos Master Bio sem confirmação da Automação; reforçado no Automações); Vivi 1223 enviada (✅); 1232 relato. Pendente: confirmação Vivi/Dani dos disparos Master Bio → avisar Matheus.
 - 01/12 10h10 · André liberou /upsell/cac/ para publicar (9h57) → PR-UPSELL-CAC-43 criada só com ela; 1233 pede ok da Gabi/Keila. Depois do merge: conferir no ar e avisar o André no privado.
 - 01/12 10h10 · Matheus: disparos Master Bio já estão 'Agendado' na planilha (fechado; regra registrada). Gabi no Edição 10h06: automação do artigo Zhou (Instagram EU QUERO) ok (1204b fechado).
+- 01/12 10h30 · ELITE-1234 (Gestão FEA): aviso do briefing Elite Experience 12/26 atualizado pela reserva. Pendentes de confirmação: checkout/QR pré-matrícula, termos Anikka, Hugo 16k, Rodrigo Grossi e Vitor Natal na programação, pré-matrícula no grupo das mentoradas.
