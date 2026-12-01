@@ -208,3 +208,6 @@
 - 01/12 11h55 · REELS-1256: BRUTOS com 2 pastas novas (Toxina e refinamento; Toxina para enxaqueca) sem editar por falta das credenciais FEA_GDRIVE_* nesta sessão (Keila). Gabi confere pastas antigas sem OK e renomeia 2ml artfiller.
 - 01/12 12h00 · Tasks do Leo completas (17th71z9eb8, 17th71z9edc, 17th71z9eb7 com 8 imagens API, 86akb8thm). Pendentes: Adri/Matheus link da copy de remarketing do Ebook Intercorrências Brasil (grupo Copy); Gabi pasta ESTÁTICOS remarketing Brasil (1257).
 - 01/12 12h00 · BIO-1258: task 17th71zacd0 (artes vendas/remarketing MBC) 'feito' sem entrega do Leo; Gabi confere. Ads 030 (17th71zbda1) esperando aprovação da Gabi.
+- 01/12 12h05 · 1259 (substitui 1255): rascunho no grupo Elite (Grazi, Luca, Erika) sobre a copy da placa; esperando ok da Keila.
+- 01/12 12h05 · Placa nomeada do Leo (6 + 2 a confirmar) enviada à Grazi para aprovação no grupo Elite. Ainda aberto: 4 ou 8 mentoradas.
+- 01/12 12h05 · Adri pediu o link da task: enviado (17th71zbtqw e 86akb8thm); esperando link do doc de remarketing Intercorrências Brasil.
