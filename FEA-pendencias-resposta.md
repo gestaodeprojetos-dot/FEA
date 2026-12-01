@@ -221,3 +221,7 @@
 - 01/12 12h50 · 1265 (Grazi desconsiderar, com acréscimo da Keila) esperando ok. GERAL-1266: dash não abre para ela; não consigo mudar Share; PDF no Drive enviado. Perguntas à Carol (Thaiana, Daniela, FEPEXP, Grazi na conta) no Claude CS; ao responder, atualizar dash e PDF.
 - 01/12 13h05 · GERAL-1268 · Carol (Claude CS) · CS x Suporte nos 23 processos, pessoas por processo, Grazi na conta · aguardando Carol; depois atualizar msg Luca e dash
 - 01/12 13h28 · Carol respondeu (Grazi conta, Thaiana, Daniela, FEPEXP); resto na planilha Central de Processos; agente atualizando msg Luca e dash · depois reenviar GERAL-1268 atualizada
+- 01/12 14h10 · GERAL-1271 · Gabi: 4 decisões da Vivi (ingresso Elite 02/12, task 17th71z9knb, relatório PLX Latam, data Desafio Full Face) · urgente, pedido da Keila
+- 01/12 14h10 · Copy (Matheus e Adri): liberar revisão das copys Elite (API 07, API 08, "É amanhã", 04/12) · depois passar à Vivi
+- 01/12 14h10 · Carol: área dos 6 processos sem área · depois atualizar msg Luca e dash
+- 01/12 14h10 · GERAL-1272 · Keila: mensagem de convencimento para o Luca, aguardando ok/encaminhamento
