@@ -191,3 +191,6 @@
 - 01/12 11h20 · MTB LATAM-1247: ajustes da captura/pesquisa (WordPress feb) esperando ok da Gabi para passar ao André. Avisar Vivi quando pronto.
 - 01/12 11h20 · MTB-1248: Redmi 2, Luca sem resposta desde 10h16.
 - 01/12 11h20 · Placa Elite Mentoring: nomeada, copy do Luca, Grazi já pediu ao Leo; comentado no ClickUp 17th71zbkn8 e briefing atualizado.
+- 01/12 11h30 · PR 43: Keila deu "publica 43" (áudio 11h25), merge bloqueado de novo pelo sistema; André acionado no privado para dar o merge. Conferir no ar depois.
+- 01/12 11h30 · MTB Latam: task 17th71zbwck ao André (Web), entrega 02/12 18h. Depois avisar Vivi para testar.
+- 01/12 11h30 · 1249: rascunho à Grazi (pausa das demandas de processo do CS), esperando ok da Keila.
