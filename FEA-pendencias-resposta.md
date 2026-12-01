@@ -238,5 +238,5 @@
 - 01/12 15h12 · Matheus aprovou; mensagem enviada à Vivi (resolvido)
 - 01/12 15h12 · Carol: enviar à Keila no privado login/senha do Claude e dizer qual ferramenta o Suporte usa no lugar da Clint
 - 01/12 15h28 · ELITE-1278 · Gabi: vídeo de check-in do Dr. João (pasta 1QJUYhzc...) entra em qual mensagem; depois alinhar com Adri/Matheus e Automação
-- 01/12 15h50 · Keila: situação do produto Anestesia da Face (pronto, aulas, backlog) · agente levantando ClickUp e Drive
+- 01/12 15h55 · GERAL-1282 · Keila: situação do CAF entregue; aguardando se monto o backlog no ClickUp e definição do CAX (Anestesias ou Avaliação Express)
 - 01/12 15h50 · BRUTOS: sem credencial FEA_GDRIVE_* nesta sessão (já avisado REELS-1256); pastas clínicas pendentes: Toxina e refinamento, Toxina para enxaqueca, 2ml artfiller
