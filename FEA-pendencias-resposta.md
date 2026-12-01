@@ -249,3 +249,9 @@
 - 01/12 16h30 · Isa: CAX = curso de avaliação (outro curso); aula 01 do CAF faltando · perguntado se as aulas do CAX estão gravadas (grupo Ebooks) · aguardando
 - 01/12 16h30 · Grazi: ferramenta, fluxo e próximos passos do "Eu Vou" (pedido da Keila 16h21, grupo Elite) · aguardando
 - 01/12 16h30 · GERAL-1286 ronda de prazos de hoje enviada à Keila
+- 01/12 16h45 · Leo: placa nomeada Alexandre Hilel (pedido Erika, grupo Elite 16h30) · ClickUp 17th71zbz4u · entrega hoje 18h
+- 01/12 16h45 · Luca (grupo Elite 16h33): "O que é Gravação Estúdio Wender?" · não achado em ClickUp/Drive/grupos · perguntei onde viu · aguardando
+- 01/12 16h45 · Isa: quantas aulas CAF e CAX (pedido Keila 16h32) · aguardando
+- 01/12 16h45 · André: cobrança das 4 demandas de hoje 18h (grupo Web) · aguardando
+- 01/12 16h45 · GERAL-1288 · Keila: quem monta formulários de matrícula Elite Mentoring e Master Bio (IAutomate diz que não é deles) · aguardando
+- 01/12 16h45 · Mensagem CS ao Luca enviada com emojis (GERAL-1289) · resolvido
