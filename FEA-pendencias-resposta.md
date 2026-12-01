@@ -186,3 +186,8 @@
 - 01/12 11h05 · GERAL-1242: PLX Latam 3 docs atualizados US$ 14 e enviados à revisão (Adri+Matheus, grupo Copy). CTX Latam 6 .docx: esperando Keila escolher A (converter) ou B (Adri corrige). Preço riscado PLX/CTX segue com a Keila.
 - 01/12 11h10 · PR 43 upsell CAC: pronta para merge; André no privado (já publicou? URL muda para o tráfego?). GERAL-1244: levantamento de arquivos não editáveis em andamento (agente), depois lista à Gabi.
 - 01/12 11h17 · GERAL-1245: lista de arquivos Office enviada à Gabi (planilha 1yYgw6dHX9HSuqwRg-UhjaeH4NZ4zWTYYKqvPWAKxvKg). Ao ver 'sim' na coluna A, trocar links (Links úteis, ClickUp, briefing) e corrigir CTX Latam para US$ 19 / 2x 9,98.
+- 01/12 11h20 · PR-1246: merge da PR 43 bloqueado pelo sistema sem ok escrito; esperando "publica 43" da Keila/Gabi. André avisado.
+- 01/12 11h20 · Grazi: pedida data da lista do time (02/12 ou sugestão).
+- 01/12 11h20 · MTB LATAM-1247: ajustes da captura/pesquisa (WordPress feb) esperando ok da Gabi para passar ao André. Avisar Vivi quando pronto.
+- 01/12 11h20 · MTB-1248: Redmi 2, Luca sem resposta desde 10h16.
+- 01/12 11h20 · Placa Elite Mentoring: nomeada, copy do Luca, Grazi já pediu ao Leo; comentado no ClickUp 17th71zbkn8 e briefing atualizado.
