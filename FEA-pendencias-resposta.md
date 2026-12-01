@@ -242,3 +242,5 @@
 - 01/12 15h50 · BRUTOS: sem credencial FEA_GDRIVE_* nesta sessão (já avisado REELS-1256); pastas clínicas pendentes: Toxina e refinamento, Toxina para enxaqueca, 2ml artfiller
 - 01/12 16h03 · Keila: doc metas Sabrina rediagramado e enviado no privado (PDF 1H7K_6sF53skO9tEOC27KlGSALdWQlVnR) · resolvido
 - 01/12 15h58 · 1283 · Keila: rascunho à Isa sobre aulas do CAF, aguardando ok
+- 01/12 16h08 · Leo entregou "Eu Vou" (Elite) · resolvido; aguardando aprovação da Grazi no grupo Elite (ClickUp 17th71zbkn6 em revisão)
+- 01/12 16h08 · Keila: rascunho 1283a (CAF, Isa: nome, mais aulas, aulas 1 e 2) aguardando ok · substitui 1283
