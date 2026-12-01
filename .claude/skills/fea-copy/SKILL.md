@@ -102,3 +102,7 @@ Veredito: 90 a 100 publica · 80 a 89 publica com variação B · 60 a 79 reescr
 ## Atualização
 
 Toda regra nova, erro apontado ou padrão aprovado pela Copy ou pela gestão entra aqui na hora, com data e autor, e também no `CLAUDE.md`, com commit. O que o Matheus e a Adri corrigirem nas minhas copys vira item desta skill.
+
+## Preço antes da copy (Adri, 01/12)
+
+Copy de criativo, página de vendas ou checkout só com checkout, valor e parcelas definidos nos Links úteis. Sem isso, pausar a task e levar à gestão. Ao revisar, conferir parcelas e valores contra o checkout aberto.
