@@ -156,3 +156,4 @@
 - 01/12 · 1207 prévia comercial enviada (FEA-analise-comercial-previa.md); completa quarta 02/12 · 1208 alertas segurança + confirmar equipe comercial atual.
 - 01/12 · 1209 exemplos planilhas comercial enviados · agente montando Doc 'Como a Sabrina define as metas' (Keila 21h24) · Leo entregou ajuste dos slides do Luca (Elite, aula Instagram) 21h18: agradecer às 8h e levar à Gabi para aprovação (1141).
 - 01/12 · 1211 doc metas comercial enviado (1ZgeCPDCptuIpqQ4lB1VU64POrfNb8Ut34okUlN4j_IE, pasta 1. Gestão FEA). Prévia 1207 dizia sem conversão: corrigido (resumos executivos mensais 25-31%).
+- 30/11 21h55 · Adri (Copy): vai fazer remarketing → criada task Brasil 17th71zbtqw (prazo 02/12); pediu link comunicação 3 e checkout/preço USD Intercorrências Latam (depende da Keila, 1198). Resposta agendada 8h10 (send_later).
