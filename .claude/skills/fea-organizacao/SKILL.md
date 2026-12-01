@@ -65,3 +65,13 @@ Todo lançamento nasce completo e no mesmo padrão, sem arquivo paralelo, sem li
 ## Atualização
 
 Toda regra nova, erro apontado ou padrão aprovado sobre organização entra aqui na hora, com data e autor, e também no `CLAUDE.md`, com commit.
+
+## Checklist e prazos da Automação (Vivi, 01/12/2026; ajuste com Keila e Gabi no GERAL-1252)
+Prazos ideais em dias úteis (urgência ainda é atendida, mas é exceção):
+- **Antes da captação: 7 dias úteis** antes de abrir: nome e sigla do evento, datas, produto (nome e ID na Hotmart), grupo (nome, foto, descrição), página de captura no ar, obrigado/pesquisa com perguntas fechadas e destino após inscrição, copy do onboarding, públicos que recebem e que ficam de fora.
+- **Copy da captação, lembretes e API: 5 dias úteis** antes do primeiro envio, já aprovada (modelos de WhatsApp passam pela Meta).
+- **Antes do evento: 3 dias úteis** antes: link da transmissão, página do Zoom, artes aprovadas, palavra-chave do Instagram e material, formulário/critérios se for por aplicação. **Ingresso: 5 dias úteis** (montam e testam o fluxo).
+- **Antes do carrinho: 5 dias úteis** antes de abrir: produto (nome e ID), ofertas (nome, valor, checkout final), order bump/upsell/downsell (nome e ID), copy dos eventos de compra, grupo e acesso pós-compra, formulário de matrícula para a Clint, copy de abertura, lembretes e último dia.
+- Sem nome e ID do produto, o listboss não sai.
+
+**Demanda x aviso:** tudo vai como **task no ClickUp** (link do doc, data e hora, público, quem aprovou) **+ aviso no grupo Automações com o link da task, marcando a Vivi**. Vale para demanda nova e para mudança de data, horário, link, copy, oferta ou valor (o que já está agendado não muda sozinho).

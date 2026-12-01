@@ -211,3 +211,5 @@
 - 01/12 12h05 · 1259 (substitui 1255): rascunho no grupo Elite (Grazi, Luca, Erika) sobre a copy da placa; esperando ok da Keila.
 - 01/12 12h05 · Placa nomeada do Leo (6 + 2 a confirmar) enviada à Grazi para aprovação no grupo Elite. Ainda aberto: 4 ou 8 mentoradas.
 - 01/12 12h05 · Adri pediu o link da task: enviado (17th71zbtqw e 86akb8thm); esperando link do doc de remarketing Intercorrências Brasil.
+- 01/12 12h10 · Placa Elite Mentoring aprovada pela Grazi (12h05); task 17th71zbkn8 em "aprovado"; pasta enviada à Erika. 1261 (versão final da 1259 com acréscimo da Keila) esperando ok.
+- 01/12 12h10 · Vivi respondeu prazos e demanda x aviso; registrado na skill fea-organizacao. Falta: incluir no modelo "Doc para captação - Automação" (MPL 11/26) os itens que faltam (ID do produto, públicos de fora, palavra-chave) e criar lembretes por evento com esses prazos.
