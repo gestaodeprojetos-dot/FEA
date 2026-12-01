@@ -258,3 +258,5 @@
 - 01/12 16h55 · Placa Alexandre Hilel aprovada pela Erika · resolvido
 - 01/12 16h50 · ELITE-1278 · Gabi não sabe; perguntei à Grazi no grupo Elite em qual mensagem entra o vídeo de check-in · aguardando
 - 01/12 16h50 · Luca "Estúdio Wender": Keila mandou desconsiderar (as meninas respondem) · resolvido
+- 01/12 17h08 · GERAL-1291 · Gabi: aprovar thumbs YouTube semana 30/11 (Leo entregou 16h57) · aguardando
+- 01/12 17h08 · Isa: CAX ainda não subiu; procurando aula 01 do CAF; total de aulas sem resposta · aguardando
