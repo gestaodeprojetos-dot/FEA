@@ -217,3 +217,4 @@
 - 01/12 12h30 · Carol enviou o cadastro do time de CS e Suporte (8 pessoas): FEA-cadastro-time-cs-suporte.md. 1262 enviada no grupo Elite. Adri entrega as copies pendentes à tarde.
 - 01/12 12h40 · CTX Latam: 6 docs convertidos corrigidos (US$ 19 / 2x 9,98), Links úteis COPY atualizados (B3, B7:B10) com os docs novos; revisão pedida à Adri e Matheus no grupo Copy (task 86ak3pdq2). Pendente com Keila: De $101, descuento $72, urgência em perpétuo (também PLX De US$ 89).
 - 01/12 12h40 · Erro: 2 áudios da Keila (12h31, 12h32) ficaram ~8 min sem recebido (vigia :37 só no plano B). 1263 rascunho Grazi (desconsiderar) esperando ok. Dash CS e Suporte em atualização (agente).
+- 01/12 12h55 · GERAL-1264: dash CS e Suporte atualizado (PDF 1xXyrkn44PgJYKAqBJrXskaSVsQq-2Lz7). A confirmar: Thaiana, Daniela agendamentos, FEPEXP, Grazi na conta.
