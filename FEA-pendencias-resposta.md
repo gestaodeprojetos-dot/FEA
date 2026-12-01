@@ -220,3 +220,4 @@
 - 01/12 12h55 · GERAL-1264: dash CS e Suporte atualizado (PDF 1xXyrkn44PgJYKAqBJrXskaSVsQq-2Lz7). A confirmar: Thaiana, Daniela agendamentos, FEPEXP, Grazi na conta.
 - 01/12 12h50 · 1265 (Grazi desconsiderar, com acréscimo da Keila) esperando ok. GERAL-1266: dash não abre para ela; não consigo mudar Share; PDF no Drive enviado. Perguntas à Carol (Thaiana, Daniela, FEPEXP, Grazi na conta) no Claude CS; ao responder, atualizar dash e PDF.
 - 01/12 13h05 · GERAL-1268 · Carol (Claude CS) · CS x Suporte nos 23 processos, pessoas por processo, Grazi na conta · aguardando Carol; depois atualizar msg Luca e dash
+- 01/12 13h28 · Carol respondeu (Grazi conta, Thaiana, Daniela, FEPEXP); resto na planilha Central de Processos; agente atualizando msg Luca e dash · depois reenviar GERAL-1268 atualizada
