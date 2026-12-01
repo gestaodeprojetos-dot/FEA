@@ -204,3 +204,4 @@
 - 01/12 11h50 · 1250 enviada à Grazi (ok da Keila "Ok 1250" por áudio 11h44); ✅ no rascunho. 1249 substituída.
 - 01/12 11h50 · GERAL-1252: Keila pediu conduzir com a Vivi no privado (antecedência de cada bloco + demanda x aviso). Pergunta enviada; ao responder, atualizar o Doc para captação - Automação (modelo) e a skill fea-organizacao.
 - 01/12 11h50 · MTB Latam: André vai fazer página nova no lp (não WordPress); aguardar sinal dele para revisar e depois Vivi testar.
+- 01/12 11h52 · 1255 (substitui 1253): rascunho à Grazi sobre a placa, versão curta pedida pela Keila; esperando ok.

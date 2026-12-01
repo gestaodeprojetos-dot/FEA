@@ -165,3 +165,6 @@ A API devolve due_date em milissegundos UTC. Sempre converter para BRT (UTC-3) a
 ## Disparo agendado (Matheus, 01/12)
 
 Conferir o status "Agendado" direto na Planilha de Disparos. Não pedir confirmação à Automação nem ao Matheus; só avisar o Matheus se continuar "Agendar" perto do horário ou se o disparo não sair.
+
+## Demanda pelo privado (Keila, 01/12, falha grave)
+Demanda que chega no privado (Carol, Grazi ou qualquer pessoa) nunca vira task nem é repassada. Resposta: a solicitação precisa ser feita no grupo do projeto, onde a gestão acompanha. Várias opções de copy sem escolha: não passar ao designer; aguardar e cobrar a escolha de quem dirige a tarefa.
