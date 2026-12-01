@@ -235,5 +235,5 @@
 - 01/12 14h44 · Luca (privado 14h28): link diagnóstico enviado (lp.joaopithon.com.br/elite-mentoring/diagnostico/)
 - 01/12 15h · Leo: confirmar se a arte "Eu Vou" (Elite, task 17th71zbkn6, vencida 01/12 13h) está pronta; pasta 16. Eu vou vazia
 - 01/12 15h · GERAL-1277 · Keila: quais acessos pedir à Carol (Clint não é usada no Suporte; Claude é pelo Google)
-- 01/12 15h12 · Matheus: revisar a mensagem à Vivi (copys Elite dias 3 e 4 liberadas amanhã cedo) · depois enviar à Vivi no privado
+- 01/12 15h12 · Matheus aprovou; mensagem enviada à Vivi (resolvido)
 - 01/12 15h12 · Carol: enviar à Keila no privado login/senha do Claude e dizer qual ferramenta o Suporte usa no lugar da Clint
