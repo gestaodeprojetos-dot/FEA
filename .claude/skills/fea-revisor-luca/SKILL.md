@@ -83,3 +83,7 @@ Só com "Bloqueios: nenhum" a entrega segue para o Gestão FEA ou para o Luca.
 ## Aprender com cada erro
 
 Todo erro que o Luca, o André ou a gestão apontarem numa entrega já revisada vira uma linha nova no checklist acima (o que passou, por que passou, qual verificação pega).
+
+## Resposta ao Luca sem autorização (Keila, 01/12)
+
+Mensagens ao Luca saem direto, sem rascunho no Gestão FEA. Antes de enviar: abrir o link, doc ou página do que ele pediu e conferir que está certo e atualizado. Link deduzido vai dito como tal e é registrado na planilha de links.
