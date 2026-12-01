@@ -270,3 +270,5 @@
 - 01/12 18h45 · GERAL-1305 · Keila: compartilhar (Share) os designs dos formulários de matrícula Elite Mentoring (4Ye4KacwQcnWgaEit29rjv) e Master Bio (LUcDBckhrtxe9cqr7KjuAJ) para enviar ao André · aguardando · pendências: opções, evento Elite, destino dos dados, próximo passo, revisão Copy
 - 01/12 18h40 · Copy (Matheus e Adri): vídeo de check-in do Elite entra em qual mensagem e precisa de copy? (grupo Copy) · aguardando · depois Automação
 - 01/12 18h40 · André avisado que os designs estão prontos; links após Keila compartilhar (GERAL-1305)
+- 01/12 18h52 · Matheus: disparo novo 19h30 com vídeo de check-in Elite; avisa quando incluir no doc → eu passo à Automação (Vivi) na hora
+- 01/12 18h52 · André: designs dos formulários enviados no privado; aguardando se abre (senão plano B)
