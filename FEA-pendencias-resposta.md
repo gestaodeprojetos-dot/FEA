@@ -275,3 +275,4 @@
 - 01/12 19h18 · Disparo 19h30 Elite (item 10.2, vídeo check-in) passado à Automação 19h17 · aguardando confirmação Vivi/Dani · conferir na planilha de disparos e se saiu às 19h30
 - 01/12 19h18 · GERAL-1282 CAF backlog passado à Gabi · CS e Suporte fica com 23 processos (resolvido)
 - 01/12 19h30 · Disparo Elite 10.2: Dani confirmou 'vou agendar' (19h20); conferir se saiu nos grupos do Elite às 19h30.
+- 01/12 19h48 · BRUTOS: pastas clínicas novas sem OK hoje: 'Bio e Botox', 'Toxina', '1ml e botox' (+ 'Toxina para enxaqueca', 'Toxina e refinamento'). Sem FEA_GDRIVE_* no ambiente e o conector não renomeia (canEdit false): edição parada até ter credencial. Assunto da Gabi (edição).
