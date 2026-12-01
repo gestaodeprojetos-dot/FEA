@@ -168,3 +168,4 @@
 - 01/12 8h07 · 1204b (fluxo Instagram EU QUERO, artigo Zhou) já tinha saído no Automações em 30/11 22h07; sem retorno da Vivi/Dani ainda. Acompanhar: se até 10h sem resposta, lembrar marcando as duas (Gabi queria no ar hoje de manhã).
 - 01/12 8h11 · Adri respondida no Copy (remarketing Brasil 17th71zbtqw, C3 link, checkout USD em definição) · 1224 lembrete Keila: preço USD + checkout Ebook Intercorrências Latam (1198), Adri espera desde 30/11 21h53. Não há Links úteis do ebook Latam.
 - 01/12 8h13 · 1225 entregue à Keila (participação comercial 2026, PDF 1lfT3jimZJlhUr_eh2BJs7XK-Hz9iY0UY). Pendente: confirmar com Sabrina Hotmart de março (3,05 mi x 1,04 mi); out/nov dependem da Hotmart.
+- 01/12 8h14 · MTB Latam pesquisa sem respostas após 11/11: respondido à Adri (padrão por webinário; gap anterior 02/09-27/10) e perguntado à Vivi/Dani no Automações se o webhook funciona. Acompanhar resposta e retornar à Adri no Webinario Latam.
