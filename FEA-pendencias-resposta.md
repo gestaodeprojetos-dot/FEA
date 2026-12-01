@@ -266,3 +266,4 @@
 - 01/12 18h10 · GERAL-1299 status automação e GERAL-1300 contexto planilha revisor enviados à Keila
 - 01/12 18h25 · 1293a enviada ao André · formulários matrícula MBC e Elite Mentoring passados ao André (entrega 02/12) · task copys Elite 03/04 criada 17th71zbzr9 (02/12)
 - 01/12 18h25 · 1295b (Carol) e 1302 (Grazi) aguardando ok · planilha revisor neutra em andamento (agente) · mensagem neutra com link a enviar
+- 01/12 18h30 · André (Web 18h25): pediu os designs dos formulários de matrícula Elite Mentoring e Master Bio com os design systems do Claude · agente criando · enviar links a ele
