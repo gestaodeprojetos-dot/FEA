@@ -274,3 +274,4 @@
 - 01/12 18h52 · André: designs dos formulários enviados no privado; aguardando se abre (senão plano B)
 - 01/12 19h18 · Disparo 19h30 Elite (item 10.2, vídeo check-in) passado à Automação 19h17 · aguardando confirmação Vivi/Dani · conferir na planilha de disparos e se saiu às 19h30
 - 01/12 19h18 · GERAL-1282 CAF backlog passado à Gabi · CS e Suporte fica com 23 processos (resolvido)
+- 01/12 19h30 · Disparo Elite 10.2: Dani confirmou 'vou agendar' (19h20); conferir se saiu nos grupos do Elite às 19h30.
