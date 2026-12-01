@@ -161,3 +161,7 @@ Toda regra nova, erro apontado ou padrão aprovado sobre gestão de demandas ent
 
 ## Datas do ClickUp em BRT (erro 30/11, 1174)
 A API devolve due_date em milissegundos UTC. Sempre converter para BRT (UTC-3) antes de citar data: 23h59 BRT aparece como 02h59 do dia seguinte em UTC.
+
+## Disparo agendado (Matheus, 01/12)
+
+Conferir o status "Agendado" direto na Planilha de Disparos. Não pedir confirmação à Automação nem ao Matheus; só avisar o Matheus se continuar "Agendar" perto do horário ou se o disparo não sair.
