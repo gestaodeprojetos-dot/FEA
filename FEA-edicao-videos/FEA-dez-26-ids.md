@@ -26,4 +26,4 @@ Numeração: conferida antes de criar; 1 a 17 e 19 a 25 ocupadas, 18 reservado a
 
 ## Silenciado
 
-Nada. Sem gemido: `fea_sons_paciente.py` achou 3 trechos agudos. Dois estão dentro da fala do Dr. (IMG_9997 29,9 s, fraco, 45 dB; IMG_0001 31,4 s). O terceiro (IMG_9999 95,5 s) fica entre o "Tudo bem?" e o "Perfeito." do Dr.; o Whisper, com e sem contexto, não ouve palavra nele, e a paciente está de olhos fechados, sem expressão de dor.
+Nada. Sem gemido: `fea_sons_paciente.py` achou 3 trechos agudos. Dois estão dentro da fala do Dr. (IMG_9997 29,9 s, fraco, 45 dB; IMG_0001 31,4 s). O terceiro (IMG_9999 95,5 s) fica entre o "Tudo bem?" e o "Perfeito." do Dr.; o Whisper (trecho isolado com 0,5 s de silêncio em volta) não ouve palavra nele, e a paciente está de olhos fechados, sem expressão de dor.
