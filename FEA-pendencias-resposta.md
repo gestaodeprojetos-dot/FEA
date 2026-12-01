@@ -277,3 +277,4 @@
 - 01/12 19h30 · Disparo Elite 10.2: Dani confirmou 'vou agendar' (19h20); conferir se saiu nos grupos do Elite às 19h30.
 - 01/12 19h48 · BRUTOS: pastas clínicas novas sem OK hoje: 'Bio e Botox', 'Toxina', '1ml e botox' (+ 'Toxina para enxaqueca', 'Toxina e refinamento'). Sem FEA_GDRIVE_* no ambiente e o conector não renomeia (canEdit false): edição parada até ter credencial. Assunto da Gabi (edição).
 - 01/12 20h40 · Privado André · conversa: pediu design Claude Design + briefing/copy da PR 3 (Ebook Intercorrências Brasil vendas). Enviados briefings, copys, checkout, PR e tasks. Design da PR 3 em criação por agente; quando pronto: enviar ao André + pedir à Keila Share (e PDF no Drive como plano B). Resumo da conversa ao Gestão FEA.
+- 01/12 20h50 · GERAL-1311: design PR 3 (https://claude.ai/artifact/NvixxDMS5FzvjYs519Mj9i) enviado ao André; aguardando Share da Keila. Avisar o André quando liberado.
