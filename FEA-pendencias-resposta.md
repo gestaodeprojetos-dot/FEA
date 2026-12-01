@@ -255,6 +255,6 @@
 - 01/12 16h45 · André: cobrança das 4 demandas de hoje 18h (grupo Web) · aguardando
 - 01/12 16h45 · GERAL-1288 · Keila: quem monta formulários de matrícula Elite Mentoring e Master Bio (IAutomate diz que não é deles) · aguardando
 - 01/12 16h45 · Mensagem CS ao Luca enviada com emojis (GERAL-1289) · resolvido
-- 01/12 16h50 · Leo entregou placa Alexandre Hilel · enviada à Grazi para aprovar (Erika precisa até 18h) · ClickUp 17th71zbz4u em revisão
+- 01/12 16h55 · Placa Alexandre Hilel aprovada pela Erika · resolvido
 - 01/12 16h50 · ELITE-1278 · Gabi não sabe; perguntei à Grazi no grupo Elite em qual mensagem entra o vídeo de check-in · aguardando
 - 01/12 16h50 · Luca "Estúdio Wender": Keila mandou desconsiderar (as meninas respondem) · resolvido
