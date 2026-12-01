@@ -205,3 +205,4 @@
 - 01/12 11h50 · GERAL-1252: Keila pediu conduzir com a Vivi no privado (antecedência de cada bloco + demanda x aviso). Pergunta enviada; ao responder, atualizar o Doc para captação - Automação (modelo) e a skill fea-organizacao.
 - 01/12 11h50 · MTB Latam: André vai fazer página nova no lp (não WordPress); aguardar sinal dele para revisar e depois Vivi testar.
 - 01/12 11h52 · 1255 (substitui 1253): rascunho à Grazi sobre a placa, versão curta pedida pela Keila; esperando ok.
+- 01/12 11h55 · REELS-1256: BRUTOS com 2 pastas novas (Toxina e refinamento; Toxina para enxaqueca) sem editar por falta das credenciais FEA_GDRIVE_* nesta sessão (Keila). Gabi confere pastas antigas sem OK e renomeia 2ml artfiller.
