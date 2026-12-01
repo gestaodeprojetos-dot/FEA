@@ -158,3 +158,4 @@
 - 01/12 · 1211 doc metas comercial enviado (1ZgeCPDCptuIpqQ4lB1VU64POrfNb8Ut34okUlN4j_IE, pasta 1. Gestão FEA). Prévia 1207 dizia sem conversão: corrigido (resumos executivos mensais 25-31%).
 - 30/11 21h55 · Adri (Copy): vai fazer remarketing → criada task Brasil 17th71zbtqw (prazo 02/12); pediu link comunicação 3 e checkout/preço USD Intercorrências Latam (depende da Keila, 1198). Resposta agendada 8h10 (send_later).
 - 30/11 22h · ok 1204b → enviada no Automações (✅), 1212. 1213 Elite Mentoring perpétuo (Vivi via Gabi): checkout do perpétuo e grupo das mentoradas; agente buscando fonte, depois rascunho à Vivi. send_later 8h05 (1204) ficou redundante: só conferir.
+- 30/11 22h10 · 1214 Elite Mentoring perpétuo: checkout e grupo não definidos (Luca sem resposta desde 27/11 12h44) · 1215 rascunho à Vivi aguardando ok da Gabi.
