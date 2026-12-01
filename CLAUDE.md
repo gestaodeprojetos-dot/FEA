@@ -741,3 +741,4 @@ O bloco de código acima usa travessão como separador visual do gabarito impres
 - **Adri sempre com o link da task (Keila, áudio 01/12 11h56):** toda conversa com a Adri sobre copy leva o link da task do ClickUp correspondente.
 - **Dash é meu, sai aberto (Keila, áudio 01/12 12h53):** todo dash que eu criar é de minha responsabilidade: refaço quando a gestão pedir e entrego aberto para quem recebe (versão no Drive da FEA junto). Quando ela pedir "só os dados", a mensagem vem objetiva, só com números, pronta para encaminhar.
 - **Sem "obrigada" no fim de toda mensagem (Keila, áudio 01/12 12h54):** não fechar toda mensagem com agradecimento; agradecer só quando alguém entrega algo.
+- **Leo no privado respondido direto (Keila, áudio 01/12 14h54):** perguntas do Leo no privado (lista de tarefas, prazos, links) saem sem validação no Gestão FEA.

@@ -233,3 +233,5 @@
 - 01/12 14h45 · 1276 · Leo (privado 14h36): lista de tarefas da semana, rascunho aguardando ok da Keila
 - 01/12 14h45 · BIO-1275 · Gabi: 3 pastas de vídeos com CTA Master Bio, perguntei se vão ao Saar
 - 01/12 14h44 · Luca (privado 14h28): link diagnóstico enviado (lp.joaopithon.com.br/elite-mentoring/diagnostico/)
+- 01/12 15h · Leo: confirmar se a arte "Eu Vou" (Elite, task 17th71zbkn6, vencida 01/12 13h) está pronta; pasta 16. Eu vou vazia
+- 01/12 15h · GERAL-1277 · Keila: quais acessos pedir à Carol (Clint não é usada no Suporte; Claude é pelo Google)
