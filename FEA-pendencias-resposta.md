@@ -267,3 +267,4 @@
 - 01/12 18h25 · 1293a enviada ao André · formulários matrícula MBC e Elite Mentoring passados ao André (entrega 02/12) · task copys Elite 03/04 criada 17th71zbzr9 (02/12)
 - 01/12 18h25 · 1295b (Carol) e 1302 (Grazi) aguardando ok · planilha revisor neutra em andamento (agente) · mensagem neutra com link a enviar
 - 01/12 18h30 · André (Web 18h25): pediu os designs dos formulários de matrícula Elite Mentoring e Master Bio com os design systems do Claude · agente criando · enviar links a ele
+- 01/12 18h45 · GERAL-1305 · Keila: compartilhar (Share) os designs dos formulários de matrícula Elite Mentoring (4Ye4KacwQcnWgaEit29rjv) e Master Bio (LUcDBckhrtxe9cqr7KjuAJ) para enviar ao André · aguardando · pendências: opções, evento Elite, destino dos dados, próximo passo, revisão Copy
