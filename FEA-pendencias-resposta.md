@@ -155,3 +155,4 @@
 - 30/11 21h20 · Gabi 1205: palavras 'eu quero' e 'quero', enviar hoje à Automação perguntando se dá para amanhã cedo, rascunho antes → 1204b aguardando ok (PDF restrito, sugerido anexar no direct). Keila: prévia análise comercial da Sabrina amanhã 12h (1206), completa quarta 02/12; agente rodando.
 - 01/12 · 1207 prévia comercial enviada (FEA-analise-comercial-previa.md); completa quarta 02/12 · 1208 alertas segurança + confirmar equipe comercial atual.
 - 01/12 · 1209 exemplos planilhas comercial enviados · agente montando Doc 'Como a Sabrina define as metas' (Keila 21h24) · Leo entregou ajuste dos slides do Luca (Elite, aula Instagram) 21h18: agradecer às 8h e levar à Gabi para aprovação (1141).
+- 01/12 · 1211 doc metas comercial enviado (1ZgeCPDCptuIpqQ4lB1VU64POrfNb8Ut34okUlN4j_IE, pasta 1. Gestão FEA). Prévia 1207 dizia sem conversão: corrigido (resumos executivos mensais 25-31%).
