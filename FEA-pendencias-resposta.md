@@ -339,3 +339,4 @@
 - **ELITE-1336 telão:** Leo entregou 19h08; task em revisão; enviado à Grazi no grupo Elite para aprovar.
 - **Telão Elite:** Erika (19h28) pediu tirar logo PROW de todas as artes; Leo avisado no Artes 19h39; task em ajuste.
 - 02/12 19h48 · BRUTOS: 9 pastas clínicas sem OK (novas hoje: 'Técnica avançada em pálpebras', 'Reavaliação espasmos'). Edição segue parada sem FEA_GDRIVE_* e sem permissão de renomear (já com a Gabi).
+- **Telão Elite V2:** Leo entregou 20h13; enviado à Erika para aprovar; task em revisão. Estrutura metálica ainda pendente.
