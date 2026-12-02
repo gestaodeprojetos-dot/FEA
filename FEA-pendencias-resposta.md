@@ -305,3 +305,7 @@
 - 02/12 14h05 · Checkout Combo conferido via Playwright (locale BR): R$ 1.997 à vista ou 12x R$ 198,00 (total R$ 2.376). Gabi avisada. Truque: checkout Hotmart abre em USD pelo IP; usar Playwright com locale pt-BR e trocar país para Brasil. 1328a ainda aguardando ok.
 - 02/12 14h10 · Gabi: checkout ok; ao Luca só bônus → 1328b aguardando ok. Proposto à Gabi: marcas saem, módulos FEB da /feb/vendas/; perguntado qual vídeo de vendas · aguardando.
 - 02/12 14h30 · Bônus confirmados pela Gabi (briefing); 1328b cancelada. André atualizado (checkout, bônus, marcas fora, módulos FEB da /feb/vendas/). Falta: vídeo de vendas da 1ª dobra (Gabi).
+
+- [RESOLVIDO 02/12 14h58: sem gravação, stand by, André avisado] GERAL-1331 · Master Bio 12/26 · vídeo da página de vendas: esperando a Gabi confirmar se o vídeo sai da pasta "Bio e Botox" (00 - Brutos, 1BpkBVljq-uPll7Ws7uUtzX1ZqqutD6bz). Desde 02/12 14h55. Depois: task de edição para a Gabriela + avisar o André.
+
+- GERAL-1332 · Daily FEA · fim da daily: rascunho aguardando ok da Gabi (pedido em áudio 02/12 14h52). Enviar no Daily FEA (120363431189501647@g.us) depois do ok.
