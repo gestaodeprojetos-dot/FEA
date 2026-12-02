@@ -324,3 +324,5 @@
 - **GERAL-1345 resolvido (02/12 17h48):** Adri respondeu no Copy que vai preencher (focou nas tasks); respondido "combinado".
 - **GERAL-1346 · Ronda de retornos 17h53:** enviada ao Gestão FEA. Rascunhos esperando ok: 1346a (André, formulário Elite Mentoring hoje) e 1346b (Vivi e Dani, URL do webhook dos formulários de matrícula).
 - **GERAL-1347:** correção: arte "Eu Vou" já aprovada pela Grazi às 11h12 (não cobrar). Erro: a pendência não foi tirada da lista depois da aprovação.
+- **GERAL-1348 · Formulários de matrícula (02/12 18h):** Gabi: são do Suporte/CS. André tirado da task 17th71z9knq e avisado no Web; 1346a/1346b canceladas; webhooks recebidos da IAutomate. Aguardando a Gabi dizer quem do CS monta, para enviar capa + webhooks no Claude CS . Suporte.
+- **Matheus:** volta amanhã 9h para fechar os pontos do Elite (ELITE-1340/1342 ainda sem resposta da Gabi).
