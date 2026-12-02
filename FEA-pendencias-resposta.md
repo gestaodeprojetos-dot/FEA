@@ -292,3 +292,4 @@
 - 02/12 8h55 · GERAL-1316 ronda de retornos enviada · rascunhos 1317 (Isa, total de aulas CAF/CAX) e 1318 (Saar, UTMs Master Bio) aguardando ok · André formulários vencem hoje (lembrar à tarde) · Carol depende 1295b.
 - 02/12 9h · Dr. João respondido no privado (ok Gabi 1315) · aguardando o que ele precisa. 1318 (Saar) segurado: perguntado ao André no grupo Web se o link da página de vendas da Master Bio muda ao ir para o código (pedido da Gabi).
 - 02/12 9h40 · Privado André (9h18): pediu info da página de vendas MBC (Combo, task 17th71zbc4u, vence 03/12). Levantamento enviado a ele. BIO-1319 ao Gestão FEA com 9 pontos em aberto (parcelas, bônus, módulos FEB, vídeo, logo do Combo, marcas, rota /febio/combo/, bônus com prazo, indexação) · aguardando. 1318 segue segurado pela rota.
+- 02/12 9h50 · André confirmou rota /febio/combo/ (Web 9h28) · agradecido · BIO-1320 + rascunho 1318a (Saar, com o link) aguardando ok da Gabi · comentário na task 17th71zbc4u.
