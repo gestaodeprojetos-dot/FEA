@@ -334,3 +334,5 @@
 - **GERAL-1352 / 1352a:** 6 depoimentos de intercorrência enviados ao André (18h36). Rascunho 1352a à Grazi (uso dos 3 fora da pasta oficial) esperando ok; depois avisar o André.
 - **1352a cancelada** (Gabi 18h34: depoimento na pasta está liberado). André avisado que pode usar os 6.
 - **ELITE-1353 · Artes da estrutura metálica (Erika, 18h37):** task 17th71zc56r para o Leo (prazo hoje, fornecedor 03/12 8h). Perguntado à Erika qual frase em cada arte. Na entrega: levar à Grazi no grupo do Elite e depois à Erika.
+- **1349a enviada** à Jaqueline (18h49), task thumbs aprovada. Resolvido.
+- **ELITE-1353:** Erika respondeu o conteúdo de cada arte e link novo da identidade (11Lm-TXIqXIR381ovEJi_kY8VEAXRlIGO); task atualizada; Leo acionado no privado e no grupo Artes como urgentíssimo (pedido da Keila 18h48). Aguardando entrega do Leo hoje; depois levar à Grazi/Erika no grupo Elite.
