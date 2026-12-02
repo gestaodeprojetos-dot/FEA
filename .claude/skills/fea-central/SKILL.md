@@ -93,3 +93,13 @@ Pedido de outro Claude ou da equipe tipo "é para a Masterclass X?": conferir no
 - Conferi no destino (Drive listado de novo, página aberta de novo, tarefa relida)?
 - Regra nova que a Keila deu hoje foi gravada na skill certa, no `FEA-padroes-operacao-equipe.md` e no Doc espelho, e commitada?
 - Relatório em português, com emoji, negrito e tabela, link `[nome](url)` de cada tarefa, decisões que tomei em "decidi X, me avisa se preferir Y" e no máximo uma pergunta, a que mais destrava.
+
+
+## Criativos estáticos (gerador próprio, 02/12/2026)
+
+Scripts em `scripts/criativos/`:
+- `fea_trocar_datas_estaticos.py`: troca data em estático pronto (OCR com rapidocr, reconstrói a palavra em Montserrat no mesmo peso, cor e alinhamento). Regras de troca na lista `RULES`. Conferir sempre com folha de comparação antes de subir; título centralizado de duas linhas com acento encostado na linha de cima sai melhor redesenhado inteiro (caso do antigo Ads 33).
+- `fea_est_base.py` + `fea_est_modelos.py`: identidade MTB (fundo preto com brilho verde, logo da masterclass, Montserrat, verde `#00D360`, canto verde, botão pill) e 5 modelos: A (texto à esquerda + foto de estúdio à direita; no story foto em cima e texto embaixo), B (texto centralizado), C (nativo com etiqueta amarela e preço DE R$ 497 POR R$ 0), D (nativo só texto), E (caixinha de perguntas).
+- `fea_est_mtb0127_captacao.py`: os 36 criativos de captação da MTB 01/27, um por entrada da copy da Adriane. Para outro lançamento, copiar e trocar o dicionário `S`.
+- Fotos: estúdio de maio/2026 (`DR JOÃO`), recorte com `cleancut`. Evitar a M5456 (braço cortado na borda do quadro).
+- Pipeline: pip install rapidocr_onnxruntime fonttools; Montserrat variável baixada do repositório google/fonts. Caminhos do scratchpad estão no topo dos arquivos: ajustar `D` e `MF`.
