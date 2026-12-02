@@ -9,17 +9,17 @@ def darken(img,box,dirn,amax=0.85):
     for x in range(x0,x1): a[:,x]=np.maximum(a[:,x],amax*(x1-x)/(x1-x0))
     a[:,:x0]=np.maximum(a[:,:x0],amax)
   ov=Image.new('RGBA',img.size,BG+(0,)); ov.putalpha(Image.fromarray((a*255).astype(np.uint8))); img.alpha_composite(ov)
-def tplA(fmt,photo,head,body,date,cta,ctasub=None,head_size=None,kicker=None,bar=None):
+def tplA(fmt,photo,head,body,date,cta,ctasub=None,head_size=None,kicker=None,bar=None,gray=False,post=None,live=False):
   """head/body/date: listas de linhas, cada linha lista de segmentos (texto,cor,peso)"""
   if fmt=='feed':
     W,H=1080,1080; img=base(W,H,(0.78,0.3))
-    person(img,photo,980,850,110,(0.80,0.99))
+    person(img,photo,980,850,110,(0.80,0.99),gray)
     corner(img)
     x=62; mw=520; ylogo=logo(img,300,x,62)
     hs=head_size or 46; bs=25; ds=24
   else:
     W,H=1080,1920; img=base(W,H,(0.7,0.2))
-    person(img,photo,1320,640,170,(0.50,0.68))
+    person(img,photo,1320,640,170,(0.50,0.68),gray)
     corner(img)
     x=80; mw=900; hs=(head_size*1.45 if head_size else 64); bs=38; ds=36
   # medir bloco
@@ -52,8 +52,10 @@ def tplA(fmt,photo,head,body,date,cta,ctasub=None,head_size=None,kicker=None,bar
   for ln in date: y=draw_rich(img,ln,x,y,ds,mw,lh=1.25)
   y+=ds*0.9
   y=button(img,cta,x,y,ds*0.95,sub=ctasub)
-  aovivo(img,x,(H-78 if fmt=='feed' else 175),ds*0.85 if fmt=='feed' else 28)
+  if not live: aovivo(img,x,(H-78 if fmt=='feed' else 175),ds*0.85 if fmt=='feed' else 28)
   if bar: topbar(img,bar)
+  if post: post(img,fmt)
+  if gray: pass
   return img.convert('RGB')
 
 def topbar(img,text):
@@ -68,7 +70,9 @@ def tplB(fmt,blocks,cta,alert_icon=False,logo_top=True):
   sc=1.0 if fmt=='feed' else 1.6; mw=880 if fmt=='feed' else 920
   def tot(sc):
     h=(140 if alert_icon else 0)*sc
-    for lines,sz,lh,sp in blocks:
+    for bl in blocks:
+      if bl[0]=='X': h+=bl[1]*min(sc,1.12); continue
+      lines,sz,lh,sp=bl
       for ln in lines: h+=rich_h(ln,sz*sc,mw,lh)
       h+=sp*sc
     return h+60*sc
@@ -77,7 +81,9 @@ def tplB(fmt,blocks,cta,alert_icon=False,logo_top=True):
   if logo_top: logo(img,300 if fmt=='feed' else 380,W/2,60 if fmt=='feed' else 250,'c')
   y=top+((bot-top)-tot(sc))/2
   if alert_icon: alert(img,W/2,y,110*sc); y+=140*sc
-  for lines,sz,lh,sp in blocks:
+  for bl in blocks:
+    if bl[0]=='X': bl[2](img,W/2,y,min(sc,1.12)); y+=bl[1]*min(sc,1.12); continue
+    lines,sz,lh,sp=bl
     for ln in lines: y=draw_rich(img,ln,W/2,y,sz*sc,mw,'c',lh)
     y+=sp*sc
   if cta: button(img,cta,W/2,y+10*sc,24*sc,'c',fill=True)

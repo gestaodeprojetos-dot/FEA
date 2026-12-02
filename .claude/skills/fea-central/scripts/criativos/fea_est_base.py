@@ -72,8 +72,11 @@ def button(img,text,x,y,size,anchor='l',fill=False,sub=None):
 def aovivo(img,x,y,size):
   d=ImageDraw.Draw(img); d.ellipse((x,y+size*0.3,x+size*0.45,y+size*0.75),fill=RED)
   d.text((x+size*0.7,y),'AO VIVO',font=F(size,'SemiBold'),fill=WH)
-def person(img,name,h,cx,top,fade=(0.78,0.98)):
-  p=cleancut(name); s=h/p.height; p=p.resize((int(p.width*s),int(p.height*s)),Image.LANCZOS)
+def person(img,name,h,cx,top,fade=(0.78,0.98),gray=False):
+  p=cleancut(name)
+  if gray:
+    al_=p.getchannel('A'); p=p.convert('L').convert('RGBA'); p.putalpha(al_)
+  s=h/p.height; p=p.resize((int(p.width*s),int(p.height*s)),Image.LANCZOS)
   a=np.array(p.getchannel('A')).astype(float); H=a.shape[0]
   y=np.arange(H)[:,None]/H; k=np.clip((fade[1]-y)/(fade[1]-fade[0]),0,1); a*=k
   p.putalpha(Image.fromarray(a.astype(np.uint8)))
