@@ -55,7 +55,7 @@ python3 .claude/skills/fea-central/scripts/fea_google.py planilha 1IAYTOhIyBQFbe
 - Grupo de WhatsApp: o convite não mostra o nome sem login e `info_convite` da uazapi falha; comparar o código do convite com o do Send Flow.
 
 ### 3.3 Renomear criativos em vídeo (`scripts/fea_renomear_criativos.py`)
-Padrão `VID_[MMAA]_[TAG]_[NNN]_[FORMATO].mp4` (Keila, 26/11/2026). Rodar sem `--aplicar` para ver o plano, depois com `--aplicar`. Se a Keila der horário ("depois das 13h30"), agendar com `send_later` e executar na hora. Avisar o tráfego que o nome mudou (o link não muda).
+Padrão `VID_[MMAA]_[TAG]_[NNN]_[FORMATO].mp4` (Keila, 26/11/2026). Rodar sem `--aplicar` para ver o plano, depois com `--aplicar`. Se a Keila der horário ("depois das 13h30"), agendar com `send_later` e executar na hora. Avisar o tráfego que o nome mudou (o link não muda). Estáticos (Keila, 02/12/2026): `est_[mesano]_[sigla]_[NNN]_[formato].png`, por exemplo `est_jan27_mtb_001_feed.png`; detalhe em `fea-operacao-lancamentos`.
 
 ### 3.4 Transcrever e identificar vídeo (`scripts/fea_transcrever_trecho.py`)
 Para: achar de que artigo o vídeo fala, achar take ("ele fala que está ao vivo"), conferir fala antes de entregar. Baixar o vídeo com a API do Drive (`?alt=media`) para o scratchpad e apagar depois. O faster-whisper daqui só funciona com entrada numpy (o script já faz).
