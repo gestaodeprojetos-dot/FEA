@@ -43,6 +43,7 @@ Este estilo foi construído em revisões com a Gabi e a Keila entre outubro e no
 - Antes e depois entra **sem aviso de "imagem ilustrativa"** (o público é profissional).
 - Insert de procedimento = agulha ou cânula trabalhando dentro da região; não serve anestesia, agulha só se aproximando, sangue escorrendo ou cara de dor.
 - Vídeo já editado (com legenda gravada) só serve recortado com `cy`/`zoom` para a legenda gravada ficar fora do quadro.
+- **Textura do gel (reologia)**: quando o Dr. falar de reologia, G', viscosidade ou textura do ácido hialurônico, usar os takes da pasta `2. Produtos > REOLOGY MAP > APLICATIVO > INSTRUÇÕES > IMAGENS > GERAL > analise visual` (1Cbz7Xt47Q4-YDMlJ6vDhm1H1VJUVbOPW), indicada pelo Dr. em 02/12/2026, com subpastas **Alto G'** (mais durinho, textura grumosa e resistente: IMG_0653, Rennova Lift Plus, Yvoire Contour), **moderado G'** (entre o mel e o alto: IMG_0647, IMG_5825, IMG_5826) e **baixo G'** (mais viscoso, como mel: IMG_0666, Neuramis Deep, Belotero Intense). Mostrar a textura que corresponde ao que ele está falando.
 - Fontes permitidas: brutos da FEA (pacientes com autorização), bancos de licença livre (Pexels, Mixkit, Wikimedia Commons com crédito) e figuras de artigo de acesso aberto (CC BY, citando). **Nunca foto de paciente achada no Google** e **nunca imagem gerada por IA**. Nunca pastas "NÃO AUTORIZADO".
 - Imagem que pareça estranha ou fora de contexto sai (ex.: câmara hiperbárica com fileiras de poltronas "parecia um avião"; cápsulas e central de controle "pareciam coisa de astronauta").
 

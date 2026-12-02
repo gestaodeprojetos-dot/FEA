@@ -1,0 +1,259 @@
+{
+  "ffmpeg": "/usr/bin/ffmpeg",
+  "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+  "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+  "video": {
+    "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/IMG_9695.MOV",
+    "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/a16.json",
+    "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/out/1- Hialuronidase destrói a pele: o que diz o artigo.mp4",
+    "titulo": "Hialuronidase destrói a pele: o que diz o artigo",
+    "headline": [
+      "Hialuronidase",
+      "destrói a pele?",
+      "O que diz o artigo"
+    ],
+    "headline_fim": 4.6,
+    "manter": [
+      [
+        0.82,
+        118.85,
+        "exato"
+      ]
+    ],
+    "remover_legenda": [],
+    "correcoes": [
+      [
+        "\\b[áa]cido (lor[ôo]nico|alur[ôo]nico|hialur[ôo]nico)\\b",
+        "ácido hialurônico"
+      ],
+      [
+        "\\b(hidrondase|hialuridase|aluronidase|hidrodase|hialuronidase)\\b",
+        "hialuronidase"
+      ],
+      [
+        "\\bseção\\b",
+        "sensação"
+      ],
+      [
+        "\\bpra\\b",
+        "para"
+      ],
+      [
+        "\\bcomenta quero\\b",
+        "comenta QUERO"
+      ],
+      [
+        "\\bcoloca quero ou eu quero\\b",
+        "coloca QUERO ou EU QUERO"
+      ]
+    ],
+    "fundo_produto": {
+      "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/quadro.png",
+      "crop": [
+        0,
+        0,
+        1080,
+        460
+      ]
+    },
+    "musica": {
+      "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_747.mp3",
+      "ini": 0,
+      "abaixo_da_voz_db": 30,
+      "nivelar": true
+    },
+    "tirar_silencios": {
+      "minimo": 0.18,
+      "folga": 0.06,
+      "limiar_db": 50
+    },
+    "cenas": [
+      {
+        "ini": 0.82,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
+        "src": 1.0,
+        "cx": 0.5,
+        "cy": 0.62,
+        "zoom": 1.5
+      },
+      {
+        "ini": 3.0,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
+        "src": 38.0,
+        "cx": 0.5,
+        "cy": 0.42,
+        "zoom": 1.4
+      },
+      {
+        "ini": 5.78,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/s_titulo.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 11.0,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/v_fig1.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 16.49,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 22.5,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
+        "src": 41.5,
+        "cx": 0.5,
+        "cy": 0.42,
+        "zoom": 1.4
+      },
+      {
+        "ini": 26.2,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
+        "src": 46.5,
+        "cx": 0.5,
+        "cy": 0.42,
+        "zoom": 1.55
+      },
+      {
+        "ini": 30.53,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 33.51,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/v_fig3.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 38.95,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/v_fig7.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 42.57,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/v_fig4.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 46.25,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/s_resumo.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 49.79,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 54.75,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/broll01_1080.mp4",
+        "src": 2.0,
+        "cx": 0.5,
+        "cy": 0.45,
+        "zoom": 1.3
+      },
+      {
+        "ini": 57.79,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/broll05_1080.mp4",
+        "src": 3.0,
+        "cx": 0.5,
+        "cy": 0.45,
+        "zoom": 1.3
+      },
+      {
+        "ini": 61.43,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 70.73,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
+        "src": 1.0,
+        "cx": 0.5,
+        "cy": 0.62,
+        "zoom": 1.5
+      },
+      {
+        "ini": 74.47,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
+        "src": 43.0,
+        "cx": 0.5,
+        "cy": 0.42,
+        "zoom": 1.4
+      },
+      {
+        "ini": 77.6,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 88.05,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pos.mp4",
+        "src": 3.0,
+        "cx": 0.5,
+        "cy": 0.4,
+        "zoom": 1.4
+      },
+      {
+        "ini": 92.05,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/teste.mp4",
+        "src": 6.0,
+        "cx": 0.5,
+        "cy": 0.45,
+        "zoom": 1.3
+      },
+      {
+        "ini": 94.57,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/teste.mp4",
+        "src": 0.5,
+        "cx": 0.5,
+        "cy": 0.45,
+        "zoom": 1.3
+      },
+      {
+        "ini": 97.73,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/prod/clips/s_conclusao.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 102.3,
+        "tipo": "cheio"
+      }
+    ]
+  }
+}

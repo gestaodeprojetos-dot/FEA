@@ -436,6 +436,7 @@ def main():
         quadros = [float(x) for x in args[args.index("--quadros") + 1].split(",")]
     cfg = json.load(open([a for a in args if a.endswith(".json")][0], encoding="utf-8"))
     ff, v = cfg["ffmpeg"], cfg["video"]
+    os.makedirs(os.path.dirname(os.path.abspath(v["saida"])), exist_ok=True)
     fonte = cfg["fonte_headline"]
 
     # cortes no respiro e legenda: mesma lógica do padrão FEA
@@ -460,6 +461,9 @@ def main():
         v = dict(v, transcricao=tr_aj)
     # no modelo notícia a legenda roda junto com a headline (referência "1- Olheiras"): posições
     # diferentes na tela, e a fala do começo não fica sem legenda
+    # cortes na grade de quadros (1/30 s): áudio e imagem do Dr. cortados exatamente nos mesmos pontos
+    manter = [[round(a * FPS) / FPS, round(b * FPS) / FPS] for a, b in manter if round(b * FPS) > round(a * FPS)]
+    v = dict(v, manter=[[a, b, "exato"] for a, b in manter])
     base.TITULO_DUR = 0.0
     vleg = dict(v, titulo="-", titulo_origem="imagem")
     dur = base.renderizar(cfg, vleg, "legenda")
@@ -528,7 +532,13 @@ def main():
             subprocess.run([ff, "-y", "-v", "error", "-i", voz, "-af", filtro,
                             "-ar", "48000", "-ac", "2", limpa], check=True)
         voz = limpa
-    dr_pipe = subprocess.Popen([ff, "-v", "error", "-i", v["entrada"], "-filter_complex", fc_v, "-map", "[vc]",
+    # o Dr. é lido numa passada só, selecionando os quadros mantidos: com trim + concat (um ramo por corte)
+    # o ffmpeg guardava na memória os quadros de todos os trechos futuros e um bruto de 2 min com ~60 cortes
+    # estourava 16 GB (hialuronidase, 02/12/2026)
+    sel = "+".join(f"between(n\\,{round(a * FPS)}\\,{round(b * FPS) - 1})" for a, b in manter)
+    vf_dr = (f"fps={FPS},select={sel},setpts=N/{FPS}/TB,scale={W}:{H}:force_original_aspect_ratio=increase,"
+             f"crop={W}:{H},setsar=1")
+    dr_pipe = subprocess.Popen([ff, "-v", "error", "-i", v["entrada"], "-an", "-vf", vf_dr,
                                 "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 
     # música baixa, sempre ~20 dB abaixo da voz, com entrada e saída suaves
