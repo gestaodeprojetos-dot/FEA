@@ -168,3 +168,4 @@ It is night and the clinic is closed: the gold pendant lights glow warm and dim,
 - LOOK precisa citar toda fonte de luz que algum plano usa (tela do notebook).
 - Áudio real do clipe B: frase 1 de 1,3 a 2,5 s; frase 2 de 4,3 a 5,37 s. Gesto do celular entre as frases (2,8 s).
 - Checklist da revisão: negativas viram afirmativas; menções com vírgula, nunca "and"; som só do que aparece; ação com som (clique) tem que estar na imagem; lado esquerdo e direito conferidos contra a foto do cenário.
+- Decisão final da Keila (02/12): gerar com a maçã. Nas gerações anteriores o notebook com logo passou sem recusa. Sem cenário reserva.
