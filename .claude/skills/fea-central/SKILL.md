@@ -74,6 +74,12 @@ Pedido típico: "pega um áudio que já existe e junta com ...", até 30 s, mesm
 ### 3.7 Imagem de API e ajuste de arte
 Editar arte existente (trocar data, texto, foto do Dr. João de outra peça aprovada) com PIL e OpenCV, fonte Montserrat ExtraBold e Medium, com a mesma altura de letra da arte original. Nunca gerar imagem final com IA generativa (linha vermelha 7). Subir na pasta `IMAGENS API` do lançamento e pôr o link na tarefa; marcar feito só com o ok da Keila.
 
+**Foto do Dr. João em arte (Keila, 02/12/2026: "tá muito antiga", "não ficou bom, olha essas falhas"):**
+- Usar foto recente. Melhor fonte para fundo escuro: ensaio de estúdio de maio/2026, fundo preto, camisa branca e colete (pasta `DR JOÃO`, `1Z7XC1Gb2JY1fOdmXMobsXjgNr-tpZhmB`). O ensaio de outubro/2026 (terno vinho, `1hTMkPyyaXCIVHjWHoQl82TOJcnMdhWSd`) tem o painel do FEPEXP atrás e o recorte deixa restos.
+- Foto de fundo preto: não recortar. Fundir a foto inteira com máscara suave (rembg só para achar a pessoa, máscara dilatada ~45 px e desfocada ~28 px) sobre o fundo escuro da arte. Recorte seco come o lado do corpo que está na sombra.
+- Nunca limpar resto de fundo por cor no corpo inteiro: o filtro de roxo furou o terno vinho. Limpeza por cor só na borda externa.
+- Conferir a arte em tamanho grande, de perto, antes de subir.
+
 ### 3.8 Checkout e oferta
 Hotmart MCP: `hotmart_products_list` funciona; `product_offers_list` devolve 500. Testar o link do checkout com o script de links (abre em dólar fora do Brasil, é normal). Checkout que não existe (ex.: PLX Latam em USD): dizer que não existe e onde as copys apontam hoje. Nunca inventar preço.
 
