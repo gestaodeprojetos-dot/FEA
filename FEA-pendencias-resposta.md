@@ -323,3 +323,4 @@
 - **GERAL-1345 · Planilha de revisão da Adri (02/12 17h4x):** aba "7. Critérios da Adri" (1SojwdswV2FeSHHk2N0ONcCcPI1MbPZ8BZ6bSiaRaFPU) vazia. Mensagem enviada no grupo Copy perguntando dificuldade, oferecendo ajuda e pedindo previsão. Aguardando resposta da Adri; levar à Keila.
 - **GERAL-1345 resolvido (02/12 17h48):** Adri respondeu no Copy que vai preencher (focou nas tasks); respondido "combinado".
 - **GERAL-1346 · Ronda de retornos 17h53:** enviada ao Gestão FEA. Rascunhos esperando ok: 1346a (André, formulário Elite Mentoring hoje) e 1346b (Vivi e Dani, URL do webhook dos formulários de matrícula).
+- **GERAL-1347:** correção: arte "Eu Vou" já aprovada pela Grazi às 11h12 (não cobrar). Erro: a pendência não foi tirada da lista depois da aprovação.
