@@ -164,3 +164,6 @@ O Claude do WhatsApp e outras conversas também mexem no ClickUp, Drive e planil
 - Links do ClickUp como `[nome da tarefa](url)`, nunca URL solta.
 - Admitir erro na hora, com o que foi corrigido.
 - Nunca afirmar algo que não conferi (campanha no ar, sala de Zoom, quem editou): dizer de onde veio a informação.
+
+
+- **Automação não cria formulário (Keila, 02/12/2026):** o time de automação (IAutomate, Júlio Couto) só integra formulários (planilha, webhook, ActiveCampaign, Send Flow). Nunca atribuir a eles a criação de formulário; a tarefa deles se chama "Integrar formulário ...".

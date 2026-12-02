@@ -25,7 +25,7 @@ Versão de 24/11/2026. Fonte: regras que a Keila definiu e que o Claude Code seg
 
 **Responsáveis padrão:** Copy: Adriane Möbbs e Matheus van der Ham · Design: Leo Quirino (só criativo novo, criado do zero; ajuste de data em criativo reaproveitado é do Claude) · Páginas e redirecionamentos: André Vivas · Automação: Equipe IAutomate · Tráfego e UTMs: Matheus Saar · Zoom das lives: Gabriela Borges · Gestão: Gabriela Borges ou Keila (perguntar).
 
-**Tarefas obrigatórias em todo lançamento:** planilha de respostas dos compradores no Drive (Automação), formulário de matrícula (Automação), cobrar as planilhas dentro do Drive da empresa (Gabi), e **Live patrocinada para o Matheus Saar em todo lançamento com live**, com lembrete no dia anterior.
+**Tarefas obrigatórias em todo lançamento:** planilha de respostas dos compradores no Drive (Automação), formulário de matrícula (a Automação só integra; não cria formulário, Keila 02/12/2026), cobrar as planilhas dentro do Drive da empresa (Gabi), e **Live patrocinada para o Matheus Saar em todo lançamento com live**, com lembrete no dia anterior.
 
 **Guia de Lançamento:** todo lançamento tem, dentro da pasta do ClickUp, o doc `Guia de Lançamento` com: Drive, Links úteis, Briefing, Planilha de criativos para tráfego (aba do mês), as DATAS (captação, evento, carrinho) e o QR code para abrir no celular. Modelo: o Guia de Lançamento do FEA-MTB 11/26.
 
