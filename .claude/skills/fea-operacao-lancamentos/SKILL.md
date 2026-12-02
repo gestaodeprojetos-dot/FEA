@@ -167,3 +167,5 @@ O Claude do WhatsApp e outras conversas também mexem no ClickUp, Drive e planil
 
 
 - **Automação não cria formulário (Keila, 02/12/2026):** o time de automação (IAutomate, Júlio Couto) só integra formulários (planilha, webhook, ActiveCampaign, Send Flow). Nunca atribuir a eles a criação de formulário; a tarefa deles se chama "Integrar formulário ...".
+
+- **Material sempre na descrição, nunca só em comentário (Keila, 02/12/2026):** toda subtarefa nasce com descrição preenchida: o que fazer, documento de referência (copy, doc para automação, briefing), pasta para salvar, planilha de links úteis, de que tarefa depende e o que entregar. Link postado em comentário se perde; se o material chegar depois, atualizar a descrição e avisar no comentário.
