@@ -326,3 +326,5 @@
 - **GERAL-1347:** correção: arte "Eu Vou" já aprovada pela Grazi às 11h12 (não cobrar). Erro: a pendência não foi tirada da lista depois da aprovação.
 - **GERAL-1348 · Formulários de matrícula (02/12 18h):** Gabi: são do Suporte/CS. André tirado da task 17th71z9knq e avisado no Web; 1346a/1346b canceladas; webhooks recebidos da IAutomate. Aguardando a Gabi dizer quem do CS monta, para enviar capa + webhooks no Claude CS . Suporte.
 - **Matheus:** volta amanhã 9h para fechar os pontos do Elite (ELITE-1340/1342 ainda sem resposta da Gabi).
+- **GERAL-1349 · Thumbs YouTube para a Jaqueline (02/12 18h):** Gabi perguntou se enviei; não enviei (falha: Jaqueline pediu o link em 30/11 13h16 e ficou sem). Rascunho 1349a esperando ok da Gabi. Depois do envio: comentar na task 17th71zaq0e.
+- **1317 / CAF:** Dr. João respondeu no Ebooks (18h03): aula 1 do CAF é abertura e recados, sem slide. Falta só o total de aulas do CAF e do CAX (Isa).
