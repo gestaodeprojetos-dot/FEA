@@ -296,3 +296,4 @@
 - 02/12 10h · Privado André (9h57): perguntou se a CTX (ctx.joaopithon.com.br/curso-de-toxina-express/) já foi para o código e se há artefato de design. Respondido: PR #8 aberto (migração CTX, prévias ok), sem artefato. Resumo das conversas privadas do André ao Gestão FEA pendente.
 - 02/12 10h10 · 1318a enviada ao Saar (The Tracker, com Links úteis) após ok da Gabi · aguardando UTMs. André (privado 10h05): pediu artefatos das páginas CTX vendas e obrigado (prévia PR #8) · agente criando artefatos + PDFs no Drive · enviar links a ele.
 - 02/12 10h25 · Artefatos CTX enviados ao André (vendas HeKQd6k4FjS4JS2nKM65aV, obrigado RaFPnFyh1V7P4eVpR3wnWv) + PDFs no Drive (14Iqpr4..., 1MbBnvv...) · aguardando se abriu.
+- 02/12 10h20 · Leo (privado 10h16): task Criativos de lembrete PLX Latam (86ak4v8kj) sem descrição/copy, vence hoje · recebido enviado · PLX-1321 à Gabi (segue ou pausa? quem dá a copy?) · retornar ao Leo.
