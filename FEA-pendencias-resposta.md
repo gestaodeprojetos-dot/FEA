@@ -332,3 +332,5 @@
 - **GERAL-1351 · CAX (Curso de Avaliação Express):** Dr. João mandou a pasta (Aulas e Edição, 18h10); Keila me marcou. Perguntado à Gabi se segue o caminho do CAF e se aviso a Isa.
 - **André (privado, 18h20):** pediu depoimentos de intercorrência para a página do Ebook Intercorrências Brasil. Recebido enviado; agente buscando no Drive. Responder com a lista.
 - **GERAL-1352 / 1352a:** 6 depoimentos de intercorrência enviados ao André (18h36). Rascunho 1352a à Grazi (uso dos 3 fora da pasta oficial) esperando ok; depois avisar o André.
+- **1352a cancelada** (Gabi 18h34: depoimento na pasta está liberado). André avisado que pode usar os 6.
+- **ELITE-1353 · Artes da estrutura metálica (Erika, 18h37):** task 17th71zc56r para o Leo (prazo hoje, fornecedor 03/12 8h). Perguntado à Erika qual frase em cada arte. Na entrega: levar à Grazi no grupo do Elite e depois à Erika.
