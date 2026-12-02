@@ -308,4 +308,4 @@
 
 - [RESOLVIDO 02/12 14h58: sem gravação, stand by, André avisado] GERAL-1331 · Master Bio 12/26 · vídeo da página de vendas: esperando a Gabi confirmar se o vídeo sai da pasta "Bio e Botox" (00 - Brutos, 1BpkBVljq-uPll7Ws7uUtzX1ZqqutD6bz). Desde 02/12 14h55. Depois: task de edição para a Gabriela + avisar o André.
 
-- GERAL-1332 · Daily FEA · fim da daily: rascunho aguardando ok da Gabi (pedido em áudio 02/12 14h52). Enviar no Daily FEA (120363431189501647@g.us) depois do ok.
+- GERAL-1332a · Daily FEA · pausa nas dailys (ajustado 02/12 15h08): rascunho aguardando ok da Gabi (pedido em áudio 02/12 14h52). Enviar no Daily FEA (120363431189501647@g.us) depois do ok.
