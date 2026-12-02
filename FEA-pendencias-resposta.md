@@ -330,3 +330,4 @@
 - **1317 / CAF:** Dr. João respondeu no Ebooks (18h03): aula 1 do CAF é abertura e recados, sem slide. Falta só o total de aulas do CAF e do CAX (Isa).
 - **GERAL-1350 · Revisor de copy:** Adri preencheu os critérios (02/12 18h15). Keila pediu para ver com a Gabi os próximos passos. Proposta e 4 conflitos levados à Gabi; critérios salvos em .claude/skills/fea-copy/referencias/FEA-criterios-adri.md. Aguardando decisão dos conflitos e a peça do piloto.
 - **GERAL-1351 · CAX (Curso de Avaliação Express):** Dr. João mandou a pasta (Aulas e Edição, 18h10); Keila me marcou. Perguntado à Gabi se segue o caminho do CAF e se aviso a Isa.
+- **André (privado, 18h20):** pediu depoimentos de intercorrência para a página do Ebook Intercorrências Brasil. Recebido enviado; agente buscando no Drive. Responder com a lista.
