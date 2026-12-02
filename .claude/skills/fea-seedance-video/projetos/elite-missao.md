@@ -126,7 +126,7 @@ It is night and the clinic is closed: the gold pendant lights glow warm and dim,
 - Conceito novo: vídeo do sold out, homenagem a Missão Impossível (mensagem gravada que se autodestrói, pavio). ~53 s, 8 cenas em 4 atos
 - Missão: "levar 300 profissionais da Harmonização Facial a faturar de R$ 100 mil a R$ 300 mil por mês". Prazo 4 e 5/12
 - Cena 1 volta ao escritório clássico (conflita com a decisão da Keila de usar a clínica: perguntar). Envelope pardo "CONFIDENCIAL" com gravador dentro
-- Falas do Dr. João: "Essa eu não faço sozinho." / "Tenho uma missão pra você." / "Marketing, vendas e técnica no mesmo palco." / "Sala cheia. A missão começa no dia 4." / "Quer estar na próxima? Comenta aqui."
+- Falas do Dr. João: "Essa eu não faço sozinho." / "Tenho uma missão pra vocês." / "Marketing, vendas e técnica no mesmo palco." / "Sala cheia. A missão começa no dia 4." / "Quer estar na próxima? Comenta aqui."
 - Voz da missão: outra voz, grave e neutra. Gerada com "Afonso - Warm & Resonant" (9ce5f601f9e04382bb26141d5a3f839d), única voz masculina pt pública além do "Murilo"
 - Time agora com 6 palestrantes: Luca Yu, Priscilla Toledo, Dr. Vitor Natal, Dra. Alessandra Heinzen, Flávio Gonssa, Rodrigo Grossi (foto em baixa)
 - Problema de tempo: a fala da missão tem 10,7 s e a cena 2 só 7 s; a cena 3 tem 5 s para 8,7 s de falas
@@ -158,3 +158,4 @@ It is night and the clinic is closed: the gold pendant lights glow warm and dim,
 - Clipe A (cenas 1 e 2, 10 s) e Clipe B (cena 3, 7 s, voz real). Doc: FEA-Elite-missao-v4-prompts-dr-joao-escritorio
 - Créditos em 01/12: 453
 - v4.1 (02/12): áudio do clipe B refeito direto das gravações reais (pasta ÁUDIOS DR JOÃO dentro da pasta de materiais). Tomadas escolhidas (a última de cada frase, sem estouro): F1 13.33.45, F2 13.34.12, F3 13.34.49 (a 13.34.29 estoura), F4 13.35.11, F5 13.35.35. Frases limpas em FEA-elite-experience-video-ia/audios/reais-dr-joao/. Doc ativo: FEA-Elite-missao-v4.1-prompts-dr-joao-escritorio (1-5agzSoB4bpv-mBGHwBuodqAfwYWOlHZ0EEGZ7uh4Tw)
+- Frase 2 real é "Tenho uma missão pra vocês." (plural, confirmado pela Keila em 02/12)
