@@ -38,7 +38,8 @@ Este estilo foi construído em revisões com a Gabi e a Keila entre outubro e no
 - O B-roll mostra **exatamente o que o Dr. está falando** (falou de lábio, aparece lábio). Nada de B-roll genérico.
 - **Primeiros inserts de impacto**: o take mais forte abre o vídeo; nos 2 primeiros, só a região do tema, bem evidente (zoom 1,4 a 1,7 recortando os olhos fora).
 - Cada insert dura de 2 a 4 s; nunca trocas de 1 s. No máximo 2 inserts seguidos da mesma paciente.
-- **Quando o Dr. cita intercorrência, mostrar imagem de intercorrência do tema** (banco da equipe `3. Conteúdos/5. INSERTS VIDEOS/Intercorrências`: necrose nasal, edema periorbital, ptose por toxina).
+- **Quando o Dr. cita intercorrência, mostrar imagem de intercorrência do tema** (banco da equipe `3. Conteúdos/5. INSERTS VIDEOS/Intercorrências`: necrose nasal, edema periorbital).
+- **PROIBIDO: a paciente de cabelo escuro do vídeo `ptose por toxina botulínica .mp4`** (banco de Intercorrências): não tem autorização de imagem (Isabela, Social Media, e Gabi, 02/12/2026: "essa moça não pode colocar"). Nunca usar, em nenhum recorte. Já saiu no vídeo da pálpebra; nos próximos, não. Antes de usar qualquer pessoa do banco de inserts, confirmar com a Gabi se tem autorização.
 - Antes e depois entra **sem aviso de "imagem ilustrativa"** (o público é profissional).
 - Insert de procedimento = agulha ou cânula trabalhando dentro da região; não serve anestesia, agulha só se aproximando, sangue escorrendo ou cara de dor.
 - Vídeo já editado (com legenda gravada) só serve recortado com `cy`/`zoom` para a legenda gravada ficar fora do quadro.
