@@ -161,3 +161,10 @@ It is night and the clinic is closed: the gold pendant lights glow warm and dim,
 - Frase 2 real é "Tenho uma missão pra vocês." (plural, confirmado pela Keila em 02/12)
 - Cenário v4 aprovado (02/12): FEA-elite-v4-cenario-biblioteca-fosca.png (1vrgFxOWB9xwKwLpMpjrK2SwMj8dRNRHl), versão do ChatGPT com janela sem marco de Nova York, clareada localmente (gama 0,83) para chegar ao brilho da 1ª versão. Imagem muito escura no @Image1 deixa o rosto escuro e granulado no 480p
 - 02/12: Keila pediu o notebook já aberto no cenário (imagem vence texto). Prompts v4.3 (12Gk7cKqycUPdyiQqefb4by2HJUViYdP02GTRx2zNN8g) já descrevem notebook aberto com a tela virada para a cadeira e tampa lisa; no clipe B ele fica à esquerda. Cenário com notebook fechado marcado [NÃO USAR]
+
+## Revisão rigorosa v4.6 (02/12/2026)
+- Logo da Apple fica (decisão da Keila), mas a palavra "Apple" sai do texto: marca escrita no prompt causa recusa por copyright. O logo vem da imagem do cenário.
+- Notebook fica onde está na imagem (à frente dele, um pouco à direita); câmera do lado esquerdo dele para a tampa não tapar o rosto. Mandar "empurrar o notebook" contra a imagem não funciona (a imagem vence).
+- LOOK precisa citar toda fonte de luz que algum plano usa (tela do notebook).
+- Áudio real do clipe B: frase 1 de 1,3 a 2,5 s; frase 2 de 4,3 a 5,37 s. Gesto do celular entre as frases (2,8 s).
+- Checklist da revisão: negativas viram afirmativas; menções com vírgula, nunca "and"; som só do que aparece; ação com som (clique) tem que estar na imagem; lado esquerdo e direito conferidos contra a foto do cenário.
