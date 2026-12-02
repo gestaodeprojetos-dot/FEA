@@ -68,6 +68,7 @@ HL_DOURADO = (219, 208, 147)
 # estilo do título: "nativo" (padrão desde 02/12/2026, pedido do Dr. João) ou "telejornal" (barra dourada)
 ESTILO_TITULO = "nativo"
 NAT_FONTE, NAT_LINHA_H, NAT_PAD = 62, 84, 20
+NAT_BASE = 985          # y da base do título nativo (fim do esfumaçado; o Dr. começa logo abaixo)
 ROXO = (91, 69, 153)     # #5B4599, identidade FEA
 LAVANDA = (208, 209, 233)
 
@@ -197,7 +198,9 @@ def render_headline_nativo(linhas, fonte):
     camadas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(camadas)
     alt = len(linhas) * NAT_LINHA_H
-    HL_Y = H // 2 - alt // 2
+    # o bloco termina acima do Dr. (Gabi, 02/12/2026: "o título ficou na cara do doutor"): a última linha
+    # encosta no fim do esfumaçado, sobre a parte de baixo da imagem de cima, como na referência aprovada
+    HL_Y = NAT_BASE - alt
     y = HL_Y
     for ln in linhas:
         l, t, r, b = d.textbbox((0, 0), ln, font=ft)
