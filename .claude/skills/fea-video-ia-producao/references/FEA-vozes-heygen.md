@@ -1,4 +1,12 @@
-# Vozes no HeyGen (etapa 5)
+# Vozes (etapa 5)
+
+**Primeiro, procurar áudio real.** Antes de gerar voz clonada, olhar a pasta de materiais do projeto
+inteira (`'<pasta>' in ancestors`), inclusive subpastas tipo "ÁUDIOS DR JOÃO / FRASE N": o Dr. João
+gravou as falas do "A missão Elite" pelo WhatsApp. Voz real vence clone. Escolher a tomada sem
+estouro (max_volume abaixo de -0,5 dB), limpar com `scripts/fea_preparar_audio.sh` e montar no
+tempo do clipe com `adelay`.
+
+# Vozes no HeyGen
 
 ## Vozes
 | Voz | voice_id | Uso |

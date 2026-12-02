@@ -157,3 +157,4 @@ It is night and the clinic is closed: the gold pendant lights glow warm and dim,
 - Áudios reais do Dr. João: pasta ÁUDIOS DR JOÃO (1He03TBkNsr7aCVePqpoArl1dbgm2MxS0), FRASE 1 a 5, várias tomadas em .ogg
 - Clipe A (cenas 1 e 2, 10 s) e Clipe B (cena 3, 7 s, voz real). Doc: FEA-Elite-missao-v4-prompts-dr-joao-escritorio
 - Créditos em 01/12: 453
+- v4.1 (02/12): áudio do clipe B refeito direto das gravações reais (pasta ÁUDIOS DR JOÃO dentro da pasta de materiais). Tomadas escolhidas (a última de cada frase, sem estouro): F1 13.33.45, F2 13.34.12, F3 13.34.49 (a 13.34.29 estoura), F4 13.35.11, F5 13.35.35. Frases limpas em FEA-elite-experience-video-ia/audios/reais-dr-joao/. Doc ativo: FEA-Elite-missao-v4.1-prompts-dr-joao-escritorio (1-5agzSoB4bpv-mBGHwBuodqAfwYWOlHZ0EEGZ7uh4Tw)
