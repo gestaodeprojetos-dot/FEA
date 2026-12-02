@@ -289,3 +289,4 @@
 
 - 02/12 8h00 · Envio das 8h feito: Automações (msg 3EB0355D…), privado Vivi e confirmação ao Matheus. Abertos para hoje: almoço sexta 12h40-14h, doc/seção dos modelos da live (Keila), quem do comercial envia na live, valor e link da pré-matrícula Elite Mentoring (ao Matheus no privado), número de suporte 96625-6272 x 97851-1985, horários API 09 sábado. BRUTOS: 9 pastas novas paradas por falta de credencial (Gabi).
 - 02/12 8h10 · GERAL-1314: Dr. João Pithon (5511999694158) chamou no privado às 7h11 ('Oi íris pode me ajudar?'), fora da lista; aguardando ok da Keila/Gabi para responder. Ele está esperando desde 7h11.
+- 02/12 8h55 · GERAL-1316 ronda de retornos enviada · rascunhos 1317 (Isa, total de aulas CAF/CAX) e 1318 (Saar, UTMs Master Bio) aguardando ok · André formulários vencem hoje (lembrar à tarde) · Carol depende 1295b.
