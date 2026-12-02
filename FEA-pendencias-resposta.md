@@ -311,3 +311,4 @@
 - [RESOLVIDO 02/12 15h19: enviada no Daily FEA marcando André, Adri e Matheus] GERAL-1332a · Daily FEA · pausa nas dailys
 - [RESOLVIDO 02/12 15h30: PDF no Drive (1MesaAjscqx9UbYfQUbMLaRaTeosxZspR) enviado ao André] GERAL-1333 · CTX Glabela vendas B
 - 02/12 15h50 · GERAL-1334 ronda das entregas enviada à Keila (pedido 15h33, respondido com atraso de ~15 min). PLX-1335 (3 entregas do Leo PLX Latam) e ELITE-1336 (2 dúvidas do Leo no telão, task 17th71zayvv) aguardando a Gabi. Retornar ao Leo depois.
+- [RESOLVIDO 02/12 15h55] Ingresso Elite: Dani criou automação com a palavra ELITE e a mensagem já saiu no grupo do Elite (Gabi, Automações). Adri discute com a Gabi se os disparos do time da Grazi saem da planilha: conversa delas, só acompanhar.
