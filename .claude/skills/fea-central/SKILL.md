@@ -103,3 +103,10 @@ Scripts em `scripts/criativos/`:
 - `fea_est_mtb0127_captacao.py`: os 36 criativos de captação da MTB 01/27, um por entrada da copy da Adriane. Para outro lançamento, copiar e trocar o dicionário `S`.
 - Fotos: estúdio de maio/2026 (`DR JOÃO`), recorte com `cleancut`. Evitar a M5456 (braço cortado na borda do quadro).
 - Pipeline: pip install rapidocr_onnxruntime fonttools; Montserrat variável baixada do repositório google/fonts. Caminhos do scratchpad estão no topo dos arquivos: ajustar `D` e `MF`.
+
+## Criativos em vídeo: atualizar data de evento anterior (02/12/2026)
+
+1. Baixar os vídeos prontos do evento anterior e procurar data em dois lugares: na tela (OCR de quadros a 2 por segundo, rapidocr) e na fala (`fea_transcrever_trecho.py`). Procurar também ano ("2026") e dia da semana ("nessa segunda-feira").
+2. Quando a data só aparece na fala ou na legenda dinâmica, a correção sem IA é cortar a frase inteira que cita a data: `fea_vid_palavras_tempo.py` dá o tempo de cada palavra, e `fea_vid_cortar_trechos.py` remove os trechos (dicionário `CUTS`), com fade de 20 a 30 ms no áudio. Cortar frase inteira, nunca meia frase, porque a legenda queimada some junto com a fala.
+3. Conferir o resultado: OCR a 4 quadros por segundo sem data antiga e transcrição completa coerente.
+4. Vídeos sem data: copiar no Drive (cópia no servidor) já com o nome `VID_[MMAA]_[TAG]_[NNN]_9x16`. Lembretes com número repetido recebem o próximo número livre.
