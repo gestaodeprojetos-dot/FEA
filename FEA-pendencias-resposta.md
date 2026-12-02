@@ -338,3 +338,4 @@
 - **ELITE-1353:** Erika respondeu o conteúdo de cada arte e link novo da identidade (11Lm-TXIqXIR381ovEJi_kY8VEAXRlIGO); task atualizada; Leo acionado no privado e no grupo Artes como urgentíssimo (pedido da Keila 18h48). Aguardando entrega do Leo hoje; depois levar à Grazi/Erika no grupo Elite.
 - **ELITE-1336 telão:** Leo entregou 19h08; task em revisão; enviado à Grazi no grupo Elite para aprovar.
 - **Telão Elite:** Erika (19h28) pediu tirar logo PROW de todas as artes; Leo avisado no Artes 19h39; task em ajuste.
+- 02/12 19h48 · BRUTOS: 9 pastas clínicas sem OK (novas hoje: 'Técnica avançada em pálpebras', 'Reavaliação espasmos'). Edição segue parada sem FEA_GDRIVE_* e sem permissão de renomear (já com a Gabi).
