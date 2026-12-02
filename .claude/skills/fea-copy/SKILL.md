@@ -106,3 +106,7 @@ Toda regra nova, erro apontado ou padrão aprovado pela Copy ou pela gestão ent
 ## Preço antes da copy (Adri, 01/12)
 
 Copy de criativo, página de vendas ou checkout só com checkout, valor e parcelas definidos nos Links úteis. Sem isso, pausar a task e levar à gestão. Ao revisar, conferir parcelas e valores contra o checkout aberto.
+
+## Critérios da Adri (02/12/2026)
+
+Antes de entregar ou revisar qualquer copy, aplicar `referencias/FEA-criterios-adri.md` (48 critérios da Copy: voz, escrita, oferta, WhatsApp, e-mail, documento, criativo). Os 4 conflitos marcados ali ficam sinalizados no parecer até a Gabi decidir (GERAL-1350).

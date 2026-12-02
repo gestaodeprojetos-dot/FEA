@@ -328,3 +328,5 @@
 - **Matheus:** volta amanhã 9h para fechar os pontos do Elite (ELITE-1340/1342 ainda sem resposta da Gabi).
 - **GERAL-1349 · Thumbs YouTube para a Jaqueline (02/12 18h):** Gabi perguntou se enviei; não enviei (falha: Jaqueline pediu o link em 30/11 13h16 e ficou sem). Rascunho 1349a esperando ok da Gabi. Depois do envio: comentar na task 17th71zaq0e.
 - **1317 / CAF:** Dr. João respondeu no Ebooks (18h03): aula 1 do CAF é abertura e recados, sem slide. Falta só o total de aulas do CAF e do CAX (Isa).
+- **GERAL-1350 · Revisor de copy:** Adri preencheu os critérios (02/12 18h15). Keila pediu para ver com a Gabi os próximos passos. Proposta e 4 conflitos levados à Gabi; critérios salvos em .claude/skills/fea-copy/referencias/FEA-criterios-adri.md. Aguardando decisão dos conflitos e a peça do piloto.
+- **GERAL-1351 · CAX (Curso de Avaliação Express):** Dr. João mandou a pasta (Aulas e Edição, 18h10); Keila me marcou. Perguntado à Gabi se segue o caminho do CAF e se aviso a Isa.
