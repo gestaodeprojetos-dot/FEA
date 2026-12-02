@@ -297,3 +297,4 @@
 - 02/12 10h10 · 1318a enviada ao Saar (The Tracker, com Links úteis) após ok da Gabi · aguardando UTMs. André (privado 10h05): pediu artefatos das páginas CTX vendas e obrigado (prévia PR #8) · agente criando artefatos + PDFs no Drive · enviar links a ele.
 - 02/12 10h25 · Artefatos CTX enviados ao André (vendas HeKQd6k4FjS4JS2nKM65aV, obrigado RaFPnFyh1V7P4eVpR3wnWv) + PDFs no Drive (14Iqpr4..., 1MbBnvv...) · aguardando se abriu.
 - 02/12 10h20 · Leo (privado 10h16): task Criativos de lembrete PLX Latam (86ak4v8kj) sem descrição/copy, vence hoje · recebido enviado · PLX-1321 à Gabi (segue ou pausa? quem dá a copy?) · retornar ao Leo.
+- 02/12 10h35 · ELITE-1322 🚨 ingresso errado do Elite (Iara 10h18, Grazi 10h27; Vivi pausou palavra 10h22) → Keila/Gabi: Elite terá ingresso? avisar alunos? · aguardando. André (privado 10h18): briefing dos formulários de matrícula MBC e Elite Mentoring · respondido (tasks, briefing, modelo FEP 2.0, capa, integração Clint).
