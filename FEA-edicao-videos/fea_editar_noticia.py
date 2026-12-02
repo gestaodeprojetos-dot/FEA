@@ -65,6 +65,9 @@ HL_FONTE = 60
 HL_Y = 846               # recalculado em render_headline: bloco centrado na tela; a legenda só entra
                          # quando o título sai (legenda_depois_headline)
 HL_DOURADO = (219, 208, 147)
+# estilo do título: "nativo" (padrão desde 02/12/2026, pedido do Dr. João) ou "telejornal" (barra dourada)
+ESTILO_TITULO = "nativo"
+NAT_FONTE, NAT_LINHA_H, NAT_PAD = 62, 84, 20
 ROXO = (91, 69, 153)     # #5B4599, identidade FEA
 LAVANDA = (208, 209, 233)
 
@@ -154,6 +157,8 @@ def render_headline(linhas, fonte):
     headline no meio do vídeo"), com as linhas alinhadas à esquerda, encostadas na barra dourada
     (Gabi, 19/11/2026: "mantém o título todo à esquerda"); bloco centrado na vertical."""
     global HL_CAIXA_X, HL_BARRA_X, HL_Y
+    if ESTILO_TITULO == "nativo":
+        return render_headline_nativo(linhas, fonte)
     ft = ImageFont.truetype(fonte, HL_FONTE)
     camadas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(camadas)
@@ -182,8 +187,37 @@ def render_headline(linhas, fonte):
     return np.asarray(camadas).astype(np.float32), np.asarray(barra).astype(np.float32), larg_total
 
 
+def render_headline_nativo(linhas, fonte):
+    """Título "nativo" (Dr. João, 02/12/2026: a barra dourada com caixas "tem muita cara de edição de
+    inteligência artificial"; escolheu o modelo "A dupla que transforma a pele da noite para o dia"):
+    caixas brancas retas coladas uma na outra, texto preto em negrito, cada linha centralizada no vídeo,
+    sem barra; o bloco fica no meio da tela, sobre a emenda da tela dividida."""
+    global HL_Y
+    ft = ImageFont.truetype(fonte, NAT_FONTE)
+    camadas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(camadas)
+    alt = len(linhas) * NAT_LINHA_H
+    HL_Y = H // 2 - alt // 2
+    y = HL_Y
+    for ln in linhas:
+        l, t, r, b = d.textbbox((0, 0), ln, font=ft)
+        larg = r - l + 2 * NAT_PAD
+        x0 = int(round(W / 2 - larg / 2))
+        d.rectangle([x0, y, x0 + larg, y + NAT_LINHA_H - 1], fill=(255, 255, 255, 255))
+        d.text((x0 + NAT_PAD - l, y + (NAT_LINHA_H - (b - t)) / 2 - t), ln, font=ft, fill=(0, 0, 0, 255))
+        y += NAT_LINHA_H
+    return np.asarray(camadas).astype(np.float32), None, 0
+
+
 def aplicar_headline(quadro, hl, t, fim):
     caixas, barra, larg = hl
+    if barra is None:
+        # título nativo: aparece e some com fade curto, como texto de stories
+        a = ease((t - 0.05) / 0.25) * (1 - ease((t - fim) / 0.3))
+        if a <= 0:
+            return quadro
+        al = caixas[:, :, 3:4] / 255 * a
+        return (quadro.astype(np.float32) * (1 - al) + caixas[:, :, :3] * al).astype(np.uint8)
     # entrada: barra aparece (0,05-0,25 s) e o texto sai de trás dela (0,20-0,75 s);
     # saída: o texto volta para trás da barra e a barra some
     if t > fim + TRANS + 0.2:
@@ -448,6 +482,8 @@ def main():
         v = dict(v, headline_fim=max(1.5, cheio[0] - TRANS))
     legenda_depois_headline(ass, v["headline_fim"] + TRANS)
 
+    global ESTILO_TITULO
+    ESTILO_TITULO = v.get("estilo_titulo", "nativo")
     hl = render_headline(v["headline"], fonte)
     fundo = fundo_produto(v["fundo_produto"])
     mascara = mascara_esfumado()

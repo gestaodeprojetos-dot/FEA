@@ -1,6 +1,6 @@
 ---
 name: fea-edicao-noticia
-description: Edita Reels verticais da FEA (Dr. João Pithon) no "modelo notícia": título que sai de trás de uma barra dourada como faixa de telejornal, tela dividida com esfumaçado no meio (imagem em cima, Dr. embaixo), legenda sobre o esfumaçado, cartões de produto ou tratamento, artigo científico rolando com destaque roxo e música baixa. Usar quando pedirem para editar vídeo do Dr. no modelo notícia, "igual esse que você faz", vídeo de lista ("3 melhores produtos", "3 melhores tratamentos"), vídeo de artigo científico ("o que diz o artigo") ou "edição estilo notícia/Volpe".
+description: Edita Reels verticais da FEA (Dr. João Pithon) no "modelo notícia": título em caixas brancas no meio da tela, estilo texto de stories, tela dividida com esfumaçado no meio (imagem em cima, Dr. embaixo), legenda sobre o esfumaçado, cartões de produto ou tratamento, artigo científico rolando com destaque roxo e música baixa. Usar quando pedirem para editar vídeo do Dr. no modelo notícia, "igual esse que você faz", vídeo de lista ("3 melhores produtos", "3 melhores tratamentos"), vídeo de artigo científico ("o que diz o artigo") ou "edição estilo notícia/Volpe".
 ---
 
 # FEA: edição de Reels no modelo notícia
@@ -24,7 +24,7 @@ Este estilo foi construído em revisões com a Gabi e a Keila entre outubro e no
 | Formato | 1080x1920, 30 fps, H.264 CRF 18, AAC 192k. Nunca HEVC |
 | Tela dividida | painel de cima de 1000 px; esfumaçado de 820 a 1000 px; o Dr. desce 480 px |
 | Transição | deslizante de 0,38 s, o painel novo empurra o antigo pela direita |
-| **Título** | Sora Bold 60, caixas brancas por linha, barra dourada `#DBD093` à esquerda. **No meio do vídeo** (linha do meio em y=960, bloco centrado na horizontal) **com as linhas alinhadas à esquerda**, encostadas na barra. Até 3 linhas curtas (~15 caracteres). Fica ~5 s (`headline_fim` 4,6). Nunca subir o título para o topo |
+| **Título** | **Estilo "nativo"** (escolhido pelo Dr. João em 02/12/2026: a barra dourada com caixas "tem muita cara de edição de inteligência artificial"; referência aprovada: "A dupla que transforma a pele da noite para o dia"): caixas brancas **retas**, coladas uma na outra, texto preto em negrito (Sora Bold 62), **cada linha centralizada**, **sem barra dourada**, bloco no meio da tela sobre a emenda da tela dividida. Entra e sai com fade curto, como texto de stories. Até 3 linhas curtas (~18 caracteres). Fica ~5 s (`headline_fim` 4,6). Nunca no topo. O estilo antigo (barra dourada deslizando) só volta com `"estilo_titulo": "telejornal"` no projeto, se pedirem |
 | Legenda | padrão FEA (Montserrat Bold 56, contorno preto). **Na tela dividida fica no meio, sobre o esfumaçado** (nunca no rosto do Dr.); em tela cheia, na altura padrão. **Sem legenda enquanto o título está na tela** |
 | Título x tela cheia | se a cena vira `cheio` antes do fim do título, o título sai antes (automático), para não passar pelo rosto do Dr. |
 | Produto | foto oficial (pasta do Drive `2. Produtos > REOLOGY MAP > 30. Imagens de produtos` ou site do fabricante), recortada sem fundo (`scripts/fea_recortar_produto.py`), etiqueta roxa `#5B4599` com o nome oficial. **Mostrar todos os produtos que o Dr. cita**: a grade tem o mesmo número que ele fala |
