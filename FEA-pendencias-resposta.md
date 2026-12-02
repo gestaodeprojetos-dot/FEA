@@ -304,3 +304,4 @@
 - 02/12 12h10 · Gabi: vídeos 26 e 8 (com e sem CTA) enviados no grupo Edição marcando Isa e Jaqui. André avisado para seguir a página do Combo e inserir depois o que o Luca mandar. Rascunho 1328 (Luca, pontos da página de vendas do Combo) aguardando ok. Ingresso Elite: Gabi mandou doc à Vivi (Dani vendo).
 - 02/12 14h05 · Checkout Combo conferido via Playwright (locale BR): R$ 1.997 à vista ou 12x R$ 198,00 (total R$ 2.376). Gabi avisada. Truque: checkout Hotmart abre em USD pelo IP; usar Playwright com locale pt-BR e trocar país para Brasil. 1328a ainda aguardando ok.
 - 02/12 14h10 · Gabi: checkout ok; ao Luca só bônus → 1328b aguardando ok. Proposto à Gabi: marcas saem, módulos FEB da /feb/vendas/; perguntado qual vídeo de vendas · aguardando.
+- 02/12 14h30 · Bônus confirmados pela Gabi (briefing); 1328b cancelada. André atualizado (checkout, bônus, marcas fora, módulos FEB da /feb/vendas/). Falta: vídeo de vendas da 1ª dobra (Gabi).
