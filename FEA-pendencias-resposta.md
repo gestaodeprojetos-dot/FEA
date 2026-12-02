@@ -309,4 +309,4 @@
 - [RESOLVIDO 02/12 14h58: sem gravação, stand by, André avisado] GERAL-1331 · Master Bio 12/26 · vídeo da página de vendas: esperando a Gabi confirmar se o vídeo sai da pasta "Bio e Botox" (00 - Brutos, 1BpkBVljq-uPll7Ws7uUtzX1ZqqutD6bz). Desde 02/12 14h55. Depois: task de edição para a Gabriela + avisar o André.
 
 - [RESOLVIDO 02/12 15h19: enviada no Daily FEA marcando André, Adri e Matheus] GERAL-1332a · Daily FEA · pausa nas dailys
-- GERAL-1333 · André · CTX Glabela vendas B: artefato pronto (https://claude.ai/artifact/Y64qCGXcL3BrpZNXyNh1Ux), aguardando a Keila compartilhar com o André (pedido 02/12 15h24). Depois: enviar o link ao André.
+- [RESOLVIDO 02/12 15h30: PDF no Drive (1MesaAjscqx9UbYfQUbMLaRaTeosxZspR) enviado ao André] GERAL-1333 · CTX Glabela vendas B
