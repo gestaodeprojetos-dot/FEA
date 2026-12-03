@@ -177,3 +177,7 @@ O Claude do WhatsApp e outras conversas também mexem no ClickUp, Drive e planil
 ## Pendência aberta: link dos grupos MTB 01/27 e MPL 01/27 (Keila, 03/12/2026)
 
 As copies de automação das duas foram revisadas pelo Claude e validadas pela Keila (tarefas 17th71z9eah, 17th71zc87f e 17th71z9ecu em `aprovado`). Quando a Automação comentar o link do grupo novo: (1) registrar no doc de automação (campo "Link do grupo de WhatsApp") e na aba GERAL da planilha de links úteis; (2) conferir se o redirecionamento fixo (`masterclass-grupo` para a MTB, `masterclass-grupo-2` para a MPL) aponta para o grupo novo e, se não apontar, pedir a troca ao André; (3) conferir nas copies se algum link de grupo aparece escrito e trocar. As copies usam o redirecionamento fixo e botões, então em geral só o redirecionamento muda.
+
+## Docs e planilhas sem notas internas (Keila, 03/12/2026)
+
+Nunca escrever dentro de doc, copy ou planilha da equipe notas como "[A CONFIRMAR]", "(a criar: ...)", "Gabi precisa conferir", "Dri precisa conferir", "Nota para a equipe" ou cabeçalho "🤖 Claude · EM REVISÃO". A equipe já sabe que tudo passa por conferência. Campo sem informação fica vazio; o que estiver pendente vai no relatório para a Keila ou em comentário de tarefa no ClickUp, nunca no documento.
