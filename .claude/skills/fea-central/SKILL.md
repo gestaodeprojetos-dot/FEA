@@ -110,3 +110,13 @@ Scripts em `scripts/criativos/`:
 2. Quando a data só aparece na fala ou na legenda dinâmica, a correção sem IA é cortar a frase inteira que cita a data: `fea_vid_palavras_tempo.py` dá o tempo de cada palavra, e `fea_vid_cortar_trechos.py` remove os trechos (dicionário `CUTS`), com fade de 20 a 30 ms no áudio. Cortar frase inteira, nunca meia frase, porque a legenda queimada some junto com a fala.
 3. Conferir o resultado: OCR a 4 quadros por segundo sem data antiga e transcrição completa coerente.
 4. Vídeos sem data: copiar no Drive (cópia no servidor) já com o nome `VID_[MMAA]_[TAG]_[NNN]_9x16`. Lembretes com número repetido recebem o próximo número livre.
+
+## Criativo de caso clínico com chamada para a Masterclass (Keila, 03/12/2026)
+
+Formato aprovado: trecho **contínuo** de um caso clínico do Dr. João (procedimento real, 15 a 30 s, começando no gancho e terminando numa frase completa), **transição suave** (fade de 0,5 s em vídeo e áudio) e depois um **criativo pronto inteiro, desde o começo**, de preferência um em que o Dr. João só chama direto para a Masterclass (sem data, sem "2026", sem dia da semana). Nunca colar só o rabo de CTA de outro criativo: a Keila reprovou (ficou picado).
+
+```
+ffmpeg -t <fim_do_caso> -i caso.mp4 -i criativo.mp4 -filter_complex "[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v0];[1:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v1];[v0][v1]xfade=transition=fade:duration=0.5:offset=<fim-0.5>[v];[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];[a0][a1]acrossfade=d=0.5[a]" -map "[v]" -map "[a]" -c:v libx264 -crf 19 -c:a aac -b:a 192k -movflags +faststart saida.mp4
+```
+
+Achar o fim do caso pela transcrição com tempo de frase (`fea_transcrever_trecho.py`). Criativos de chamada direta da MTB: Ads 09 (9 técnicas) e Ads 13 (casos clínicos ao vivo).
