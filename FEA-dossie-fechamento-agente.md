@@ -203,7 +203,7 @@ Legenda da coluna "Base": **Evidência** = estudo ou dado com fonte; **Fornecedo
 | Urgência | Prazo real e verificável (fim do lote, data de encerramento, vagas físicas limitadas) | "Pode encerrar a qualquer momento" sem prazo; escassez inventada | Lei: CDC art. 37 proíbe publicidade enganosa; Recomendação |
 | Ancoragem | Comparar com o valor total dos itens incluídos ou com o custo de um problema concreto, sem garantir ganho | Calcular faturamento futuro do lead como se fosse certo | Lei: CDC art. 30 e 37 (oferta vincula, publicidade não pode induzir a erro); regras de publicidade dos conselhos profissionais da saúde vedam promessa de resultado |
 | Recuperação de checkout | Mensagem curta, em minutos, supondo problema técnico, com o link atualizado e outra forma de pagamento | Esperar dias ou mandar o mesmo link que falhou | Evidência: abandono médio de carrinho em comércio eletrônico de cerca de 70% (Baymard, média de 50 estudos). Fornecedor: a plataforma de pagamento oferece relatório e automação de abandono |
-| Personalização | Nome, área de atuação e dor citados de volta | Mensagem igual para todos | Evidência (ensaio randomizado do Behavioural Insights Team com mensagens nominais, citado no dossiê de cobrança) e Recomendação |
+| Personalização | Nome, área de atuação e dor citados de volta | Mensagem igual para todos | Evidência: ensaio randomizado do Behavioural Insights Team, em que a mensagem com o nome da pessoa teve o melhor resultado (J-PAL). Recomendação |
 | Áudio | Áudios curtos (menos de 1 minuto) em pontos de conexão, gravados por humano e aprovados | Áudio longo ou voz sintética se passando por pessoa | Recomendação interna; Lei/Política: transparência sobre uso de IA |
 | Localização | Roteiro próprio para outros países, mais racional e com prova local | Tradução literal do roteiro brasileiro | Recomendação (playbook interno latino) |
 | Canal | Conversa livre dentro da janela de 24 horas aberta pelo lead; fora dela, modelo aprovado com opt-in | Mensagem de venda fora da janela sem modelo aprovado; disparo sem opt-in | Política: WhatsApp Business (Meta) |
@@ -838,6 +838,7 @@ Português do Brasil, cordial e profissional, linguagem de par técnico, nunca d
 - Lead Response Management Study (2007), apresentação original. https://pt.slideshare.net/slideshow/insidesales-mit/1809952
 - Retell AI. Análise da proveniência do estudo de 5 minutos. https://www.retellai.com/blog/speed-to-lead
 - Baymard Institute. Taxa média de abandono de carrinho. https://baymard.com/lists/cart-abandonment-rate
+- J-PAL / Behavioural Insights Team. Mensagens de texto nominais. https://www.povertyactionlab.org/evaluation/assessing-effectiveness-alternative-text-messages-improve-collection-delinquent-fines
 - Gong Labs. Melhor momento para falar de preço. https://www.gong.io/resources/labs/data-reveals-the-best-time-to-talk-price-and-budget/
 - Gong Labs. Como vendedores falam de preço. https://www.gong.io/resources/labs/sales-reps-talk-pricing/
 - TI Inside. Agente de IA em captação de alunos (Vitru e Blip). https://tiinside.com.br/en/27/07/2026/Vitru-Education-increases-operational-efficiency-ninefold-with-an-AI-agent-developed-by-Blip./
