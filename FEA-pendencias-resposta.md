@@ -344,3 +344,6 @@
 - 02/12 21h45 · Elite Experience · artes da estrutura metálica: Leo entregou 21h29; enviadas ao grupo do Elite para Erika e Grazi aprovarem hoje (fornecedor 03/12 8h). Task 17th71zc56r em revisão. Aguardando ok.
 - 02/12 22h05 · estrutura metálica APROVADA pela Erika (ela também pediu opinião da Grazi e do Luca). Task em aprovado.
 - 02/12 23h23 · ELITE-1357 · Grazi sugeriu trocar "Ciência é o único caminho" (arte 3 estrutura metálica). Aguardando decisão da Keila/Gabi; fornecedor 03/12 8h. Se trocar: Leo ajusta cedo.
+- 03/12 8h01 · PLX-1358 · lembrete à Gabi das 3 entregas do Leo do PLX Latam (PLX-1335).
+- 03/12 8h01 · ELITE-1359 · Erika sugeriu nova frase da arte 3 ("O futuro pertence a quem transforma estratégia em resultado."); aguardando Keila/Grazi; prazo do fornecedor 8h.
+- 03/12 7h37 · André (privado): sobe hoje de manhã a página do Ebook Intercorrências; conferir no ar.
