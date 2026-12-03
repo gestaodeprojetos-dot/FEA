@@ -11,6 +11,7 @@ Uso:
     python3 fea_drive.py testar                                 # confere chave e escopos
     python3 fea_drive.py baixar PASTA_OU_ARQUIVO_ID DESTINO     # baixa a pasta inteira (ou 1 arquivo)
     python3 fea_drive.py listar PASTA_ID                        # id | nome | MB | duração
+    python3 fea_drive.py mover DESTINO_ID ITEM_ID [ITEM_ID ...]  # tira do pai atual e põe no destino
 
 --substituir manda para a lixeira o arquivo de mesmo nome na pasta antes de subir.
 """
@@ -121,6 +122,18 @@ def cmd_renomear(args):
     print(f"OK: {nome}")
 
 
+def cmd_mover(args):
+    destino, itens = args[0], args[1:]
+    tk, _ = token()
+    for fid in itens:
+        atual = json.load(chamar(tk, "GET", f"{API}/{fid}?supportsAllDrives=true&fields=name,parents"))
+        tirar = ",".join(p for p in atual.get("parents", []) if p != destino)
+        q = urllib.parse.urlencode({"addParents": destino, "removeParents": tirar,
+                                    "supportsAllDrives": "true", "fields": "id,parents"})
+        r = json.load(chamar(tk, "PATCH", f"{API}/{fid}?{q}", corpo={}))
+        print(("OK " if destino in r.get("parents", []) else "FALHOU ") + f"{atual['name']} -> {destino}")
+
+
 def filhos(tk, pasta):
     url = API + "?" + urllib.parse.urlencode({
         "q": f"'{pasta}' in parents and trashed = false", "pageSize": "1000", "orderBy": "name",
@@ -192,7 +205,7 @@ def cmd_testar(_):
 
 if __name__ == "__main__":
     cmds = {"upload": cmd_upload, "pasta": cmd_pasta, "renomear": cmd_renomear, "testar": cmd_testar,
-            "baixar": cmd_baixar, "listar": cmd_listar}
+            "baixar": cmd_baixar, "listar": cmd_listar, "mover": cmd_mover}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
     cmds[sys.argv[1]](sys.argv[2:])
