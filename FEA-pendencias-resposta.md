@@ -347,3 +347,5 @@
 - 03/12 8h01 · PLX-1358 · lembrete à Gabi das 3 entregas do Leo do PLX Latam (PLX-1335).
 - 03/12 8h01 · ELITE-1359 · Erika sugeriu nova frase da arte 3 ("O futuro pertence a quem transforma estratégia em resultado."); aguardando Keila/Grazi; prazo do fornecedor 8h.
 - 03/12 7h37 · André (privado): sobe hoje de manhã a página do Ebook Intercorrências; conferir no ar.
+- 03/12 8h41 · MTB-1361 · Gabi: converter LISTBOSS API/E-mail FEB (.docx) em Docs; depois linkar no doc da automação MTB 01/27 e incluir na task 17th71zc87f da Adri.
+- 03/12 8h38 · PLX-1358 resolvida: 3 tasks do Leo aprovadas, banner enviado à Carol. Pendente: uso das capas (pesquisa e grupo) se ninguém pedir.
