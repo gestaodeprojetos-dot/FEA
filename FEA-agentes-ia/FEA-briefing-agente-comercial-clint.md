@@ -153,6 +153,14 @@ O que já existe na Clint hoje (levantado em 03/12/2026):
 5.3 Em quanto tempo a pessoa precisa assumir?
 >
 
+5.4 **Como funciona o pedido de ajuda (já definido):** quando o agente não souber responder, ele manda uma mensagem no grupo interno "Treino Agente Comercial" com o nome do aluno, o número, o resumo da conversa e o link do contato na Clint. A equipe pode responder de dois jeitos: dizendo no grupo o que ele deve falar (e o agente pergunta se aquilo vira regra fixa) ou escrevendo "assumo" (o agente passa o contato para essa pessoa na Clint e para de responder a esse aluno).
+
+5.5 Enquanto espera a equipe, o que o agente diz ao aluno? (sugestão: "Vou confirmar essa informação com a equipe e já te retorno.")
+>
+
+5.6 Se ninguém responder no grupo em X minutos, para quem a Clint deve atribuir o contato automaticamente? E qual é o X?
+>
+
 ---
 
 ## Bloco 6 · Operação
