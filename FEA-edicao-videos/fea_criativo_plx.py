@@ -206,17 +206,34 @@ def limpar_palavra(t, primeira, ultima):
 
 # ---------------------------------------------------------------- cortes
 
+def inicio_da_voz(db, limiar, passo, desde=0.0):
+    """Primeiro quadro de voz sustentada (0,3 s com 70% acima do limiar), medido no áudio."""
+    v = db > limiar
+    n = int(0.3 / passo)
+    for j in range(int(desde / passo), len(v) - n):
+        if v[j] and v[j:j + n].mean() >= 0.7:
+            return j * passo
+    return desde
+
+
 def calcular_manter(v, ws, db, limiar, passo, dur):
-    ini = v.get("inicio", max(0.0, ws[0]["s"] - 0.15))
-    fim = v.get("fim", min(dur, ws[-1]["e"] + 0.35))
-    cortes = []
-    for a, b in zip(ws, ws[1:]):
-        gap = b["s"] - a["e"]
-        if gap > 0.5:
-            c0, c1 = a["e"] + 0.16, b["s"] - 0.10
-            i0, i1 = int(c0 / passo), int(c1 / passo)
-            if i1 > i0 and np.mean(db[i0:i1] < limiar) > 0.7:
-                cortes.append([c0, c1])
+    """Cortes pelo áudio (Keila, 03/12: sem respiro no começo nem entre frases).
+    Começa 0,04 s antes da voz; todo silêncio ou respiração > 0,22 s sai, deixando
+    0,07 s depois da voz e 0,04 s antes da próxima. 'remover' tira erros e retomadas."""
+    ini = v.get("inicio", max(0.0, inicio_da_voz(db, limiar, passo, max(0.0, ws[0]["s"] - 0.6)) - 0.04))
+    fim = v.get("fim", min(dur, ws[-1]["e"] + 0.30))
+    voz = db > (limiar + 4)            # respiração fica abaixo disso
+    cortes, j, n = [], int(ini / passo), len(voz)
+    while j < min(n, int(fim / passo)):
+        if not voz[j]:
+            k = j
+            while k < n and not voz[k]:
+                k += 1
+            if (k - j) * passo > 0.22 and k < n:
+                cortes.append([j * passo + 0.09, k * passo - 0.04])
+            j = k
+        else:
+            j += 1
     cortes += v.get("remover", [])
     cortes.sort()
     manter, t = [], ini
@@ -612,7 +629,15 @@ def processar(cfg, v, previa=False):
     pasta = os.path.join(cfg["saida"], "trab", v["id"])
     os.makedirs(pasta, exist_ok=True)
     trans = json.load(open(os.path.join(cfg["transcricoes"], v["id"] + ".json"), encoding="utf-8"))
-    ws = corrigir_palavras(palavras_de(trans), v.get("correcoes", []))
+    brutas = palavras_de(trans)
+    # trechos com retomada: o Whisper corrido "limpa" a repetição e estica a palavra; ali vale a
+    # transcrição frase a frase (mais literal), para a legenda casar com o corte
+    if v.get("trocar_palavras") and cfg.get("transcricoes_frases"):
+        fr = json.load(open(os.path.join(cfg["transcricoes_frases"], v["id"] + ".json"), encoding="utf-8"))
+        for a, b in v["trocar_palavras"]:
+            brutas = [w for w in brutas if not a <= w["s"] < b] + [w for w in palavras_de(fr) if a <= w["s"] < b]
+        brutas.sort(key=lambda w: w["s"])
+    ws = corrigir_palavras(brutas, v.get("correcoes", []))
     ws = [w for w in ws if not any(a <= (w["s"] + w["e"]) / 2 < b for a, b in v.get("remover_legenda", []))]
     db, limiar, passo = perfil_voz(ff, entrada)
     dur = len(db) * passo

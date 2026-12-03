@@ -35,7 +35,25 @@
   {
    "id": "IMG_6669",
    "nome": "PLX - Criativo 01 - Produto certo para o labio",
-   "headline": "Como escolher o|{produto certo}|para o lábio?"
+   "headline": "Como escolher o|{produto certo}|para o lábio?",
+   "remover": [
+    [
+     36.0,
+     37.83
+    ]
+   ],
+   "trocar_palavras": [
+    [
+     34.6,
+     41.5
+    ]
+   ],
+   "remover_legenda": [
+    [
+     35.97,
+     37.84
+    ]
+   ]
   },
   {
    "id": "IMG_6671",
@@ -84,12 +102,30 @@
      5.3,
      "p"
     ]
+   ],
+   "remover": [
+    [
+     18.22,
+     21.56
+    ]
+   ],
+   "trocar_palavras": [
+    [
+     16.0,
+     23.0
+    ]
    ]
   },
   {
    "id": "IMG_6679",
    "nome": "PLX - Criativo 09 - Agulha ou canula",
-   "headline": "{Agulha ou cânula}|no lábio?"
+   "headline": "{Agulha ou cânula}|no lábio?",
+   "correcoes": [
+    [
+     "\\bdestravar meu\\b",
+     "destravar no"
+    ]
+   ]
   },
   {
    "id": "IMG_6680",
@@ -107,5 +143,6 @@
   "IMG_6676",
   "IMG_6677",
   "IMG_6678"
- ]
+ ],
+ "transcricoes_frases": "/tmp/claude-0/s/858958642485/scratchpad/plx/trfr"
 }
