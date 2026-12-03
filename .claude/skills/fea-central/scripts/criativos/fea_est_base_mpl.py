@@ -11,7 +11,8 @@ def F(sz,w='Regular',txt=None):
     return ImageFont.truetype(SYM,int(sz*0.9))
   f=ImageFont.truetype(MF,int(sz)); f.set_variation_by_name(w); return f
 G=(255,19,54); WH=(242,243,242); BG=(9,6,7); RED=(226,48,48); YEL=(250,204,21)
-LOGO=Image.open('/tmp/claude-0/-home-user-FEA/f6894fde-2d52-509f-b7f2-a41d4e7cfe5c/scratchpad/mpl/logo_mpl_dark.png').convert('RGBA')
+import os
+LOGO=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fea_est_mpl0127_edicao','FEA-logo-mpl-dark.png')).convert('RGBA')
 def base(W,H,glow=(0.78,0.35)):
   y,x=np.mgrid[0:H,0:W].astype(float)
   cx,cy=glow[0]*W,glow[1]*H; r=np.sqrt((x-cx)**2+(y-cy)**2)/(0.75*max(W,H))
