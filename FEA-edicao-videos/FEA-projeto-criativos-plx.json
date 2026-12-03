@@ -1,0 +1,111 @@
+{
+ "ffmpeg": "/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+ "fontes": "/tmp/claude-0/s/858958642485/scratchpad/fonts/exo",
+ "logo_claro": "/tmp/claude-0/s/858958642485/scratchpad/plx/ref/PLX LATAM - Logo - claro.png",
+ "brutos": "/tmp/claude-0/s/858958642485/scratchpad/plx/brutos",
+ "transcricoes": "/tmp/claude-0/s/858958642485/scratchpad/plx/tr",
+ "saida": "/tmp/claude-0/s/858958642485/scratchpad/plx/saida",
+ "broll": {
+  "anatomia": [
+   "IMG_6682",
+   1.5,
+   13.0,
+   0.6
+  ],
+  "tecnica": [
+   "IMG_6680",
+   0.2,
+   10.5,
+   0.6
+  ],
+  "produto": [
+   "IMG_6674",
+   38.3,
+   44.4,
+   0.62
+  ],
+  "natural": [
+   "IMG_6671",
+   0.0,
+   3.4,
+   0.56
+  ]
+ },
+ "videos": [
+  {
+   "id": "IMG_6669",
+   "nome": "PLX - Criativo 01 - Produto certo para o labio",
+   "headline": "Como escolher o|{produto certo}|para o lábio?"
+  },
+  {
+   "id": "IMG_6671",
+   "nome": "PLX - Criativo 02 - O mais procurado da agenda",
+   "headline": "O procedimento|{mais procurado}|da sua agenda"
+  },
+  {
+   "id": "IMG_6672",
+   "nome": "PLX - Criativo 03 - Nao e tao simples",
+   "headline": "Preenchimento labial|{não é tão simples}|quanto parece"
+  },
+  {
+   "id": "IMG_6673",
+   "nome": "PLX - Criativo 04 - Bico de pato",
+   "headline": "{Bico de pato}|começa na escolha|do produto"
+  },
+  {
+   "id": "IMG_6674",
+   "nome": "PLX - Criativo 05 - O que tem em comum",
+   "headline": "O que esses|preenchedores têm|{em comum?}"
+  },
+  {
+   "id": "IMG_6676",
+   "nome": "PLX - Criativo 06 - Naturalidade e tan delta",
+   "headline": "Naturalidade no lábio|se mede no {tan delta}"
+  },
+  {
+   "id": "IMG_6677",
+   "nome": "PLX - Criativo 07 - Qual preenchedor escolher",
+   "headline": "{Qual preenchedor}|escolher para o lábio?",
+   "rotulos": [
+    [
+     0,
+     3.4,
+     "p"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6678",
+   "nome": "PLX - Criativo 08 - Reologia do preenchedor",
+   "headline": "Você sabe ler a|{reologia} do seu|preenchedor?",
+   "rotulos": [
+    [
+     0,
+     5.3,
+     "p"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6679",
+   "nome": "PLX - Criativo 09 - Agulha ou canula",
+   "headline": "{Agulha ou cânula}|no lábio?"
+  },
+  {
+   "id": "IMG_6680",
+   "nome": "PLX - Criativo 10 - Bolus ou continuo",
+   "headline": "{Bolus} ou|preenchimento|contínuo?"
+  },
+  {
+   "id": "IMG_6682",
+   "nome": "PLX - Criativo 11 - Arterias labiais",
+   "headline": "Onde passam as|{artérias labiais?}"
+  }
+ ],
+ "produto_permitido": [
+  "IMG_6674",
+  "IMG_6676",
+  "IMG_6677",
+  "IMG_6678"
+ ]
+}
