@@ -376,3 +376,4 @@
 - 03/12 16h02 · COMERCIAL-1397: respondido à Keila o status da curadoria (feita pela Íris da conta da gestão, com Clint; cobrança v2 entregue em 1388; demais áreas com ela) e o critério do combo V2 único aberto. Vigia reserva confirmou que NÃO é ela quem tem a Clint (fica em ESPERA). Pendente: Íris da conta da gestão responder status/previsão do combo.
 - 03/12 16h10 · COMERCIAL-1398: 6 dossiês recriados no Drive compartilhado FEA (4. Comercial), um por área; regra nova no CLAUDE.md (criar sempre no Drive da FEA).
 - 03/12 16h40 · PLX-1399: pedido ao Saar (The Tracker) das UTMs de vendas da página PLX Brasil no bloco UTMS Vendas (aba TRÁFEGO, Links úteis PLX). Aguardando Saar → avisar Gabi.
+- 03/12 16h55 · Ronda ClickUp 16h52: PLX Latam remarketing (86ak4v8kw) aprovado; vendas (86ak4v8k8) em ajuste (ADS 013 logo, ADS 026 depoimento). 21 tasks em revisão (MTB/MPL 01/27 copy e gestão, MBC QR e caminho do lead) aguardando conferência da gestão/Copy.
