@@ -23,8 +23,16 @@
     "remover_legenda": [],
     "correcoes": [
       [
-        "\\b[áa]cido (lor[ôo]nico|alur[ôo]nico|hialur[ôo]nico)\\b",
-        "ácido hialurônico"
+        "\\b[aá]ça\\b",
+        "ácido"
+      ],
+      [
+        "\\b(lor|alur|lur|hilur|halur)[ôo]nicos\\b",
+        "hialurônicos"
+      ],
+      [
+        "\\b(lor|alur|lur|hilur|halur)[ôo]nico\\b",
+        "hialurônico"
       ],
       [
         "\\b(hidrondase|hialuridase|aluronidase|hidrodase|hialuronidase)\\b",
@@ -74,8 +82,8 @@
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
         "src": 1.0,
         "cx": 0.5,
-        "cy": 0.62,
-        "zoom": 1.5
+        "cy": 0.55,
+        "zoom": 1.0
       },
       {
         "ini": 3.0,
@@ -83,8 +91,8 @@
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
         "src": 38.0,
         "cx": 0.5,
-        "cy": 0.42,
-        "zoom": 1.4
+        "cy": 0.36,
+        "zoom": 1.15
       },
       {
         "ini": 5.78,
@@ -111,20 +119,20 @@
       {
         "ini": 22.5,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
-        "src": 41.5,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
+        "src": 26.0,
         "cx": 0.5,
-        "cy": 0.42,
-        "zoom": 1.4
+        "cy": 0.62,
+        "zoom": 1.0
       },
       {
         "ini": 26.2,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
-        "src": 46.5,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
+        "src": 12.0,
         "cx": 0.5,
-        "cy": 0.42,
-        "zoom": 1.55
+        "cy": 0.5,
+        "zoom": 1.0
       },
       {
         "ini": 30.53,
@@ -176,17 +184,17 @@
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pos.mp4",
         "src": 2.0,
         "cx": 0.5,
-        "cy": 0.45,
-        "zoom": 1.6
+        "cy": 0.4,
+        "zoom": 1.15
       },
       {
         "ini": 57.79,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
-        "src": 9.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/boca_rugas.MOV",
+        "src": 0.0,
         "cx": 0.5,
-        "cy": 0.6,
-        "zoom": 1.4
+        "cy": 0.55,
+        "zoom": 1.0
       },
       {
         "ini": 61.43,
@@ -198,8 +206,8 @@
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/labios.mp4",
         "src": 1.0,
         "cx": 0.5,
-        "cy": 0.62,
-        "zoom": 1.5
+        "cy": 0.55,
+        "zoom": 1.0
       },
       {
         "ini": 74.47,
@@ -207,8 +215,8 @@
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pontual.mp4",
         "src": 43.0,
         "cx": 0.5,
-        "cy": 0.42,
-        "zoom": 1.4
+        "cy": 0.36,
+        "zoom": 1.15
       },
       {
         "ini": 77.6,
@@ -220,8 +228,8 @@
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/hial/b/pos.mp4",
         "src": 3.0,
         "cx": 0.5,
-        "cy": 0.4,
-        "zoom": 1.4
+        "cy": 0.45,
+        "zoom": 1.0
       },
       {
         "ini": 92.05,
@@ -230,7 +238,7 @@
         "src": 6.0,
         "cx": 0.5,
         "cy": 0.45,
-        "zoom": 1.3
+        "zoom": 1.0
       },
       {
         "ini": 94.57,
@@ -239,7 +247,7 @@
         "src": 0.5,
         "cx": 0.5,
         "cy": 0.45,
-        "zoom": 1.3
+        "zoom": 1.0
       },
       {
         "ini": 97.73,
