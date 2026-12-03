@@ -1,7 +1,7 @@
 """Imagens de API de bônus (1080x1080) com a capa real do produto como protagonista, em mockup desenhado
 (notebook ou card com sombra). Nunca IA generativa: só capas e slides reais do Drive.
 Uso: PYTHONPATH=scripts/criativos python3 fea_api_bonus_mockup.py capa.png tipo(notebook|card) "frase do bônus" "nome do produto" saida.png [crop x0,y0,x1,y1 ou -] [logo_oficial.png largura]
-Logo oficial do curso (Keila 03/12/2026): pegar na planilha [FEA] Identidade Visuais, pasta "3. ID Produto"; entra abaixo do mockup."""
+Logo oficial do curso (Keila 03/12/2026): pegar na planilha [FEA] Identidade Visuais, pasta "3. ID Produto"; entra abaixo do mockup. Só quando o bônus é um curso com marca própria: trilha ou módulo (ex.: Anatomia em Cadáveres, trilha da IFF/FEP/Combo, não é a FEAnatomy) fica sem logo."""
 import sys, os
 import fea_est_base as EB
 from PIL import Image, ImageDraw, ImageFilter
