@@ -349,3 +349,4 @@
 - 03/12 7h37 · André (privado): sobe hoje de manhã a página do Ebook Intercorrências; conferir no ar.
 - 03/12 8h41 · MTB-1361 · Gabi: converter LISTBOSS API/E-mail FEB (.docx) em Docs; depois linkar no doc da automação MTB 01/27 e incluir na task 17th71zc87f da Adri.
 - 03/12 8h38 · PLX-1358 resolvida: 3 tasks do Leo aprovadas, banner enviado à Carol. Pendente: uso das capas (pesquisa e grupo) se ninguém pedir.
+- 03/12 8h54 · GERAL-1362 ronda de retornos enviada. Rascunhos esperando ok: 1362a (Saar, UTMs Combo Master Bio), 1362b (Isa, aulas CAF/CAX), 1362c (Carol, DigiSac e conta Claude).
