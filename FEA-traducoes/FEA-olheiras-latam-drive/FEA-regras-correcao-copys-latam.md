@@ -43,3 +43,8 @@ Fonte das decisões: Keila (gestão), conversa de 05/10 e 20/10/2026. Auditoria 
 - Topo do doc: bloco interno em PT "Notas para a equipe" listando marcadores pendentes e decisões aplicadas (curto). Corpo: só a copy em espanhol.
 - O conector não edita doc existente: criar o novo, conferir o conteúdo com `read_file_content`, e só então mandar o antigo para a lixeira com `trash_file`.
 - Registrar cada troca (id antigo → id novo, título, pasta) no JSON de mapeamento indicado na tarefa.
+
+## Decisões de 03/12/2026 (Keila)
+- Tratamento: **usted** em todo o funil (anúncio, páginas, checkout, upsell, gracias, e-mails, onboarding). Docs em "tú" voltam para usted.
+- Página de vendas oficial: **[DEZ-26] FEA-ES | Página de ventas - eBook Ojeras** (doc 1_Af60zj..., reescrita pela Adriane em 30/11). As outras três (Página de ventas, [NUEVA], corta) ficam como arquivo antigo.
+- Números de autoridade: **más de 52.754 alumnos**, **44 países**, **más de 12.000 ml** aplicados sin intercurrencias isquémicas, ebook **+30 mil copias vendidas**. "52.754" é número de alunos, nunca de cópias.
