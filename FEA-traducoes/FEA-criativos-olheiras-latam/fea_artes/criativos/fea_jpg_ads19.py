@@ -95,10 +95,10 @@ def gerar():
     tg = tam_por_largura(lambda s: [('SAIBA MAIS', CTA_G, s, branco_c)], 614 - 342)
     tw = tam_por_largura(lambda s: [('SOBRE ESSE MÉTODO', CTA_W, s, branco_c)], 963 - 638)
     seg = lambda s: [('CONOZCA MÁS', CTA_G, s, ('grad', grad_c, 1207, 1245)), (' SOBRE ESTE MÉTODO', CTA_W, tw * s / tg, branco_c)]
-    LIM = 1010 - 342
+    LIM = 985 - 342  # margem interna da pílula (1010 encostava na borda)
     tg2 = caber(seg, tg, LIM, 0.15)
     w = largura_segs(seg(tg2))
-    x_ini = 342 if 342 + w <= 1010 else 1010 - w
+    x_ini = 342 if 342 + w <= 985 else 985 - w
     x0, x1 = linha(im, seg(tg2), 1245, x_ini)
 
     p = salvar(im, SAIDA_NOME)

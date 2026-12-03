@@ -199,6 +199,8 @@ def processar(caminho):
 if __name__ == '__main__':
     alvos = sys.argv[1:] or sorted(glob.glob(os.path.join(SAIDA, '*')))
     for c in alvos:
-        if 'Logo' in c or 'Capa Ebook' in c:
+        # Banner Checkout: o livro mostra a lombada à direita; a faixa à esquerda da capa é só a
+        # borda da frente (sem texto) e o filete dourado era lido como título (texto ES sobre a capa)
+        if 'Logo' in c or 'Capa Ebook' in c or 'Banner Checkout' in c:
             continue
         processar(c)

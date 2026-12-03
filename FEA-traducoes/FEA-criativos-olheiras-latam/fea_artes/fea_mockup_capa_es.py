@@ -112,12 +112,20 @@ def aplicar(arte, H):
 def processar(caminho, relatar=True):
     arte = cv2.imread(caminho)
     achados = achar(arte)
-    feitos = []
+    feitos, quads = [], []
+    cantos = np.float32([[[0, 0]], [[BR.shape[1], 0]], [[BR.shape[1], BR.shape[0]]], [[0, BR.shape[0]]]])
     for H, n in achados:
+        # homografia residual da mesma capa (centro dentro de uma capa já trocada): ignora,
+        # senão a diferença ES-BR é somada duas vezes com desalinho (fantasma no título)
+        q = cv2.perspectiveTransform(cantos, H @ np.diag([ESC, ESC, 1.0])).reshape(-1, 2)
+        c = tuple(float(v) for v in q.mean(0))
+        if any(cv2.pointPolygonTest(p, c, False) >= 0 for p in quads):
+            continue
         arte2, cob = aplicar(arte, H)
         if cob > 0.2:
             arte = arte2
             feitos.append((n, round(cob, 2)))
+            quads.append(q.astype(np.float32))
     if feitos:
         if caminho.lower().endswith(('.jpg', '.jpeg')):
             cv2.imwrite(caminho, arte, [cv2.IMWRITE_JPEG_QUALITY, 95])
