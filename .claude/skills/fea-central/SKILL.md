@@ -113,7 +113,7 @@ Scripts em `scripts/criativos/`:
 
 ## Criativo de caso clínico com chamada para a Masterclass (Keila, 03/12/2026)
 
-Formato aprovado: trecho **contínuo** de um caso clínico do Dr. João (procedimento real, 15 a 30 s, começando no gancho e terminando numa frase completa), **transição suave** (fade de 0,5 s em vídeo e áudio) e depois um **criativo pronto inteiro, desde o começo**, de preferência um em que o Dr. João só chama direto para a Masterclass (sem data, sem "2026", sem dia da semana). Nunca colar só o rabo de CTA de outro criativo: a Keila reprovou (ficou picado).
+Formato aprovado: trecho **contínuo** de um caso clínico do Dr. João (procedimento real, o vídeo inteiro, sem cortar o começo; só tirar no fim frases como "na próxima parte" ou "espero que tenham gostado"; total com o criativo até 3 minutos, Keila 03/12), **transição suave** (fade de 0,5 s em vídeo e áudio) e depois um **criativo pronto inteiro, desde o começo**, de preferência um em que o Dr. João só chama direto para a Masterclass (sem data, sem "2026", sem dia da semana). Nunca colar só o rabo de CTA de outro criativo: a Keila reprovou (ficou picado).
 
 ```
 ffmpeg -t <fim_do_caso> -i caso.mp4 -i criativo.mp4 -filter_complex "[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v0];[1:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v1];[v0][v1]xfade=transition=fade:duration=0.5:offset=<fim-0.5>[v];[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];[a0][a1]acrossfade=d=0.5[a]" -map "[v]" -map "[a]" -c:v libx264 -crf 19 -c:a aac -b:a 192k -movflags +faststart saida.mp4
