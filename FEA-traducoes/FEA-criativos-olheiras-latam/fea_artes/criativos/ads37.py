@@ -18,7 +18,7 @@ OURO_APAGAR = lambda r, g, b: (r > 90) & (r - b > 35)
 ACENTO_DESFOCADO = lambda r, g, b: (r + g + b) < 540
 
 HL_PT = ['Depois de mais', 'de 20 mil alunos...', 'percebemos um padrão.']
-HL_ES = ['Después de formar a', 'más de 30.000 alumnos…', 'notamos un patrón.']
+HL_ES = ['Después de formar a', 'más de 52.754 alumnos…', 'notamos un patrón.']
 SUB_PT = 'As profissionais com melhores resultados em olheiras:'
 SUB_ES = 'Las profesionales con mejores resultados en ojeras:'
 IT_PT = ['não aplicam mais produto.', 'aplicam no plano correto.']
