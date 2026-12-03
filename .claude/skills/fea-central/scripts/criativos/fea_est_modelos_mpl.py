@@ -16,7 +16,7 @@ def tplA(fmt,photo,head,body,date,cta,ctasub=None,head_size=None,kicker=None,bar
     W,H=1080,1080; img=base(W,H,(0.78,0.3))
     person(img,photo,980,850,110,(0.80,0.99),gray)
     corner(img)
-    x=62; mw=520; ylogo=logo(img,300,x,62)
+    x=62; mw=540; ylogo=logo(img,250,x,62)
     hs=head_size or 46; bs=25; ds=24
   else:
     W,H=1080,1920; img=base(W,H,(0.7,0.2))
@@ -40,7 +40,7 @@ def tplA(fmt,photo,head,body,date,cta,ctasub=None,head_size=None,kicker=None,bar
   if fmt=='feed':
     y=max(ylogo+50,(ylogo+40+1000-bh)/2)
   else:
-    logo(img,360,x,240)
+    logo(img,330,x,240)
     y=max(900,1660-bh)
     if y<1040: darken(img,(0,int(y)-160,0,int(y)+40),'down',0.82)
   if kicker:
@@ -77,8 +77,10 @@ def tplB(fmt,blocks,cta,alert_icon=False,logo_top=True):
       for ln in lines: h+=rich_h(ln,sz*sc,mw,lh)
       h+=sp*sc
     return h+60*sc
-  top=(150 if logo_top else 80) if fmt=='feed' else 420; bot=1000 if fmt=='feed' else 1620
+  top=(260 if logo_top else 80) if fmt=='feed' else 500; bot=1010 if fmt=='feed' else 1640
   while tot(sc)>bot-top and sc>0.5: sc*=0.95
+  lim=sc*1.45
+  while tot(sc*1.04)<=0.78*(bot-top) and sc*1.04<=lim: sc*=1.04
   if logo_top: logo(img,300 if fmt=='feed' else 380,W/2,60 if fmt=='feed' else 250,'c')
   y=top+((bot-top)-tot(sc))/2
   if alert_icon: alert(img,W/2,y,110*sc); y+=140*sc
@@ -87,7 +89,10 @@ def tplB(fmt,blocks,cta,alert_icon=False,logo_top=True):
     lines,sz,lh,sp=bl
     for ln in lines: y=draw_rich(img,ln,W/2,y,sz*sc,mw,'c',lh)
     y+=sp*sc
-  if cta: button(img,cta,W/2,y+10*sc,24*sc,'c',fill=True)
+  if cta:
+    bs_=24*sc
+    while F(bs_,'Bold').getlength(cta)+bs_*2.4>W-140: bs_*=0.95
+    button(img,cta,W/2,y+10*sc,bs_,'c',fill=True)
   return img.convert('RGB')
 def price(img,cx,y,s):
   d=ImageDraw.Draw(img); f0=F(s*0.62,'ExtraBold'); w=max(f0.getlength('DE R$ 1.997'),f0.getlength('POR ZERO REAIS'))+s*0.6; h=s*1.9; x=cx-w/2
