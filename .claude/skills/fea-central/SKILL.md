@@ -119,4 +119,6 @@ Formato aprovado: trecho **contínuo** de um caso clínico do Dr. João (procedi
 ffmpeg -t <fim_do_caso> -i caso.mp4 -i criativo.mp4 -filter_complex "[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v0];[1:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v1];[v0][v1]xfade=transition=fade:duration=0.5:offset=<fim-0.5>[v];[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];[a0][a1]acrossfade=d=0.5[a]" -map "[v]" -map "[a]" -c:v libx264 -crf 19 -c:a aac -b:a 192k -movflags +faststart saida.mp4
 ```
 
+**Caso clínico sempre com headline e legenda (Keila, 03/12/2026):** o caso começa direto na fala do Dr. (sem respiro antes da primeira palavra), com headline nos 3 primeiros segundos (Montserrat Bold ~92 px, branca, sombra, centro, 2 linhas, no estilo "Técnica de toxina no músculo nasal") e legenda no padrão da `fea-edicao-reels` depois da headline. Bruto sem legenda queimada: transcrever com faster-whisper (word_timestamps) e gerar o .ass com as funções de `fea_editar_video.py` (exemplo: vídeo 033, sorriso gengival).
+
 Achar o fim do caso pela transcrição com tempo de frase (`fea_transcrever_trecho.py`). Criativos de chamada direta da MTB: Ads 09 (9 técnicas) e Ads 13 (casos clínicos ao vivo).
