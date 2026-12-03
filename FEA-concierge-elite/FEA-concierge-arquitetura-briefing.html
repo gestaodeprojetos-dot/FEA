@@ -1,0 +1,284 @@
+<title>Concierge: arquitetura e briefing</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: documento de decisão para a sócia e o time da mentoria
+   IDEA a planta técnica do Concierge: um motor central e cofres separados por clínica
+   PICTURE diagrama do motor da mentoria ligado a três cofres, com a porta de saída marcada
+   COLOUR fundo petróleo do Concierge, tinta clara, ciano como cor de trabalho, dourado só para a saída
+   TYPE Newsreader (títulos) + Figtree (texto), as mesmas da página do Concierge
+   LAYOUT título e decisão no topo, diagrama em largura total logo abaixo; no celular, diagrama empilhado */
+:root{color-scheme:light dark;--bg:light-dark(#F4F8F8,#01141C);--surface:light-dark(#FFFFFF,#082631);--line:light-dark(#CFDDDF,#17393E);--ink:light-dark(#011A24,#F3FAFA);--soft:light-dark(#2E4A52,#C4D9DB);--mute:light-dark(#5A767C,#7C9BA0);--cy:light-dark(#0B7C7B,#86F9F8);--cyfill:light-dark(#E0F4F3,#0C3440);--gold:light-dark(#8A5A00,#F2C879);--goldfill:light-dark(#FBF1DC,#2A2412)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'Figtree',system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:'Newsreader',Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,50px);max-width:18ch}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch;color:var(--soft)}
+.lead{font-size:18px;color:var(--ink);max-width:62ch;margin-top:16px}
+.top{display:grid;gap:28px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}
+.ask{border:1px solid var(--gold);background:var(--goldfill);border-radius:12px;padding:16px 18px}
+.ask b{color:var(--gold)}
+.ask p{margin:6px 0 0;color:var(--ink)}
+.dia{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1.6fr);gap:0;margin-top:30px;align-items:stretch}
+.motor{background:var(--cyfill);border:1.5px solid var(--cy);border-radius:12px;padding:20px}
+.motor h3,.vault h3{font-family:'Newsreader',Georgia,serif;font-size:22px;font-weight:500}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--cy);margin-bottom:8px}
+.vtag{color:var(--gold)}
+.motor ul,.vault ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.wire{position:relative}
+.wire svg{position:absolute;inset:0;width:100%;height:100%}
+.vaults{display:grid;gap:12px}
+.vault{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.vault h3{font-size:19px;margin:0}
+.vault .items{font-size:14px;color:var(--soft)}
+.exit{font-size:13px;font-weight:600;color:var(--gold);border:1px dashed var(--gold);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--surface);border-radius:12px;overflow:hidden}
+th{background:var(--cyfill);color:var(--ink);text-align:left;font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+td:first-child{color:var(--ink);font-weight:600}
+tr:last-child td{border-bottom:0}
+.win{background:var(--cyfill)}
+.ok{color:var(--cy);font-weight:600}.no{color:var(--gold);font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+ol.steps{margin:0;padding-left:20px;color:var(--soft)}
+ol.steps li{margin-bottom:8px}
+.block{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.block:first-of-type{border-top:0}
+.time{font-family:'Newsreader',Georgia,serif;font-size:26px;color:var(--cy);white-space:nowrap;line-height:1.1}
+.time small{display:block;font-family:'Figtree',sans-serif;font-size:13px;color:var(--mute)}
+.block ul{margin:4px 0 0;padding-left:18px;color:var(--soft)}
+.block li{margin-bottom:4px}
+.why{font-size:14px;color:var(--mute);margin-top:6px}
+.check{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}
+.check li{break-inside:avoid;padding:7px 0 7px 28px;position:relative;border-bottom:1px solid var(--line);color:var(--soft);font-size:15px}
+.check li::before{content:"";position:absolute;left:0;top:10px;width:16px;height:16px;border:1.5px solid var(--cy);border-radius:4px}
+.foot{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.dia{grid-template-columns:minmax(0,1fr)}.wire{height:44px}.two{grid-template-columns:minmax(0,1fr)}.check{columns:1}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 6px}.block{grid-template-columns:minmax(0,1fr);gap:4px}.vault{grid-template-columns:minmax(0,1fr)}.exit{justify-self:start}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:500}}
+</style>
+
+<section class="band">
+<div class="wrap">
+<div class="top">
+<div>
+<h1>Um motor da mentoria, um cofre por clínica</h1>
+<p class="lead">Nem tudo compartilhado, nem tudo por cliente. O código, os prompts e o painel ficam numa conta só da mentoria, que é o que facilita a manutenção. Os dados das pacientes, o número de WhatsApp e as contas Google ficam separados por clínica desde o primeiro dia, no nome dela. Assim a saída vira uma checklist de um dia, e não uma migração às pressas.</p>
+</div>
+<div class="ask">
+<b>Uma decisão é de vocês antes de vender</b>
+<p>Quando a doutora sai da mentoria, ela leva só os dados e as contas dela, ou leva o Concierge funcionando? A recomendação está na seção "Saída" abaixo: dados e contas sempre são dela; o motor continua só com um plano de manutenção pago.</p>
+</div>
+</div>
+
+<div class="dia" aria-label="Diagrama: motor da mentoria ligado aos cofres de cada clínica">
+<div class="motor">
+<span class="tag">Conta da mentoria · uma só</span>
+<h3>O motor</h3>
+<ul>
+<li>Código do Concierge (Cloudflare Workers)</li>
+<li>Prompts-base, fluxos D+1/D+3/D+7, régua de cuidado</li>
+<li>Painel de monitoramento de todas as clínicas</li>
+<li>Um deploy atualiza todo mundo</li>
+<li>Claude API: um workspace por clínica, cada um com limite de gasto</li>
+</ul>
+</div>
+<div class="wire"><svg id="wire" aria-hidden="true"></svg></div>
+<div class="vaults">
+<div class="vault"><div><span class="tag vtag">Cofre · no nome da clínica</span><h3>Clínica Dra. Ana</h3><div class="items">Banco de dados próprio · WhatsApp no Meta Business dela · Google (agenda, Gmail) dela</div></div><span class="exit">porta de saída</span></div>
+<div class="vault"><div><span class="tag vtag">Cofre · no nome da clínica</span><h3>Clínica Dra. Bia</h3><div class="items">Banco de dados próprio · WhatsApp no Meta Business dela · Google dela</div></div><span class="exit">porta de saída</span></div>
+<div class="vault"><div><span class="tag vtag">Cofre · no nome da clínica</span><h3>Clínica N</h3><div class="items">Mesmo molde, criado pela mesma checklist de onboarding</div></div><span class="exit">porta de saída</span></div>
+</div>
+</div>
+<p class="foot" style="margin-top:10px">Nomes de clínicas são exemplos. "Workspace" é uma área separada dentro da conta da API do Claude, com chave e limite de gasto próprios, o que permite saber quanto cada clínica consome.</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>Por que o meio-termo vence as duas ideias do áudio</h2>
+<p>As duas opções que apareceram na conversa têm um lado certo. Conta única facilita a manutenção; conta por cliente facilita a entrega. O problema é que cada uma, sozinha, cobra caro no ponto em que a outra é boa.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Critério</th><th>Tudo por cliente</th><th>Tudo compartilhado</th><th class="win">Motor único + cofres</th></tr></thead>
+<tbody>
+<tr><td>Manutenção e atualização</td><td data-l="Tudo por cliente"><span class="no">Ruim.</span> Cada ajuste repetido em N contas</td><td data-l="Tudo compartilhado"><span class="ok">Ótima.</span> Um deploy</td><td data-l="Motor + cofres" class="win"><span class="ok">Ótima.</span> Um deploy</td></tr>
+<tr><td>Risco LGPD (dado de saúde é dado sensível)</td><td data-l="Tudo por cliente"><span class="ok">Baixo.</span> Vazamento atinge uma clínica</td><td data-l="Tudo compartilhado"><span class="no">Alto.</span> Um vazamento expõe todas as pacientes de todas as clínicas</td><td data-l="Motor + cofres" class="win"><span class="ok">Baixo.</span> Bancos isolados</td></tr>
+<tr><td>Saída da mentoria</td><td data-l="Tudo por cliente"><span class="ok">Simples.</span> Entrega as chaves</td><td data-l="Tudo compartilhado"><span class="no">Difícil.</span> Separar dados, número e histórico depois</td><td data-l="Motor + cofres" class="win"><span class="ok">Simples.</span> Exporta o cofre</td></tr>
+<tr><td>Custo por clínica visível</td><td data-l="Tudo por cliente">Sim</td><td data-l="Tudo compartilhado"><span class="no">Não.</span> Tudo cai numa fatura só</td><td data-l="Motor + cofres" class="win"><span class="ok">Sim.</span> Workspace por clínica</td></tr>
+<tr><td>Proteção do produto (o que é da mentoria)</td><td data-l="Tudo por cliente"><span class="no">Fraca.</span> O código vai junto na entrega</td><td data-l="Tudo compartilhado">Forte</td><td data-l="Motor + cofres" class="win"><span class="ok">Forte.</span> O motor nunca sai</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>O que fica onde</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Peça</th><th>Fica com</th><th>Por quê</th></tr></thead>
+<tbody>
+<tr><td>Código, prompts-base, fluxos</td><td data-l="Fica com">Mentoria</td><td data-l="Por quê">É o produto. Atualização central, sem repetir trabalho</td></tr>
+<tr><td>Cloudflare</td><td data-l="Fica com">Conta da mentoria, um banco por clínica</td><td data-l="Por quê">Motor único com dados isolados; na saída exporta só o banco dela</td></tr>
+<tr><td>Claude API</td><td data-l="Fica com">Conta da mentoria, um workspace por clínica</td><td data-l="Por quê">Limite de gasto e relatório de uso por clínica, base para cobrar o consumo</td></tr>
+<tr><td>Número de WhatsApp</td><td data-l="Fica com">Clínica (Meta Business dela), mentoria como parceira</td><td data-l="Por quê">O número e a verificação são vinculados ao CNPJ dela; nunca deve ficar refém de terceiro</td></tr>
+<tr><td>Gmail, agenda, Drive</td><td data-l="Fica com">Clínica, com acesso concedido à mentoria</td><td data-l="Por quê">A agenda já existe e é dela. Gmail único "para todo mundo" mistura correspondência de pacientes de clínicas diferentes</td></tr>
+<tr><td>Fotos de evolução, vídeos, áudios da doutora</td><td data-l="Fica com">Cofre da clínica</td><td data-l="Por quê">Imagem de paciente exige autorização e pertence à relação dela com a paciente</td></tr>
+</tbody>
+</table>
+</div>
+<p class="foot" style="margin-top:10px">Pela LGPD, a clínica é a controladora dos dados das pacientes e a mentoria é a operadora. Vale um contrato de operação de dados assinado no onboarding; peça a redação final a um advogado.</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap two">
+<div class="card">
+<h2>Saída: o pacote dela</h2>
+<ol class="steps">
+<li>Exportar o banco de dados da clínica (pacientes, histórico, planos, fotos) em formato aberto.</li>
+<li>Remover a mentoria como parceira no Meta Business; o número continua com ela, sem troca.</li>
+<li>Revogar o acesso da mentoria ao Google da clínica.</li>
+<li>Encerrar o workspace da clínica na API e desligar os fluxos dela no motor.</li>
+<li>Gravar o vídeo de entrega: o que ela leva, onde está cada coisa, como contratar manutenção.</li>
+</ol>
+</div>
+<div class="card">
+<h2>A recomendação comercial</h2>
+<p>Entregar o motor na saída significa entregar o produto, e cada ex-mentorada passa a ter um Concierge sem manutenção, que vai quebrar na primeira mudança do WhatsApp e virar reclamação com o nome da mentoria.</p>
+<p>O caminho mais forte: dados e contas são sempre dela (isso é obrigação, não favor), e o Concierge segue funcionando só num <b>plano de manutenção pós-mentoria</b>, mensal. Isso transforma a saída em receita recorrente em vez de suporte de graça.</p>
+<p class="foot">Valor do plano: definir com vocês, não estimei.</p>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>Briefing, parte 1: acessos antes da conversa</h2>
+<p>Enviar como formulário 3 dias antes. Sem isso a entrevista de 1 hora vira suporte técnico.</p>
+<ul class="check">
+<li>Razão social, CNPJ e endereço da clínica</li>
+<li>Profissional responsável e conselho (CRM, CRO, CRBM); muda o que a IA pode dizer</li>
+<li>Número de WhatsApp atendido hoje: pessoal, Business no celular ou API?</li>
+<li>Tem Meta Business (Gerenciador de Negócios) verificado? Quem é administradora?</li>
+<li>Onde fica a agenda: Google Agenda, sistema de clínica (qual?) ou caderno</li>
+<li>Conta Google da clínica para conceder acesso</li>
+<li>Instagram e site, se houver</li>
+<li>Exportar 10 conversas reais: 5 que fecharam e 5 que se perderam</li>
+<li>Tabela de procedimentos com faixa de valor e formas de pagamento</li>
+<li>Quem da equipe vai aprovar mensagens nas 2 semanas supervisionadas</li>
+<li>Modelo de termo de consentimento e de autorização de imagem usado hoje</li>
+<li>Números do último mês: conversas, avaliações, fechamentos, ticket médio</li>
+</ul>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>Briefing, parte 2: a entrevista de 1 hora</h2>
+<p>É a hora em que "o Concierge entrevista você", como diz a página. Ordem pensada para começar pelo que a doutora gosta de falar e terminar no que ela menos pensa.</p>
+
+<div class="block"><div class="time">10 min<small>Voz</small></div><div>
+<h3>Como você conversa</h3>
+<ul>
+<li>Como cumprimenta uma paciente nova? E uma que já é sua há anos?</li>
+<li>Trata por "você" ou "senhora"? Usa emoji, áudio, figurinha?</li>
+<li>Três frases que você sempre fala e três que nunca falaria.</li>
+<li>Em que momento a paciente precisa ouvir você, e não a equipe?</li>
+</ul>
+<p class="why">Alimenta A Gêmea da Doutora e define quando o Concierge passa a conversa para ela.</p>
+</div></div>
+
+<div class="block"><div class="time">15 min<small>Procedimentos</small></div><div>
+<h3>O que você faz e como cuida</h3>
+<ul>
+<li>Seus 5 procedimentos de maior volume e os 3 de maior ticket.</li>
+<li>Para cada um: cuidados de véspera, cuidados após, quando é o retorno.</li>
+<li>Intervalo de manutenção que você indica (toxina, preenchimento, bioestimulador).</li>
+<li>Que procedimento costuma vir depois de qual? Em que momento você oferece?</li>
+<li>Sinais de alarme: o que a paciente pode relatar que exige falar com você na hora, a qualquer horário? Por qual canal?</li>
+</ul>
+<p class="why">Monta a régua de cuidado, o Programa de Manutenção, o Próximo Procedimento e os critérios da Sentinela. Os sinais de alarme precisam de validação por escrito da doutora.</p>
+</div></div>
+
+<div class="block"><div class="time">15 min<small>Venda</small></div><div>
+<h3>Como você fecha</h3>
+<ul>
+<li>Fala preço no WhatsApp ou só na avaliação? A avaliação é paga? O valor é abatido?</li>
+<li>Parcelamento: quantas vezes, desconto no Pix, entrada mínima.</li>
+<li>Como você responde a "está caro", "vou pensar" e "vou falar com meu marido"?</li>
+<li>Depois de quantos dias sem resposta você desiste de um orçamento?</li>
+<li>Tem promoção, pacote ou condição para indicação? Qual o presente do Círculo?</li>
+</ul>
+<p class="why">Alimenta o Radar de Objeções, o follow-up D+1/D+3/D+7 e a proposta enviada após a avaliação.</p>
+</div></div>
+
+<div class="block"><div class="time">10 min<small>Limites</small></div><div>
+<h3>O que o Concierge nunca faz</h3>
+<ul>
+<li>Assuntos proibidos: diagnóstico, promessa de resultado, comparação com colega, dar preço fechado sem avaliação?</li>
+<li>Horário em que pode responder e horário em que só registra.</li>
+<li>Quais pacientes não entram em reativação (conflito, reclamação, óbito na família).</li>
+<li>Pode usar fotos de evolução em mensagem? Só com autorização assinada?</li>
+</ul>
+<p class="why">Protege a doutora no conselho profissional e na LGPD.</p>
+</div></div>
+
+<div class="block"><div class="time">10 min<small>Linha de base</small></div><div>
+<h3>Onde você está hoje</h3>
+<ul>
+<li>Quantas mensagens chegam por semana e quantas ficam sem resposta enquanto você atende?</li>
+<li>De onde vem cada paciente: indicação, Instagram, tráfego pago, retorno?</li>
+<li>Quantos contatos parados existem no WhatsApp (a base adormecida)?</li>
+<li>Meta pessoal para os próximos 6 meses.</li>
+</ul>
+<p class="why">É o "antes" do caso com número que a página de venda ainda não tem. Sem esse retrato no dia 1, não existe depoimento de antes e depois no dia 90.</p>
+</div></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>A lista de funcionalidades, conferida na página</h2>
+<p>Quase tudo da lista já está no Concierge. O que falta está concentrado no fim da página, que hoje termina em "Lembra da nossa frase inicial?" sem uma chamada para agir.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Item</th><th>Situação</th></tr></thead>
+<tbody>
+<tr><td>Follow-up D+1, D+3, D+7</td><td data-l="Situação"><span class="ok">Já está</span> (bloco Fechar)</td></tr>
+<tr><td>Resposta às objeções</td><td data-l="Situação"><span class="ok">Já está</span> (Radar de Objeções)</td></tr>
+<tr><td>Proposta com parcelamento</td><td data-l="Situação"><span class="ok">Já está</span></td></tr>
+<tr><td>Próximo procedimento e reativação por ciclo</td><td data-l="Situação"><span class="ok">Já está</span> (skinbooster, toxina aos 4 a 5 meses)</td></tr>
+<tr><td>Indicação com número, receita por fonte, funil do mês</td><td data-l="Situação"><span class="ok">Já está</span> (Concierge da Doutora)</td></tr>
+<tr><td>Alerta de orçamento parado</td><td data-l="Situação"><span class="ok">Já está</span></td></tr>
+<tr><td>Calculadora de perda</td><td data-l="Situação"><span class="ok">Já está</span></td></tr>
+<tr><td>Oferta: investimento, âncora (secretária ou SDR), garantia</td><td data-l="Situação"><span class="no">Falta.</span> Depende de vocês definirem preço e garantia</td></tr>
+<tr><td>Prova: caso com número antes e depois</td><td data-l="Situação"><span class="no">Falta.</span> Só existe depois de rodar com a primeira clínica (ver linha de base)</td></tr>
+<tr><td>FAQ de objeções e CTA final</td><td data-l="Situação"><span class="no">Falta.</span> Incluir após a frase final</td></tr>
+</tbody>
+</table>
+</div>
+<p class="foot" style="margin-top:14px">Preparado em 03/12/2026 a partir dos áudios de 03/12 e da página Concierge Elite. Nenhum preço, prazo de garantia ou resultado foi estimado.</p>
+</div>
+</section>
+
+<script>
+{
+const s=document.getElementById('wire');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+const narrow=window.innerWidth<=860;
+if(narrow){s.innerHTML=`<line x1="${W/2}" y1="4" x2="${W/2}" y2="${H-4}" stroke="var(--cy)" stroke-width="2"/><circle cx="${W/2}" cy="${H-6}" r="4" fill="var(--cy)"/>`;return;}
+const ys=[1/6,1/2,5/6].map(f=>f*H);
+s.innerHTML=ys.map(y=>`<path d="M0 ${H/2} C ${W*.55} ${H/2}, ${W*.45} ${y}, ${W} ${y}" fill="none" stroke="var(--cy)" stroke-width="2"/><circle cx="${W-4}" cy="${y}" r="4" fill="var(--cy)"/>`).join('');};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
