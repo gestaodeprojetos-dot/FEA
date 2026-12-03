@@ -361,3 +361,4 @@
 - 03/12 12h10 · PLX-1374 · Gabi: depoimento espanhol p/ ADS 026 PLX Latam (só traduzidos da página). Leo aguardando no privado.
 - PLX-1375 (03/12 12h20): criativos vendas e remarketing PLX Latam do Leo aguardando aprovação da Gabi; depois enviar ao Saar. ADS 026 depende do PLX-1374.
 - 03/12 12h40 · PLX-1376: Gabi aprovou criativos PLX Latam exceto ADS 013 Stories (logo na cabeça do Dr.) → ajuste pedido ao Leo; ADS 026 liberado com prints traduzidos. Aguardando 013 e 026 do Leo → enviar tudo ao Saar. MTB-1373 respondido à Automação (listboss FEB, ucifa4pg).
+- 03/12 13h20 · Docs de captação MTB (1E3elO8s…) e MPL (1TYsj5vf…) enviados à Automação (MPL vendas em standby; listboss MTB ok). MTB-1377: Matheus pergunta quais disparos além de 'é hoje' e 'falta 1h' vão à Automação agendar → aguardando Gabi.
