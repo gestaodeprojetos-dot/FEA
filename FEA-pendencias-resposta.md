@@ -359,3 +359,4 @@
 - 03/12 11h05 · MTB-1370 (Gabi: preço das ofertas ucifa4pg x 7oouoway), MPL-1371 (Gabi: sala Zoom aula-zoom-2 = 858 6669 3966?), Copy: promessa "9 técnicas avançadas" MTB (Adri/Matheus) → retornar à Vivi para criar grupos MTB/MPL. COMERCIAL-1372 manual FEP Experience à Sabrina (Paola pediu). André: rota ebook intercorrências (PR 3, 404). Keila no Claude comercial pediu à Gabi simulação de respostas na Clint pela Íris: aguardar Gabi.
 - 03/12 12h05 · Leo (privado 11h58): print de depoimento real em espanhol, preenchimento labial, autorizado, para ADS 026 de vendas (feed e stories): buscando.
 - 03/12 12h10 · PLX-1374 · Gabi: depoimento espanhol p/ ADS 026 PLX Latam (só traduzidos da página). Leo aguardando no privado.
+- PLX-1375 (03/12 12h20): criativos vendas e remarketing PLX Latam do Leo aguardando aprovação da Gabi; depois enviar ao Saar. ADS 026 depende do PLX-1374.
