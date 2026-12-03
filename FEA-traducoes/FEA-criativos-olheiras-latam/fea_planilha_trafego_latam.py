@@ -18,8 +18,10 @@ F = 'https://drive.google.com/file/d/'
 G = 'https://docs.google.com/document/d/'
 
 REF = {
-    'pasta_estaticos': D + '1RibhoTeWsYU5wf4q__1aV_QGXGCia2n4',
-    'pasta_videos': D + '1ZKGD-pQ0iA8FHqx6Ekc8HvIWYeqkfPS3',
+    'pasta_estaticos': D + '1IVCw6Jmf5myUcuSfJuFF5uKligiPm1u9',  # ESTÁTICOS v2 (corrigidas 03-12)
+    'pasta_videos': D + '1mtlacE3-ydOZKGIu5-TTKxIAa-5f9KRU',  # 1. VENDAS / VÍDEOS
+    'pasta_apoio': D + '14Bp8DzePo2r1tB51StP2_kSXyde4UTZw',
+    'pagina_vendas_copy': G + '1_Af60zj_W4Cld_q9JDKi9-ispKT2HUTLqxtw43wHEqg/edit',
     'legenda_es': G + '1Y2j4EnGg4H9n74A947ghMHZ_FU-JiOlKkIEHCT2Vatw/edit',
     'copy_remarketing': G + '1nN9XNZaK536cLA6CDjvqB0qZQMTBIiGfRHiS3q00kpg/edit',
     'copy_estaticos': G + '1jiKpctRIlg3LQHS2coCPLWmEELrSoRK9Z5C-g-gGn6E/edit',
@@ -79,6 +81,18 @@ VIDEOS = [('Ads 16', '11rpcytGMIqX5kG3QS7GeONU1lFwil7_l'), ('Ads 17', '1SoJEDv7h
           ('Ads 25', '1cYjLF-AxMYf6F9dQth_W1NjmwPKP_EGD'), ('Ads 26', '1J2MupmT7oGbmFDChDm7GM9d-_vwRE7oE'), ('Ads 27', '1PtjQkSjQpxZWrZhuZF6vzByBnYLcW4ad'),
           ('Ads 28', '1iza-ggQFdRPRKmE-WFHDpgQTBMLPWNQb'), ('Ads 29', '1J5NrGtb2lveHNd1eWgS6cPtlWcR3FDlC'), ('Ads 30', '1FgPZ5w5Qo_q2h4WeEtUvVxtrF2UQhvey')]
 
+# arquivos já no Drive (ESTÁTICOS v2), lidos do relatório de upload de 03/12
+def _subidos():
+    import re
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'FEA-upload-artes-03-12.md')
+    if not os.path.exists(p):
+        return {}
+    return {m.group(1): m.group(2) for m in re.finditer(r'^\| (FEA-[^|]+?) \| [^|]+ \| `([^`]+)`', open(p, encoding='utf-8').read(), re.M)}
+
+
+SUBIDOS = _subidos()
+FASE2 = {'Ads 08', '[FEED] ADS 08', '[STORIES] ADS 08', 'Ads 31', 'Ads 34'}
+
 MOCKUP = {'Ads 13', 'Ads 14', 'Ads 15', '[FEED] ADS 02', '[STORIES] ADS 01', '[FEED] ADS 09', '[STORIES] ADS 09', '[FEED] ADS 15_V2', '[FEED] ADS 17', 'Ads 34', 'Ads 36'}
 
 
@@ -131,19 +145,28 @@ def main(saida):
     linhas = []
     for br in BR:
         k = chave(br)
-        obs = 'Arte ES pronta: de US$47 por US$19 (60 %). Aguardando upload no Drive.'
-        status = 'Em revisão'
-        if k in MOCKUP:
-            obs += ' Mockup com a capa ES aplicada.'
-        if k in ('[FEED] ADS 05', '[STORIES] ADS 05', '[FEED] ADS 08', '[STORIES] ADS 08'):
-            obs += ' Depoimento em print fica em PT com legenda ES.'
-        linhas.append([status, camp, 'Meta Ads', None, 'Vendas ebook', REF['legenda_es'], REF['pasta_estaticos'], 'pendente: página LATAM (André Vivas)',
-                       nome_latam(br), 'Estático', formato(br), REF['copy_estaticos'], F + BR[br] + '/view', 'pendente (Matheus Saar)', obs])
-    for nome, vid in VIDEOS:
+        nome = nome_latam(br)
+        fid = SUBIDOS.get(nome)
+        if fid:
+            status, link = 'Em revisão', F + fid + '/view'
+            obs = 'Arte ES v2 no Drive (03/12): de US$47 por US$19 (60 %).'
+            if k in MOCKUP:
+                obs += ' Mockup com a capa ES aplicada.'
+            if k in ('[FEED] ADS 05', '[STORIES] ADS 05'):
+                obs += ' Depoimento em print fica em PT com legenda ES.'
+        elif k in FASE2 and formato(br) == 'Feed' or k in ('[STORIES] ADS 08',) or (k == 'Ads 08'):
+            status, link = 'Em produção', REF['pasta_estaticos']
+            obs = 'Fase 2: páginas do livro dentro do mockup ainda em português; não subir no tráfego.'
+        else:
+            status, link = 'A produzir', REF['pasta_estaticos']
+            obs = 'Story ainda não recomposto (só o Feed tem medidas no script); original BR baixado.'
+        linhas.append([status, camp, 'Meta Ads', None, 'Vendas ebook', REF['legenda_es'], link, 'pendente: página LATAM (André Vivas)',
+                       nome, 'Estático', formato(br), REF['copy_estaticos'], F + BR[br] + '/view', 'pendente (Matheus Saar)', obs])
+    for i, (nome, vid) in enumerate(VIDEOS, 1):
         linhas.append(['Em revisão', camp, 'Meta Ads', None, 'Vendas ebook', REF['legenda_es'], REF['pasta_videos'], 'pendente: página LATAM (André Vivas)',
-                       f'FEA-{nome} - PTO-LATAM.mp4', 'Vídeo', 'Vertical', 'Transcrição ES na pasta VÍDEOS', F + vid + '/view', 'pendente (Matheus Saar)',
-                       'Dublado no HeyGen (completed). Falta baixar o mp4 e subir na pasta VÍDEOS; conferir sincronia labial e legenda.'])
-    rotulos = {5: 'Leyenda ES', 6: 'Pasta LATAM', 11: 'Copy ES', 12: 'Original BR'}
+                       f'ADS {i:03d} - Olheiras Latam.mp4', 'Vídeo', 'Vertical', 'Transcrição ES', F + vid + '/view', 'pendente (Matheus Saar)',
+                       f'Versão final da equipe (13/11), dublada do BR {nome}. Conferir sincronia labial e legenda antes de subir.'])
+    rotulos = {5: 'Leyenda ES', 6: 'Abrir arte', 11: 'Copy ES', 12: 'Original BR'}
     for l in linhas:
         ws.append([None] * len(cols))
         r = ws[ws.max_row]
@@ -157,7 +180,7 @@ def main(saida):
 
     rf = wb.create_sheet('Referências')
     cabecalho(rf, ['Item', 'Link'], [44, 70])
-    for nome, chave_ in [('Pasta ESTÁTICOS (LATAM)', 'pasta_estaticos'), ('Pasta VÍDEOS (LATAM)', 'pasta_videos'),
+    for nome, chave_ in [('Pasta ESTÁTICOS v2 (corrigidas 03-12)', 'pasta_estaticos'), ('Pasta VÍDEOS (LATAM)', 'pasta_videos'), ('Artes de apoio LATAM (banner, pop-up, avatar, capas)', 'pasta_apoio'), ('Copy da página de vendas oficial [DEZ-26]', 'pagina_vendas_copy'),
                          ('Legendas dos criativos (ES)', 'legenda_es'), ('Copy dos criativos estáticos PT | ES v3', 'copy_estaticos'), ('Copy dos criativos de remarketing (ES)', 'copy_remarketing'),
                          ('Briefing de criativos e edição de vídeo LATAM', 'briefing_criativos'), ('Criativos Brasil (1. Vendas)', 'pasta_brasil'),
                          ('Planilha modelo Brasil', 'planilha_brasil'), ('Página de vendas Brasil (referência de CTA)', 'cta_brasil')]:
@@ -166,7 +189,7 @@ def main(saida):
     rf.append([])
     rf.append(['Página de vendas LATAM']); celula(rf[rf.max_row][1], 'pendente: André Vivas')
     rf.append(['Checkout Hotmart USD']); celula(rf[rf.max_row][1], 'pendente: gestão')
-    rf.append(['Preço em dólar do ebook']); celula(rf[rf.max_row][1], 'de US$47 por US$19 (60 %), definido em 05/10/2026')
+    rf.append(['Preço em dólar do ebook']); celula(rf[rf.max_row][1], 'US$19 (antes US$47, 60 %), definido em 05/10/2026')
     rf.append(['Upsell (Curso de Relleno Express)']); celula(rf[rf.max_row][1], 'US$97 à vista, definido em 20/10/2026')
 
     cp = wb.create_sheet('Como preencher')

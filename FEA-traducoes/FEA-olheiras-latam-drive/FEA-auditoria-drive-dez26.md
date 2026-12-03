@@ -172,3 +172,16 @@ A pasta EM AJUSTE, a pasta ESTÁTICOS e os vídeos são da equipe e o conector d
 4. **Frente no plano de ação:** o nome do arquivo do criativo (ADS 0NN) deve ser o mesmo `utm_content` na planilha de tráfego; por isso o item 4 é pré-requisito do rastreamento.
 
 Sem métrica, otimização é palpite.
+
+---
+
+## 4. Executado em 03/12/2026 (Claude)
+
+- 1. PÁGINAS: criada `_ARQUIVO ANTIGO (não usar)` (`1OdgGB40kTxsQimPBPcEiB-6Qid5vMIRH`); movidas e renomeadas com "[ANTIGO]" as 3 páginas antigas e as 5 pastas HTML+JSON de 20/10. Ficam só os 4 docs [DEZ-26].
+- ESTÁTICOS: criadas `ESTÁTICOS v2 (corrigidas 03-12)` (`1IVCw6Jmf5myUcuSfJuFF5uKligiPm1u9`, 73 artes) e `v1 13-11 (com defeito, não usar)` (`1sqVySED5fesqihdku6bQl8-bdF2-YRNJ`, vazia, para a equipe arrastar as 56 antigas).
+- 1. VENDAS: criada `VÍDEOS` (`1mtlacE3-ydOZKGIu5-TTKxIAa-5f9KRU`, vazia, para os ADS 001 a 015).
+- 2. ARTES: criada `FEA-Apoio LATAM (03-12)` (`14Bp8DzePo2r1tB51StP2_kSXyde4UTZw`, 6 artes). 5. LOGO: logo subido.
+- 4. TRÁFEGO: planilha de tráfego nova `1J2A1vapVJjrjNxPeWv-8OqMA1Rhi9s6SqnBDBvgWAv4` (98 linhas, link direto de cada arte v2), no lugar da que foi para a lixeira.
+- FEA-Links úteis atualizada no mesmo ID (página oficial, checkout, upsell, gracias, artes v2, apoio, logo, avatar, banner, planilha nova, páginas antigas).
+- ClickUp 86akbf6cr e 86akbf61h e Briefing Reverso apontam para a planilha nova.
+- Não foi possível pelo conector (o Google bloqueia mover arquivo subido por outra pessoa): mover os 56 estáticos antigos, os 15 vídeos, a pasta "EM AJUSTE - Leo" e o xlsx solto da raiz.
