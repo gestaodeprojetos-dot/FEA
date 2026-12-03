@@ -1,6 +1,7 @@
 """Imagens de API de bônus (1080x1080) com a capa real do produto como protagonista, em mockup desenhado
 (notebook ou card com sombra). Nunca IA generativa: só capas e slides reais do Drive.
-Uso: PYTHONPATH=scripts/criativos python3 fea_api_bonus_mockup.py capa.png tipo(notebook|card) "frase do bônus" "nome do produto" saida.png [crop x0,y0,x1,y1]"""
+Uso: PYTHONPATH=scripts/criativos python3 fea_api_bonus_mockup.py capa.png tipo(notebook|card) "frase do bônus" "nome do produto" saida.png [crop x0,y0,x1,y1 ou -] [logo_oficial.png largura]
+Logo oficial do curso (Keila 03/12/2026): pegar na planilha [FEA] Identidade Visuais, pasta "3. ID Produto"; entra abaixo do mockup."""
 import sys, os
 import fea_est_base as EB
 from PIL import Image, ImageDraw, ImageFilter
@@ -41,12 +42,17 @@ def card(img, capa, cx, top, h, r=22):
 if __name__ == '__main__':
     capa, tipo, frase, nome, out = sys.argv[1:6]
     cap = Image.open(capa)
-    if len(sys.argv) > 6: cap = cap.crop(tuple(map(int, sys.argv[6].split(','))))
+    if len(sys.argv) > 6 and sys.argv[6] != '-': cap = cap.crop(tuple(map(int, sys.argv[6].split(','))))
+    lg = None
+    if len(sys.argv) > 8:
+        lg = Image.open(sys.argv[7]).convert('RGBA'); lg = lg.crop(lg.getbbox()); lw = int(sys.argv[8]); lg = lg.resize((lw, int(lw * lg.size[1] / lg.size[0])), Image.LANCZOS)
     W = H = 1080; img = base(W, H); corner(img); logo(img, 210, W // 2, 48, anchor='c')
     y = 168
     seg = [(frase, G, 'ExtraBold')]; draw_rich(img, seg, W // 2, y, 27, 1000, align='c', lh=1.2); y += rich_h(seg, 27, 1000, 1.2) + 26
-    fim = notebook(img, cap, W // 2, int(y), 760) if tipo == 'notebook' else card(img, cap, W // 2, int(y), 560)
+    ch = 560 - (lg.size[1] + 30 if lg else 0)
+    fim = notebook(img, cap, W // 2, int(y), 760) if tipo == 'notebook' else card(img, cap, W // 2, int(y), ch)
     y = fim + 34
+    if lg: img.paste(lg, (W // 2 - lg.size[0] // 2, int(y)), lg); y += lg.size[1] + 30
     for ln in nome.split('|'):  # '|' quebra a linha do nome onde fica mais equilibrado
         seg = [(ln, WH, 'ExtraBold')]; y = draw_rich(img, seg, W // 2, y, 44, 1000, align='c', lh=1.15)
     y += 14
