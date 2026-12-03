@@ -25,7 +25,7 @@ O que já existe na Clint hoje (levantado em 03/12/2026):
 | Funil "COBRANÇAS > Formação especialista em anatomia" | Ativo, etapas: Base, Primeira Abordagem, Follow Up, Aguardando Pagamento, Fechado |
 | Funil "COBRANÇAS > FEB espanhol" | Ativo, mesmas etapas |
 | WhatsApp oficial (API Meta) | "Comercial 2" (final 3325) e "João P novo Clint 6272" |
-| WhatsApp não oficial | "Dr. João novo" (final 5501) e "João Pithon Sabrina" (final 8317) |
+| WhatsApp não oficial | "Dr. João novo" (final 5501, **número escolhido para o agente**) e "João Pithon Sabrina" (final 8317) |
 
 - [ ] Confere? Falta algum funil de cobrança ou algum número? ______
 
@@ -157,7 +157,13 @@ O que já existe na Clint hoje (levantado em 03/12/2026):
 
 ## Bloco 6 · Operação
 
-6.1 Por qual número o agente deve falar? (ver tabela do contexto)
+6.1 Por qual número o agente deve falar?
+> **Definido (03/12/2026): +55 48 8455-5501, canal "Dr. João novo" na Clint** (time Comercial, conexão não oficial, status conectado).
+
+6.1.1 Como esse número leva o nome do Dr. João, o aluno vai entender que a mensagem de cobrança vem dele. É isso mesmo que vocês querem, ou o agente deve se apresentar como "Equipe FEA" falando por esse número?
+>
+
+6.1.2 Quantas conversas por dia esse número já faz hoje, e para quantos alunos inadimplentes por dia o agente vai escrever (mais ou menos)?
 >
 
 6.2 Horário e dias em que o agente pode enviar mensagem:
@@ -186,6 +192,7 @@ O que já existe na Clint hoje (levantado em 03/12/2026):
 - Cobrança sem constrangimento: nunca expor o aluno, ameaçar ou usar tom agressivo (o Código de Defesa do Consumidor, art. 42, proíbe cobrança que exponha ao ridículo ou constrangimento).
 - Nenhuma promessa de resultado clínico e nenhum tom motivacional ou de urgência fabricada.
 - Sempre "para", nunca "pra".
+- O número do agente (final 5501) é uma conexão não oficial, então o envio tem limite de volume: lotes pequenos, intervalo entre mensagens, só horário comercial e nunca disparo em massa. Isso protege o número contra bloqueio pelo WhatsApp.
 - Fase 1 roda em modo copiloto: o agente sugere a mensagem e a classificação, uma pessoa do comercial aprova o envio. Autonomia total só depois de 2 semanas de validação com taxa de erro aceitável.
 
 ---
