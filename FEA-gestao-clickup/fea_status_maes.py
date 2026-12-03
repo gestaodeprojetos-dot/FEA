@@ -9,7 +9,7 @@ def api(m,p,b=None):
             if e.code==429: time.sleep(25); continue
             raise RuntimeError(e.read().decode())
 ANDOU={'fazendo','em revisão','em ajuste','aprovado','feito','revisao','ajustar','complete'}
-FOLDERS={'MEI':'1400270000005281','MPL':'1400270000005294','EEX':'1400270000005322','BF Brasil':'901318759044','BF Latam':'901318793839','MTB':'1400270000003387'}
+FOLDERS={'MEI':'1400270000005281','MPL':'1400270000005294','EEX':'1400270000005322','BF Brasil':'901318759044','BF Latam':'901318793839','MTB':'1400270000003387','MBC':'1400270000005966','MTB0127':'1400270000003732','MPL0127':'1400270000003733'}
 DRY='--dry' in sys.argv; out=[]
 for nm,F in FOLDERS.items():
     for L in api('GET',f'/folder/{F}/list?archived=false')['lists']:
