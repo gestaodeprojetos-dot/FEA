@@ -368,3 +368,4 @@
 - 03/12 14h22 · COMERCIAL-1384/1385: 5 dossiês do comercial (prospecção, engajamento, fechamento, follow-up, relacionamento) no Drive e enviados à Keila com achados; v2 depende de acesso/export da Clint (COMERCIAL-1383, Gabi).
 - 03/12 14h38 · COMERCIAL-1387: a vigia (sessão com Clint conectada pela conta da gestão) assumiu a curadoria das conversas da Clint e a v2 dos dossiês, começando pelo de cobrança. Não duplicar aqui; acompanhar a entrega.
 - 03/12 14h50 · Vídeos de hoje (pasta 11ZcCSSL…) enviados no Edição (Isa e Jaqui). ELITE-1382 item 1 resolvido pela Adri (mantém É hoje e Falta 1h dias 1 e 2; time da Grazi envia nos grupos). Em aberto: disparos pré-matrícula Elite Mentoring. LID 10604576264356 = Grazi.
+- 03/12 15h10 · ELITE-1389: André perguntou da task 17th71z985w (pausada). Respondido; perguntado à Gabi se o formulário de captação do perpétuo segue e o destino. Depois: retornar ao André e ajustar status.
