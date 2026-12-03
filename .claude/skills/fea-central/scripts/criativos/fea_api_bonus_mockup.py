@@ -47,7 +47,11 @@ if __name__ == '__main__':
     seg = [(frase, G, 'ExtraBold')]; draw_rich(img, seg, W // 2, y, 27, 1000, align='c', lh=1.2); y += rich_h(seg, 27, 1000, 1.2) + 26
     fim = notebook(img, cap, W // 2, int(y), 760) if tipo == 'notebook' else card(img, cap, W // 2, int(y), 560)
     y = fim + 34
-    seg = [(nome, WH, 'ExtraBold')]; draw_rich(img, seg, W // 2, y, 44, 940, align='c', lh=1.15); y += rich_h(seg, 44, 940, 1.15) + 14
-    seg = [('Na sua inscrição na ', WH, 'Regular'), ('Formação Especialista em Botox', G, 'SemiBold'), (', com 1 ano de acesso.', WH, 'Regular')]
-    draw_rich(img, seg, W // 2, y, 26, 900, align='c', lh=1.3)
+    for ln in nome.split('|'):  # '|' quebra a linha do nome onde fica mais equilibrado
+        seg = [(ln, WH, 'ExtraBold')]; y = draw_rich(img, seg, W // 2, y, 44, 1000, align='c', lh=1.15)
+    y += 14
+    seg = [('Na sua inscrição na ', WH, 'Regular'), ('Formação Especialista em Botox,', G, 'SemiBold')]
+    y = draw_rich(img, seg, W // 2, y, 26, 1000, align='c', lh=1.3)
+    seg = [('com 1 ano de acesso.', WH, 'Regular')]
+    draw_rich(img, seg, W // 2, y, 26, 1000, align='c', lh=1.3)
     img.save(out); print(out, 'fim do texto em', int(y + rich_h(seg, 26, 900, 1.3)))

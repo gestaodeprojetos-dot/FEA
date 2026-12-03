@@ -19,7 +19,7 @@ dh = int(dw * P.size[1] / P.size[0]); P = P.resize((dw, dh), Image.LANCZOS)
 m = np.array(remove(P, only_mask=True)).astype(np.uint8)
 m = cv2.dilate(m, np.ones((45, 45), np.uint8)); m = cv2.GaussianBlur(m, (0, 0), 28).astype(float) / 255
 yy = np.arange(dh)[:, None] + dy
-m = m * np.clip((ytxt - 30 - yy) / 160, 0, 1)  # dissolve o peito antes do texto
+r = np.clip((ytxt - 20 - yy) / 260, 0, 1); m = m * (r * r * (3 - 2 * r))  # dissolve o peito antes do texto (smoothstep)
 p = np.array(P).astype(float)
 reg = canvas[dy:dy + dh, dx:dx + dw]
 hh, ww = reg.shape[:2]
@@ -29,7 +29,7 @@ reg[:] = reg * (1 - m[:hh, :ww, None]) + p[:hh, :ww] * m[:hh, :ww, None]
 lum = orig.max(axis=2); sat = orig.max(axis=2) - orig.min(axis=2)
 keep = np.clip((lum - bgl - 45) / 50, 0, 1) * 0 + np.clip((sat - 40) / 40, 0, 1)
 keep = np.maximum(keep, np.clip((orig.min(axis=2) - 120) / 60, 0, 1))  # branco do texto
-zona = np.zeros((H, W)); zona[ytxt - 40:, :] = 1; zona[:140, 640:] = 1
+zona = np.zeros((H, W)); zona[ytxt:, :] = 1; zona[:140, 640:] = 1
 keep = cv2.GaussianBlur((keep * zona).astype(np.float32), (0, 0), 1.2)[:, :, None]
 canvas = canvas * (1 - keep) + orig * keep
 R = Image.fromarray(np.clip(canvas, 0, 255).astype(np.uint8))
