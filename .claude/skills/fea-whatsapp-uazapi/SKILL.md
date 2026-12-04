@@ -118,3 +118,6 @@ Reforço (30/11 19h28): mais de uma pessoa marcada na mesma mensagem: cada uma s
 ## Número de quem não está na lista (erro de 01/12)
 
 Antes de marcar alguém fora da lista do CLAUDE.md: info_grupo para ver os membros e detalhes_contato em cada número até achar o nome. Nunca digitar número de memória. Erika Sabino: 5511981426661.
+
+## Alerta de privado (Keila, 04/12)
+Dr. João (5511999694158), Luca (5511960759355), Carol (5521976351409) e Grazi (557598047971) no privado: alerta imediato no Gestão FEA. Luca e Dr. João respondidos direto; Grazi e Carol só recebido, resposta só após validação.

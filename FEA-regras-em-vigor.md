@@ -232,3 +232,5 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
 - Sem 💜 no fim de toda mensagem (Keila, 01/12 16h42).
 - Prazo ao time sem horário: 'vence hoje' (Keila, 01/12 18h04).
 - **Correção pontual de copy (aprendizado com o Matheus, CTX Glabela Latam 01/12):** preço, link ou data se corrige no lugar, só o número, sem bloco de proposta; o formato segue o do doc ("$19,00" onde o doc usa "$29,00"; "US$" só onde o doc já usa); nunca mexer no que não foi pedido (nome do produto, travessão de outro redator, marcadores, pontuação); cuotas e valor mudam juntos no formato original; ler o doc inteiro antes, porque podem conviver dois padrões. Dúvida à Keila (GERAL-1313): bloco de proposta só para reescrita.
+
+- **Alerta de privado dos 4 (Keila, 04/12):** Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (quem, quando, o quê). Luca e Dr. João: respondo direto e conto no alerta o que respondi. Grazi e Carol: só recebido; resposta só com validação da gestão.
