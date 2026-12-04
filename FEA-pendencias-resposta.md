@@ -395,3 +395,4 @@
 - Plantão assumido pela sessão session_0117TgWWSNvsrPePDcYC2P1R (vigia */5 11-22 e */15 0-2,23 UTC; Plano B trig_01M5xwP7NE7iZhzz2a4ridmZ; antigo trig_01YSKpDv6KJ5hQLAjTNfXeX3 desativado). GERAL-1436 avisado no Gestão FEA.
 - Agendamentos que continuam na sessão antiga (disparam lá): 1423 (07/12 9h07), Hotwebinar MTB Latam, aprendizado da Copy, ronda de páginas.
 - 04/12 16h58 · Web: André respondeu a Adri (lp.joaopithon.com.br/feb/vendas/). Resolvido.
+- 04/12 17h12 · DAILY · Adri: doc [MTB JAN/27] 3. Criativos de vendas só com 6 criativos (nunca menos de 20 estáticos). Recebido enviado; agente conferindo com a edição anterior. Responder no Daily com causa e correção.
