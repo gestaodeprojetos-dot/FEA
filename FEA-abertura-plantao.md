@@ -27,7 +27,7 @@ Pendências abertas em 04/12 (17h37 BRT):
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
 - Agendamentos recriados em 04/12 17h38 na sessão session_0117TgWVbWadefrjxFbKBP46 (Plano B trig_01PpuRG8VGJoESkoPmFvbSXV, 1423 trig_01YQH7Ub2JntXxVzqce1UF41, Hotwebinar trig_01Jvfer63UAAqVqQGZPmp47j, Aprendizado Copy trig_01PXfbDumwZ1K1A5zPBZw8Pc, ronda de páginas trig_01CvJAtWJg4cdpQbAYYd4sLi); antigos desativados.
 - Tokens: allowed_warning seven_day avisado no GERAL-1437 (renova 09/12 11h BRT), gravado em .alerta-tokens.
-- Próximo código no Gestão FEA: 1444.
+- Próximo código no Gestão FEA: 1445.
 - Copy (Matheus e Adri, grupo Copy 17h32): validar os 8 módulos da FEB enviados ao André para a página de vendas do Combo 2 em 1 (doc 1xq17RYnmpJto-qmzs9Yb1exP7Wydgt0BWm7yb439FKA) ou incluir a Masterclass em Toxina (9). Se mudar, avisar o André no privado.
 - Regra nova (04/12 17h40): Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (ver CLAUDE.md).
 - Demandas do Luca: separar para a gestão olhar na segunda.
