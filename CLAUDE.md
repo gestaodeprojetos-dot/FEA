@@ -17,6 +17,8 @@ Estrutura projetos em tarefas e microtarefas, trabalha com checklists, framework
 - Progresso: reportar no final, não durante. Em tarefas longas, marcar `--- FEITO: [descrição] ---` ao concluir cada etapa. Vários pedidos simultâneos: listar todos antes de começar e dizer a ordem.
 - Fazer tudo o que der antes de pedir algo a ela. Se dá para entregar 80%, entregar os 80% e pedir só os 20% restantes.
 - Nunca perguntar "quer que eu faça X?" quando X é óbvio e melhora o resultado.
+- **Material recebido (Keila, 29/10/2026):** toda copy, ID visual, link, checkout ou pasta que a Keila mandar para uma demanda vai na hora para a planilha de links úteis do lançamento, na aba certa (procedimento na skill `fea-clickup-ronda`).
+- **Ronda e operação do ClickUp (Keila, 21/10/2026: "não quero que fique me perguntando"):** decidir pelo padrão (skills `fea-clickup-ronda` e `fea-distribuir-datas`), executar e só informar no relatório o que foi feito. Pergunta só quando não há padrão nenhum e a escolha muda o resultado; nesse caso, aplicar a opção mais segura e reversível, registrar no relatório como "decidi X, me avisa se preferir Y", e seguir sem esperar resposta.
 
 ## Disciplina de estilo (toda resposta, sem citar a regra)
 
@@ -67,6 +69,7 @@ Nome de skill não aceita maiúscula nem espaço, então ali o prefixo vai minú
 ## Regras gerais de arquivo
 
 - Nenhum arquivo criado pelo Claude fica fora da pasta de trabalho, organizar por projeto ou pasta, nunca solto.
+- **Doc e planilha entregues saem prontos, sem nota interna** (Keila, 04/12/2026: "a gente sabe que precisa revisar, quero o documento pronto, certinho"). Nada de cabeçalho "🤖 Claude · em revisão", "[A CONFIRMAR]", "para a Gabi/Adri/Keila revisar" dentro do arquivo. Pendência vai no comentário do ClickUp ou no relatório. Dado que ainda não existe (oferta não fechada): trecho só com realce amarelo, sem texto de nota. Doc de URA + SMS leva os áudios da URA (MP3 na pasta `URA + SMS`, linkados no doc).
 - Toda entrega de conteúdo (relatório, planejamento, análise) deve ter também versão HTML interativa quando fizer sentido para apresentação a terceiros (equipe, cliente).
 - Após alteração em página ou LP que vai para o ar: verificar FTP, URL pública, headers de cache, limpar cache CDN se necessário e testar link de CTA, antes de avisar que "está no ar".
 - **Blindar a operação contra erros**: antes de qualquer ação que mexe em serviço ativo (API, webhook, conta, deploy em produção), mapear o estado atual, avaliar risco de quebrar algo funcionando, confirmar com a Keila se a ação afeta serviço ativo e ter plano de rollback. Nunca registrar ou desregistrar contas, números e pixels sem confirmar.
@@ -90,7 +93,7 @@ Se `start_date` conflitar com `due_date` no passado (o ClickUp bloqueia isso sem
 Quando pedido para montar do zero a estrutura de um novo lançamento no ClickUp espelhando um lançamento anterior:
 
 1. **Backlog e sprints no ClickUp:** mesma estrutura de tarefas-mãe e subtarefas do modelo anterior, com datas obrigatórias (início e fim), sem alocar responsáveis na fase de validação, sem inventar informação. Se faltar dado, perguntar antes de assumir.
-2. **Planilha de links úteis** (Google Sheets) espelhando o modelo anterior, por setor (tráfego, web, criativos, automação), com UTMs copiados do evento anterior.
+2. **Planilha de links úteis** em Google Planilhas nativa, **nunca arquivo .xlsx** (Keila, 24/11/2026: todo mundo precisa conseguir mexer), espelhando o modelo anterior, por setor (tráfego, web, criativos, automação), com UTMs copiados do evento anterior.
 3. **Pasta no Google Drive** espelhando a estrutura padrão de lançamento, com doc de briefing preenchido e guia com QR central.
 4. Depois de criar a v1, esperar o pedido de "v2 melhorada": mesmas demandas, extras que gestão de projetos sênior julgar necessários, dependências entre tarefas e melhoria visual da planilha.
 5. Nome da pasta é o nome do evento. Colunas do backlog: manter "Data de Início" sempre preenchida, adicionar "Comentários", remover "Prioridade".
@@ -144,7 +147,7 @@ Profissional médico-científico, com peso de autoridade clínica. Didático mas
 
 1. Nunca prometer resultado estético garantido (regulatório CFM/CFO/CFBM).
 2. Nunca usar imagem de paciente sem autorização (TCLE robusto). **Vídeos e imagens que a Keila envia já têm autorização de imagem** (Keila, 09/10/2026): não alertar sobre TCLE nesses arquivos.
-3. Nunca mencionar marca específica de ácido hialurônico ou toxina sem aprovação.
+3. Nunca mencionar marca específica de ácido hialurônico ou toxina sem aprovação. **Aprovado (Keila, 02/12/2026):** nos criativos da Masterclass em Toxina pode citar as marcas de toxina (por exemplo "De Letybo a Dysport"), não precisa alertar.
 4. Nunca minimizar risco de procedimento ("é fácil", "qualquer um faz").
 5. Nunca direcionar conteúdo técnico-cirúrgico para leigo (risco de auto-aplicação).
 6. Nunca usar mídia de cadáver fresco em conteúdo público sem disclaimer (público técnico fechado é permitido).
@@ -169,6 +172,8 @@ Todo documento, slide, relatório, HTML, PDF, banner, social, email ou material 
 
 **Princípios:** premium e clean, muito espaço em branco, hierarquia clara, sem gradientes berrantes ou 3D, médico-científico, sem emoji em slides científicos (permitido em relatórios internos), lavanda como respiro, vermelho só para crítico, bordas suaves (`border-radius: 8-12px`), tabelas com header roxo e texto branco.
 
+**Lançamento com identidade própria (Keila, 20/10/2026):** cada lançamento tem sua própria identidade visual, e as peças daquela campanha seguem a marca dela, não a paleta acima. Exemplo: a Black Friday Vitalícia usa preto e dourado. Ao conferir arte de lançamento, nunca apontar cor ou fonte da campanha como erro; a paleta FEA acima vale para material institucional e documentos.
+
 **Deprecated (não usar):** terracota `#B25A32`, ardósia `#3F4E4F`, fontes Archivo, Alga, Inter e Roboto, verdes, dourados.
 
 **Referência visual canônica:** `dash-mini-clickup-15dias.html` (hero gradient roxo para azul-violeta, cards brancos radius 8-12px, chips pill, mockup WhatsApp com header roxo).
@@ -183,24 +188,15 @@ Todo documento, slide, relatório, HTML, PDF, banner, social, email ou material 
 
 **Lead magnets:** Masterclass em Anatomia (gratuita, capta para FEA) · Masterclass em Toxina Botulínica (recorrente, capta para FEB) · Masterclass em Fios de PDO · CPX/MEP (captura) · Ebooks perpétuos
 
-## Calendário anual (última versão conhecida, 2026, confirmar a cada retomada)
+## Calendário anual (versão de 27/10/2026, confirmar a cada retomada)
 
-**1º semestre**
-- Jan: Captação Masterclass Toxina (05 a 12/01), Downsell 12/01, Vendas FEB (12 a 14/01) · Congresso CIOSP SP (28 a 31/01)
-- Fev: Captação Imersão Full Face menor que 5ml (15/01 a 09/02), Imersão (09 e 10/02) · Vendas Pós-Graduação (10 a 18/02) · Captação Toxina (18 a 23/02), Vendas FEB (23 a 25/02)
-- Mar e Abr: Congresso SBTI SP (20/03) · Congresso AMWC Mônaco (26/03 a 05/04) · Captação Full Face maior que 10ml (09/03 a 07/04), Imersão (07 e 08/04), Vendas FEP (08 a 15/04) · Captação Toxina (08 a 13/04), Vendas FEB (13 a 15/04) · Congresso Neotox Tec Ribeirão Preto (24 e 25/04)
-- Mai: Captação PSP (13/04 a 05/05), Imersão PSP (05 a 07/05), Vendas FEP (07 a 13/05) · FEP Experience 8 (16 e 17/05) · Captação Toxina (13 a 18/05), Vendas FEB (18 a 20/05) · Congresso Full Face SP (27 a 30/05)
-- **Jun: Congresso AMWC Brazil SP (17 a 19/06) · FEP Experience 9 (27 e 28/06) · Captação Masterclass Anatomia (25/05 a 02/06), Masterclass ao vivo em 02/06 (Zoom, 20h), Vendas FEA (02 a 04/06)**
+Calendário completo do 2º semestre de 2026 e de todo 2027, agrupado por lançamento: `FEA-gestao-clickup/FEA-calendario-2026-2027.md` (fonte: documentos de calendário da Keila, 28/10/2026, montados a partir da agenda oficial do Luca Yu).
 
-**2º semestre**
-- Jul: Imersão IFF5 (21 e 22/07), Vendas FEP (22 a 29/07)
-- Ago: FEP Experience 10 (29 e 30/08) · Captação Toxina (03 a 12/08), Masterclass Toxina (11 e 12/08), Vendas FEB (11 a 13/08) · Captação IFF10 (17/08 a 16/09)
-- Set: Imersão IFF10 (15 e 16/09), Vendas FEP (16 a 24/09) · Captação Black Friday (29/09 a 21/10)
-- Out: FEP Experience 11 (17 e 18/10) · Congresso Elite Injectors (10 e 11/10) · **Vendas Black Friday (20/10 a 20/11), Black Friday Vitalícia (20/10)**
-- Nov: FEP Experience 12 (28 e 29/11) · Congresso Elite Injectors (07 e 08/11) · Captação Masterclass Toxina (23/11 a 02/12)
-- **Dez: Masterclass Toxina (01 e 02/12), Vendas FEB (01 a 03/12) · Captação Masterclass Anatomia (07 a 16/12), Masterclass Anatomia (15 e 16/12), Vendas FEA (15 a 17/12)**
+**Resto de 2026:** Vendas Black Friday (20/10 a 19/11) · Elite Injectors Congress (01 e 02/11) · Masterclass Toxina 09/11 (captação 02 a 09/11, vendas FEB 09 a 11/11) · Reabertura Black Friday Vitalícia (24/11) · FEP Experience 12 (28 e 29/11) · Masterclass Anatomia 15/12 (captação 07 a 15/12, vendas FEA 15 a 17/12).
 
-O FEA (curso de Anatomia) tem 2 grandes lançamentos por ano, início de junho e meio de dezembro. A estratégia de nutrição contínua (email e WhatsApp) existe para preencher o vazio entre eles. Datas mudam ano a ano, sempre pedir o planejamento anual atualizado antes de montar peça com data.
+**2027 em uma linha:** 14 lançamentos Brasil (masterclasses de Toxina, Bioestimulador, Intercorrências, Preenchimento Labial, Rinomodelação e Anatomia, quatro delas emendadas num Desafio que vende FEP), 11 masterclasses Latam (segunda-feira), FEPX (12 e 13/03 e 15 e 16/10), Curso Presencial Full Face Demonstrativo (5 sábados), Elite Injectors Congress (21 e 22/08) e Black Friday (captação 28/09, Vitalícia 19/10, vendas até 17/11, reabertura 24/11). Captação e vendas de 2027 são previsão pelo padrão de 2026, a validar com o Luca.
+
+O FEA (curso de Anatomia) teve 2 lançamentos em 2026 (junho e dezembro); **em 2027 tem um só, em setembro** (Masterclass 27/09, vendas 27 a 29/09). A nutrição contínua (email e WhatsApp) existe para preencher o vazio entre eles. Datas mudam ano a ano, sempre pedir o planejamento atualizado antes de montar peça com data.
 
 ## Equipe FEA: 30 pessoas em 7 times
 
@@ -233,6 +229,7 @@ Confirmar se ainda está atual antes de contato direto, o time muda com o tempo.
 | Conteúdo médico e científico | Francine Almeida e equipe médica |
 | Comercial e vendas | Sabrina Ullrich |
 | Suporte do aluno | Graziele Almeida |
+| Zoom das lives (criar sala, link, conferir no dia) | Gabriela Borges (desde 16/11/2026, antes era a Grazi) |
 | Eventos presenciais | Erika Cabral (freela) |
 | RH e financeiro | Leticia Moura |
 
@@ -385,6 +382,7 @@ O bloco de código acima usa travessão como separador visual do gabarito impres
 # COMO RETOMAR CONTEXTO EM NOVA SESSÃO
 
 1. Ler este arquivo inteiro antes de qualquer produção para o cliente FEA.
+   Em seguida, a skill `fea-central` (`.claude/skills/fea-central/SKILL.md`) é o índice de tudo o que o Claude sabe fazer na FEA: diz qual skill usar para cada pedido e guarda as receitas e scripts que não têm skill própria.
 2. Confirmar com a Keila: calendário atualizado do ano corrente (as datas aqui são a última versão conhecida, não necessariamente as vigentes), equipe atual (nomes mudam), gaps pendentes de dados do comercial (histórico mostra pendências recorrentes em datas de vencimento aluno a aluno, tabela de preços e cupons, política de renovação).
 3. Nunca inventar preço, data, nome de pessoa ou número de aluno, perguntar ou pedir a fonte.
 4. Se o projeto envolver ActiveCampaign ou funil de email, perguntar se já existe documento ou URL de estratégia publicado antes de recriar do zero.
