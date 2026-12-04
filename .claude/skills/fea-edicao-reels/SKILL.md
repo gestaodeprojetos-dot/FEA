@@ -128,6 +128,10 @@ Planilha `1RYzwrbbCFZCTVZ-pJosMhDpwNdSDLoFEZVHpIQjWzNQ`, aba EDIÇÕES. Atualiza
 
 Atualizar com `python3 FEA-edicao-videos/fea_atualizar_planilha.py append ...` (mesmas chaves do Drive, escopo `spreadsheets`). Links sempre clicáveis: a planilha vai para quem posta nas redes.
 
+## Versão em espanhol de vídeo já editado
+
+Quando a Keila pede "a mesma edição, dublada e legendada em espanhol" de um criativo já editado: usar `FEA-edicao-videos/fea_versao_espanhol.py` (fluxo no docstring: HeyGen só áudio, alinhar palavras, analisar trilhas de texto, preencher `traducoes`, renderizar). Detalhes em `FEA-padrao-edicao-videos.md`.
+
 ## Armadilhas
 
 - Nunca `pkill -f`/`pgrep -f` com o nome do script dentro do mesmo comando: casa com o próprio shell e mata a sessão. Pegar o PID com `ps -eo pid,args` e dar `kill PID`.

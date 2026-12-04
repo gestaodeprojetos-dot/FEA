@@ -57,3 +57,13 @@ As referências analisadas foram as pastas de setembro "2- Full face 3ml", "4- F
 5. Revisão da Keila, correções, render final e envio para a pasta de destino no Drive.
 
 Passo a passo completo na skill `.claude/skills/fea-edicao-reels/SKILL.md`.
+
+## Versão em espanhol de criativo já editado (04/12/2026)
+
+Pedido da Keila: "a mesma edição, só que dublado e legendado em espanhol" (criativos do ebook de intercorrências, editados por designer, voz do Dr. em off).
+
+- Dublagem: HeyGen `create_video_translation` sobre o vídeo editado, Spanish, só áudio, sem duração dinâmica (mantém o tempo da edição).
+- Todo texto em português sobreposto (título, legenda, pílulas laranja, rótulos e cartelas dos casos clínicos, CTA) é removido quadro a quadro e redesenhado em espanhol no mesmo estilo e posição. Remoção usa o quadro do bruto alinhado por homografia quando é filmagem e inpainting em fundo liso ou desfocado.
+- Legenda em espanhol segue a posição da legenda original em cada quadro, com as mesmas palavras de destaque em laranja.
+- Script: `fea_versao_espanhol.py` (`palavras`, `analisar`, `renderizar`; instruções no topo do arquivo). Saída H.264 CRF 18, AAC 192k.
+- Capa do ebook e textos dentro das páginas filmadas ficam em português (fazem parte da filmagem).
