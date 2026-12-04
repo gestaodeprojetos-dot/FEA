@@ -1,0 +1,320 @@
+{
+ "ffmpeg": "/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+ "fontes": "/tmp/claude-0/s/858958642485/scratchpad/fonts/exo",
+ "logo_claro": "/tmp/claude-0/s/858958642485/scratchpad/plx/ref/PLX LATAM - Logo - claro.png",
+ "brutos": "/tmp/claude-0/s/858958642485/scratchpad/plx/brutos",
+ "transcricoes": "/tmp/claude-0/s/858958642485/scratchpad/plx/tr",
+ "saida": "/tmp/claude-0/s/858958642485/scratchpad/plx/saida",
+ "broll": {
+  "anatomia": [
+   "IMG_6682",
+   1.5,
+   13.0,
+   0.6
+  ],
+  "tecnica": [
+   "IMG_6680",
+   0.2,
+   10.5,
+   0.6
+  ],
+  "produto": [
+   "IMG_6674",
+   38.3,
+   44.4,
+   0.62
+  ],
+  "natural": [
+   "IMG_6671",
+   0.0,
+   3.4,
+   0.56
+  ],
+  "reo_alto": [
+   "/tmp/claude-0/s/858958642485/scratchpad/plx/reo/clip_alto.mp4",
+   0.0,
+   8.0,
+   0.55,
+   "Alto G’"
+  ],
+  "reo_moderado": [
+   "/tmp/claude-0/s/858958642485/scratchpad/plx/reo/clip_moderado.mp4",
+   0.0,
+   8.0,
+   0.52,
+   "Moderado G’"
+  ],
+  "reo_baixo": [
+   "/tmp/claude-0/s/858958642485/scratchpad/plx/reo/clip_baixo.mp4",
+   0.0,
+   8.0,
+   0.42,
+   "Baixo G’"
+  ]
+ },
+ "videos": [
+  {
+   "id": "IMG_6669",
+   "nome": "PLX - Criativo 01 - Produto certo para o labio",
+   "headline": "Como escolher o|{produto certo}|para o lábio?",
+   "remover": [
+    [
+     36.0,
+     37.83
+    ]
+   ],
+   "trocar_palavras": [
+    [
+     34.6,
+     41.5
+    ]
+   ],
+   "remover_legenda": [
+    [
+     35.97,
+     37.84
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6671",
+   "nome": "PLX - Criativo 02 - O mais procurado da agenda",
+   "headline": "O procedimento|{mais procurado}|da sua agenda",
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     13.9,
+     18.9,
+     "anatomia"
+    ],
+    [
+     22.16,
+     23.75,
+     "reo_moderado"
+    ],
+    [
+     23.75,
+     26.6,
+     "reo_alto"
+    ],
+    [
+     26.6,
+     28.48,
+     "reo_baixo"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6672",
+   "nome": "PLX - Criativo 03 - Nao e tao simples",
+   "headline": "Preenchimento labial|{não é tão simples}|quanto parece",
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     26.4,
+     30.3,
+     "tecnica"
+    ],
+    [
+     31.52,
+     34.4,
+     "reo_moderado"
+    ],
+    [
+     37.85,
+     42.3,
+     "anatomia"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6673",
+   "nome": "PLX - Criativo 04 - Bico de pato",
+   "headline": "{Bico de pato}|começa na escolha|do produto",
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     5.88,
+     11.38,
+     "reo_baixo"
+    ],
+    [
+     11.56,
+     18.16,
+     "reo_alto"
+    ],
+    [
+     31.9,
+     36.1,
+     "anatomia"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6674",
+   "nome": "PLX - Criativo 05 - O que tem em comum",
+   "headline": "O que esses|preenchedores têm|{em comum?}",
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     10.13,
+     13.61,
+     "reo_moderado"
+    ],
+    [
+     19.9,
+     22.4,
+     "anatomia"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6676",
+   "nome": "PLX - Criativo 06 - Naturalidade e tan delta",
+   "headline": "Naturalidade no lábio|se mede no {tan delta}",
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     13.61,
+     17.21,
+     "reo_baixo"
+    ],
+    [
+     17.21,
+     20.95,
+     "reo_moderado"
+    ],
+    [
+     28.3,
+     31.0,
+     "tecnica"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6677",
+   "nome": "PLX - Criativo 07 - Qual preenchedor escolher",
+   "headline": "{Qual preenchedor}|escolher para o lábio?",
+   "rotulos": [
+    [
+     0,
+     3.4,
+     "p"
+    ]
+   ],
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     7.8,
+     11.4,
+     "reo_alto"
+    ],
+    [
+     17.76,
+     22.04,
+     "reo_baixo"
+    ],
+    [
+     25.3,
+     28.9,
+     "reo_moderado"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6678",
+   "nome": "PLX - Criativo 08 - Reologia do preenchedor",
+   "headline": "Você sabe ler a|{reologia} do seu|preenchedor?",
+   "rotulos": [
+    [
+     0,
+     5.3,
+     "p"
+    ]
+   ],
+   "remover": [
+    [
+     18.22,
+     21.56
+    ]
+   ],
+   "trocar_palavras": [
+    [
+     16.0,
+     23.0
+    ]
+   ],
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     7.8,
+     10.9,
+     "reo_moderado"
+    ],
+    [
+     11.0,
+     14.45,
+     "reo_alto"
+    ],
+    [
+     28.7,
+     32.1,
+     "tecnica"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6679",
+   "nome": "PLX - Criativo 09 - Agulha ou canula",
+   "headline": "{Agulha ou cânula}|no lábio?",
+   "correcoes": [
+    [
+     "\\bdestravar meu\\b",
+     "destravar no"
+    ]
+   ],
+   "max_splits": 3,
+   "intervalo_split": 4,
+   "split": [
+    [
+     36.0,
+     38.6,
+     "anatomia"
+    ],
+    [
+     38.8,
+     41.35,
+     "reo_moderado"
+    ]
+   ]
+  },
+  {
+   "id": "IMG_6680",
+   "nome": "PLX - Criativo 10 - Bolus ou continuo",
+   "headline": "{Bolus} ou|preenchimento|contínuo?",
+   "max_splits": 3,
+   "intervalo_split": 4
+  },
+  {
+   "id": "IMG_6682",
+   "nome": "PLX - Criativo 11 - Arterias labiais",
+   "headline": "Onde passam as|{artérias labiais?}"
+  }
+ ],
+ "produto_permitido": [
+  "IMG_6674",
+  "IMG_6676",
+  "IMG_6677",
+  "IMG_6678"
+ ],
+ "transcricoes_frases": "/tmp/claude-0/s/858958642485/scratchpad/plx/trfr",
+ "som": "/tmp/claude-0/s/858958642485/scratchpad/plx/som",
+ "trilha_db": -31
+}
