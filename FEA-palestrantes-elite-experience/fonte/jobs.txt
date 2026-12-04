@@ -1,0 +1,16 @@
+C todos Todos os palestrantes
+L todos Todos os palestrantes
+C joao Dr. João Pithon
+C luca Luca Yu
+C alessandra Dra. Alessandra Heinzen
+C priscilla Priscilla Toledo
+C rodrigo Rodrigo Grossi
+C flavio Flávio Gonssa
+C vitor Vitor Natal
+L joao Dr. João Pithon
+L luca Luca Yu
+L alessandra Dra. Alessandra Heinzen
+L priscilla Priscilla Toledo
+L rodrigo Rodrigo Grossi
+L flavio Flávio Gonssa
+L vitor Vitor Natal
