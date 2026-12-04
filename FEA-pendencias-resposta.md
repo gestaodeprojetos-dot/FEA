@@ -390,3 +390,7 @@
 - Matheus segura os disparos manuais da Master Bio até ter os bônus confirmados. Prazo: segunda, 07/12.
 - Perguntado ao Luca no privado em 04/12 12h39. Se não responder, cobrar o Luca na segunda de manhã e avisar o Matheus.
 - Também aguardando do Luca: bônus da pré-matrícula do Elite Mentoring (R$ 1.000) e valor/checkout/narrativa do downsell Elite Injectors 2027 (sábado 14h15).
+
+## 04/12 15h02 · Troca de plantão
+- Plantão assumido pela sessão session_0117TgWWSNvsrPePDcYC2P1R (vigia */5 11-22 e */15 0-2,23 UTC; Plano B trig_01M5xwP7NE7iZhzz2a4ridmZ; antigo trig_01YSKpDv6KJ5hQLAjTNfXeX3 desativado). GERAL-1436 avisado no Gestão FEA.
+- Agendamentos que continuam na sessão antiga (disparam lá): 1423 (07/12 9h07), Hotwebinar MTB Latam, aprendizado da Copy, ronda de páginas.
