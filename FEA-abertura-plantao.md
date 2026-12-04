@@ -25,9 +25,9 @@ Pendências abertas em 04/12 (17h37 BRT):
 - Adri (Copy): avisar que as tasks de comunicações de onboarding (D0, D+2, D+5) do Ebook Intercorrências Latam foram arquivadas; criar task de copy de capa, descrição e mensagem de grupo cheio para os perpétuos Ebook Intercorrências e Olheiras; conferir os comentários dela nas tasks de hoje no ClickUp.
 - GERAL-1434 (áudios da Keila): itens 2, 5, 6 e 7 em aberto (task do Leo GERAL-1417, alinhamentos com a Gabi, 21 tasks de revisão, conferir comercial e dossiê).
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
-- AGENDAMENTOS PRESOS À SESSÃO ANTERIOR (session_0117TgWWSNvsrPePDcYC2P1R): recriar nesta sessão com o mesmo prompt e horário (ler com get_trigger) e desativar os antigos: trig_01EfL1aUSfbtkWi6Fq5W6Drm (1423, 07/12 12:07Z), trig_01CzhDteQUQjWFiGq8DFmaKA (Hotwebinar MTB Latam), trig_017eMCLeTbyAGo85VkmUYxmf (Aprendizado Copy), trig_01KwXx3Tt4MANj1xHKzZgwps (ronda de páginas).
-- Tokens: aviso ⚠️ allowed_warning seven_day já dado no GERAL-1437 (renova 09/12 11h BRT); gravar esse estado em .alerta-tokens para não repetir.
-- Próximo código no Gestão FEA: GERAL-1440 (1439 = aviso da troca).
+- Agendamentos recriados em 04/12 17h38 na sessão session_0117TgWVbWadefrjxFbKBP46 (Plano B trig_01PpuRG8VGJoESkoPmFvbSXV, 1423 trig_01YQH7Ub2JntXxVzqce1UF41, Hotwebinar trig_01Jvfer63UAAqVqQGZPmp47j, Aprendizado Copy trig_01PXfbDumwZ1K1A5zPBZw8Pc, ronda de páginas trig_01CvJAtWJg4cdpQbAYYd4sLi); antigos desativados.
+- Tokens: allowed_warning seven_day avisado no GERAL-1437 (renova 09/12 11h BRT), gravado em .alerta-tokens.
+- Próximo código no Gestão FEA: GERAL-1441 (1439 = aviso da troca; 1440 = plantão retomado).
 - Copy (Matheus e Adri, grupo Copy 17h32): validar os 8 módulos da FEB enviados ao André para a página de vendas do Combo 2 em 1 (doc 1xq17RYnmpJto-qmzs9Yb1exP7Wydgt0BWm7yb439FKA) ou incluir a Masterclass em Toxina (9). Se mudar, avisar o André no privado.
 - Regra nova (04/12 17h40): Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (ver CLAUDE.md).
 - Demandas do Luca: separar para a gestão olhar na segunda.
