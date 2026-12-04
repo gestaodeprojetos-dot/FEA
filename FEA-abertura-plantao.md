@@ -13,7 +13,7 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
    Prompt de cada um: "Vigia do plantão FEA (CLAUDE.md da FEA). Ler /home/user/FEA/.vigia-ultimo, rodar mcp__WhatsApp_FEA_uazapi__novidades desde esse horário (grupos e privados da lista), responder/encaminhar conforme as regras do CLAUDE.md (recebido na hora, Luca prioridade, rascunhos no Gestão FEA quando a regra pedir) e gravar o UTC atual em .vigia-ultimo. Sem novidade: uma linha só."
 3. Se `.vigia-ultimo` não existir, rode as novidades desde o horário em que a sessão anterior foi encerrada (a Keila informa) e responda o que ficou parado.
 4. Leia `FEA-pendencias-resposta.md` e siga com as pendências abertas.
-5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_01M5xwP7NE7iZhzz2a4ridmZ) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
+5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_018fppWbZMgjuEhcKtF5scko) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
 6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
 Pendências abertas em 04/12 (20h38 BRT):
@@ -25,9 +25,9 @@ Pendências abertas em 04/12 (20h38 BRT):
 - Adri (Copy): avisar que as tasks de comunicações de onboarding (D0, D+2, D+5) do Ebook Intercorrências Latam foram arquivadas; criar task de copy de capa, descrição e mensagem de grupo cheio para os perpétuos Ebook Intercorrências e Olheiras; conferir os comentários dela nas tasks de hoje no ClickUp.
 - GERAL-1434 (áudios da Keila): itens 2, 5, 6 e 7 em aberto (task do Leo GERAL-1417, alinhamentos com a Gabi, 21 tasks de revisão, conferir comercial e dossiê).
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
-- AGENDAMENTOS PRESOS À SESSÃO ANTERIOR (session_0117TgWVbWadefrjxFbKBP46): recriar nesta sessão com o mesmo prompt e horário (ler com get_trigger) e desativar os antigos: Plano B trig_01PpuRG8VGJoESkoPmFvbSXV, 1423 trig_01YQH7Ub2JntXxVzqce1UF41, Hotwebinar trig_01Jvfer63UAAqVqQGZPmp47j, Aprendizado Copy trig_01PXfbDumwZ1K1A5zPBZw8Pc, ronda de páginas trig_01CvJAtWJg4cdpQbAYYd4sLi. O Plano B é religado pelo passo 5.
+- AGENDAMENTOS PRESOS À SESSÃO ANTERIOR (session_0117TgWVbWadefrjxFbKBP46): recriar nesta sessão com o mesmo prompt e horário (ler com get_trigger) e desativar os antigos: Plano B trig_018fppWbZMgjuEhcKtF5scko, 1423 trig_01EFBFAhJUp83BbHqmsNNkeu, Hotwebinar trig_01LZ45G3TXePEyP4YokaLea8, Aprendizado Copy trig_01YUF9gPv8As2GyF7MPM16jp, ronda de páginas trig_01Tqw6PUozjvDrWDajjk9oCZ (ids atuais, sessão session_0117TgWWsM6wshnnQohaSqhM; os antigos foram desativados). O Plano B é religado pelo passo 5.
 - Tokens: allowed_warning seven_day avisado no GERAL-1437 (renova 09/12 11h BRT), gravado em .alerta-tokens.
-- Próximo código no Gestão FEA: 1448 (1447 = aviso da troca).
+- Próximo código no Gestão FEA: 1449 (1448 = plantão retomado na sessão session_0117TgWWsM6wshnnQohaSqhM, 04/12 20h40).
 - Copy (Matheus e Adri, grupo Copy 17h32): validar os 8 módulos da FEB enviados ao André para a página de vendas do Combo 2 em 1 (doc 1xq17RYnmpJto-qmzs9Yb1exP7Wydgt0BWm7yb439FKA) ou incluir a Masterclass em Toxina (9). Se mudar, avisar o André no privado.
 - Regra nova (04/12 17h40): Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (ver CLAUDE.md).
 - Combo 2 em 1 (Master Bio 12/26): André prevê a página de vendas entre 04/12 e 05/12 (tokens da conta dele renovam sáb 12h); bônus da FEB = os da /feb/vendas/ (Adri) e 8 módulos da Hotmart já repassados a ele. Quando ele mandar a prévia: conferir (fea-revisor-paginas) e levar à Gabi (BIO-1443).
