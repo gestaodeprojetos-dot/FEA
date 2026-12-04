@@ -401,3 +401,4 @@
 - 04/12 17h35 · André: 8 módulos da FEB (Hotmart) enviados no privado. Copy (Matheus e Adri) perguntada no grupo Copy se valida ou inclui Masterclass em Toxina (9). Ao responderem: avisar o André se mudar.
 
 - 04/12 17h43 · Gabi (Gestão FEA 17h41): "página de vendas do combo FEB+FEBIO tá pronta?" · BIO-1442: não está (rota 404, task 17th71zbc4u atrasada, módulos em validação na Copy, bônus com o Luca, vídeo fora). Pedida ao André no privado a previsão da prévia · quando ele responder, levar à Gabi no Gestão FEA.
+- 04/12 17h58 · André (privado 17h56): Combo vendas pronta entre hoje e 05/12; tokens da conta da empresa renovam sáb 12h; depois sobe Obrigado Ebook Intercorrências, nova MTB Latam, captura e pesquisa, pesquisa nova MTB BR, CTX migração vendas e pesquisa, vendas e onboarding Combo. Respondido; BIO-1443 à Gabi; comentário na task 17th71zbc4u. Aguardando link da prévia para conferir (fea-revisor-paginas).
