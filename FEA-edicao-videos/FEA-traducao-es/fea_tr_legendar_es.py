@@ -1,6 +1,6 @@
 """Aplica titulo, legendas karaoke, rotulos G' e pilula final em espanhol sobre o video limpo.
 uso: render.py NN  (usa clean/NN.mp4, clean/NN.mp4.info.json, es/NN.mp4, tr/NN.json, code/cfg.json)"""
-import sys, json, re, subprocess, numpy as np, cv2
+import os, sys, json, re, subprocess, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FF="/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2"
 B="/tmp/claude-0/s/633295769654/scratchpad/plx/"
@@ -22,6 +22,7 @@ for k,inf in enumerate(INFO[:300]):
         if k<=max(head_end,head_ini)+6: head_end=k; head_lines.append(hs)
     elif head_ini is not None and k>head_end+6: break
 if head_ini is None: head_ini=0
+head_ini=CFG.get("head_ini",2)  # fade do titulo original comeca no quadro 2
 # linhas do titulo: centros y (mediana das linhas no quadro com mais linhas)
 best=max(head_lines,key=len) if head_lines else []
 hy=sorted([c[1]+c[3]/2 for c in best])
@@ -118,6 +119,15 @@ for k in range(len(INFO)):
     prv=next((INFO[j]["labels"] for j in range(k-1,max(-1,k-25),-1) if INFO[j]["labels"]),None)
     nxt=next((INFO[j]["labels"] for j in range(k+1,min(len(INFO),k+25)) if INFO[j]["labels"]),None)
     if prv and nxt and abs(prv[0][2]-nxt[0][2])<8 and abs(prv[0][1]-nxt[0][1])<8: INFO[k]["labels"]=prv
+# rampa de fade nas bordas dos rotulos (quadros de transicao com rotulo semitransparente)
+EXT={}
+for k in range(len(INFO)):
+    if INFO[k]["labels"]: continue
+    for d in range(1,6):
+        for j in (k+d,k-d):
+            if 0<=j<len(INFO) and INFO[j]["labels"] and not EXT.get(k):
+                EXT[k]=[L+[min(1,2*(1-d/6))] for L in INFO[j]["labels"]]
+for k,v in EXT.items(): INFO[k]["labels"]=v
 pills=[(k,i["pill"]) for k,i in enumerate(INFO) if i["pill"]]
 maxred=max([p[4] for _,p in pills]) if pills else 1
 maxw=max([p[2] for _,p in pills]) if pills else 1
@@ -134,6 +144,9 @@ def pill_img(p,frac,k):
     return im,x+w/2-ww/2,y
 # ---------- loop ----------
 dec=subprocess.Popen([FF,"-nostdin","-v","error","-i",B+f"clean/{n}.mp4","-f","rawvideo","-pix_fmt","rgb24","-"],stdout=subprocess.PIPE)
+# trecho inicial limpo com mascara fixa do titulo (fade de entrada)
+HSTOP=int(open(B+f"clean/{n}_head.stop").read()) if os.path.exists(B+f"clean/{n}_head.stop") else -1
+hdec=subprocess.Popen([FF,"-nostdin","-v","error","-i",B+f"clean/{n}_head.mp4","-f","rawvideo","-pix_fmt","rgb24","-"],stdout=subprocess.PIPE) if HSTOP>=0 else None
 out=B+f"final/{n}.mp4"
 frames=None
 if prev: frames=set(int(x) for x in sys.argv[sys.argv.index("--preview")+1].split(","))
@@ -144,6 +157,9 @@ else:
 k=0
 while True:
     buf=dec.stdout.read(W*H*3)
+    if hdec is not None and k<=HSTOP:
+        hb=hdec.stdout.read(W*H*3)
+        if len(hb)==W*H*3: buf=hb
     if len(buf)<W*H*3: break
     if prev and k not in frames: k+=1; continue
     fr=Image.frombuffer("RGB",(W,H),buf).convert("RGBA")
@@ -151,9 +167,13 @@ while True:
     if HEAD is not None and head_ini<=k<=head_end:
         al=min(1,(k-head_ini+1)/6,(head_end-k+1)/6)
         fr=Image.alpha_composite(fr,HEAD if al>=1 else Image.fromarray((np.array(HEAD)*np.array([1,1,1,al])).astype(np.uint8)))
-    for (x,y,w,h) in inf["labels"]:
+    for L in inf["labels"]:
+        x,y,w,h=L[:4]; a=L[4] if len(L)>4 else 1
         tx=label_text(w)
-        if tx: fr.alpha_composite(label_img(tx,h,w),(x,y))
+        if tx:
+            li=label_img(tx,h,w)
+            if a<1: li=Image.fromarray((np.array(li)*np.array([1,1,1,a])).astype(np.uint8))
+            fr.alpha_composite(li,(x,y))
     if inf["pill"]:
         im,px,py=pill_img(inf["pill"],inf["pill"][4]/max(1,maxred)*1.02,k); fr.alpha_composite(im,(int(px),int(py)))
     for s,e,c in CH:

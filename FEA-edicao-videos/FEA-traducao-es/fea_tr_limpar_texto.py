@@ -5,7 +5,7 @@ cv2.setNumThreads(1)
 FF="/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2"
 W,H=1080,1920
 ap=argparse.ArgumentParser(); ap.add_argument("base"); ap.add_argument("raw"); ap.add_argument("al"); ap.add_argument("out")
-ap.add_argument("--debug"); ap.add_argument("--ini",type=int,default=0); ap.add_argument("--fim",type=int,default=10**9); ap.add_argument("--logo",type=int,default=250)
+ap.add_argument("--debug"); ap.add_argument("--ini",type=int,default=0); ap.add_argument("--fim",type=int,default=10**9); ap.add_argument("--logo",type=int,default=250); ap.add_argument("--force"); ap.add_argument("--stopat",type=int,default=-1); ap.add_argument("--ref",type=int,default=25)
 a=ap.parse_args()
 AL=json.load(open(a.al))
 cap=cv2.VideoCapture(a.raw); cache={}
@@ -63,8 +63,30 @@ def pill(f):
     xs=np.where(rr.any(0))[0]
     return [x,y,w,h,int(xs.max()-xs.min()) if len(xs) else 0]
 def blur(x,s): return cv2.GaussianBlur(x,(0,0),s)
+FORCE=json.load(open(a.force)) if a.force else []
+GLY=[]
+if FORCE:
+    _c=cv2.VideoCapture(a.base); _c.set(1,a.ref); _ok,_r=_c.read(); _r=_r.astype(np.int16)
+    for x,y,w,h in FORCE:
+        sb=_r[y:y+h-36,x:x+w]
+        GLY.append(((sb.min(2)>190)|((sb[...,2]>170)&(sb[...,1]<110)&(sb[...,0]<120))).astype(np.uint8))
 def process(f,i):
     m=textmask(f)
+    if FORCE:
+        g=f.astype(np.float32); hp=(g-cv2.GaussianBlur(g,(0,0),6)).max(2)
+        for (x,y,w,h),G in zip(FORCE,GLY):
+            ys,xs=np.where(G>0)
+            if len(ys)<50: continue
+            best=(0,0)
+            for dy in range(-6,64,2):
+                yy=ys+y+dy; ok=(yy>=0)&(yy<H)
+                sc=hp[yy[ok],xs[ok]+x].mean()
+                if sc>best[0]: best=(sc,dy)
+            if best[0]>2.5:
+                dy=best[1]; t=np.zeros((H,W),np.uint8)
+                gh=G.shape[0]; y0=max(0,y+dy); y1=min(H,y+dy+gh)
+                t[y0:y1,x:x+w]=G[y0-(y+dy):y1-(y+dy)]
+                m|=cv2.dilate(t,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(21,21)))
     INFO.append({"i":i,"comps":comps,"labels":labels(f),"pill":pill(f),"mean":float(f.mean())})
     if m.sum()==0: return f,m
     out=f.copy()
@@ -130,6 +152,7 @@ while True:
             o,m=process(f,i); cv2.imwrite(f"{a.debug}/{i:05d}.jpg",np.hstack([f,o])[::2,::2])
         elif i>a.fim: break
     else:
+        if a.stopat>=0 and i>a.stopat: break
         o,_=process(f,i); enc.stdin.write(o.tobytes())
     if i%200==0: print(i,flush=True)
     i+=1
