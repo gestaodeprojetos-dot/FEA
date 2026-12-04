@@ -16,7 +16,7 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_01M5xwP7NE7iZhzz2a4ridmZ) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
 6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
-Pendências abertas em 04/12 (17h37 BRT):
+Pendências abertas em 04/12 (20h38 BRT):
 - Luca (privado, sem resposta): (1) bônus da pré-matrícula de R$ 1.000 do Elite Mentoring; (2) downsell do Elite Injectors 2027 de sábado 14h15: valor, checkout e narrativa; (3) bônus da Masterclass em Bioestimuladores 12/26 (os 6 do briefing estão "confirmar todos"). O Matheus precisa dos itens 2 e 3; prazo do 3: segunda, 07/12. Se não vier, cobrar o Luca segunda de manhã e avisar o Matheus.
 - Automações: disparos manuais da Master Bio e downsell do Elite Injectors 2027 em espera; avisar o grupo quando o Luca confirmar.
 - Briefing do Elite Experience: pré-matrícula já trocada para R$ 1.000; faltam o resumo da oferta do pitch e o campo de checkout/QR, que ainda citam R$ 3.000.
@@ -27,9 +27,13 @@ Pendências abertas em 04/12 (17h37 BRT):
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
 - Agendamentos recriados em 04/12 17h38 na sessão session_0117TgWVbWadefrjxFbKBP46 (Plano B trig_01PpuRG8VGJoESkoPmFvbSXV, 1423 trig_01YQH7Ub2JntXxVzqce1UF41, Hotwebinar trig_01Jvfer63UAAqVqQGZPmp47j, Aprendizado Copy trig_01PXfbDumwZ1K1A5zPBZw8Pc, ronda de páginas trig_01CvJAtWJg4cdpQbAYYd4sLi); antigos desativados.
 - Tokens: allowed_warning seven_day avisado no GERAL-1437 (renova 09/12 11h BRT), gravado em .alerta-tokens.
-- Próximo código no Gestão FEA: 1446.
+- Próximo código no Gestão FEA: 1448 (1447 = aviso da troca).
 - Copy (Matheus e Adri, grupo Copy 17h32): validar os 8 módulos da FEB enviados ao André para a página de vendas do Combo 2 em 1 (doc 1xq17RYnmpJto-qmzs9Yb1exP7Wydgt0BWm7yb439FKA) ou incluir a Masterclass em Toxina (9). Se mudar, avisar o André no privado.
 - Regra nova (04/12 17h40): Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (ver CLAUDE.md).
+- Combo 2 em 1 (Master Bio 12/26): André prevê a página de vendas entre 04/12 e 05/12 (tokens da conta dele renovam sáb 12h); bônus da FEB = os da /feb/vendas/ (Adri) e 8 módulos da Hotmart já repassados a ele. Quando ele mandar a prévia: conferir (fea-revisor-paginas) e levar à Gabi (BIO-1443).
+- ELITE-1444 (apresentações de sábado à Erika) cancelado pela Gabi às 20h01: o time do evento resolve.
+- Slides da aula de Posicionamento do Luca entregues pelo Leo e enviados ao Luca (18h17).
+- Matheus avisado às 19h38 de que o downsell do Elite Injectors 2027 segue sem resposta do Luca; avisar assim que vier.
 - Demandas do Luca: separar para a gestão olhar na segunda.
 - Adri (Daily 04/12 17h21): criar DOC SEPARADO na pasta de copy MTB 01/27 com a copy transcrita das ~18 artes + 2 vídeos de vendas FEB do MTB 08/26 (datas jan/27) e bloco de remarketing; enviar o link à Adri no Daily até segunda 07/12. NÃO mexer no doc [MTB JAN/27] 3. Criativos de vendas (ela está escrevendo 24 copies novas lá). Detalhe em FEA-pendencias-resposta.md.
 
