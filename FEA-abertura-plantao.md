@@ -13,7 +13,8 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
    Prompt de cada um: "Vigia do plantão FEA (CLAUDE.md da FEA). Ler /home/user/FEA/.vigia-ultimo, rodar mcp__WhatsApp_FEA_uazapi__novidades desde esse horário (grupos e privados da lista), responder/encaminhar conforme as regras do CLAUDE.md (recebido na hora, Luca prioridade, rascunhos no Gestão FEA quando a regra pedir) e gravar o UTC atual em .vigia-ultimo. Sem novidade: uma linha só."
 3. Se `.vigia-ultimo` não existir, rode as novidades desde o horário em que a sessão anterior foi encerrada (a Keila informa) e responda o que ficou parado.
 4. Leia `FEA-pendencias-resposta.md` e siga com as pendências abertas.
-5. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
+5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_01YSKpDv6KJ5hQLAjTNfXeX3) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
+6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
 Pendências abertas em 04/12 (15h BRT):
 - Luca (privado, sem resposta): (1) bônus da pré-matrícula de R$ 1.000 do Elite Mentoring; (2) downsell do Elite Injectors 2027 de sábado 14h15: valor, checkout e narrativa; (3) bônus da Masterclass em Bioestimuladores 12/26 (os 6 do briefing estão "confirmar todos"). O Matheus precisa dos itens 2 e 3; prazo do 3: segunda, 07/12. Se não vier, cobrar o Luca segunda de manhã e avisar o Matheus.
