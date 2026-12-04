@@ -268,6 +268,10 @@ def blocos_legenda(pal, max_linha=16, max_pal=5):
         fim = b[-1]["e"]
         prox = out[k + 1][0]["s"] if k + 1 < len(out) else fim + 0.6
         fim = min(max(fim + 0.15, ini + 0.7), prox)
+        # legenda contínua como a do original: pausa curta não deixa a tela sem legenda
+        # (a área onde estava a legenda em português fica sempre coberta)
+        if prox - fim < 1.2:
+            fim = prox
         palav = [x["w"] for x in b]
         # 2 linhas equilibradas
         melhor = None
