@@ -13,19 +13,23 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
    Prompt de cada um: "Vigia do plantão FEA (CLAUDE.md da FEA). Ler /home/user/FEA/.vigia-ultimo, rodar mcp__WhatsApp_FEA_uazapi__novidades desde esse horário (grupos e privados da lista), responder/encaminhar conforme as regras do CLAUDE.md (recebido na hora, Luca prioridade, rascunhos no Gestão FEA quando a regra pedir) e gravar o UTC atual em .vigia-ultimo. Sem novidade: uma linha só."
 3. Se `.vigia-ultimo` não existir, rode as novidades desde o horário em que a sessão anterior foi encerrada (a Keila informa) e responda o que ficou parado.
 4. Leia `FEA-pendencias-resposta.md` e siga com as pendências abertas.
-5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_01YSKpDv6KJ5hQLAjTNfXeX3) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
+5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_01M5xwP7NE7iZhzz2a4ridmZ) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
 6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
-Pendências abertas em 04/12 (15h BRT):
+Pendências abertas em 04/12 (17h37 BRT):
 - Luca (privado, sem resposta): (1) bônus da pré-matrícula de R$ 1.000 do Elite Mentoring; (2) downsell do Elite Injectors 2027 de sábado 14h15: valor, checkout e narrativa; (3) bônus da Masterclass em Bioestimuladores 12/26 (os 6 do briefing estão "confirmar todos"). O Matheus precisa dos itens 2 e 3; prazo do 3: segunda, 07/12. Se não vier, cobrar o Luca segunda de manhã e avisar o Matheus.
 - Automações: disparos manuais da Master Bio e downsell do Elite Injectors 2027 em espera; avisar o grupo quando o Luca confirmar.
 - Briefing do Elite Experience: pré-matrícula já trocada para R$ 1.000; faltam o resumo da oferta do pitch e o campo de checkout/QR, que ainda citam R$ 3.000.
-- Leo: previsão do slide do pitch do Elite Mentoring para o Elite Experience e do ajuste dos criativos de vendas do PLX (cobrado no privado). Já entregou slides da aula de Instagram e frame do telão lateral (repassados ao Luca).
+- Leo: previsão do slide do pitch do Elite Mentoring para o Elite Experience e do ajuste dos criativos de vendas do PLX (cobrado no privado). Já entregou slides da aula de Instagram, frame do telão lateral do Elite Experience e telão lateral do Elite Mentoring (15h59; todos repassados ao Luca). Na pasta 1RBbQsuV_ILy1WKvQAOec0kK-_VRZFRqo há "Elite Mentoring - Pitch V2 - Telão LED" (13h22): confirmar com o Leo se é a versão do pitch para o Elite Experience.
 - Saar: UTMs do PLX prontas na planilha; conferir e seguir o próximo passo.
 - Adri (Copy): avisar que as tasks de comunicações de onboarding (D0, D+2, D+5) do Ebook Intercorrências Latam foram arquivadas; criar task de copy de capa, descrição e mensagem de grupo cheio para os perpétuos Ebook Intercorrências e Olheiras; conferir os comentários dela nas tasks de hoje no ClickUp.
 - GERAL-1434 (áudios da Keila): itens 2, 5, 6 e 7 em aberto (task do Leo GERAL-1417, alinhamentos com a Gabi, 21 tasks de revisão, conferir comercial e dossiê).
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
-- 1423: sai segunda, 07/12, às 9h07, no grupo Coordenação, marcando Grazi e Carol (criar o agendamento).
+- AGENDAMENTOS PRESOS À SESSÃO ANTERIOR (session_0117TgWWSNvsrPePDcYC2P1R): recriar nesta sessão com o mesmo prompt e horário (ler com get_trigger) e desativar os antigos: trig_01EfL1aUSfbtkWi6Fq5W6Drm (1423, 07/12 12:07Z), trig_01CzhDteQUQjWFiGq8DFmaKA (Hotwebinar MTB Latam), trig_017eMCLeTbyAGo85VkmUYxmf (Aprendizado Copy), trig_01KwXx3Tt4MANj1xHKzZgwps (ronda de páginas).
+- Tokens: aviso ⚠️ allowed_warning seven_day já dado no GERAL-1437 (renova 09/12 11h BRT); gravar esse estado em .alerta-tokens para não repetir.
+- Próximo código no Gestão FEA: GERAL-1440.
+- Copy (Matheus e Adri, grupo Copy 17h32): validar os 8 módulos da FEB enviados ao André para a página de vendas do Combo 2 em 1 (doc 1xq17RYnmpJto-qmzs9Yb1exP7Wydgt0BWm7yb439FKA) ou incluir a Masterclass em Toxina (9). Se mudar, avisar o André no privado.
+- Regra nova (04/12 17h40): Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (ver CLAUDE.md).
 - Demandas do Luca: separar para a gestão olhar na segunda.
 - Adri (Daily 04/12 17h21): criar DOC SEPARADO na pasta de copy MTB 01/27 com a copy transcrita das ~18 artes + 2 vídeos de vendas FEB do MTB 08/26 (datas jan/27) e bloco de remarketing; enviar o link à Adri no Daily até segunda 07/12. NÃO mexer no doc [MTB JAN/27] 3. Criativos de vendas (ela está escrevendo 24 copies novas lá). Detalhe em FEA-pendencias-resposta.md.
 
