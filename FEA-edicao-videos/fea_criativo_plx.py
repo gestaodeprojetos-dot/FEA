@@ -47,6 +47,10 @@ ASS_VERM = "&H003C23EF&"
 ASS_NAVY = "&H00150E0E&"
 
 PALAVRAS_SPLIT = {
+    # takes de textura do gel (pasta de reologia do Dr. João): alto, moderado e baixo G'
+    "reo_alto": r"G' (?:maior|mais alt)|gelinha (?:maior|mais alt)|proje[çc]|volumiz|nodula|bico de pato|artificial",
+    "reo_baixo": r"baixo (?:G'|gelinha)|tan delta|naturalidade|movimento|espalhar",
+    "reo_moderado": r"reolog|textura|par[aâ]metros|preenchedor|material|coesiv",
     "anatomia": r"anatomi|cad[aá]ver|art[eé]ria|mucosa|gordura",
     "tecnica": r"agulha|c[aâ]nula|t[eé]cnica|bolus|palito",
     "produto": r"reolog|produto|preenchedor|material|G'|tan delta",
@@ -362,10 +366,10 @@ def escolher_splits(v, manter, rot, ws, cfg):
             continue
         if any(rot[min(len(rot) - 1, int(t * 10))] != "D" for t in np.arange(a, b, 0.1)):
             continue
-        if out and a - out[-1][1] < 6:
+        if out and a - out[-1][1] < v.get("intervalo_split", 6):
             continue
         for chave, rx in PALAVRAS_SPLIT.items():
-            if chave in usados or cfg["broll"][chave][0] == v["id"]:
+            if chave not in cfg["broll"] or chave in usados or cfg["broll"][chave][0] == v["id"]:
                 continue
             # caixa de produto com marca só entra onde o Dr. já mostra os produtos (linha vermelha FEA 3)
             if chave == "produto" and v["id"] not in cfg.get("produto_permitido", []):
@@ -375,7 +379,7 @@ def escolher_splits(v, manter, rot, ws, cfg):
                 out.append([round(a, 2), round(b, 2), chave])
                 usados.add(chave)
                 break
-        if len(out) >= 2:
+        if len(out) >= v.get("max_splits", 2):
             break
     return out
 
@@ -404,7 +408,8 @@ def render_peca(cfg, v, p, k, pasta, broll_pos):
               f"gblur=sigma=28,eq=brightness=-0.05:saturation=1.15")
         cmd = [ff, "-y", "-v", "error"] + base + ["-vf", vf] + enc + [saida]
     else:  # split
-        arq, b0, b1, by = cfg["broll"][p["extra"]]
+        arq, b0, b1, by = cfg["broll"][p["extra"]][:4]
+        etiqueta = cfg["broll"][p["extra"]][4] if len(cfg["broll"][p["extra"]]) > 4 else None
         dur = n / FPS
         pos = broll_pos.get(p["extra"], b0)
         disp = b1 - pos
@@ -412,13 +417,22 @@ def render_peca(cfg, v, p, k, pasta, broll_pos):
             pos, disp = b0, b1 - b0
         fator = max(1.0, dur / disp)
         broll_pos[p["extra"]] = pos + dur / fator
-        src = os.path.join(cfg["brutos"], arq + ".MOV")
+        src = arq if os.path.isabs(arq) else os.path.join(cfg["brutos"], arq + ".MOV")
         ytop = int(by * H - 480)
         ytop = min(H - 960, max(0, ytop))
         ydr = v.get("split_dr_y", 330)
         fc = (f"[1:v]fps={FPS},scale={W}:{H},setpts={fator:.4f}*(PTS-STARTPTS),crop={W}:960:0:{ytop}[t];"
               f"[0:v]fps={FPS},scale={W}:{H},crop={W}:960:0:{ydr}[d];"
-              f"[t][d]vstack=inputs=2,drawbox=x=0:y=957:w={W}:h=6:color=0xEF233C:t=fill[o]")
+              f"[t][d]vstack=inputs=2,drawbox=x=0:y=957:w={W}:h=6:color=0xEF233C:t=fill[o0]")
+        if etiqueta:
+            fonte = os.path.join(cfg["fontes"], "Exo2-800.ttf").replace(":", "\\:")
+            txt = etiqueta.replace("'", "\u2019").replace(":", "\\:")
+            # etiqueta em pílula vermelha no canto do b-roll, entra com leve atraso
+            fc += (f";[o0]drawtext=fontfile='{fonte}':text='{txt}':fontsize=58:fontcolor=0xFFF5F0:"
+                   f"box=1:boxcolor=0xEF233C@0.95:boxborderw=22:x=60:y=800:"
+                   f"alpha='min(1,max(0,(t-0.15)/0.25))'[o]")
+        else:
+            fc = fc.replace("[o0]", "[o]")
         cmd = [ff, "-y", "-v", "error"] + base + ["-ss", f"{pos:.3f}", "-i", src,
                                                   "-filter_complex", fc, "-map", "[o]"] + enc + [saida]
     rodar(cmd)
@@ -623,6 +637,70 @@ def gerar_cta(cfg, pasta, dur=5.0):
 
 # ---------------------------------------------------------------- vídeo
 
+def montar_trilha_sfx(cfg, pasta, pecas, total, dur_cta=5.0):
+    """Trilha original bem baixa + efeitos sonoros, numa faixa só (48 kHz estéreo).
+    Keila 04/12: "trilha baixinha no fundo, não é para colocar alta" e efeitos sonoros.
+    Trilha a cerca de -30 dB da voz durante a fala; sobe um pouco no CTA (sem voz)."""
+    import wave as _w
+    som = cfg["som"]
+
+    def ler(nome):
+        w = _w.open(os.path.join(som, nome))
+        a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+        return a.reshape(-1, 2)
+
+    sr = 48000
+    n = int((total + dur_cta) * sr) + sr
+    mix = np.zeros((n, 2))
+    tr = ler("trilha.wav")
+    m = min(n, len(tr))
+    ganho = np.full(m, 10 ** (cfg.get("trilha_db", -31) / 20))
+    i_cta = int(total * sr)
+    if i_cta < m:  # no CTA a trilha sobe para -22 dB em 0,4 s e some no fim
+        rampa = np.clip((np.arange(m - i_cta)) / (0.4 * sr), 0, 1)
+        ganho[i_cta:] = ganho[i_cta:] * (1 - rampa) + 10 ** (-22 / 20) * rampa
+        fim = np.clip((total + dur_cta - np.arange(i_cta, m) / sr) / 1.2, 0, 1)
+        ganho[i_cta:] *= fim
+    mix[:m] += tr[:m] * ganho[:, None]
+
+    def por(nome, t, db):
+        x = ler(nome) * 10 ** (db / 20)
+        i = int(t * sr)
+        if 0 <= i < n:
+            k = min(len(x), n - i)
+            mix[i:i + k] += x[:k]
+
+    por("pop.wav", 0.12, -20)                       # headline entra
+    t = 0.0
+    anterior = None
+    for p in pecas:
+        d = p["n"] / FPS
+        if p["modo"] == "blur" and anterior != "blur":
+            por("whoosh.wav", max(0, t - 0.15), -21)  # giro de câmera
+        if p["modo"] == "split" and anterior != "split":
+            por("whoosh.wav", max(0, t - 0.2), -23)   # abre a tela dividida
+            por("pop.wav", t + 0.15, -26)             # etiqueta do b-roll
+        if p["modo"] == "full" and anterior == "split":
+            por("whoosh.wav", max(0, t - 0.2), -26)   # fecha a tela dividida
+        anterior = p["modo"]
+        t += d
+    # CTA: impacto na entrada, whoosh na pílula, tecla por caractere, pop nos pulsos
+    por("impacto.wav", total, -16)
+    por("whoosh.wav", total + 0.6, -24)
+    texto = 'Toque em "Saiba mais"'
+    for k, c in enumerate(texto):
+        if c != " ":
+            por("tecla.wav", total + 1.15 + k / 16, -27)
+    for tp in (3.3, 4.3):
+        por("pop.wav", total + tp, -27)
+    mix = np.clip(mix, -1, 1)
+    saida = os.path.join(pasta, "trilha_sfx.wav")
+    with _w.open(saida, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
+    return saida
+
+
 def processar(cfg, v, previa=False):
     ff = cfg["ffmpeg"]
     entrada = os.path.join(cfg["brutos"], v["id"] + ".MOV")
@@ -723,9 +801,12 @@ def processar(cfg, v, previa=False):
           f"[v2]format=yuv420p,setsar=1[vm];"
           f"[3:v]setsar=1,format=yuv420p[vc];[3:a]aformat=sample_rates=48000:channel_layouts=stereo[ac];"
           f"[1:a]aformat=sample_rates=48000:channel_layouts=stereo[am];"
-          f"[vm][am][vc][ac]concat=n=2:v=1:a=1[vo][ao]")
+          f"[vm][am][vc][ac]concat=n=2:v=1:a=1[vo][av];"
+          f"[4:a]aformat=sample_rates=48000:channel_layouts=stereo[ts];"
+          f"[av][ts]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[ao]")
     q = ["-preset", "veryfast", "-crf", "23"] if previa else ["-preset", "slow", "-crf", "18"]
-    rodar([ff, "-y", "-v", "error", "-i", video, "-i", audio, "-loop", "1", "-i", marca, "-i", cta,
+    trilha = montar_trilha_sfx(cfg, pasta, pecas, total)
+    rodar([ff, "-y", "-v", "error", "-i", video, "-i", audio, "-loop", "1", "-i", marca, "-i", cta, "-i", trilha,
            "-filter_complex", fc, "-map", "[vo]", "-map", "[ao]", "-c:v", "libx264"] + q +
           ["-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k",
            "-ar", "48000", "-movflags", "+faststart", "-t", f"{total + 5.0:.3f}", saida])
