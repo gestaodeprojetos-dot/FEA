@@ -69,6 +69,7 @@ Nome de skill não aceita maiúscula nem espaço, então ali o prefixo vai minú
 ## Regras gerais de arquivo
 
 - Nenhum arquivo criado pelo Claude fica fora da pasta de trabalho, organizar por projeto ou pasta, nunca solto.
+- **Doc e planilha entregues saem prontos, sem nota interna** (Keila, 04/12/2026: "a gente sabe que precisa revisar, quero o documento pronto, certinho"). Nada de cabeçalho "🤖 Claude · em revisão", "[A CONFIRMAR]", "para a Gabi/Adri/Keila revisar" dentro do arquivo. Pendência vai no comentário do ClickUp ou no relatório. Dado que ainda não existe (oferta não fechada): trecho só com realce amarelo, sem texto de nota. Doc de URA + SMS leva os áudios da URA (MP3 na pasta `URA + SMS`, linkados no doc).
 - Toda entrega de conteúdo (relatório, planejamento, análise) deve ter também versão HTML interativa quando fizer sentido para apresentação a terceiros (equipe, cliente).
 - Após alteração em página ou LP que vai para o ar: verificar FTP, URL pública, headers de cache, limpar cache CDN se necessário e testar link de CTA, antes de avisar que "está no ar".
 - **Blindar a operação contra erros**: antes de qualquer ação que mexe em serviço ativo (API, webhook, conta, deploy em produção), mapear o estado atual, avaliar risco de quebrar algo funcionando, confirmar com a Keila se a ação afeta serviço ativo e ter plano de rollback. Nunca registrar ou desregistrar contas, números e pixels sem confirmar.
