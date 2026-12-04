@@ -8,9 +8,8 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 
 1. Leia o CLAUDE.md da FEA inteiro antes de qualquer ação.
 2. Crie os agendamentos da vigia:
-   - `*/2 11-22 * * 1-5` (dias úteis, 8h às 19h59 BRT)
-   - `*/5 11-22 * * 0,6` (fim de semana)
-   - `*/5 0-2,23 * * *` (noite; depois das 22h BRT só o urgente)
+   - `*/5 11-22 * * *` (todos os dias, 8h às 19h59 BRT)
+   - `*/15 0-2,23 * * *` (noite; depois das 22h BRT só o urgente)
    Prompt de cada um: "Vigia do plantão FEA (CLAUDE.md da FEA). Ler /home/user/FEA/.vigia-ultimo, rodar mcp__WhatsApp_FEA_uazapi__novidades desde esse horário (grupos e privados da lista), responder/encaminhar conforme as regras do CLAUDE.md (recebido na hora, Luca prioridade, rascunhos no Gestão FEA quando a regra pedir) e gravar o UTC atual em .vigia-ultimo. Sem novidade: uma linha só."
 3. Se `.vigia-ultimo` não existir, rode as novidades desde o horário em que a sessão anterior foi encerrada (a Keila informa) e responda o que ficou parado.
 4. Leia `FEA-pendencias-resposta.md` e siga com as pendências abertas.
