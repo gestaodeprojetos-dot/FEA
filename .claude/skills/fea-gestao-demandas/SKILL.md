@@ -35,7 +35,7 @@ Eu conduzo o projeto e não espero a gestão perguntar. Entrega recebida = confe
 ### 2. Criar a task no ClickUp
 
 1. Sempre **subtarefa da mãe da área na sprint certa**. Mães: Gestão, Copy, Design, Webdesigner, Automação, Gestão de Tráfego, Suporte/CS, Operação do dia.
-2. **Datas obrigatórias**: início e vencimento antes de criar. Padrão de subtarefa: início 8h, prazo 18h. Copy: vencimento 23h59 do dia de entrega (Adri, 23/11). Sem vencimento definido: perguntar antes, nunca inventar data. Se `start_date` conflitar com `due_date` no passado, parar e perguntar.
+2. **Datas obrigatórias**: início e vencimento antes de criar. Padrão de subtarefa: início 8h, prazo 18h. Copy: vencimento 23h59 do dia de entrega (Adri, 23/11), SEMPRE, inclusive em backlog montado por modelo (que traz 18h) e em revisão de 48h que fecharia de manhã ou à tarde. Ao montar backlog, varrer as tasks de Copy (Adri 55090440, Matheus 82063965) e passar todas para 23h59 (erro apontado pela Adri no Daily, 01/12: 12 tasks de MTB e MPL 01/27 às 18h). Sem vencimento definido: perguntar antes, nunca inventar data. Se `start_date` conflitar com `due_date` no passado, parar e perguntar.
 3. **Responsável** definido.
 4. **Descrição** com: lançamento (produto ou evento, Brasil ou Latam), link do briefing, link do Drive e o que é a entrega. Task do Leo leva a linha **"Pasta para salvar:"** com a pasta ESTÁTICOS da fase (4. TRÁFEGO / CRIATIVOS PRONTOS / fase / ESTÁTICOS).
 5. Copy: tarefa de comunicação de evento dividida em subtarefas por etapa (onboarding, captação, lembrete, vendas), cada uma com API, WhatsApp e e-mail; responsáveis Matheus van der Ham e Adri. SLA: copy nova 4 dias úteis; revisão 48h quando não urgente; urgente com prioridade marcada.
@@ -158,3 +158,13 @@ Recebido imediato (sem validação, para todos): "Recebido! Já estou verificand
 ## Atualização
 
 Toda regra nova, erro apontado ou padrão aprovado sobre gestão de demandas entra aqui na hora, com data e autor (ex.: "Keila, 26/11 15h09"), e também no `CLAUDE.md`, com commit. Regra nova que substitui outra: dizer qual substitui.
+
+## Datas do ClickUp em BRT (erro 30/11, 1174)
+A API devolve due_date em milissegundos UTC. Sempre converter para BRT (UTC-3) antes de citar data: 23h59 BRT aparece como 02h59 do dia seguinte em UTC.
+
+## Disparo agendado (Matheus, 01/12)
+
+Conferir o status "Agendado" direto na Planilha de Disparos. Não pedir confirmação à Automação nem ao Matheus; só avisar o Matheus se continuar "Agendar" perto do horário ou se o disparo não sair.
+
+## Demanda pelo privado (Keila, 01/12, falha grave)
+Demanda que chega no privado (Carol, Grazi ou qualquer pessoa) nunca vira task nem é repassada. Resposta: a solicitação precisa ser feita no grupo do projeto, onde a gestão acompanha. Várias opções de copy sem escolha: não passar ao designer; aguardar e cobrar a escolha de quem dirige a tarefa.

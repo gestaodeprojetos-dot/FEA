@@ -109,3 +109,12 @@ Confirmar com a lista do time antes de contato novo: números foram deduzidos da
 5. Mídia? `baixar_midia`; áudio já vem transcrito.
 6. Antes de enviar: reler o Gestão FEA para não duplicar.
 7. Nada novo: silêncio.
+
+## Marcação: @número no início, uma vez só (Keila, 30/11)
+Escrever "@Nome" no texto NÃO marca. O conector acrescenta o @número no fim quando não acha o número no texto, e a mensagem fica com dois @ (erro da 1163 à Carol). Sempre: texto começa com "@<número com DDI>," no lugar do nome, e o mesmo número vai em `mencionar`. Nunca @ repetido no fim.
+
+Reforço (30/11 19h28): mais de uma pessoa marcada na mesma mensagem: cada uma só pelo @número com DDI (o mesmo que vai em `mencionar`), nunca pelo @LID; LID no texto não casa com o número e o conector repete o @ no fim. Depois de enviar, ler a mensagem (ler_mensagens limite 1) e conferir que não há @ duplicado; se houver, apagar e reenviar.
+
+## Número de quem não está na lista (erro de 01/12)
+
+Antes de marcar alguém fora da lista do CLAUDE.md: info_grupo para ver os membros e detalhes_contato em cada número até achar o nome. Nunca digitar número de memória. Erika Sabino: 5511981426661.
