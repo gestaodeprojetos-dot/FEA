@@ -27,7 +27,7 @@ Pendências abertas em 04/12 (15h BRT):
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
 - 1423: sai segunda, 07/12, às 9h07, no grupo Coordenação, marcando Grazi e Carol (criar o agendamento).
 - Demandas do Luca: separar para a gestão olhar na segunda.
-- Adri (Daily 04/12 17h20): completar doc [MTB JAN/27] 3. Criativos de vendas com as ~18 artes + 2 vídeos de vendas FEB do MTB 08/26 e bloco de remarketing, até segunda 07/12 (detalhe em FEA-pendencias-resposta.md).
+- Adri (Daily 04/12 17h21): criar DOC SEPARADO na pasta de copy MTB 01/27 com a copy transcrita das ~18 artes + 2 vídeos de vendas FEB do MTB 08/26 (datas jan/27) e bloco de remarketing; enviar o link à Adri no Daily até segunda 07/12. NÃO mexer no doc [MTB JAN/27] 3. Criativos de vendas (ela está escrevendo 24 copies novas lá). Detalhe em FEA-pendencias-resposta.md.
 
 ## Troca automática de sessão (Keila, 04/12)
 
