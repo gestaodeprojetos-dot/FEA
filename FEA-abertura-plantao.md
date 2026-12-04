@@ -15,11 +15,14 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 4. Leia `FEA-pendencias-resposta.md` e siga com as pendências abertas.
 5. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
-Pendências abertas em 04/12 (11h40 BRT):
-- Matheus: proposta de mensagem do grupo da pré-matrícula do Elite Mentoring enviada no privado; ele confirma o valor (briefing diz R$ 3.000, link novo do Luca é R$ 1.000: pay.hotmart.com/L108167800G?off=7k11djoy). Atualizar o briefing do Elite Experience com o checkout de R$ 1.000 (já está na Links úteis do Elite Mentoring, linha 26).
-- Leo: previsão do slide do pitch do Elite Mentoring e do ajuste dos criativos de vendas do PLX (cobrado no privado 11h12).
-- Saar: previsão das UTMs do PLX (cobrado no privado 11h28).
-- GERAL-1434 (lista dos áudios da Keila): itens 2, 5, 6 e 7 ainda em execução (task do Leo GERAL-1417, alinhamentos com a Gabi, 21 tasks de revisão, conferir comercial e dossiê).
+Pendências abertas em 04/12 (15h BRT):
+- Luca (privado, sem resposta): (1) bônus da pré-matrícula de R$ 1.000 do Elite Mentoring; (2) downsell do Elite Injectors 2027 de sábado 14h15: valor, checkout e narrativa; (3) bônus da Masterclass em Bioestimuladores 12/26 (os 6 do briefing estão "confirmar todos"). O Matheus precisa dos itens 2 e 3; prazo do 3: segunda, 07/12. Se não vier, cobrar o Luca segunda de manhã e avisar o Matheus.
+- Automações: disparos manuais da Master Bio e downsell do Elite Injectors 2027 em espera; avisar o grupo quando o Luca confirmar.
+- Briefing do Elite Experience: pré-matrícula já trocada para R$ 1.000; faltam o resumo da oferta do pitch e o campo de checkout/QR, que ainda citam R$ 3.000.
+- Leo: previsão do slide do pitch do Elite Mentoring para o Elite Experience e do ajuste dos criativos de vendas do PLX (cobrado no privado). Já entregou slides da aula de Instagram e frame do telão lateral (repassados ao Luca).
+- Saar: UTMs do PLX prontas na planilha; conferir e seguir o próximo passo.
 - Adri (Copy): avisar que as tasks de comunicações de onboarding (D0, D+2, D+5) do Ebook Intercorrências Latam foram arquivadas; criar task de copy de capa, descrição e mensagem de grupo cheio para os perpétuos Ebook Intercorrências e Olheiras; conferir os comentários dela nas tasks de hoje no ClickUp.
-- 1423: sai segunda, 07/12, às 9h07, no grupo Coordenação, marcando Grazi e Carol (recriar o agendamento se não existir).
+- GERAL-1434 (áudios da Keila): itens 2, 5, 6 e 7 em aberto (task do Leo GERAL-1417, alinhamentos com a Gabi, 21 tasks de revisão, conferir comercial e dossiê).
+- GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
+- 1423: sai segunda, 07/12, às 9h07, no grupo Coordenação, marcando Grazi e Carol (criar o agendamento).
 - Demandas do Luca: separar para a gestão olhar na segunda.
