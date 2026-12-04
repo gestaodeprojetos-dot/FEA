@@ -586,7 +586,8 @@ def desenhar_titulo(dr, dw, titulo, cx, cy, lh, E, x0, y0, x1, y1):
             palavras.append((w, lar))
     tam = lh * 1.62
     f = dw.fonte("ExtraBold", tam)
-    larg_max = max(x1 - x0, 300) * 1.15
+    # nunca mais largo que 86% do quadro (caixa original de borda a borda estourava)
+    larg_max = min(max(x1 - x0, 300) * 1.15, 1080 * 0.86)
     # quebra em linhas que caibam na largura do título original
     linhas, cur = [], []
     for p in palavras:
@@ -597,6 +598,15 @@ def desenhar_titulo(dr, dw, titulo, cx, cy, lh, E, x0, y0, x1, y1):
             cur = teste
     if cur:
         linhas.append(cur)
+    if len(linhas) == 2:
+        # 2 linhas equilibradas (nunca uma palavra sozinha embaixo)
+        def lw_(l):
+            return dr.textlength(" ".join(w for w, _ in l), font=f)
+        cands = [(max(lw_(palavras[:c]), lw_(palavras[c:])), c) for c in range(1, len(palavras))
+                 if lw_(palavras[:c]) <= larg_max and lw_(palavras[c:]) <= larg_max]
+        if cands:
+            c = min(cands)[1]
+            linhas = [palavras[:c], palavras[c:]]
     alt = tam * 1.0
     wmax = max(dr.textlength(" ".join(w for w, _ in l), font=f) for l in linhas)
     hh = alt * len(linhas)
