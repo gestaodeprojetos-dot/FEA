@@ -495,8 +495,8 @@ def legendas_ass(blocos_out, splits_out):
         fim = min(prox, bl[-1]["e"] + 0.6)
         if fim - ini < 0.12:
             continue
-        meio = (ini + fim) / 2
-        y = 960 if any(a <= meio < b for a, b in splits_out) else 1330
+        # qualquer pedaço do bloco na tela dividida: legenda no meio (na divisória), nunca no rosto
+        y = 960 if any(min(fim, b) - max(ini, a) > 0.05 for a, b in splits_out) else 1330
         textos = [limpar_palavra(w["w"], i == 0, i == len(bl) - 1) for i, w in enumerate(bl)]
         for j, w in enumerate(bl):
             s = ini if j == 0 else w["s"]
@@ -748,11 +748,16 @@ def processar(cfg, v, previa=False):
         if e is None:
             e = s + 0.2
         wo.append(dict(w, s=s, e=max(e, s + 0.08)))
+    # janelas de tela dividida na linha do tempo final, direto das peças montadas
+    # (o início do split pode cair numa pausa cortada; aí para_saida dava None e a legenda
+    # ficava em cima do rosto do Dr., Keila 04/12)
     splits_out = []
-    for a, b, _ in v["_splits"]:
-        sa, sb = para_saida(a), para_saida(b)
-        if sa is not None and sb is not None:
-            splits_out.append((sa, sb))
+    for p, (a, b, o, d) in zip(pecas, mapa):
+        if p["modo"] == "split":
+            if splits_out and abs(splits_out[-1][1] - o) < 1e-3:
+                splits_out[-1] = (splits_out[-1][0], o + d)
+            else:
+                splits_out.append((o, o + d))
 
     ass = os.path.join(pasta, "leg.ass")
     with open(ass, "w", encoding="utf-8") as f:
