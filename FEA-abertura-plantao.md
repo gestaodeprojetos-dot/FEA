@@ -27,3 +27,14 @@ Pendências abertas em 04/12 (15h BRT):
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
 - 1423: sai segunda, 07/12, às 9h07, no grupo Coordenação, marcando Grazi e Carol (criar o agendamento).
 - Demandas do Luca: separar para a gestão olhar na segunda.
+
+## Troca automática de sessão (Keila, 04/12)
+
+Regra do Plano B, item C: quando `external_metadata.context_usage.used_tokens` (get_session sem id) passar de 300.000, a própria sessão do plantão faz a troca, sem esperar a Keila:
+
+1. Atualiza a lista "Pendências abertas" deste arquivo e dá commit e push.
+2. Abre a sessão nova com create_session: source_url https://github.com/gestaodeprojetos-dot/FEA, source_revision e outcome_branch `claude/brave-maxwell-hkkfbf`, permission_mode auto, título "Gestão FEA WhatsApp operação (dd/mm)", tag `fea-plantao`. Prompt: "Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o plantão do WhatsApp agora, no lugar da sessão [id da sessão atual]. 0. Grave [UTC atual] em /home/user/FEA/.vigia-ultimo. 1. Leia o CLAUDE.md da FEA inteiro. 2. Siga os passos 2 a 6 de /home/user/FEA/FEA-abertura-plantao.md (religar o Plano B nesta sessão, com o mesmo prompt, e desativar o anterior). 3. Rode uma vigia logo depois de criar os agendamentos. 4. Siga as pendências do arquivo."
+3. Apaga os próprios agendamentos de vigia (CronDelete), para não responder em dobro.
+4. Agenda com send_later, para 6 minutos depois, a conferência: se a sessão nova não subiu ou não criou a vigia, religa a vigia na sessão antiga e avisa a Keila.
+5. Avisa no Gestão FEA, uma linha, marcando só a Keila: "🔁 Troquei a sessão do plantão para economizar tokens. Nada muda para o time."
+Uma troca só por sessão.
