@@ -385,3 +385,8 @@
 - 04/12 9h56 · Adri (Copy 9h51) pediu checkout, grupo alunos e obrigado do Ebook Intercorrências Latam: respondido (checkout depende do Luca/Hotmart; grupo sem resposta do CS; gracias em prévia PR 39). Promessa: enviar checkout e grupo quando saírem.
 - 04/12 10h01 · Adri: grupo Intercorrências Latam existe (todos perpétuos têm grupo); slugs enviados. Rascunho 1423 (pedido link grupo à Grazi no Claude CS . Suporte) aguardando ok. Ao chegar o link: enviar à Adri (Copy).
 - 04/12 10h14 · 1423 liberada (Keila): enviar segunda 07/12 9h07 no Coordenação marcando Grazi+Carol (send_later agendado). Depois enviar link à Adri.
+
+## 04/12 12h45 · Matheus (privado) · bônus Master Bio 12/26
+- Matheus segura os disparos manuais da Master Bio até ter os bônus confirmados. Prazo: segunda, 07/12.
+- Perguntado ao Luca no privado em 04/12 12h39. Se não responder, cobrar o Luca na segunda de manhã e avisar o Matheus.
+- Também aguardando do Luca: bônus da pré-matrícula do Elite Mentoring (R$ 1.000) e valor/checkout/narrativa do downsell Elite Injectors 2027 (sábado 14h15).
