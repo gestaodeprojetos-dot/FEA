@@ -16,7 +16,13 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_018fppWbZMgjuEhcKtF5scko) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
 6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
-Pendências abertas em 04/12 (20h38 BRT):
+Pendências abertas em 05/12 (9h37 BRT, sábado, 2º dia do Elite Experience):
+- NOVO 05/12: Downsell Elite Injectors 2027 (pitch hoje à tarde). Luca cobrado no privado 8h38 e 8h46 (valor/parcelas, checkout, narrativa, slides, bônus) e Matheus perguntou a ele no grupo Copy 9h15. Sem resposta. Assim que vier: avisar Matheus (privado) e Adri (grupo Copy, marcando Matheus e Adri). Referência já enviada ao Matheus: msg 02 do doc "Comunicações - Elite Injectos Congress 2" (12Oir2F4dr8YhQe9SjthFVDpLPrOFXkT01rw4GGosWeo), pré-venda R$ 497 / VIP R$ 998, checkouts da página lp.joaopithon.com.br/elite/pre-venda/ (Elite off=9oyuyaet, VIP off=i2firk11, deduzidos pela ordem dos botões). A página ainda diz "encerra em 02/11": se o Luca confirmar a condição, a página precisa de atualização (André) ou os disparos vão direto ao checkout.
+- NOVO 05/12: ELITE-1449 (Luca pediu animações das artes estáticas dos palestrantes, marcando a Gabi, 04/12 23h16) alertado no Gestão FEA; acompanhar.
+- NOVO 05/12: Bom dia ao Luca de 05/12 não foi levado ao Gestão FEA (cobrança direta no lugar).
+- A sessão do plantão reinicia com frequência e perde a vigia (CronCreate); o Plano B recria de hora em hora.
+
+Pendências abertas em 04/12 (20h38 BRT), seguem valendo:
 - Luca (privado, sem resposta): (1) bônus da pré-matrícula de R$ 1.000 do Elite Mentoring; (2) downsell do Elite Injectors 2027 de sábado 14h15: valor, checkout e narrativa; (3) bônus da Masterclass em Bioestimuladores 12/26 (os 6 do briefing estão "confirmar todos"). O Matheus precisa dos itens 2 e 3; prazo do 3: segunda, 07/12. Se não vier, cobrar o Luca segunda de manhã e avisar o Matheus.
 - Automações: disparos manuais da Master Bio e downsell do Elite Injectors 2027 em espera; avisar o grupo quando o Luca confirmar.
 - Briefing do Elite Experience: pré-matrícula já trocada para R$ 1.000; faltam o resumo da oferta do pitch e o campo de checkout/QR, que ainda citam R$ 3.000.
@@ -27,7 +33,7 @@ Pendências abertas em 04/12 (20h38 BRT):
 - GERAL-1435: próximos ebooks do Dr. João Pithon (Reologia, Bioestimuladores, Toxina Botulínica) levados à Keila.
 - AGENDAMENTOS PRESOS À SESSÃO ANTERIOR (session_0117TgWVbWadefrjxFbKBP46): recriar nesta sessão com o mesmo prompt e horário (ler com get_trigger) e desativar os antigos: Plano B trig_018fppWbZMgjuEhcKtF5scko, 1423 trig_01EFBFAhJUp83BbHqmsNNkeu, Hotwebinar trig_01LZ45G3TXePEyP4YokaLea8, Aprendizado Copy trig_01YUF9gPv8As2GyF7MPM16jp, ronda de páginas trig_01Tqw6PUozjvDrWDajjk9oCZ (ids atuais, sessão session_0117TgWWsM6wshnnQohaSqhM; os antigos foram desativados). O Plano B é religado pelo passo 5.
 - Tokens: allowed_warning seven_day avisado no GERAL-1437 (renova 09/12 11h BRT), gravado em .alerta-tokens.
-- Próximo código no Gestão FEA: 1450 (1449 = alerta Luca animações Elite; 1448 = plantão retomado na sessão session_0117TgWWsM6wshnnQohaSqhM, 04/12 20h40).
+- Próximo código no Gestão FEA: 1451 (1450 = aviso desta troca) (1449 = alerta Luca animações Elite; 1448 = plantão retomado na sessão session_0117TgWWsM6wshnnQohaSqhM, 04/12 20h40).
 - Copy (Matheus e Adri, grupo Copy 17h32): validar os 8 módulos da FEB enviados ao André para a página de vendas do Combo 2 em 1 (doc 1xq17RYnmpJto-qmzs9Yb1exP7Wydgt0BWm7yb439FKA) ou incluir a Masterclass em Toxina (9). Se mudar, avisar o André no privado.
 - Regra nova (04/12 17h40): Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (ver CLAUDE.md).
 - Combo 2 em 1 (Master Bio 12/26): André prevê a página de vendas entre 04/12 e 05/12 (tokens da conta dele renovam sáb 12h); bônus da FEB = os da /feb/vendas/ (Adri) e 8 módulos da Hotmart já repassados a ele. Quando ele mandar a prévia: conferir (fea-revisor-paginas) e levar à Gabi (BIO-1443).
