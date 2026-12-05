@@ -24,7 +24,8 @@ Pendências abertas em 05/12 (12h40 BRT, sábado, 2º dia do Elite Experience):
 - ELITE-1449 (Luca pediu animações das artes dos palestrantes, marcando a Gabi): acompanhar.
 - Agendamentos desta sessão (session_0117TgWWiSpRrPvkqbgRJLDK) a recriar na nova e desativar aqui: Plano B trig_01PqEqhxniobPPkyDWWKABTk, 1423 trig_011qQ23FJrBfCY8S1vUaazsu, Hotwebinar trig_011H11a9wexsN5XtjmwPRPHo, Aprendizado Copy trig_0122W5kuX8RrD41j6Fn5Fiph, ronda de páginas trig_01FpADfFp4uttYcm7eS6hru2.
 - Tokens: .alerta-tokens = allowed five_hour; último aviso GERAL-1437 (seven_day, renova 09/12 11h BRT); não anunciar "renovados".
-- Próximo código no Gestão FEA: 1459 (1458 = aviso desta troca).
+- Próximo código no Gestão FEA: 1460 (1459 = lembrete do downsell 12h39; 1458 = aviso da troca).
+- Plantão assumido 05/12 12h39 BRT pela sessão session_0117TgWU8cnwrFYAybQcjqor. Agendamentos atuais: Plano B trig_01J26gyGTcdQRepG1PSeYJAr, 1423 trig_01FxvX61XmFtwhQ9zCJRZpko, Hotwebinar trig_01Eey8ofTvV2rtC927s2Cmej, Aprendizado Copy trig_01QfxWbmjf41YMZPNXmY3m5J, ronda de páginas trig_01FrVAYnRRdZUS93psevkujb (os da sessão anterior foram desativados).
 
 Pendências abertas em 04/12 (20h38 BRT), seguem valendo:
 - Luca (privado, sem resposta): (1) bônus da pré-matrícula de R$ 1.000 do Elite Mentoring; (2) downsell do Elite Injectors 2027 de sábado 14h15: valor, checkout e narrativa; (3) bônus da Masterclass em Bioestimuladores 12/26 (os 6 do briefing estão "confirmar todos"). O Matheus precisa dos itens 2 e 3; prazo do 3: segunda, 07/12. Se não vier, cobrar o Luca segunda de manhã e avisar o Matheus.
