@@ -16,6 +16,17 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_018fppWbZMgjuEhcKtF5scko) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
 6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
+Pendências abertas em 05/12 (21h40 BRT, sábado, fim do Elite Experience):
+- Downsell Elite Injectors 2027: Sabrina (Claude comercial 15h59) disse que a Automação faz o disparo, já alinhado. Não vi o disparo no grupo Automações. Na próxima manhã conferir se saiu e avisar o Matheus (privado).
+- André (privado 17h05): recebeu a lista de 26 entregas do ClickUp (WEB-1470). Aguardando ele dizer o que já entregou para atualizar o ClickUp. Promessa de segunda 07/12: webhook do formulário do Ebook Intercorrências Brasil com a Automação.
+- Keila recebeu vendas do Elite Mentoring (ELITE-1468 e 1471): 16 no evento (12 pré-matrículas R$ 1.000 + 4 ofertas de R$ 3.000, R$ 29.000,04 e 2x R$ 2.900), 36 desde 01/11, R$ 235.817,15. Ela disse que não precisa conferir as ofertas com a Sabrina.
+- Grazi mandou documentos nos grupos Vídeo e Elite às 21h01 (sem pedido em texto): olhar de manhã se é material para a Gabi (edição) ou para registrar.
+- A vigia sumiu duas vezes nesta sessão (reinício do worker); o Plano B religou. Se a sessão nova perder a vigia, o Plano B religa.
+- Seguem valendo as pendências das 15h40 e anteriores abaixo (ELITE-1464 briefing R$ 3.000, Combo 2 em 1, ELITE-1449, Adri doc MTB 01/27 até 07/12 etc.).
+- Agendamentos desta sessão (session_0117TgWVzvVWcuvN7J3mNdh3) a recriar na nova e desativar aqui: Plano B trig_012J2hAE4PUy5YVqVDHSBzBu, 1423 trig_01Bq7R4GTaREuYHQU6AAnAQR, Hotwebinar trig_01Dp9YCzWtgCYioaMgHxQFvo, Aprendizado Copy trig_01UKA6buqVqBQoTCcFKE6VAB, ronda de páginas trig_01T5ZNjJ9K1PPUVRHBWR1Ffc.
+- Tokens: .alerta-tokens = allowed five_hour.
+- Próximo código no Gestão FEA: 1473 (1472 = aviso desta troca).
+
 Plantão assumido 05/12 15h39 BRT pela sessão session_0117TgWVzvVWcuvN7J3mNdh3. Agendamentos atuais: Plano B trig_012J2hAE4PUy5YVqVDHSBzBu, 1423 trig_01Bq7R4GTaREuYHQU6AAnAQR, Hotwebinar trig_01Dp9YCzWtgCYioaMgHxQFvo, Aprendizado Copy trig_01UKA6buqVqBQoTCcFKE6VAB, ronda de páginas trig_01T5ZNjJ9K1PPUVRHBWR1Ffc (os da sessão session_0117TgWU8cnwrFYAybQcjqor foram desativados). Próximo código no Gestão FEA: 1472 (1471 = vendas Elite Mentoring atualizadas à Keila 18h41: 16 no evento, 36 desde 01/11, R$ 235.817,15; 1470 = WEB, resumo do privado André: lista de 26 entregas enviada 17h06, aguardando ele dizer o que já entregou; 1469 = COMERCIAL, Sabrina: Automação faz o disparo do downsell, alinhado com eles, 15h59; acompanhar no Automações e avisar o Matheus quando sair).
 
 Pendências abertas em 05/12 (15h40 BRT, sábado, 2º dia do Elite Experience):
