@@ -16,6 +16,8 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 5. Plano B: o agendamento "Plano B · plantão vivo + tokens (:37)" (trig_018fppWbZMgjuEhcKtF5scko) ainda aponta para a sessão antiga. Leia o prompt dele com get_trigger, crie um igual apontando para esta sessão (create_trigger, cron "37 0-2,11-23 * * *", mesmo prompt) e desative o antigo (update_trigger enabled=false).
 6. Avise no Gestão FEA, numa linha, que o plantão foi retomado.
 
+Plantão assumido 05/12 21h39 BRT pela sessão session_0117TgWWuTrYV3p5d8C56ygc. Agendamentos atuais: Plano B trig_01QtBc39Kuck6stdERqKpNSb, 1423 trig_01XAWGDWE5GnbxJatk54yFX6, Hotwebinar trig_01QsHeicp1fo1wRgjBEHDVWq, Aprendizado Copy trig_01Y4Q4Fvk33r5dvNMzYLjqQh, ronda de páginas trig_016YSKrCrMFXYqNnDnSj8uzw (os da sessão session_0117TgWVzvVWcuvN7J3mNdh3 foram desativados). Próximo código no Gestão FEA: 1473.
+
 Pendências abertas em 05/12 (21h40 BRT, sábado, fim do Elite Experience):
 - Downsell Elite Injectors 2027: Sabrina (Claude comercial 15h59) disse que a Automação faz o disparo, já alinhado. Não vi o disparo no grupo Automações. Na próxima manhã conferir se saiu e avisar o Matheus (privado).
 - André (privado 17h05): recebeu a lista de 26 entregas do ClickUp (WEB-1470). Aguardando ele dizer o que já entregou para atualizar o ClickUp. Promessa de segunda 07/12: webhook do formulário do Ebook Intercorrências Brasil com a Automação.
