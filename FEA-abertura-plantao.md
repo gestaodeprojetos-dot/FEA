@@ -18,6 +18,8 @@ Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o 
 
 Plantão assumido 05/12 21h39 BRT pela sessão session_0117TgWWuTrYV3p5d8C56ygc. Agendamentos atuais: Plano B trig_01QtBc39Kuck6stdERqKpNSb, 1423 trig_01XAWGDWE5GnbxJatk54yFX6, Hotwebinar trig_01QsHeicp1fo1wRgjBEHDVWq, Aprendizado Copy trig_01Y4Q4Fvk33r5dvNMzYLjqQh, ronda de páginas trig_016YSKrCrMFXYqNnDnSj8uzw (os da sessão session_0117TgWVzvVWcuvN7J3mNdh3 foram desativados). Próximo código no Gestão FEA: 1473.
 
+- (06/12 12h45, grupo Elite Experience) Luca e Grazi: implementar teste da IA na parte comercial da clínica do Dr. João, antes de apresentar aos mentorados; Grazi fará a ponte entre a Keila e a clínica (com a Geórgia, gestora comercial da clínica) a partir de segunda. Levar à Keila na segunda de manhã, uma linha.
+
 Pendências abertas em 05/12 (21h40 BRT, sábado, fim do Elite Experience):
 - Downsell Elite Injectors 2027: Sabrina (Claude comercial 15h59) disse que a Automação faz o disparo, já alinhado. Não vi o disparo no grupo Automações. Na próxima manhã conferir se saiu e avisar o Matheus (privado).
 - André (privado 17h05): recebeu a lista de 26 entregas do ClickUp (WEB-1470). Aguardando ele dizer o que já entregou para atualizar o ClickUp. Promessa de segunda 07/12: webhook do formulário do Ebook Intercorrências Brasil com a Automação.
