@@ -425,3 +425,5 @@
 - 07/12 09h20 · Master Bio 12/26 · André (Web 09h11): página de vendas do Combo no ar em ~50 min. Conferir no ar ~10h e avisar Gabi (GERAL-1523).
 - 07/12 09h20 · Master Bio 12/26 · Luca (Artes 09h19): copy dos slides pedida para hoje (GERAL-1524).
 - 07/12 09h20 · Master Bio 12/26 · Gabi: confirmar se URA 9h, SMS 12h e URA 20h de 08/12 estão agendados na Ligue Lead (GERAL-1525).
+- 07/12 09h50 · Master Bio 12/26 · Gabi decidir (GERAL-1531): pausar a task dos 15 criativos estáticos de captação do Leo (17th71zcjne, prazo 11/12 depois do fim da captação em 08/12) ou pedir alguns para hoje. Depois avisar o Leo no privado.
+- 07/12 09h50 · Gabi (Gestão 09h40): Ligue Lead ainda não integrada, ela vai ver a conexão. Confirmação dos 3 envios de 08/12 segue pendente.
