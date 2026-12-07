@@ -1,0 +1,90 @@
+{
+ "01": {
+  "titulo": [
+   "¿Cómo elegir el",
+   "{producto correcto}",
+   "para el labio?"
+  ]
+ },
+ "02": {
+  "titulo": [
+   "El procedimiento",
+   "{más buscado}",
+   "de tu agenda"
+  ]
+ },
+ "03": {
+  "titulo": [
+   "El relleno de labios",
+   "{no es tan simple}",
+   "como parece"
+  ]
+ },
+ "04": {
+  "titulo": [
+   "{Boca de pato}",
+   "empieza en la elección",
+   "del producto"
+  ]
+ },
+ "05": {
+  "titulo": [
+   "¿Qué tienen",
+   "estos rellenos",
+   "{en común?}"
+  ]
+ },
+ "06": {
+  "titulo": [
+   "Naturalidad en el labio",
+   "se mide en {tan delta}"
+  ]
+ },
+ "07": {
+  "titulo": [
+   "{¿Qué relleno}",
+   "elegir para el labio?"
+  ],
+  "rep": {
+   "3": " Revanesse",
+   "4": " Kiss"
+  }
+ },
+ "08": {
+  "titulo": [
+   "¿Sabes leer la",
+   "{reología} de tu",
+   "relleno?"
+  ],
+  "rep": {
+   "0": " ¿Belotero",
+   "24": " reología"
+  }
+ },
+ "09": {
+  "titulo": [
+   "{¿Aguja o cánula}",
+   "en el labio?"
+  ]
+ },
+ "10": {
+  "titulo": [
+   "{¿Bolo} o",
+   "relleno",
+   "continuo?"
+  ],
+  "drop": [
+   67
+  ],
+  "rep": {
+   "71": " agujas,",
+   "73": " reología"
+  }
+ },
+ "11": {
+  "titulo": [
+   "¿Por dónde pasan las",
+   "{arterias labiales?}"
+  ]
+ }
+}
