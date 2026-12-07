@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Retrospectiva 2026 @drjoaopithon</title>
+<meta name="claude:search" content="Revista de fim de ano em estilo editorial com a retrospectiva 2026 de um perfil de Instagram: números do ano, post de maior alcance, mês de maior visibilidade, temas mais publicados, perfis que mais comentaram e apostas para 2027. Inclui gráfico de barras mensal interativo e links para os posts citados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Archivo:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fdfcf7; --paper2:#f3efe4; --ink:#141210; --ink2:#3d3830; --muted:#7a7264;
+  --line:#141210; --line-soft:#ddd6c4; --accent:#9a1b1e; --accent-ink:#fff;
+  --gold:#b9975b; --card:#ffffff; --teal:#12362e;
+  --chart-bar:#141210; --chart-hi:#9a1b1e;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#121110; --paper2:#1c1a17; --ink:#f2ede1; --ink2:#d8d0bf; --muted:#a49a87; --line:#f2ede1; --line-soft:#33302a; --card:#1a1815; --chart-bar:#e8e0cc; --teal:#d8e8df; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{min-height:44px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* MASTHEAD */
+.topbar{border-bottom:3px double var(--line);padding:10px 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar span:last-child{color:var(--accent)}
+.masthead{padding:28px 0 8px;text-align:center;border-bottom:1px solid var(--line)}
+.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+.masthead h1{font-family:"Playfair Display",serif;font-weight:900;line-height:.88;letter-spacing:-.02em;margin:10px 0 6px;font-size:clamp(36px,10.5vw,118px);text-transform:uppercase}
+.masthead h1 em{font-style:italic;font-weight:700;text-transform:none;letter-spacing:-.01em}
+.dek{font-family:"Newsreader",serif;font-size:clamp(19px,2.6vw,26px);line-height:1.25;max-width:680px;margin:14px auto 6px;color:var(--ink2)}
+.byline{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--muted);padding-bottom:18px}
+.byline b{color:var(--ink)}
+.stats-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:16px 12px;text-align:center;border-right:1px solid var(--line-soft)}
+.stat:last-child{border-right:0}
+.stat strong{font-family:"Playfair Display",serif;font-size:clamp(24px,4vw,38px);display:block;line-height:1}
+.stat span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;display:block;margin-top:6px}
+.stat small{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+/* TOC */
+.toc{display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.toc a{flex:1 1 150px;text-decoration:none;padding:14px 12px;border-right:1px solid var(--line-soft);min-height:52px}
+@media(max-width:640px){.toc a{flex:1 1 33.33%;border-bottom:1px solid var(--line-soft)}}
+.toc a:last-child{border-right:0}
+.toc a b{font-family:"Playfair Display",serif;font-size:20px;display:block}
+.toc a span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;line-height:1.3;display:block;margin-top:2px}
+/* SECTIONS */
+section{padding:44px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:3px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+.sec-num{font-family:"Playfair Display",serif;font-size:44px;line-height:1;color:var(--accent);font-weight:900}
+.sec-head h2{font-family:"Playfair Display",serif;font-size:clamp(28px,4.5vw,44px);line-height:.95;margin:0;font-weight:800}
+.sec-head p{margin:0 0 0 auto;text-align:right;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted);max-width:180px}
+.lead{font-family:"Newsreader",serif;font-size:19px;line-height:1.55;color:var(--ink2)}
+.lead::first-letter{font-family:"Playfair Display",serif;font-size:52px;float:left;line-height:.85;padding-right:10px;padding-top:4px;color:var(--ink);font-weight:900}
+.grid2{display:grid;grid-template-columns:1.25fr .85fr;gap:28px;align-items:start}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.stats-strip{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.sec-head p{display:none}}
+.factbox{background:var(--ink);color:var(--paper);padding:22px}
+.factbox .big{font-family:"Playfair Display",serif;font-size:52px;line-height:.9}
+.factbox .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;opacity:.7}
+.factbox hr{border:0;border-top:1px solid rgba(255,255,255,.25);margin:16px 0}
+.factbox p{font-size:14px;line-height:1.5;margin:6px 0}
+.pull{font-family:"Playfair Display",serif;font-style:italic;font-size:24px;line-height:1.25;border-left:4px solid var(--accent);padding-left:16px;margin:22px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:12px 18px;min-height:44px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.note{background:var(--paper2);border:1px solid var(--line-soft);padding:14px 16px;font-size:13px;line-height:1.55;color:var(--ink2)}
+.note b{color:var(--ink)}
+/* CHART */
+.chart-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chart-controls button{border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-weight:800;font-size:12px;letter-spacing:.07em;text-transform:uppercase;padding:10px 14px;cursor:pointer;min-height:44px}
+.chart-controls button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chart-wrap{background:var(--card);border:1px solid var(--line-soft);padding:18px 14px 8px}
+.chart-title{font-weight:800;font-size:14px}
+.chart-sub{font-size:12px;color:var(--muted);margin-top:2px}
+#tooltip{font-size:13px;font-weight:700;min-height:22px;margin-top:8px;color:var(--accent)}
+svg text{font-family:"Archivo",sans-serif}
+/* TOPICS */
+.topic-row{display:grid;grid-template-columns:170px 1fr 86px;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line-soft)}
+.topic-row .name{font-weight:700;font-size:14px}
+.topic-row .bar{height:14px;background:var(--paper2);position:relative}
+.topic-row .fill{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.topic-row .fill.red{background:var(--accent)}
+.topic-row .val{text-align:right;font-variant-numeric:tabular-nums;font-weight:800;font-size:14px}
+.topic-row .val small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+@media(max-width:560px){.topic-row{grid-template-columns:118px 1fr 70px}}
+/* PEOPLE */
+.person{display:grid;grid-template-columns:56px 1fr auto;gap:16px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line-soft)}
+.person .rank{font-family:"Playfair Display",serif;font-size:40px;font-weight:900;line-height:1;color:var(--accent)}
+.person h3{margin:0;font-size:17px}
+.person p{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--ink2)}
+.person .count{text-align:right}
+.person .count strong{font-family:"Playfair Display",serif;font-size:28px;display:block;line-height:1}
+.person .count span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+/* BETS */
+.bet{border-top:3px solid var(--line);padding:22px 0;display:grid;grid-template-columns:84px 1fr;gap:18px}
+.bet .n{font-family:"Playfair Display",serif;font-size:64px;font-weight:900;line-height:.9;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.bet h3{font-family:"Playfair Display",serif;font-size:24px;margin:0 0 8px;line-height:1.05}
+.bet p{margin:0;font-size:15px;line-height:1.6;color:var(--ink2)}
+.bet p b{color:var(--ink)}
+.saves{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);margin-top:16px}
+.save{background:var(--card);padding:16px}
+.save strong{font-family:"Playfair Display",serif;font-size:28px;display:block}
+.save span{font-size:13px;line-height:1.4;display:block;margin-top:4px;color:var(--ink2)}
+footer{margin-top:48px;border-top:3px double var(--line);padding:22px 0 40px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+footer h4{color:var(--ink);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Edição especial • Fim de ano</span><span>Dezembro 2026</span><span>@drjoaopithon</span></div>
+
+  <header class="masthead">
+    <div class="kicker">Revista de fim de ano — Instagram</div>
+    <h1>Retrospectiva<br><em>2026</em></h1>
+    <p class="dek">O ano em que um caso que devolveu função bateu todos os antes e depois — e em que três dos cinco posts mais curtidos não falavam de técnica.</p>
+    <p class="byline">Por <b>João Pithon</b> — Médico Injetor &nbsp;•&nbsp; <b>597.397</b> seguidores em 6 dez 2026 &nbsp;•&nbsp; Naturalidade. Evidência. Ensino.</p>
+  </header>
+
+  <div class="stats-strip" aria-label="O ano em números">
+    <div class="stat"><strong>959</strong><span>Posts em 2026</span><small>861 reels • 71 carrosséis • 27 imagens</small></div>
+    <div class="stat"><strong>652.958</strong><span>Likes no ano</span><small>média de 680,9 por post</small></div>
+    <div class="stat"><strong>54.494</strong><span>Comentários</span><small>média de 56,8 por post</small></div>
+    <div class="stat"><strong>49,9 mi</strong><span>Views — 90 dias</span><small>+31.726 seguidores no período</small></div>
+  </div>
+
+  <nav class="toc" aria-label="Nesta edição">
+    <a href="#bombou"><b>01</b><span>O post que mais bombou</span></a>
+    <a href="#cresceu"><b>02</b><span>O mês em que mais cresceu</span></a>
+    <a href="#assunto"><b>03</b><span>O assunto que mais falou</span></a>
+    <a href="#pessoas"><b>04</b><span>Quem mais interagiu</span></a>
+    <a href="#inesperado"><b>05</b><span>O post inesperado</span></a>
+    <a href="#apostas"><b>06</b><span>3 apostas para 2027</span></a>
+  </nav>
+
+  <!-- 01 -->
+  <section id="bombou">
+    <div class="sec-head"><div class="sec-num">01</div><h2>O post que<br>mais bombou</h2><p>1º de maio de 2026<br>Reel • Nº 1 do ano</p></div>
+    <div class="grid2">
+      <div>
+        <p class="lead">O reel “Quando a harmonização facial vai além” não é um antes e depois. É a história de uma paciente com espasmos faciais que já tinha passado por diversos médicos sem resultado satisfatório — nas tentativas anteriores, teve ptoses oculares, paralisações excessivas e resultados mais inestéticos do que estéticos.</p>
+        <p style="line-height:1.65;color:var(--ink2)">Na legenda, você mesmo chama de a técnica mais complexa e difícil de aplicar toxina botulínica: exige domínio de anatomia, conhecimento dos planos e do produto, para reduzir a força de pontos específicos, diminuir o impacto da contração dos espasmos e trazer equilíbrio entre os dois lados — abertura ocular simétrica e mímica mais equilibrada.</p>
+        <div class="pull">Não bombou por estética. Bombou porque devolveu função e qualidade de vida a alguém que já tinha desistido de resolver.</div>
+        <p style="line-height:1.65;color:var(--ink2)">E isso importa porque quem mais te assiste são colegas injetores. Para esse público, o caso prova exatamente o seu posicionamento: o que separa um resultado do outro não é o produto — é anatomia e técnica.</p>
+        <a class="btn" href="https://www.instagram.com/reel/DXz8uQ5PaAX/" target="_blank" rel="noopener">Ver o reel no Instagram ↗</a>
+      </div>
+      <aside class="factbox">
+        <div class="lbl">O recorde do ano</div>
+        <div class="big">26.575</div><p><b>Likes</b> — nº 1 de 2026</p>
+        <div class="big" style="font-size:38px">2.117</div><p><b>Comentários</b> — nº 1 de 2026</p>
+        <hr>
+        <p><b>39×</b> a sua média de Likes por post (680,9)</p>
+        <p><b>37×</b> a sua média de comentários por post (56,8)</p>
+        <hr>
+        <p style="opacity:.75;font-size:12.5px">Fonte: metadados dos 959 posts de 2026 (13 jan a 5 dez), coletados em 5–7 dez 2026.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="cresceu">
+    <div class="sec-head"><div class="sec-num">02</div><h2>O mês em que<br>você mais cresceu</h2><p>Março 2026<br>Maior visibilidade do ano</p></div>
+    <div class="note" style="margin-bottom:18px"><b>Leitura honesta:</b> o Instagram não devolve crescimento de seguidores mês a mês — só janelas de 90 dias (<b>+31.726 seguidores, +5,6%</b>) e de 28 dias (<b>+11.513</b>). Por isso, “mês em que mais cresceu” aqui é o mês de <b>maior visibilidade</b>: Views, Profile visits e Content interactions do account-insights, em janelas de 1º a 1º de cada mês. Views e interações incluem anúncios, stories, lives e repetições, como a Meta conta.</div>
+    <div class="grid2">
+      <div>
+        <p class="lead">Março foi o paradoxo do ano: o menor volume de posts de 2026 — só 49 no mês — e, mesmo assim, o maior alcance. Menos posts, mais gente.</p>
+        <p style="line-height:1.65;color:var(--ink2)">Foram <b>29.622.571 Views</b>, <b>402.149 Profile visits</b> e <b>499.000 Content interactions</b> — os três maiores números do ano. Também foi o mês com mais Shares (81.270) e 91.970 Saves.</p>
+        <p style="line-height:1.65;color:var(--ink2)">Duas menções honestas: <b>maio</b> teve o maior total de Likes do mês (230.342) e a melhor média por post do ano — 1.513,8 Likes e 125,6 comentários por post. E <b>outubro</b>, com 139 posts, foi o mês de maior volume e do maior total de Follows medido nos posts com insights (535).</p>
+      </div>
+      <div class="factbox" style="background:var(--teal)">
+        <div class="lbl">Março em números</div>
+        <div class="big">29,6 mi</div><p>Views — maior do ano</p><hr>
+        <p><b>402.149</b> Profile visits — maior do ano</p>
+        <p><b>499.000</b> Content interactions — maior do ano</p>
+        <p><b>49 posts</b> — menor volume do ano</p>
+        <p><b>81.270</b> Shares — maior do ano</p>
+      </div>
+    </div>
+
+    <div style="margin-top:26px">
+      <div class="chart-controls" role="group" aria-label="Escolher métrica do gráfico">
+        <button type="button" data-metric="views" aria-pressed="true">Views</button>
+        <button type="button" data-metric="inter" aria-pressed="false">Content interactions</button>
+        <button type="button" data-metric="visits" aria-pressed="false">Profile visits</button>
+      </div>
+      <div class="chart-wrap">
+        <div class="chart-title" id="chartTitle">Views por mês — 2026</div>
+        <div class="chart-sub">Account-insights, janelas mensais de 1º a 1º. Dezembro é parcial (1–7 dez). Toque numa barra para ver o valor.</div>
+        <div id="chartHost"></div>
+        <div id="tooltip" aria-live="polite">Março: 29.622.571 Views — o pico do ano.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section id="assunto">
+    <div class="sec-head"><div class="sec-num">03</div><h2>O assunto que<br>você mais falou</h2><p>Contagem nas legendas<br>959 posts de 2026</p></div>
+    <p class="lead">Preenchimento, em qualquer região, foi o seu tema mais frequente: 249 posts — 26% de tudo o que você publicou no ano, com 156.363 Likes e 13.835 comentários.</p>
+    <p style="line-height:1.65;color:var(--ink2);max-width:760px">Mas o tema que mais rendeu Likes foi outro: <b>toxina botulínica / Botox</b>, com 184 posts e <b>176.421 Likes</b> (14.568 comentários) — menos posts, mais curtida. E o assunto com conversa desproporcional foi <b>intercorrências</b>: só 24 posts, mas 33.191 Likes e 5.896 comentários. Pouco post, muita dúvida.</p>
+    <div id="topics" style="margin-top:10px"></div>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:10px">Contagem por menção nas legendas dos 959 posts — um post pode contar em mais de um tema (ex.: preenchimento labial conta em preenchimento e em lábio). Anatomia aparece em 137 legendas e full face em 117.</p>
+  </section>
+
+  <!-- 04 -->
+  <section id="pessoas">
+    <div class="sec-head"><div class="sec-num">04</div><h2>As 5 pessoas que<br>mais interagiram</h2><p>Comentários<br>Amostra definida abaixo</p></div>
+    <p class="lead">Quase todos são colegas injetores, não pacientes — o que confirma, mais uma vez, quem é a audiência que mais conversa com você.</p>
+    <div id="people"></div>
+    <div class="note" style="margin-top:16px"><b>Escopo:</b> ranking feito sobre <b>6.374 comentários</b> lidos nos <b>8 posts mais comentados de 2026</b> (até 800 comentários por post, os mais recentes), excluindo os 1.363 comentários do próprio @drjoaopithon — muitos são as respostas de CTA “Enviei no direct”. O Instagram não devolve um ranking de todas as interações do ano, então este é o top 5 dessa amostra, descrito de forma genérica, sem identificar os perfis. No 5º lugar houve empate com outros três perfis com 5 comentários; a escolha foi pelo conteúdo mais substancial dos comentários.</div>
+  </section>
+
+  <!-- 05 -->
+  <section id="inesperado">
+    <div class="sec-head"><div class="sec-num">05</div><h2>O post que ninguém<br>esperava que desse certo</h2><p>31 de janeiro de 2026<br>Carrossel pessoal</p></div>
+    <div class="grid2">
+      <div>
+        <p class="lead">Sem técnica, sem gancho, sem CTA, sem “Top 3”. Um carrossel pessoal, vivido a dois — e o 2º post mais curtido do ano inteiro.</p>
+        <div class="pull">“Um dia que vale muito a pena ser vivido, um dia esperado, sonhado e finalmente realizado… Amei viver esse dia com você e que ele seja apenas o começo de uma vida eterna juntos.”</div>
+        <p style="line-height:1.65;color:var(--ink2)">E não foi sorte isolada. <b>Três dos cinco posts com mais Likes de 2026 são pessoais:</b> este de 31/01 (17.244), o de 07/05 sobre o primeiro carro há 10 anos e retribuir aos pais (6.817) e o de 16/02, dos oito anos do pedido de casamento à Gabi (5.471). O pessoal compete de igual com a técnica.</p>
+        <a class="btn ghost" href="https://www.instagram.com/p/DULidv7DTac/" target="_blank" rel="noopener">Ver o carrossel no Instagram ↗</a>
+      </div>
+      <aside class="factbox">
+        <div class="lbl">O inesperado</div>
+        <div class="big">17.244</div><p><b>Likes</b> — 2º post do ano</p>
+        <div class="big" style="font-size:38px">553</div><p><b>Comentários</b></p>
+        <hr><p><b>25×</b> a média de Likes por post do ano</p>
+        <p style="opacity:.75;font-size:12.5px">Outros destaques do ano: hematoma no Leonardo, 29/04 (6.032 Likes, 906 comentários); pertuitos no preenchimento labial, 27/02 (4.718); os 3 melhores preenchedores para lábios, 19/02 (4.556).</p>
+      </aside>
+    </div>
+
+    <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin:30px 0 4px">O que mais salvaram de você</h3>
+    <p style="font-size:13px;color:var(--muted);margin:0">Conjunto de 135 posts com insights (outubro + 3–5 dez) — Saves e Follows por post só existem para esse conjunto.</p>
+    <div class="saves">
+      <div class="save"><strong>2.194</strong><span>Saves — Mesobotox em pálpebra inferior, 29/10 (4.304 Likes e 226.492 Views). Nº 1 em Saves do conjunto com insights.</span></div>
+      <div class="save"><strong>1.694</strong><span>Saves — Os três melhores preenchimentos para lábio, 29/10</span></div>
+      <div class="save"><strong>1.599</strong><span>Saves — Os 3 melhores produtos para preenchimento labial, 18/10 (e 43 Follows)</span></div>
+      <div class="save"><strong>46</strong><span>Follows — Como avaliar a face por completo para bioestimulação de colágeno, 28/10. Nº 1 em Follows do conjunto.</span></div>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section id="apostas">
+    <div class="sec-head"><div class="sec-num">06</div><h2>3 apostas para<br>o seu 2027</h2><p>Ancoradas nos<br>números de 2026</p></div>
+
+    <div class="bet"><div class="n">1</div><div><h3>Casos que devolvem função, não só estética — a série “A harmonização vai além”</h3><p>O post do ano foi um caso de espasmos faciais, com <b>39× a média de Likes</b>. <b>Aposta:</b> um caso funcional por mês — espasmo, assimetria, reabilitação — mostrando anatomia, plano e conduta, não só o antes/depois estético. É o conteúdo que nenhum concorrente copia sem ter o caso e o domínio.</p></div></div>
+
+    <div class="bet"><div class="n">2</div><div><h3>O formato decisão: “Top 3 por região” + “Como avaliar a face antes de…”</h3><p>É o formato que mais salva e mais traz seguidores: Mesobotox em pálpebra inferior (<b>2.194 Saves</b>), os Top 3 de lábio de 29/10 (<b>1.694 Saves</b>) e de 18/10 (<b>1.599 Saves e 43 Follows</b>), e avaliar a face por completo (<b>46 Follows</b>, nº 1 em Follows). <b>Aposta:</b> uma série fixa de ranking e decisão por região — lábio, bigode chinês, olheiras, papada, mãos — sempre terminando no critério de escolha, não só no nome do produto.</p></div></div>
+
+    <div class="bet"><div class="n">3</div><div><h3>Um post pessoal por mês, sem CTA</h3><p>Três dos cinco posts com mais Likes do ano são pessoais (31/01, 07/05 e 16/02) — e o pessoal é justamente o que os colegas não conseguem copiar. <b>Aposta:</b> um marco, uma história de bastidor ou uma lição de carreira por mês, com a mesma naturalidade do carrossel de janeiro, sem tentar vender nada nele.</p></div></div>
+  </section>
+
+  <footer>
+    <div class="cols">
+      <div>
+        <h4>Quem te assiste</h4>
+        <p>80,5% mulheres. Faixas: 35–44 anos 30,5% • 25–34 anos 27,3% • 45–54 anos 23,8%. Brasil: 91,0% da audiência. Nos últimos 28 dias: 13.567.474 Views e +11.513 seguidores. Visitas ao perfil em 90 dias: 444.754; interações em 90 dias: 999.334.</p>
+        <h4 style="margin-top:16px">Tipos de conteúdo em 2026</h4>
+        <p>Janeiro 62 posts • Fevereiro 92 • Março 49 • Abril 85 • Maio 59 • Junho 66 • Julho 106 • Agosto 95 • Setembro 80 • Outubro 139 • Novembro 50 • Dezembro 76 (1–5 dez, semana do Elite Experience). Total no perfil, todos os tempos: 5.831 posts.</p>
+      </div>
+      <div>
+        <h4>Metodologia e limites</h4>
+        <p>Dados coletados em 5, 6 e 7 de dezembro de 2026. A retrospectiva cobre 13 jan a 7 dez 2026; dezembro está parcial. Crescimento mensal de seguidores (Net followers por mês) não está disponível na API — só as janelas de 90 e 28 dias. Views, Likes, Comments, Saves, Shares e Follows por post só existem para os 135 posts com insights (outubro + 3–5 dez); não foram extrapolados para os 959 posts. Nomes das métricas seguem as definições da Meta: Views, Likes, Comments, Shares, Saves, Follows, Profile visits, Content interactions.</p>
+        <p>Posts citados: <a href="https://www.instagram.com/reel/DXz8uQ5PaAX/" target="_blank" rel="noopener">reel de 1º de maio</a> • <a href="https://www.instagram.com/p/DULidv7DTac/" target="_blank" rel="noopener">carrossel de 31 de janeiro</a>.</p>
+      </div>
+    </div>
+    <p style="margin-top:18px;border-top:1px solid var(--line-soft);padding-top:12px">Retrospectiva 2026 — @drjoaopithon • João Pithon, Médico Injetor • Fim da edição.</p>
+  </footer>
+</div>
+
+<script>
+// ---- Single source of truth: monthly account-insights (report, 2026-12-07) ----
+var MONTHS = [
+  {m:"Jan", views:18744510, inter:342386, visits:287762, partial:false},
+  {m:"Fev", views:18503508, inter:283491, visits:174044, partial:false},
+  {m:"Mar", views:29622571, inter:499000, visits:402149, partial:false},
+  {m:"Abr", views:24353294, inter:409683, visits:299873, partial:false},
+  {m:"Mai", views:21121982, inter:479334, visits:273013, partial:false},
+  {m:"Jun", views:12657809, inter:332689, visits:200347, partial:false},
+  {m:"Jul", views:15417590, inter:332809, visits:204588, partial:false},
+  {m:"Ago", views:19852484, inter:461782, visits:203606, partial:false},
+  {m:"Set", views:19182646, inter:340677, visits:166044, partial:false},
+  {m:"Out", views:19808564, inter:306158, visits:158006, partial:false},
+  {m:"Nov", views:13433102, inter:328720, visits:127876, partial:false},
+  {m:"Dez*", views:3833506, inter:103100, visits:32985, partial:true}
+];
+var LABELS = {views:"Views", inter:"Content interactions", visits:"Profile visits"};
+function fmt(n){ return n.toLocaleString("pt-BR"); }
+function fmtShort(n){ return n>=1000000 ? (n/1000000).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi" : Math.round(n/1000)+" mil"; }
+
+function renderChart(key){
+  var max = 0; MONTHS.forEach(function(d){ if(d[key]>max) max=d[key]; });
+  var W=720, H=296, base=238, top=18, bw=42, gap=(W-24)/MONTHS.length;
+  var s = '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Gráfico de barras mensal">';
+  // axis ticks: 0, 50%, 100% of max
+  [0,0.5,1].forEach(function(f){
+    var y = base - f*(base-top); var v = Math.round(max*f);
+    s += '<line x1="12" x2="'+(W-6)+'" y1="'+y+'" y2="'+y+'" stroke="var(--line-soft)" stroke-width="1"/>';
+    s += '<text x="'+(W-8)+'" y="'+(y-4)+'" font-size="10" fill="var(--muted)" text-anchor="end">'+fmtShort(v)+'</text>';
+  });
+  MONTHS.forEach(function(d,i){
+    var h = Math.max(2, d[key]/max*(base-top));
+    var x = 12 + i*gap + (gap-bw)/2, y = base-h;
+    var isPeak = d[key]===max;
+    var fill = isPeak ? "var(--chart-hi)" : "var(--chart-bar)";
+    var op = d.partial ? ' opacity="0.45"' : '';
+    s += '<g data-i="'+i+'" style="cursor:pointer" tabindex="0" role="button" aria-label="'+d.m+' '+fmt(d[key])+'">';
+    s += '<rect x="'+x+'" y="'+y+'" width="'+bw+'" height="'+h+'" fill="'+fill+'"'+op+'/>';
+    s += '<text x="'+(x+bw/2)+'" y="'+(y-6)+'" font-size="10.5" font-weight="700" fill="var(--ink)" text-anchor="middle">'+fmtShort(d[key])+'</text>';
+    s += '<text x="'+(x+bw/2)+'" y="'+(base+18)+'" font-size="11" fill="var(--muted)" text-anchor="middle">'+d.m+'</text>';
+    s += '</g>';
+  });
+  s += '<line x1="12" x2="'+(W-6)+'" y1="'+base+'" y2="'+base+'" stroke="var(--ink)" stroke-width="1.5"/>';
+  s += '<text x="12" y="'+(H-8)+'" font-size="10" fill="var(--muted)">* Dezembro parcial (1–7 dez). Pico do ano em vermelho.</text>';
+  s += '</svg>';
+  document.getElementById("chartHost").innerHTML = s;
+  document.getElementById("chartTitle").textContent = LABELS[key] + " por mês — 2026";
+  var peak = MONTHS.reduce(function(a,b){ return b[key]>a[key]?b:a; }, MONTHS[0]);
+  setTip(peak, key, true);
+  var groups = document.querySelectorAll("#chartHost g[data-i]");
+  groups.forEach(function(g){
+    function show(){ setTip(MONTHS[+g.getAttribute("data-i")], key, false); }
+    g.addEventListener("click", show); g.addEventListener("mouseenter", show); g.addEventListener("focus", show);
+  });
+}
+function setTip(d, key, isPeak){
+  document.getElementById("tooltip").textContent = d.m.replace("*","") + (d.partial?" (parcial, 1–7 dez)":"") + ": " + fmt(d[key]) + " " + LABELS[key] + (isPeak ? " — o pico do ano." : ".");
+}
+document.querySelectorAll(".chart-controls button").forEach(function(b){
+  b.addEventListener("click", function(){
+    document.querySelectorAll(".chart-controls button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+    b.setAttribute("aria-pressed","true");
+    renderChart(b.getAttribute("data-metric"));
+  });
+});
+renderChart("views");
+
+// ---- Topics (single source) ----
+var TOPICS = [
+  {name:"Preenchimento (qualquer região)", posts:249, likes:156363, comments:13835, hi:false},
+  {name:"Toxina botulínica / Botox", posts:184, likes:176421, comments:14568, hi:true},
+  {name:"Anatomia (nas legendas)", posts:137, likes:null, comments:null, hi:false},
+  {name:"Full face", posts:117, likes:null, comments:null, hi:false},
+  {name:"Preenchimento labial", posts:100, likes:75076, comments:null, hi:false},
+  {name:"Fios", posts:47, likes:null, comments:null, hi:false},
+  {name:"Anestesia", posts:44, likes:null, comments:null, hi:false},
+  {name:"Olheiras", posts:42, likes:null, comments:null, hi:false},
+  {name:"Bioestimulador / colágeno", posts:41, likes:36558, comments:null, hi:false},
+  {name:"Intercorrências", posts:24, likes:33191, comments:5896, hi:true}
+];
+var maxPosts = Math.max.apply(null, TOPICS.map(function(t){return t.posts;}));
+document.getElementById("topics").innerHTML = TOPICS.map(function(t){
+  var detail = t.likes ? fmt(t.likes)+" Likes" + (t.comments ? " • "+fmt(t.comments)+" comentários" : "") : "menções nas legendas";
+  return '<div class="topic-row"><div class="name">'+t.name+'</div><div class="bar"><div class="fill'+(t.hi?" red":"")+'" style="width:'+(t.posts/maxPosts*100).toFixed(1)+'%"></div></div><div class="val">'+t.posts+' posts<small>'+detail+'</small></div></div>';
+}).join("");
+
+// ---- People (single source) ----
+var PEOPLE = [
+  {name:"Uma colega injetora", n:12, txt:"Trocando artigos com colegas nos comentários e respondendo dúvidas — por exemplo, sobre diluição 1:4 e sobre seu TCC de especialização em aplicações de toxina."},
+  {name:"Uma empresa do setor", n:7, txt:"Elogios longos aos casos de espasmo facial, sempre destacando o seu domínio de anatomia e de planos."},
+  {name:"Uma colega injetora", n:6, txt:"Respostas curtas e constantes aos seus CTAs — “Lábios”, “Intercorrência”, “Sanep”, “Olheiras”."},
+  {name:"Uma profissional de harmonização facial", n:6, txt:"Também presente nas respostas aos CTAs de artigos, post após post."},
+  {name:"Uma colega injetora", n:5, txt:"Elogios ao caso de espasmos e um recado que resume a lista: “Um dia ainda farei uma especialização com você… sonho”."}
+];
+document.getElementById("people").innerHTML = PEOPLE.map(function(p,i){
+  return '<div class="person"><div class="rank">'+(i+1)+'</div><div><h3>'+p.name+'</h3><p>'+p.txt+'</p></div><div class="count"><strong>'+p.n+'</strong><span>comentários</span></div></div>';
+}).join("");
+</script>
+</body>
+</html>

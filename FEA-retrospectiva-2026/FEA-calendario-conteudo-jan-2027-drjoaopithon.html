@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Calendário de Conteúdo — Janeiro 2027 · @drjoaopithon</title>
+<meta name="claude:search" content="Calendário editorial de um mês para o feed de um perfil de Instagram, com grade mensal, cartões de post por semana com tema, formato, gancho, CTA e justificativa em números. Tem filtros por formato e semana e botões para copiar posts, semanas ou o mês inteiro para enviar ao time. Parece um planner de conteúdo para redes sociais.">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#F7F5F0; --surface:#FFFFFF; --surface2:#EFECE3; --ink:#17201C; --muted:#5B6B64;
+    --line:#DDD8CB; --accent:#0C6B57; --accent-ink:#FFFFFF; --accent-soft:#DDEEE8;
+    --amber:#9A6B12; --amber-soft:#F7EBC8; --rose:#8C3B2E; --rose-soft:#F6E2DC;
+    --shadow:0 1px 2px rgba(20,30,25,.06), 0 8px 24px rgba(20,30,25,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121714; --surface:#1B221E; --surface2:#232B27; --ink:#EDECE6; --muted:#9FB0A7;
+      --line:#33403A; --accent:#3EC9A7; --accent-ink:#0B1713; --accent-soft:#1E3A32;
+      --amber:#E3B44A; --amber-soft:#3A3117; --rose:#E08A76; --rose-soft:#3D2721;
+      --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+  a{color:var(--accent)}
+  button{font:inherit;cursor:pointer;min-height:44px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
+  /* ---------- hero ---------- */
+  .hero{padding:36px 0 8px}
+  .hero-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13px;font-weight:600}
+  .chip strong{color:var(--accent)}
+  .hero h1{font-size:clamp(40px,7vw,72px);font-weight:800;max-width:12ch}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero-lede{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:62ch;margin:16px 0 0}
+  .hero-lede strong{color:var(--ink)}
+  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 8px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+  .stat b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:30px;line-height:1}
+  .stat span{display:block;margin-top:6px;font-size:13px;color:var(--muted);line-height:1.4}
+  .stat b small{font-size:16px;color:var(--muted);font-weight:500}
+  .rule-bar{margin-top:16px;background:var(--ink);color:var(--bg);border-radius:14px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}
+  .rule-bar .rb{font-size:14px}
+  .rule-bar .rb b{color:var(--amber)}
+  @media (prefers-color-scheme: dark){ .rule-bar{background:var(--surface2)} .rule-bar{color:var(--ink)} }
+  /* ---------- sections ---------- */
+  section{margin-top:44px}
+  .sec-head{margin-bottom:18px}
+  .sec-head h2{font-size:clamp(26px,4vw,36px);font-weight:800}
+  .sec-head p{color:var(--muted);margin:8px 0 0;max-width:68ch}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+  /* ---------- 9 improvements ---------- */
+  .grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .imp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+  .imp .n{font-family:"Bricolage Grotesque",sans-serif;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+  .imp h3{font-size:17px;font-weight:700;margin-bottom:6px}
+  .imp p{margin:0;font-size:14px;color:var(--muted)}
+  .imp p strong{color:var(--ink)}
+  .imp .where{margin-top:10px;font-size:12px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.06em}
+  /* ---------- month grid ---------- */
+  .month{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+  .month-head{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line);background:var(--surface2)}
+  .month-head h3{font-size:20px;font-weight:800}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);font-weight:600}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .dow,.mgrid{display:grid;grid-template-columns:repeat(7,1fr)}
+  .dow div{padding:10px 8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;border-bottom:1px solid var(--line)}
+  .cell{min-height:104px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px;font-size:12px;position:relative}
+  .cell:nth-child(7n){border-right:none}
+  .cell .dnum{font-weight:700;font-size:13px;color:var(--muted)}
+  .cell.empty{background:color-mix(in srgb, var(--surface2) 55%, transparent)}
+  .cell.off .dnum{color:var(--muted)}
+  .cell .note{margin-top:6px;color:var(--muted);font-size:11px;line-height:1.35}
+  .cell .post{margin-top:6px;border-radius:8px;padding:7px 8px;line-height:1.35;cursor:pointer;border:1px solid transparent;text-align:left;width:100%;background:var(--accent-soft);color:var(--ink);min-height:0}
+  .cell .post:hover{border-color:var(--accent)}
+  .cell .post.carr{background:var(--amber-soft)}
+  .cell .post b{display:block;font-size:12px}
+  .cell .post span{font-size:11px;color:var(--muted)}
+  .cell.today{outline:2px solid var(--accent);outline-offset:-2px}
+  /* ---------- filters ---------- */
+  .toolbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(8px);padding:12px 0;margin:0 -4px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .fbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px}
+  .fbtn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .toolbar .count{margin-left:auto;font-size:13px;color:var(--muted);font-weight:600}
+  /* ---------- post cards ---------- */
+  .week{margin-top:30px}
+  .week-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+  .week-head h3{font-size:22px;font-weight:800}
+  .week-head h3 span{color:var(--accent)}
+  .week-head .wsub{font-size:13px;color:var(--muted)}
+  .copy-week{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;min-height:40px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;scroll-margin-top:90px}
+  .card.flash{outline:2px solid var(--accent);outline-offset:2px}
+  .card-top{display:flex;gap:12px;align-items:flex-start}
+  .datebox{flex:0 0 auto;text-align:center;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:64px}
+  .datebox .dd{font-family:"Bricolage Grotesque",sans-serif;font-size:26px;font-weight:800;line-height:1}
+  .datebox .dw{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .card-top .meta{flex:1;min-width:0}
+  .badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .badge{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
+  .badge.reel{background:var(--accent);color:var(--accent-ink)}
+  .badge.carr{background:var(--amber);color:#1A1405}
+  @media (prefers-color-scheme: dark){ .badge.carr{color:#171106} }
+  .badge.time{background:var(--surface2);border:1px solid var(--line);color:var(--ink)}
+  .badge.tag{background:transparent;border:1px solid var(--line);color:var(--muted)}
+  .card h4{font-family:"Bricolage Grotesque",sans-serif;font-size:19px;font-weight:700;line-height:1.2;margin:0}
+  .hook{background:var(--surface2);border-radius:10px;padding:12px 14px}
+  .hook .lab{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+  .hook p{margin:0;font-size:16px;font-weight:600;line-height:1.4}
+  .hook p::before{content:"“"} .hook p::after{content:"”"}
+  .rowline{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+  .rowline .lab{flex:0 0 86px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+  .cta-pill{display:inline-block;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);font-weight:700;border-radius:8px;padding:6px 10px;font-size:14px}
+  .cta-none{color:var(--muted);font-style:italic}
+  .why{border-top:1px dashed var(--line);padding-top:10px;font-size:13.5px;color:var(--muted)}
+  .why .lab{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:3px}
+  .why strong{color:var(--ink)}
+  .card .copy-one{margin-top:auto;align-self:flex-start;border:none;background:none;color:var(--accent);font-weight:700;font-size:13px;padding:8px 4px;min-height:40px}
+  /* ---------- notes / copy all ---------- */
+  .notes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+  .note-card h3{font-size:17px;margin-bottom:6px}
+  .note-card p{margin:0;font-size:14px;color:var(--muted)}
+  .note-card p strong{color:var(--ink)}
+  .copy-all{margin-top:20px;background:var(--ink);color:var(--bg);border-radius:16px;padding:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  @media (prefers-color-scheme: dark){ .copy-all{background:var(--surface2);color:var(--ink)} }
+  .copy-all h3{font-size:20px}
+  .copy-all p{margin:4px 0 0;font-size:14px;opacity:.8;max-width:52ch}
+  .big-btn{background:var(--accent);color:var(--accent-ink);border:none;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15px}
+  .foot{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted)}
+  .foot p{margin:0 0 8px}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;z-index:50;box-shadow:var(--shadow);max-width:90vw;text-align:center}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){ .grid9{grid-template-columns:1fr 1fr} .stat-row{grid-template-columns:1fr 1fr} }
+  @media (max-width:680px){
+    .grid9,.cards,.notes{grid-template-columns:1fr}
+    .month .dow{display:none}
+    .mgrid{display:block}
+    .cell{min-height:0;border-right:none;display:flex;gap:10px;align-items:flex-start;padding:10px 12px}
+    .cell.empty{display:none}
+    .cell .dnum{flex:0 0 34px;font-size:15px;padding-top:2px}
+    .cell .post{margin-top:0}
+    .cell .note{margin-top:2px}
+    .toolbar .count{margin-left:0;width:100%}
+    .rowline{flex-direction:column;gap:2px}
+    .rowline .lab{flex:none;padding-top:0}
+  }
+  @media print{
+    .toolbar,.copy-week,.copy-one,.copy-all,.toast{display:none !important}
+    body{background:#fff} .card,.stat,.imp,.month{box-shadow:none;break-inside:avoid}
+    .mgrid{display:grid} .month .dow{display:grid} .cell{min-height:84px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <span class="chip">@drjoaopithon · feed</span>
+      <span class="chip">Janeiro de 2027</span>
+      <span class="chip">Horário fixo: <strong>18h</strong></span>
+    </div>
+    <h1>Calendário de janeiro, <em>sem post por postar.</em></h1>
+    <p class="hero-lede">São <strong>16 posts em 4 semanas</strong> — 3 a 4 por semana, sempre entre <strong>18h e 19h</strong>, o pico de seguidores online. Cada post abaixo já nasce com tema, formato, gancho, CTA e o número de 2026 que justifica ele existir. É a aplicação prática das 9 melhorias tiradas da retrospectiva do ano.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>16</b><span>posts no mês — contra uma média de <strong>80 posts/mês</strong> em 2026</span></div>
+      <div class="stat"><b>18h<small>–19h</small></b><span>horário de todos os posts — pico de audiência é das <strong>18h às 21h</strong>, ~300 mil online</span></div>
+      <div class="stat"><b>11 <small>Reels</small> · 5 <small>Carrosséis</small></b><span>Reel para caso e ranking; carrossel para tabela, artigo e o post pessoal</span></div>
+      <div class="stat"><b>4</b><span>posts que respondem, um a um, às <strong>4 perguntas mais repetidas</strong> nos comentários de 2026</span></div>
+    </div>
+
+    <div class="rule-bar">
+      <span class="rb"><b>Por que menos?</b> Outubro/2026: 139 posts, média de 465,7 Likes/post. Maio/2026: 59 posts, média de 1.513,8 Likes/post — a melhor do ano.</span>
+      <span class="rb"><b>Regra do mês:</b> se o post não ajuda a decidir nada, ele não entra.</span>
+    </div>
+  </header>
+
+  <!-- 9 MELHORIAS -->
+  <section id="melhorias">
+    <div class="sec-head">
+      <div class="kicker">A base do plano</div>
+      <h2>As 9 melhorias que guiam cada post</h2>
+      <p>Todas saíram dos números de 2026 — não de achismo. Em cada cartão de post, a justificativa mostra qual melhoria ele cumpre e com qual número.</p>
+    </div>
+    <div class="grid9" id="grid9"></div>
+  </section>
+
+  <!-- GRADE DO MÊS -->
+  <section id="grade">
+    <div class="sec-head">
+      <div class="kicker">Visão do mês</div>
+      <h2>Janeiro de 2027, de relance</h2>
+      <p>Toque num post da grade para ir direto ao cartão completo dele, com gancho, CTA e justificativa.</p>
+    </div>
+    <div class="month">
+      <div class="month-head">
+        <h3>Janeiro · 2027</h3>
+        <div class="legend"><span><i style="background:var(--accent-soft);border:1px solid var(--accent)"></i>Reel</span><span><i style="background:var(--amber-soft);border:1px solid var(--amber)"></i>Carrossel</span><span>Seg a Sex · 18h</span></div>
+      </div>
+      <div class="dow"><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div><div>Dom</div></div>
+      <div class="mgrid" id="mgrid"></div>
+    </div>
+    <div class="notes" style="margin-top:12px">
+      <div class="note-card"><h3>Sex 01/01 — sem post no feed</h3><p>Feriado. Stories só se quiser. O mês começa na segunda, dia 04, já com o post mais forte da Semana 1.</p></div>
+      <div class="note-card"><h3>Dom 31/01 — sem post, mas com stories</h3><p>Faz <strong>1 ano do carrossel pessoal de 31/01/2026</strong> — 17.244 Likes, o 2º maior post do ano. Vale um stories lembrando aquele dia.</p></div>
+    </div>
+  </section>
+
+  <!-- POSTS -->
+  <section id="posts">
+    <div class="sec-head">
+      <div class="kicker">Semana a semana</div>
+      <h2>Os 16 posts, prontos para produzir</h2>
+      <p>Filtre por formato ou por semana. Use “Copiar” em cada post ou no fim da página para mandar o plano ao time já formatado.</p>
+    </div>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Filtros do calendário">
+        <button class="fbtn" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="fbtn" data-filter="Reel" aria-pressed="false">Só Reels</button>
+        <button class="fbtn" data-filter="Carrossel" aria-pressed="false">Só Carrosséis</button>
+        <button class="fbtn" data-filter="w1" aria-pressed="false">Semana 1</button>
+        <button class="fbtn" data-filter="w2" aria-pressed="false">Semana 2</button>
+        <button class="fbtn" data-filter="w3" aria-pressed="false">Semana 3</button>
+        <button class="fbtn" data-filter="w4" aria-pressed="false">Semana 4</button>
+        <span class="count" id="count"></span>
+      </div>
+    </div>
+    <div id="weeks"></div>
+    <p id="empty" style="display:none;color:var(--muted);padding:24px 0">Nenhum post neste filtro.</p>
+  </section>
+
+  <!-- COPIAR -->
+  <section>
+    <div class="copy-all">
+      <div>
+        <h3>Enviar o calendário ao time</h3>
+        <p>Copia os 16 posts com data, formato, tema, gancho e CTA, em texto simples — pronto para colar no WhatsApp ou onde o time se organiza.</p>
+      </div>
+      <button class="big-btn" id="copyAll">Copiar os 16 posts</button>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><strong>De onde vêm os números:</strong> retrospectiva 2026 de @drjoaopithon (posts de 13/01/2026 a 05/12/2026; 959 posts no ano). Saves e Follows por post vêm do conjunto de 135 posts com insights medidos (outubro + 3–5 de dezembro). As perguntas dos comentários vêm da amostra de 1.576 comentários em 17 posts, com 103 perguntas diretas identificadas.</p>
+    <p><strong>Lembrete honesto:</strong> o Instagram não devolve crescimento de seguidores mês a mês — por isso o plano mira o que dá para medir por post: Saves, Follows, comentários e Likes. Cobertura de evento só entra com ensinamento junto (melhoria 7) — em janeiro não há evento previsto, então nenhum dos 16 posts depende disso.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+var MELHORIAS = [
+  {t:"Postar menos, com mais critério", d:"Outubro teve 139 posts e 465,7 Likes/post; maio, 59 posts e <strong>1.513,8 Likes/post</strong>. Janeiro cai para 16 posts — cada um com um motivo claro.", w:"Em todo o mês"},
+  {t:"Todo post dá um motivo para seguir", d:"Nos 135 posts com insights, os Follows somaram só 563 no total — quase nada por post. Os que mais trouxeram seguidores foram os de <strong>decisão</strong>: avaliar a face (46) e Top 3 labial (43).", w:"Posts de 04, 14 e 21/01"},
+  {t:"Repetir o formato que mais salva", d:"O que mais salva é ranking e escolha: Mesobotox <strong>2.194 Saves</strong>, Top 3 de lábio 1.694 e 1.599, “Como escolher o bioestimulador” <strong>3.521 Saves</strong>. Janeiro roda esse formato por região.", w:"Posts de 04, 11, 21 e 25/01"},
+  {t:"Responder o que já perguntam nos comentários", d:"Foram <strong>103 perguntas diretas</strong> na amostra de 1.576 comentários — a maioria de colegas injetores. As maiores: qual produto/marca e como faz (diluição, agulha, cânula) — ~20 cada.", w:"Posts de 07, 08, 20 e 27/01"},
+  {t:"Começar pelo caso, não pela técnica", d:"O post do ano foi um <strong>caso funcional</strong> (26.575 Likes, 2.117 comentários, 39× a média). Caso com problema real, risco e conduta vale mais que demonstração de técnica.", w:"Post de 06/01"},
+  {t:"Um post pessoal por mês, sem CTA", d:"<strong>3 dos 5 posts com mais Likes</strong> de 2026 são pessoais: 31/01 (17.244), primeiro carro (6.817) e pedido de casamento (5.471). É o conteúdo que ninguém copia.", w:"Post de 22/01"},
+  {t:"Evento só com ensinamento junto", d:"Dos últimos 20 posts de 2026, 9 foram de cobertura de evento — quase todos com <strong>0 a 4 Follows</strong>. No feed, evento sem ensinamento ocupa o lugar de um post que traria seguidor.", w:"Regra do mês — sem evento em janeiro"},
+  {t:"Funil de artigos, variando a palavra", d:"“Comente Lábios e receba o artigo” gerou <strong>1.174 comentários</strong> num post só. Funciona — mas janeiro alterna a palavra-chave e o tema para o público não aprender a ignorar.", w:"Posts de 13 e 28/01"},
+  {t:"Postar no horário da audiência", d:"O pico de seguidores online é das <strong>18h às 21h</strong> todos os dias, com cerca de 300 mil online. Por isso os 16 posts saem às <strong>18h</strong>, sem exceção.", w:"Todos os posts · 18h"}
+];
+
+var POSTS = [
+  {id:1, week:1, date:"04/01", dw:"Segunda", day:4, format:"Reel", theme:"Top 3 bioestimuladores para face em 2027", hook:"Top 3 bioestimuladores de 2027. Do 3º ao 1º — e o 1º não é o mais famoso.", cta:"Comente BIO", tag:"Decisão · Ranking", why:"O post mais salvo do tema em 2026 — “Como escolher o bioestimulador para face” (29/07) — teve <strong>3.521 Saves</strong>, mais que o dobro do 2º colocado. Abre o ano com o formato que mais salva. (Melhorias 2 e 3)"},
+  {id:2, week:1, date:"06/01", dw:"Quarta", day:6, format:"Reel", theme:"Caso funcional: quando a harmonização devolve função, não só estética", hook:"Quando a harmonização facial vai além.", cta:"Siga para a série “A harmonização vai além”", tag:"Caso funcional", why:"O post do ano foi um caso funcional: <strong>26.575 Likes e 2.117 comentários — 39× a média</strong> de Likes por post. É a estreia da série de casos que devolvem função. (Melhoria 5)"},
+  {id:3, week:1, date:"07/01", dw:"Quinta", day:7, format:"Carrossel", theme:"Qual produto e qual marca — e por quê", hook:"Você pergunta a marca. Eu respondo com o critério.", cta:"Salve este guia antes da próxima compra", tag:"Responde pergunta nº 1", why:"Responde à <strong>pergunta nº 1 dos comentários</strong>: “qual produto/marca você usou?” — <strong>~20 perguntas</strong> na amostra de 1.576 comentários. Carrossel para virar material de consulta. (Melhoria 4)"},
+  {id:4, week:1, date:"08/01", dw:"Sexta", day:8, format:"Reel", theme:"“A toxina não pegou em mim”: o que checar", hook:"Sua toxina não pegou? Antes de reaplicar, cheque isso.", cta:"Comente sua dúvida sobre a duração da toxina", tag:"Responde pergunta nº 3", why:"Responde ao <strong>tema nº 3 das perguntas</strong>: quanto tempo a toxina dura / “não pegou” — <strong>~10 perguntas + muitos relatos</strong> na amostra. Dúvida recorrente de paciente e de colega. (Melhoria 4)"},
+  {id:5, week:2, date:"11/01", dw:"Segunda", day:11, format:"Reel", theme:"Top 3 preenchimentos para lábio", hook:"Top 3 para lábio. Do 3º ao 1º — pelo critério, não pelo hype.", cta:"Salve para decidir na próxima avaliação labial", tag:"Decisão · Ranking", why:"O Top 3 de lábio de 18/10 trouxe <strong>43 Follows e 1.599 Saves</strong> — o 2º maior em Follows do conjunto medido. Ranking de lábio já provou que traz seguidor. (Melhorias 2 e 3)"},
+  {id:6, week:2, date:"13/01", dw:"Quarta", day:13, format:"Carrossel", theme:"Artigo sobre lábios: o que diz a literatura", hook:"O que a literatura diz sobre lábios — sem achismo.", cta:"Comente LÁBIOS e receba o artigo", tag:"Funil de artigo", why:"O artigo de lábios de 11/03 gerou <strong>1.174 comentários</strong> — o funil que mais conversou no ano. Mantém o funil, no tema que já funcionou. (Melhoria 8)"},
+  {id:7, week:2, date:"14/01", dw:"Quinta", day:14, format:"Reel", theme:"Como avaliar a face por completo antes de bioestimular", hook:"Antes de bioestimular, eu avalio a face inteira. Assim.", cta:"Siga para aprender a avaliar antes de aplicar", tag:"Decisão · Avaliação", why:"Foi o <strong>post que mais trouxe seguidores</strong> no conjunto medido: <strong>46 Follows</strong> (28/10). Se um post de janeiro precisa trazer seguidor, é este formato. (Melhoria 2)"},
+  {id:8, week:2, date:"15/01", dw:"Sexta", day:15, format:"Reel", theme:"Intercorrência: angioedema — o que fazer nos primeiros minutos", hook:"Angioedema: os primeiros minutos decidem.", cta:"Salve este protocolo para ter à mão", tag:"Segurança", why:"O post de angioedema de 15/01/2026 teve <strong>1.032 comentários</strong>. Intercorrências somaram <strong>5.896 comentários em só 24 posts</strong> — segurança é o diferencial que mais gera conversa. (Melhoria 5)"},
+  {id:9, week:3, date:"18/01", dw:"Segunda", day:18, format:"Reel", theme:"Fios lisos para código de barras", hook:"Código de barras não se preenche. Se trata assim.", cta:"Salve para rever a técnica", tag:"Técnica · Fios", why:"A fórmula de dezembro — fios lisos para rugas de acordeão (04/12) — trouxe <strong>18 Follows e 1.102 Saves</strong>. Mesma lógica, região nova: o perioral. (Melhoria 3)"},
+  {id:10, week:3, date:"20/01", dw:"Quarta", day:20, format:"Carrossel", theme:"Diluição, agulha e cânula: a tabela por região", hook:"Diluição, agulha ou cânula? A tabela por região.", cta:"Salve a tabela — é material de bancada", tag:"Responde pergunta nº 2", why:"Responde à <strong>pergunta nº 2 dos comentários</strong>: “como você faz? diluição, agulha, cânula, unidades, ml?” — <strong>~20 perguntas</strong> na amostra. Tabela em carrossel é o formato feito para salvar. (Melhoria 4)"},
+  {id:11, week:3, date:"21/01", dw:"Quinta", day:21, format:"Reel", theme:"Mesobotox em pálpebra inferior — parte 2", hook:"Mesobotox na pálpebra inferior, parte 2: o que mudou.", cta:"Siga para não perder a parte 3", tag:"Decisão · Continuação", why:"O original é o <strong>post mais salvo do conjunto com insights: 2.194 Saves e 226.492 Views</strong> (29/10), com 24 Follows. Parte 2 aproveita uma audiência que já salvou a parte 1. (Melhoria 3)"},
+  {id:12, week:3, date:"22/01", dw:"Sexta", day:22, format:"Carrossel", theme:"Pessoal: o que eu faria se estivesse começando hoje na harmonização", hook:"Se eu estivesse começando hoje na harmonização, faria isto.", cta:null, tag:"Pessoal · Sem CTA", why:"<strong>3 dos 5 posts com mais Likes de 2026 são pessoais</strong>: 31/01 com <strong>17.244 Likes</strong>, primeiro carro com 6.817 e pedido de casamento com 5.471. Um por mês, sem tentar vender nada. (Melhoria 6)"},
+  {id:13, week:4, date:"25/01", dw:"Segunda", day:25, format:"Reel", theme:"Top 3 para bigode chinês", hook:"Top 3 para bigode chinês. Do 3º ao 1º.", cta:"Salve para usar na avaliação do terço médio", tag:"Decisão · Ranking", why:"Formato <strong>decisão/ranking por região</strong> — o mesmo que rendeu 2.194 Saves no Mesobotox e 43 Follows no Top 3 labial. Janeiro leva a série para o terço médio. (Melhorias 2 e 3)"},
+  {id:14, week:4, date:"27/01", dw:"Quarta", day:27, format:"Reel", theme:"Serve para o meu caso? Sulco nasolabial e marionete", hook:"Serve para o seu caso? Depende disto aqui.", cta:"Comente sua queixa — as próximas respostas saem daqui", tag:"Responde pergunta nº 4", why:"Responde ao <strong>tema nº 4 das perguntas</strong>: “serve para o meu caso?” — <strong>~8 perguntas</strong> na amostra. É a dúvida de quem está decidindo tratar — e de quem decide seguir. (Melhoria 4)"},
+  {id:15, week:4, date:"28/01", dw:"Quinta", day:28, format:"Carrossel", theme:"Artigo: anestesia e segurança (SANEP) + intercorrências", hook:"Anestesia e segurança: o que os artigos recomendam.", cta:"Comente o tema e receba o artigo", tag:"Funil de artigo", why:"O post dos 3 artigos de 16/07 gerou <strong>1.174 comentários</strong>; a técnica anestésica com SANEP (20/10) trouxe <strong>18 Follows</strong>. Segundo artigo do mês, com palavra-chave diferente do de lábios. (Melhoria 8)"},
+  {id:16, week:4, date:"29/01", dw:"Sexta", day:29, format:"Reel", theme:"3 erros que envelhecem o rosto antes da hora", hook:"3 erros que envelhecem o rosto antes da hora.", cta:"Salve e envie para quem precisa parar de fazer isso", tag:"Lista · Fechamento", why:"Formato de <strong>lista/decisão</strong> para fechar o mês mirando salvamento e compartilhamento — o padrão dos posts que mais salvaram em 2026. (Melhoria 3)"}
+];
+
+var WEEKS = [
+  {n:1, title:"Decisão", sub:"Abrir o ano com os formatos que salvam e trazem seguidor"},
+  {n:2, title:"Lábio e segurança", sub:"O tema que mais comenta, com o protocolo que diferencia"},
+  {n:3, title:"Fios, técnica e pessoal", sub:"A tabela que pedem nos comentários + o post pessoal do mês"},
+  {n:4, title:"Fechamento do mês", sub:"Ranking por região, a dúvida “serve para mim?” e o segundo artigo"}
+];
+
+function esc(s){ return s.replace(/</g,"&lt;"); }
+function plain(html){ var d=document.createElement("div"); d.innerHTML=html; return d.textContent; }
+
+/* improvements */
+document.getElementById("grid9").innerHTML = MELHORIAS.map(function(m,i){
+  return '<article class="imp"><div class="n">'+(i+1)+'</div><h3>'+m.t+'</h3><p>'+m.d+'</p><div class="where">'+m.w+'</div></article>';
+}).join("");
+
+/* month grid: Jan 2027 starts on Friday. Grid is Mon-first: 4 empty cells before day 1. */
+(function(){
+  var byDay = {}; POSTS.forEach(function(p){ byDay[p.day]=p; });
+  var cells = "";
+  for(var e=0;e<4;e++) cells += '<div class="cell empty"></div>';
+  for(var d=1; d<=31; d++){
+    var p = byDay[d];
+    var dow = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"][new Date(2027,0,d).getDay()];
+    if(p){
+      cells += '<div class="cell"><div class="dnum">'+d+' <span style="font-weight:600;font-size:11px">'+dow.slice(0,3)+' · 18h</span></div>'
+        + '<button class="post '+(p.format==="Carrossel"?"carr":"")+'" data-goto="'+p.id+'" aria-label="Ver post de '+p.date+': '+esc(p.theme)+'"><b>'+esc(p.theme)+'</b><span>'+p.format+' · 18h</span></button></div>';
+    } else if(d===1){
+      cells += '<div class="cell off"><div class="dnum">'+d+'</div><div class="note">Feriado — sem post no feed</div></div>';
+    } else if(d===31){
+      cells += '<div class="cell off"><div class="dnum">'+d+'</div><div class="note">Sem post — stories de 1 ano do carrossel pessoal de 31/01/2026</div></div>';
+    } else {
+      cells += '<div class="cell off"><div class="dnum">'+d+'</div></div>';
+    }
+  }
+  document.getElementById("mgrid").innerHTML = cells;
+})();
+
+/* week sections + cards */
+function cardHTML(p){
+  var cta = p.cta ? '<span class="cta-pill">'+esc(p.cta)+'</span>' : '<span class="cta-none">Sem CTA, de propósito — é o post pessoal do mês</span>';
+  return '<article class="card" id="post-'+p.id+'" data-format="'+p.format+'" data-week="'+p.week+'">'
+    + '<div class="card-top"><div class="datebox"><div class="dd">'+p.date.split("/")[0]+'</div><div class="dw">'+p.dw+'</div></div>'
+    + '<div class="meta"><div class="badges"><span class="badge '+(p.format==="Reel"?"reel":"carr")+'">'+p.format+'</span><span class="badge time">18h–19h</span><span class="badge tag">'+esc(p.tag)+'</span></div>'
+    + '<h4>'+esc(p.theme)+'</h4></div></div>'
+    + '<div class="hook"><div class="lab">Gancho — primeiros 3 segundos / capa</div><p>'+esc(p.hook)+'</p></div>'
+    + '<div class="rowline"><span class="lab">CTA</span><span>'+cta+'</span></div>'
+    + '<div class="why"><span class="lab">Por que este post · números de 2026</span>'+p.why+'</div>'
+    + '<button class="copy-one" data-copy="'+p.id+'">Copiar este post para o time →</button>'
+    + '</article>';
+}
+document.getElementById("weeks").innerHTML = WEEKS.map(function(w){
+  var cards = POSTS.filter(function(p){return p.week===w.n;}).map(cardHTML).join("");
+  return '<div class="week" data-weeksec="'+w.n+'"><div class="week-head"><div><h3>Semana '+w.n+' — <span>'+w.title+'</span></h3><div class="wsub">'+w.sub+'</div></div>'
+    + '<button class="copy-week" data-copyweek="'+w.n+'">Copiar semana '+w.n+'</button></div>'
+    + '<div class="cards">'+cards+'</div></div>';
+}).join("");
+
+/* filters */
+var currentFilter = "all";
+function applyFilter(){
+  var shown = 0;
+  POSTS.forEach(function(p){
+    var el = document.getElementById("post-"+p.id);
+    var ok = currentFilter==="all" || (currentFilter==="Reel"&&p.format==="Reel") || (currentFilter==="Carrossel"&&p.format==="Carrossel") || (currentFilter==="w"+p.week);
+    el.style.display = ok ? "" : "none";
+    if(ok) shown++;
+  });
+  WEEKS.forEach(function(w){
+    var sec = document.querySelector('[data-weeksec="'+w.n+'"]');
+    var any = POSTS.some(function(p){ return p.week===w.n && document.getElementById("post-"+p.id).style.display!=="none"; });
+    sec.style.display = any ? "" : "none";
+  });
+  document.getElementById("count").textContent = shown + (shown===1 ? " post visível" : " posts visíveis");
+  document.getElementById("empty").style.display = shown ? "none" : "";
+}
+document.querySelectorAll(".fbtn").forEach(function(b){
+  b.addEventListener("click", function(){
+    document.querySelectorAll(".fbtn").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+    b.setAttribute("aria-pressed","true");
+    currentFilter = b.getAttribute("data-filter");
+    applyFilter();
+  });
+});
+applyFilter();
+
+/* go to card from month grid */
+document.querySelectorAll("[data-goto]").forEach(function(b){
+  b.addEventListener("click", function(){
+    currentFilter = "all";
+    document.querySelectorAll(".fbtn").forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-filter")==="all" ? "true" : "false"); });
+    applyFilter();
+    var el = document.getElementById("post-"+b.getAttribute("data-goto"));
+    el.scrollIntoView({behavior:"smooth", block:"start"});
+    el.classList.add("flash");
+    setTimeout(function(){ el.classList.remove("flash"); }, 1800);
+  });
+});
+
+/* copy helpers */
+var toast = document.getElementById("toast"), toastTimer;
+function showToast(msg){
+  toast.textContent = msg; toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2600);
+}
+function copyText(text, msg){
+  function done(){ showToast(msg); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){ showToast("Não consegui copiar — selecione o texto manualmente."); }
+    document.body.removeChild(ta);
+  }
+}
+function postText(p){
+  return p.date + " (" + p.dw + ") · 18h · " + p.format + "\nTema: " + p.theme + "\nGancho: “" + p.hook + "”\nCTA: " + (p.cta ? p.cta : "sem CTA (post pessoal)") + "\nPor quê: " + plain(p.why);
+}
+document.querySelectorAll("[data-copy]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var p = POSTS.filter(function(x){ return x.id==b.getAttribute("data-copy"); })[0];
+    copyText("📅 CALENDÁRIO JANEIRO 2027 — @drjoaopithon\n\n" + postText(p), "Post de " + p.date + " copiado.");
+  });
+});
+document.querySelectorAll("[data-copyweek]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var n = +b.getAttribute("data-copyweek");
+    var w = WEEKS[n-1];
+    var txt = "📅 CALENDÁRIO JANEIRO 2027 — @drjoaopithon\nSemana " + n + " — " + w.title + "\n\n"
+      + POSTS.filter(function(p){return p.week===n;}).map(postText).join("\n\n");
+    copyText(txt, "Semana " + n + " copiada — pronta para enviar ao time.");
+  });
+});
+document.getElementById("copyAll").addEventListener("click", function(){
+  var txt = "📅 CALENDÁRIO DE CONTEÚDO — JANEIRO 2027 — @drjoaopithon\n16 posts · Seg a Sex · sempre às 18h\n"
+    + WEEKS.map(function(w){
+        return "\n—— SEMANA " + w.n + " — " + w.title.toUpperCase() + " ——\n\n"
+          + POSTS.filter(function(p){return p.week===w.n;}).map(postText).join("\n\n");
+      }).join("\n")
+    + "\n\nObs.: 01/01 sem post no feed (feriado). 31/01 sem post — stories de 1 ano do carrossel pessoal de 31/01/2026 (17.244 Likes).";
+  copyText(txt, "Calendário completo copiado — 16 posts prontos para enviar.");
+});
+</script>
+</body>
+</html>
