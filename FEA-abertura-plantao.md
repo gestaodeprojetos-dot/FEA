@@ -105,4 +105,5 @@ Regra do Plano B, item C: quando `external_metadata.context_usage.used_tokens` (
 3. Apaga os próprios agendamentos de vigia (CronDelete), para não responder em dobro.
 4. Agenda com send_later, para 6 minutos depois, a conferência: se a sessão nova não subiu ou não criou a vigia, religa a vigia na sessão antiga e avisa a Keila.
 5. Avisa no Gestão FEA, uma linha, marcando só a Keila: "🔁 Troquei a sessão do plantão para economizar tokens. Nada muda para o time."
+6. Arquivar a sessão antiga (Gabi, 07/12: muitas conversas soltas atrapalham a organização): na conferência do passo 4, se a sessão nova subiu e criou a vigia, a sessão nova arquiva a anterior com archive_session (a que acabou de ceder o plantão) e também qualquer outra sessão com a tag `fea-plantao` que esteja concluída e sem agendamento ativo. Nunca arquivar: a sessão que guarda o Plano B e os agendamentos do servidor, a sessão ativa do plantão e as conversas que a Keila ou a Gabi abriram pelo app (origem web, iOS), essas só com pedido delas.
 Uma troca só por sessão.
