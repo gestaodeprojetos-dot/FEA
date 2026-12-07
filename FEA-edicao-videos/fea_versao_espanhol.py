@@ -442,28 +442,18 @@ class Removedor:
                             def lin_ok(r):
                                 v = dd[r, rx0:rx1]
                                 v = v[~np.isnan(v)]
-                                return len(v) > 50 and np.median(v) < 20
+                                return len(v) > 50 and np.median(v) < 45
                             def col_ok(c_):
                                 v = dd[ry0:ry1, c_]
                                 v = v[~np.isnan(v)]
-                                return len(v) > 50 and np.median(v) < 20
+                                return len(v) > 50 and np.median(v) < 45
                             if os.environ.get('FEA_DBG'): print([(r, round(float(np.nanmedian(dd[r, rx0:rx1])),1)) for r in range(ry1-40, min(H, ry1+10), 3)])
                             if ry1 < H:
-                                while ry1 > ry0 + 20 and not lin_ok(ry1 - 1):
-                                    ry1 -= 1
                                 while ry1 < H and lin_ok(ry1):
                                     ry1 += 1
                             if ry0 > 0:
-                                while ry0 < ry1 - 20 and not lin_ok(ry0):
-                                    ry0 += 1
                                 while ry0 > 0 and lin_ok(ry0 - 1):
                                     ry0 -= 1
-                            if rx1 < W:
-                                while rx1 > rx0 + 20 and not col_ok(rx1 - 1):
-                                    rx1 -= 1
-                            if rx0 > 0:
-                                while rx0 < rx1 - 20 and not col_ok(rx0):
-                                    rx0 += 1
                             # linha laranja da edição separando filmagem e painel: o corte é nela
                             Ei = E.astype(np.int16)
                             lar = (Ei[:, :, 2] > 180) & (Ei[:, :, 2] - Ei[:, :, 0] > 90) & livre
@@ -526,10 +516,19 @@ class Removedor:
                 c[dentro] = 1
             if os.environ.get('FEA_DBG'): print('comp', i, (x, y, w, h), 'anel', anel.sum(), 'foot', (anel & foot[y0:y1, x0:x1]).sum(), 'mapped', mapped is not None, 'c1', (c[m] == 1).mean())
             e = E[y0:y1, x0:x1].astype(np.float32)
-            # último recurso (fundo gráfico sem referência): inpainting suavizado, sem riscos
-            m8g = cv2.dilate(m8, np.ones((9, 9), np.uint8))
-            fill = cv2.inpaint(E[y0:y1, x0:x1], m8g, 9, cv2.INPAINT_NS).astype(np.float32)
-            fill = np.where((m8g > 0)[:, :, None], cv2.GaussianBlur(fill, (0, 0), 7), fill)
+            # último recurso (fundo gráfico sem referência): a arte é em faixas horizontais
+            # (painel em degradê, linha laranja), então interpola cada linha entre os pixels
+            # livres da esquerda e da direita, e suaviza na vertical
+            m8g = cv2.dilate(m8, np.ones((9, 9), np.uint8)) > 0
+            fill = E[y0:y1, x0:x1].astype(np.float32).copy()
+            xs_ = np.arange(x1 - x0)
+            for r in range(y1 - y0):
+                mr = m8g[r]
+                if mr.any() and (~mr).sum() >= 2:
+                    for ch in range(3):
+                        fill[r, mr, ch] = np.interp(xs_[mr], xs_[~mr], fill[r, ~mr, ch])
+            sm = cv2.GaussianBlur(fill, (0, 0), sigmaX=2, sigmaY=4)
+            fill = np.where(m8g[:, :, None], sm, fill)
             if mapped is not None:
                 fill = np.where((c == 1)[:, :, None], mapped[y0:y1, x0:x1], fill)
             fill = np.where((c == 2)[:, :, None], self.plate[y0:y1, x0:x1].astype(np.float32), fill)
@@ -634,7 +633,7 @@ def renderizar(cfg):
             for b in (quadros[n]["b"] if n < len(quadros) else []):
                 x, y, w, h = b["bbox"]
                 pad = 22
-                cv2.rectangle(mk, (max(0, x - pad), max(0, y - pad)), (min(W - 1, x + w + pad), min(H - 1, y + h + pad)), 255, -1)
+                cv2.rectangle(mk, (max(0, x - pad), max(0, y - pad - 26)), (min(W - 1, x + w + pad), min(H - 1, y + h + pad)), 255, -1)
             yield n, E, R, letras, mk
 
     # texto animado (entrando/saindo, fade): a máscara de cada quadro soma os 3 anteriores
