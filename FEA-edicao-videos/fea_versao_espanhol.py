@@ -120,7 +120,7 @@ def pilulas(E):
     out = []
     for i in range(1, n):
         x, y, w, h, a = st[i]
-        if 30 <= h <= 110 and w >= 2.2 * h and w < 900 and a > 0.72 * w * h \
+        if 30 <= h <= 140 and w >= 2.2 * h and w < 900 and a > 0.72 * w * h \
                 and lar0[y:y + h, x:x + w].mean() > 0.62:
             out.append([int(x), int(y), int(w), int(h)])
     return out
