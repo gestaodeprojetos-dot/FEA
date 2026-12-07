@@ -37,6 +37,7 @@ import sys
 import difflib
 
 import cv2
+from scipy.ndimage import distance_transform_edt
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -336,70 +337,215 @@ def largura_segs(dr, segs, fonte):
 
 
 # ------------------------------------------------------------------ remoção
+def feats(img):
+    x = img.reshape(-1, 3).astype(np.float32) / 255.0
+    return np.concatenate([x, x * x, np.ones((len(x), 1), np.float32)], 1)
+
 class Removedor:
+    """Reconstrói a área do texto em português a partir do bruto (filmagem) ou do fundo gráfico."""
     def __init__(self):
-        self.orb = cv2.ORB_create(3000)
-        self.bf = cv2.BFMatcher(cv2.NORM_HAMMING, crossCheck=True)
+        self.orb = cv2.ORB_create(5000, fastThreshold=10)
+        self.bf = cv2.BFMatcher(cv2.NORM_HAMMING)
+        self.plate = None   # último valor limpo de cada pixel (fundo gráfico estático)
+        self.idade = None
 
     def homografia(self, E, R):
-        ge, gr = cv2.cvtColor(E, cv2.COLOR_BGR2GRAY), cv2.cvtColor(R, cv2.COLOR_BGR2GRAY)
-        ge, gr = cv2.resize(ge, (540, 960)), cv2.resize(gr, (540, 960))
+        ge = cv2.resize(cv2.cvtColor(E, cv2.COLOR_BGR2GRAY), (540, 960))
+        gr = cv2.resize(cv2.cvtColor(R, cv2.COLOR_BGR2GRAY), (540, 960))
+        cl = cv2.createCLAHE(2.0, (8, 8))
+        ge, gr = cl.apply(ge), cl.apply(gr)
         k1, d1 = self.orb.detectAndCompute(gr, None)
         k2, d2 = self.orb.detectAndCompute(ge, None)
-        if d1 is None or d2 is None or len(k1) < 20 or len(k2) < 20:
+        if d1 is None or d2 is None or len(k1) < 30 or len(k2) < 30:
             return None
-        m = self.bf.match(d1, d2)
-        if len(m) < 20:
+        ms = self.bf.knnMatch(d1, d2, k=2)
+        m = [a for a, b in (x for x in ms if len(x) == 2) if a.distance < 0.8 * b.distance]
+        if len(m) < 25:
             return None
         p1 = np.float32([k1[x.queryIdx].pt for x in m]) * 2
         p2 = np.float32([k2[x.trainIdx].pt for x in m]) * 2
-        Hm, inl = cv2.findHomography(p1, p2, cv2.RANSAC, 4.0)
-        if Hm is None or inl.sum() < 25:
+        Hm, inl = cv2.findHomography(p1, p2, cv2.RANSAC, 3.0, maxIters=4000)
+        # cartela/fundo gráfico casa por acaso com poucos pontos: exige casamento forte
+        if Hm is None or inl.sum() < 60 or inl.mean() < 0.2:
             return None
         return Hm
 
+    def mapa_cor(self, E, Wr, ok):
+        """Ajuste de cor bruto->editado (quadrático por canal), robusto a gráficos."""
+        idx = np.flatnonzero(ok.ravel())
+        if len(idx) < 3000:
+            return None
+        rng = np.random.default_rng(0)
+        idx = rng.choice(idx, min(len(idx), 40000), replace=False)
+        X = feats(Wr.reshape(-1, 3)[idx][None])
+        Y = E.reshape(-1, 3)[idx].astype(np.float32)
+        sel = np.ones(len(idx), bool)
+        for _ in range(3):
+            coef, *_ = np.linalg.lstsq(X[sel], Y[sel], rcond=None)
+            res = np.abs(X @ coef - Y).max(1)
+            sel = res < max(12.0, np.percentile(res, 60))
+        return coef
+
     def remover(self, E, R, mascara):
-        """Preenche a máscara: bruto alinhado quando bate com a vizinhança, senão inpainting."""
         out = E.copy()
+        if self.plate is None:
+            self.plate = E.copy(); self.idade = np.full((H, W), 999, np.int32)
+        self.idade += 1
+        # corte de cena: o fundo guardado de antes não vale mais
+        pq = cv2.resize(cv2.cvtColor(E, cv2.COLOR_BGR2GRAY), (68, 120)).astype(np.float32)
+        if getattr(self, "ant", None) is not None and np.abs(pq - self.ant).mean() > 18:
+            self.idade[:] = 999
+        self.ant = pq
         if mascara.sum() == 0:
+            self.plate[:] = E; self.idade[:] = 0
             return out
-        Wr = None
+        livre = mascara == 0
+        mapped = None
+        foot = np.zeros((H, W), bool)
         if R is not None:
             Hm = self.homografia(E, R)
             if Hm is not None:
-                Wr = cv2.warpPerspective(R, Hm, (W, H), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0))
-                V = cv2.warpPerspective(np.full((H, W), 255, np.uint8), Hm, (W, H))
+                Wr = cv2.warpPerspective(R, Hm, (W, H), flags=cv2.INTER_LINEAR)
+                V = cv2.warpPerspective(np.full((H, W), 255, np.uint8), Hm, (W, H)) > 250
+                V = cv2.erode(V.astype(np.uint8), np.ones((9, 9), np.uint8)) > 0
+                ok = V & livre
+                coef = self.mapa_cor(E, Wr, ok)
+                if coef is not None:
+                    mapped = np.clip((feats(Wr) @ coef).reshape(H, W, 3), 0, 255)
+                    # filmagem x gráfico: diferença em escala grossa (ignora borda de letra)
+                    pe = cv2.resize(E, (270, 480), interpolation=cv2.INTER_AREA).astype(np.float32)
+                    pm = cv2.resize(mapped.astype(np.float32), (270, 480), interpolation=cv2.INTER_AREA)
+                    d = np.abs(cv2.GaussianBlur(pm, (0, 0), 1.5) - cv2.GaussianBlur(pe, (0, 0), 1.5)).max(2)
+                    f = (d < 14).astype(np.uint8)
+                    f = cv2.morphologyEx(f, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+                    foot = V & (cv2.resize(f, (W, H), interpolation=cv2.INTER_NEAREST) > 0)
+                    # a filmagem aparece num retângulo (tela cheia ou só a parte de cima, com
+                    # cartões e painel azul embaixo): faixa contínua de linhas/colunas que batem
+                    fo = cv2.morphologyEx(f, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)) > 0
+
+                    def faixa(v):
+                        ok_ = np.concatenate([[False], v > 0.3, [False]])
+                        d_ = np.diff(ok_.astype(int))
+                        ini_, fim_ = np.flatnonzero(d_ == 1), np.flatnonzero(d_ == -1)
+                        if not len(ini_):
+                            return None
+                        k_ = int(np.argmax(fim_ - ini_))
+                        return ini_[k_], fim_[k_]
+                    fl = faixa(fo.mean(1))
+                    if fl:
+                        fc = faixa(fo[fl[0]:fl[1]].mean(0))
+                        if fc and (fl[1] - fl[0]) > 25 and (fc[1] - fc[0]) > 25:
+                            ry0, ry1, rx0, rx1 = fl[0] * 4, fl[1] * 4, fc[0] * 4, fc[1] * 4
+                            # borda exata (o mapa grosso erra até 8 px): linha a linha em resolução cheia
+                            dd = np.abs(mapped - E.astype(np.float32)).max(2)
+                            dd[~livre] = np.nan
+                            def lin_ok(r):
+                                v = dd[r, rx0:rx1]
+                                v = v[~np.isnan(v)]
+                                return len(v) > 50 and np.median(v) < 20
+                            def col_ok(c_):
+                                v = dd[ry0:ry1, c_]
+                                v = v[~np.isnan(v)]
+                                return len(v) > 50 and np.median(v) < 20
+                            if os.environ.get('FEA_DBG'): print([(r, round(float(np.nanmedian(dd[r, rx0:rx1])),1)) for r in range(ry1-40, min(H, ry1+10), 3)])
+                            if ry1 < H:
+                                while ry1 > ry0 + 20 and not lin_ok(ry1 - 1):
+                                    ry1 -= 1
+                                while ry1 < H and lin_ok(ry1):
+                                    ry1 += 1
+                            if ry0 > 0:
+                                while ry0 < ry1 - 20 and not lin_ok(ry0):
+                                    ry0 += 1
+                                while ry0 > 0 and lin_ok(ry0 - 1):
+                                    ry0 -= 1
+                            if rx1 < W:
+                                while rx1 > rx0 + 20 and not col_ok(rx1 - 1):
+                                    rx1 -= 1
+                            if rx0 > 0:
+                                while rx0 < rx1 - 20 and not col_ok(rx0):
+                                    rx0 += 1
+                            # linha laranja da edição separando filmagem e painel: o corte é nela
+                            Ei = E.astype(np.int16)
+                            lar = (Ei[:, :, 2] > 180) & (Ei[:, :, 2] - Ei[:, :, 0] > 90) & livre
+                            for r in range(max(0, ry1 - 60), min(H, ry1 + 20)):
+                                if lar[r].mean() > 0.5:
+                                    ry1 = r
+                                    break
+                            ret = np.zeros((H, W), bool)
+                            ret[ry0:ry1, rx0:rx1] = True
+                            if os.environ.get('FEA_DBG'): print('ret', rx0, ry0, rx1, ry1)
+                            foot = ret & V
+        # fundo gráfico estático: valor limpo recente do mesmo pixel
+        plate_ok = (np.abs(self.plate.astype(np.int16) - E.astype(np.int16)).max(2) < 10) & (self.idade < 150)
+
         n, lab, st, _ = cv2.connectedComponentsWithStats(
             cv2.dilate(mascara, cv2.getStructuringElement(cv2.MORPH_RECT, (41, 41))))
         for i in range(1, n):
             x, y, w, h, _ = st[i]
-            x0, y0, x1, y1 = max(0, x - 30), max(0, y - 30), min(W, x + w + 30), min(H, y + h + 30)
-            m = mascara[y0:y1, x0:x1] & (lab[y0:y1, x0:x1] == i).astype(np.uint8) * 255
-            m = (m > 0).astype(np.uint8) * 255
-            e = E[y0:y1, x0:x1]
-            anel = cv2.dilate(m, np.ones((25, 25), np.uint8)) & ~cv2.dilate(m, np.ones((7, 7), np.uint8))
-            usado = False
-            if Wr is not None:
-                w_ = Wr[y0:y1, x0:x1].astype(np.float32)
-                v_ = V[y0:y1, x0:x1]
-                # pixels do anel onde o bruto existe
-                a = (anel > 0) & (v_ > 250)
-                pm = (m > 0)
-                if a.sum() > 200 and (v_[pm] > 250).mean() > 0.98:
-                    ef = e.astype(np.float32)
-                    # correção de cor por canal (ganho + deslocamento) medida no anel
-                    corr = np.empty_like(w_)
-                    for c in range(3):
-                        ws, es = w_[:, :, c][a], ef[:, :, c][a]
-                        g = np.clip(es.std() / (ws.std() + 1e-3), 0.6, 1.6)
-                        corr[:, :, c] = (w_[:, :, c] - ws.mean()) * g + es.mean()
-                    err = np.abs(corr - ef).max(2)[a]
-                    if np.median(err) < 16 and np.percentile(err, 80) < 34:
-                        mm = cv2.GaussianBlur(m, (7, 7), 0).astype(np.float32)[:, :, None] / 255
-                        out[y0:y1, x0:x1] = np.clip(corr * mm + ef * (1 - mm), 0, 255).astype(np.uint8)
-                        usado = True
-            if not usado:
-                out[y0:y1, x0:x1] = cv2.inpaint(e, m, 6, cv2.INPAINT_TELEA)
+            x0, y0, x1, y1 = max(0, x - 40), max(0, y - 40), min(W, x + w + 40), min(H, y + h + 40)
+            m = (mascara[y0:y1, x0:x1] > 0) & (lab[y0:y1, x0:x1] == i)
+            if not m.any():
+                continue
+            m8 = m.astype(np.uint8) * 255
+            anel = (cv2.dilate(m8, np.ones((65, 65), np.uint8)) > 0) & ~(cv2.dilate(m8, np.ones((35, 35), np.uint8)) > 0)
+            cls = np.zeros(m.shape, np.uint8)  # 1 filmagem, 2 fundo estático
+            # fundo guardado: só se o anel inteiro bate e o miolo foi visto limpo há pouco
+            po = anel & plate_ok[y0:y1, x0:x1]
+            if po.sum() > 0.85 * anel.sum() and (self.idade[y0:y1, x0:x1][m] < 150).mean() > 0.98:
+                cls[po] = 2
+            usa_bruto = mapped is not None
+            if usa_bruto:
+                # a textura do bruto alinhado precisa bater com a do editado em volta do texto
+                le = cv2.Laplacian(cv2.cvtColor(E[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY).astype(np.float32), cv2.CV_32F, ksize=3)
+                lm = cv2.Laplacian(cv2.cvtColor(mapped[y0:y1, x0:x1].astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32), cv2.CV_32F, ksize=3)
+                le, lm = cv2.GaussianBlur(np.abs(le), (0, 0), 3), cv2.GaussianBlur(np.abs(lm), (0, 0), 3)
+                ra = anel & foot[y0:y1, x0:x1]
+                if ra.sum() > 200 and le[ra].std() > 2.0:
+                    cc = np.corrcoef(le[ra], lm[ra])[0, 1]
+                    usa_bruto = cc > 0.5
+                    if os.environ.get('FEA_DBG'): print('cc', cc, ra.sum(), anel.sum())
+                else:
+                    # fundo liso: o preenchimento suave resolve sem arriscar mancha do bruto
+                    usa_bruto = False
+            if usa_bruto:
+                cls[anel & foot[y0:y1, x0:x1]] = 1
+            # cada pixel do texto herda a classe do pixel de anel mais próximo
+            src = np.where(anel, 0, 255).astype(np.uint8)
+            if (src == 0).sum() < 10:
+                out[y0:y1, x0:x1] = cv2.inpaint(E[y0:y1, x0:x1], m8, 6, cv2.INPAINT_TELEA)
+                continue
+            # fora da filmagem, cada pixel herda a classe do anel gráfico mais próximo
+            dentro = foot[y0:y1, x0:x1]
+            src = np.where(anel & ~dentro, 0, 255).astype(np.uint8)
+            if (src == 0).sum() >= 10:
+                _, (iy, ix) = distance_transform_edt(src > 0, return_indices=True)
+                c = cls[iy, ix]
+            else:
+                c = np.zeros(m.shape, np.uint8)
+            if usa_bruto:
+                c[dentro] = 1
+            if os.environ.get('FEA_DBG'): print('comp', i, (x, y, w, h), 'anel', anel.sum(), 'foot', (anel & foot[y0:y1, x0:x1]).sum(), 'mapped', mapped is not None, 'c1', (c[m] == 1).mean())
+            e = E[y0:y1, x0:x1].astype(np.float32)
+            # último recurso (fundo gráfico sem referência): inpainting suavizado, sem riscos
+            m8g = cv2.dilate(m8, np.ones((9, 9), np.uint8))
+            fill = cv2.inpaint(E[y0:y1, x0:x1], m8g, 9, cv2.INPAINT_NS).astype(np.float32)
+            fill = np.where((m8g > 0)[:, :, None], cv2.GaussianBlur(fill, (0, 0), 7), fill)
+            if mapped is not None:
+                fill = np.where((c == 1)[:, :, None], mapped[y0:y1, x0:x1], fill)
+            fill = np.where((c == 2)[:, :, None], self.plate[y0:y1, x0:x1].astype(np.float32), fill)
+            mm = cv2.GaussianBlur(m8, (9, 9), 0).astype(np.float32)[:, :, None] / 255
+            mm = np.maximum(mm, m[:, :, None].astype(np.float32))
+            out[y0:y1, x0:x1] = np.clip(fill * mm + e * (1 - mm), 0, 255).astype(np.uint8)
+        # linhas horizontais da arte (linha laranja do painel): refaz a linha por cima
+        Ei = E.astype(np.int16)
+        lar = (Ei[:, :, 2] > 180) & (Ei[:, :, 2] - Ei[:, :, 0] > 90)
+        fr = (lar & livre).sum(1) / np.maximum(livre.sum(1), 1)
+        for r in np.flatnonzero((fr > 0.6) & (livre.sum(1) > W * 0.3)):
+            mr = mascara[r] > 0
+            if mr.any():
+                out[r, mr] = np.median(E[r, lar[r] & livre[r]], 0).astype(np.uint8)
+        self.plate[livre] = E[livre]
+        self.idade[livre] = 0
         return out
 
 
@@ -464,7 +610,7 @@ def renderizar(cfg):
     rem = Removedor()
     os.makedirs(os.path.dirname(cfg["saida"]) or ".", exist_ok=True)
     enc = subprocess.Popen([ff, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                            "-r", str(FPS), "-i", "-", "-i", cfg["audio"], "-map", "0:v", "-map", "1:a",
+                            "-r", str(FPS), "-i", "-"] + (["-ss", str(cfg["trecho"][0])] if cfg.get("trecho") else []) + ["-i", cfg["audio"], "-map", "0:v", "-map", "1:a",
                             "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
                             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
                             cfg["saida"]], stdin=subprocess.PIPE)
@@ -472,31 +618,65 @@ def renderizar(cfg):
     titulo = cfg.get("titulo", "")
     destaques = cfg.get("destaques", [])
     caixa_titulo = None
-    hist, grande = [], None
-    for n, E in enumerate(ler_quadros(ff, cfg["editado"])):
-        R = next(brutos, None) if brutos is not None else None
+    trecho = cfg.get("trecho")  # [ini, fim] em segundos: render de teste
+    grande = None
+
+    def preparar():
+        for n, E in enumerate(ler_quadros(ff, cfg["editado"])):
+            R = next(brutos, None) if brutos is not None else None
+            letras, _, _, _ = componentes_texto(E)
+            mk = letras.astype(np.uint8) * 255
+            mk = cv2.dilate(mk, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (21, 21)))
+            sh = np.zeros_like(mk); sh[7:, 5:] = mk[:-7, :-5]   # sombra projetada
+            mk = mk | sh
+            # caixa inteira de cada bloco de texto (pega letra em animação/transparente,
+            # que a detecção por cor perde); a área é reconstruída pelo bruto ou pelo fundo
+            for b in (quadros[n]["b"] if n < len(quadros) else []):
+                x, y, w, h = b["bbox"]
+                pad = 22
+                cv2.rectangle(mk, (max(0, x - pad), max(0, y - pad)), (min(W - 1, x + w + pad), min(H - 1, y + h + pad)), 255, -1)
+            yield n, E, R, letras, mk
+
+    # texto animado (entrando/saindo, fade): a máscara de cada quadro soma os 3 anteriores
+    # e os 3 seguintes, para apagar também as letras ainda transparentes
+    def janelas():
+        fila = []
+        proc = 0
+        for it in preparar():
+            fila.append(it)
+            while fila[-1][0] >= proc + 3:
+                yield proc, fila
+                proc += 1
+                fila = [x for x in fila if x[0] >= proc - 3]
+        while fila and proc <= fila[-1][0]:
+            yield proc, fila
+            proc += 1
+            fila = [x for x in fila if x[0] >= proc - 3]
+
+    for n, fila in janelas():
+        _, E, R, letras, _ = next(x for x in fila if x[0] == n)
+        mask = np.zeros((H, W), np.uint8)
+        for x in fila:
+            if abs(x[0] - n) <= 3:
+                mask |= x[4]
         t = n / FPS
-        letras, lab, st, ok = componentes_texto(E)
-        mask = letras.astype(np.uint8) * 255
-        mask = cv2.dilate(mask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (19, 19)))
-        # sombra projetada para baixo/direita
-        sh = np.zeros_like(mask); sh[7:, 5:] = mask[:-7, :-5]
-        mask = mask | sh
-        # texto animado (entrando/saindo, fade): soma as máscaras dos 2 quadros anteriores;
         # no fim do vídeo (fade-out), segura a última máscara grande
-        hist.append(mask.copy()); hist[:] = hist[-3:]
         if mask.sum() > 0.4 * (grande.sum() if grande is not None else 0) and mask.sum() > 0:
             if n < len(quadros) - 1.5 * FPS:
                 grande = mask.copy()
-        m2 = hist[0] | hist[-1] | (hist[1] if len(hist) > 2 else hist[-1])
         if n >= len(quadros) - 1.5 * FPS and grande is not None:
-            m2 = m2 | grande
-        mask = m2
+            mask = mask | grande
         # pílulas: o miolo é redesenhado, então não precisa remover
         for p in (quadros[n]["p"] if n < len(quadros) else []):
             x, y, w, h = p
             mask[y:y + h, x:x + w] = 0
+        if trecho and not (trecho[0] <= t < trecho[1]):
+            rem.remover(E, R, mask) if trecho[0] - 2 <= t < trecho[0] else None
+            continue
         F2 = rem.remover(E, R, mask)
+        if cfg.get("so_remocao"):   # depuração: só a limpeza, sem texto em espanhol
+            enc.stdin.write(F2.tobytes())
+            continue
         img = Image.fromarray(cv2.cvtColor(F2, cv2.COLOR_BGR2RGB)).convert("RGBA")
         camada = Image.new("RGBA", img.size, (0, 0, 0, 0))
         dr = ImageDraw.Draw(camada)
