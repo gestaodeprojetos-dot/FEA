@@ -130,7 +130,14 @@ Atualizar com `python3 FEA-edicao-videos/fea_atualizar_planilha.py append ...` (
 
 ## Versão em espanhol de vídeo já editado
 
-Quando a Keila pede "a mesma edição, dublada e legendada em espanhol" de um criativo já editado: usar `FEA-edicao-videos/fea_versao_espanhol.py` (fluxo no docstring: HeyGen só áudio, alinhar palavras, analisar trilhas de texto, preencher `traducoes`, renderizar). Detalhes em `FEA-padrao-edicao-videos.md`.
+**Regra (Keila, 07/12/2026, depois de 2 entregas reprovadas): nunca apagar texto do vídeo editado em português.** Apagar deixa sombra e borrão onde não há filmagem por baixo (fundo azul, painéis, CTA), e a legenda nova vira tapa-buraco. "A mesma edição em espanhol" significa **montar de novo a partir do bruto** com os mesmos elementos, e o texto em espanhol entra uma vez só, sobre imagem limpa.
+
+1. Achar o projeto da edição em português no git, em todos os branches (`git grep` pelo nome do bruto, ex. `IMG_9704`). Edições feitas pelo Claude ficam em projeto JSON + motor (ex.: `fea_criativo_ebook.py` + `FEA-projeto-criativos-ebook-intercorrencias.json`).
+2. Copiar o projeto para `...-ES.json` com `"idioma": "es"`, títulos, chips e legendas das fotos traduzidos, `"palavras"` (lista plana do Whisper sobre o áudio em espanhol) e `"audio_pronto"` (áudio dublado do HeyGen, que já traz trilha e efeitos no tempo da edição). Recursos (capa ES, banner, fotos do livro com `pdfimages -png -p -f N -l N`, numeradas por página) baixados do Drive.
+3. Renderizar com o mesmo motor e comparar quadro a quadro com o editado em português.
+4. Só se não existir projeto (edição feita fora, à mão): pedir à Keila o projeto ou a exportação sem texto da editora (Gabriela). Nunca cair no atalho de apagar texto.
+
+O `fea_versao_espanhol.py` (remoção de texto) fica só como referência do que **não** fazer para entrega.
 
 ## Armadilhas
 

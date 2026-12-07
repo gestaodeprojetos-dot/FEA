@@ -202,7 +202,7 @@ Todo documento, slide, relatório, HTML, PDF, banner, social, email ou material 
 
 O FEA (curso de Anatomia) tem 2 grandes lançamentos por ano, início de junho e meio de dezembro. A estratégia de nutrição contínua (email e WhatsApp) existe para preencher o vazio entre eles. Datas mudam ano a ano, sempre pedir o planejamento anual atualizado antes de montar peça com data.
 
-## Equipe FEA: 30 pessoas em 7 times
+## Equipe FEA: 29 pessoas em 7 times
 
 Confirmar se ainda está atual antes de contato direto, o time muda com o tempo.
 
@@ -214,7 +214,7 @@ Confirmar se ainda está atual antes de contato direto, o time muda com o tempo.
 
 **Copy (1)** Adriane da Silva Machado Möbbs
 
-**Marketing (7)** Julio Cesar de Souza Couto (Automações Send Flow) · Matheus da Rosa Luvier, "Matheus Saar", agência The Trinity (Tráfego) · André Luiz Vivas (Webdesigner) · Gabriel Napoli (Gravação) · Gabriela Borges Costa (Editor) · Weslei Eduardo Torres da Silva Sousa (Videomaker) · Isabela Naomi Kuroda Costa (Social Media)
+**Marketing (6)** Julio Cesar de Souza Couto (Automações Send Flow) · Matheus da Rosa Luvier, "Matheus Saar", agência The Trinity (Tráfego) · André Luiz Vivas (Webdesigner) · Gabriel Napoli (Gravação) · Gabriela Borges Costa (Editor) · Isabela Naomi Kuroda Costa (Social Media)
 
 **RH e ADM (1)** Leticia Gabriella da Silva Mendonça Moura
 
@@ -224,7 +224,7 @@ Confirmar se ainda está atual antes de contato direto, o time muda com o tempo.
 
 | Necessidade | Falar com |
 |-------------|-----------|
-| Edição de vídeo | Gabriela Costa (Editor) · Weslei Sousa (Videomaker) |
+| Edição de vídeo | Gabriela Costa (Editora) |
 | Tráfego pago e pixels | Matheus Saar (The Trinity) |
 | Páginas e web | André Vivas |
 | Automações de email e SMS (Send Flow) | Julio Cesar de Souza Couto ("Júlio Couto") |
