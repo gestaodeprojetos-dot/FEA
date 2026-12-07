@@ -24,7 +24,7 @@ Situação em 07/12 (16h BRT, segunda):
 - Regra nova (07/12): toda entrega vai na hora para o Drive + FEA-indice-entregas.md (ler o índice ao começar).
 - Abertos: lista dos 15 alunos da Pós sem lastro (GERAL-1559): Keila decide a pasta (dado sensível) e falta o extrato do C6; cópia das listas de leads e planilhas de compradores para a pasta da gestão (GERAL-1553/1554); PLX Latam: André publicar a PR #45 (oandrevivas/lp-joaopithon), Automação atualizar listboss A01/A02/A04, Copy revisar os 3 docs; Masterclass em Bioestimuladores 12/26 é amanhã 08/12 20h (ver GERAL-1556: links traqueados de vendas ainda na página antiga, obrigado do Combo 404, copy dos slides, URA/SMS).
 - Tokens: seven_day em alerta, renova 09/12 11h BRT. Economizar.
-- Próximo código no Gestão FEA: 1561.
+- Próximo código no Gestão FEA: 1564.
 
 Pendências abertas em 06/12 (14h38 BRT, domingo):
 - PLX Latam checkout novo X108571796G?off=8i188enk (Gabi liberou no Gestão FEA 14h24: eu ajusto as copys e passo à Automação; ver as páginas). Em andamento na sessão anterior: troca do link nos 3 docs (Listboss Email 1Z58opj3FcA_9kaABeDN0FYlc6TyjH7MIGDOeogw4sqA, Listboss API 1djZaaVJPCYS7aOsX6sLjKpQE4HNJhWFV2ovK3EggzIw, Página de ventas 1CJV_2I8MuaK99B1UguD4dqv5lBmXdhnakU4t7CZh5h8) e PR draft oandrevivas/lp-joaopithon#45 (PR-PLX-LATAM-VENDAS, CHECKOUT_LATAM). A sessão anterior repassa o resultado por send_message. Próximo: conferir docs (sem P107410854L, formatação igual), conferir prévia da #45, levar à Gabi o feito e o rascunho à Automação (Vivi/Dani: atualizar listboss A01, A02, A04) e avisar o André da PR (privado liberado; segunda em horário comercial). Gabi ainda não confirmou o valor do checkout novo (US$ 14?).
