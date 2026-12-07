@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FEA · Metas do Comercial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --roxo:#5B4599; --azul:#3846BB; --lavanda:#D0D1E9; --off:#F9F9F9; --cinza:#E9E9E9;
+  --verm:#BB3838; --texto:#24233a; --suave:#5d5c74; --branco:#fff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--off);color:var(--texto);font-family:Montserrat,Arial,sans-serif;font-size:14px;line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px 48px}
+h1,h2,h3{font-family:Sora,Arial,sans-serif;color:var(--roxo);line-height:1.25;margin:0}
+a{color:var(--azul);word-break:break-word}
+p{margin:0 0 8px}
+ul,ol{margin:0;padding-left:20px}
+li{margin:3px 0}
+
+/* capa */
+.hero{background:linear-gradient(120deg,var(--roxo),var(--azul));color:#fff;border-radius:0 0 12px 12px;padding:32px 24px 28px;margin-bottom:24px}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 12px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{color:#fff;font-size:28px;font-weight:800;margin:12px 0 6px}
+.hero p{color:#ecebff;margin:0;font-size:13px;max-width:720px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 20px}
+.kpi{background:#fff;border-radius:10px;border:1px solid var(--cinza);padding:14px 16px;break-inside:avoid}
+.kpi .n{font-family:Sora,Arial,sans-serif;font-weight:800;color:var(--roxo);font-size:21px;line-height:1.15}
+.kpi .l{font-size:12.5px;font-weight:600;margin-top:4px}
+.kpi .f{font-size:11px;color:var(--suave);margin-top:4px}
+
+.card{background:#fff;border-radius:10px;border:1px solid var(--cinza);padding:18px 20px;margin-bottom:16px}
+.resposta h2{font-size:17px;margin-bottom:10px}
+.resposta li{margin:6px 0}
+
+section{margin-top:28px}
+section > h2{font-size:20px;display:flex;align-items:baseline;gap:10px;margin-bottom:12px;break-after:avoid}
+section > h2 .num{display:inline-flex;align-items:center;justify-content:center;min-width:32px;height:32px;border-radius:8px;background:var(--roxo);color:#fff;font-size:15px}
+h3{font-size:15px;margin:16px 0 8px;break-after:avoid}
+.card h3:first-child{margin-top:0}
+
+.nota{background:var(--lavanda);border-radius:10px;padding:10px 14px;font-size:13px;margin:10px 0}
+.alerta{border-left:4px solid var(--verm);background:#fff;border-radius:10px;padding:10px 14px;font-size:13px;margin:10px 0;border-top:1px solid var(--cinza);border-right:1px solid var(--cinza);border-bottom:1px solid var(--cinza)}
+.alerta b{color:var(--verm)}
+.fonte{font-size:11.5px;color:var(--suave)}
+.chip{display:inline-block;border-radius:999px;padding:1px 9px;font-size:11px;font-weight:700}
+.ok{background:#e3e6f8;color:var(--azul)}
+.no{background:#f6dede;color:var(--verm)}
+
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--cinza);border-radius:10px;overflow:hidden;margin:8px 0 12px;font-size:12.5px;table-layout:auto}
+thead th{background:var(--roxo);color:#fff;font-family:Sora,Arial,sans-serif;font-weight:600;text-align:left;padding:8px 10px;font-size:12px}
+td{padding:7px 10px;border-top:1px solid var(--cinza);vertical-align:top;word-break:normal;overflow-wrap:anywhere}
+tbody tr:nth-child(even) td{background:#fbfbfe}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:#f1f0fa !important}
+tr{break-inside:avoid}
+
+.passos{counter-reset:p;list-style:none;padding:0}
+.passos li{counter-increment:p;position:relative;padding:8px 10px 8px 44px;background:#fff;border:1px solid var(--cinza);border-radius:10px;margin:8px 0;break-inside:avoid}
+.passos li::before{content:counter(p);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+
+.check{background:var(--lavanda);border-radius:12px;padding:18px 20px;border:2px solid var(--roxo)}
+.check h2{margin-bottom:10px}
+.check ul{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid rgba(91,69,153,.18);break-inside:avoid}
+.check li:last-child{border-bottom:0}
+.box{flex:0 0 16px;height:16px;border:2px solid var(--roxo);border-radius:4px;background:#fff;margin-top:2px}
+
+.anexo li{margin:6px 0;font-size:12.5px}
+.fecho{text-align:center;font-family:Sora,Arial,sans-serif;font-weight:700;color:var(--roxo);margin:28px 0 8px}
+footer{font-size:11px;color:var(--suave);text-align:center}
+
+@media (max-width:720px){
+  .kpis{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:22px}
+  .tw{overflow-x:auto}
+}
+@media (max-width:420px){ .kpis{grid-template-columns:1fr} }
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  body{background:#fff;font-size:11.5px}
+  .wrap{max-width:none;padding:0}
+  .hero{border-radius:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table{font-size:10.5px}
+  section{break-inside:auto}
+  .card,.kpi,.nota,.alerta{break-inside:avoid}
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  .hero h1{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="tag">Interno · Gestão (Keila e Gabi)</span>
+  <h1>Como a Sabrina define as metas do Comercial</h1>
+  <p>Levantado em 01/12/2026, só leitura: nenhuma planilha ou documento do comercial foi alterado e nenhuma mensagem foi enviada. Sem dados de alunos ou leads; vendedoras pelo primeiro nome.</p>
+  <p style="margin-top:6px">Regra: todo número tem fonte. O que não está registrado aparece como "não encontrado; perguntar à Sabrina" e vai para o checklist no fim do documento. Fontes completas no anexo.</p>
+</header>
+
+<div class="kpis">
+  <div class="kpi"><div class="n">R$ 8,84 mi</div><div class="l">Meta do time em 2026 (doc anual)</div><div class="f">Soma de R$ 8.840.000, conta feita aqui · doc "Meta time comercial 2026"</div></div>
+  <div class="kpi"><div class="n">R$ 7,18 mi</div><div class="l">Comercial em 2025 (recebido)</div><div class="f">R$ 7.178.307,72 · Geral de vendas, aba "Comparativo..."</div></div>
+  <div class="kpi"><div class="n">+50%</div><div class="l">Crescimento pedido pelo Plano 2026</div><div class="f">Daria cerca de R$ 10,77 mi (conta feita aqui) · Plano de Ação 2026</div></div>
+  <div class="kpi"><div class="n">~135%</div><div class="l">Outubro: R$ 1.750.914,48 vendidos</div><div class="f">Contra meta de R$ 1,3 mi (conta feita aqui) · Geral de vendas</div></div>
+  <div class="kpi"><div class="n">105,3%</div><div class="l">Novembro: R$ 1.632.196,81 vendidos</div><div class="f">Contra R$ 1.550.000 do Painel · prévia de 01/12</div></div>
+  <div class="kpi"><div class="n">10 a 12%</div><div class="l">Meta de fechamento geral (referência)</div><div class="f">Medido nos resumos: 25% a 31%, outro denominador · Plano 2026</div></div>
+</div>
+
+<div class="card resposta">
+  <h2>Resposta curta: como a meta é definida hoje</h2>
+  <ul>
+    <li><b>Número mensal do time em reais</b>, mais alto em mês de lançamento e de Black: de R$ 300 mil (março) a R$ 1,5 milhão (novembro), soma de R$ 8,84 milhões no ano.</li>
+    <li><b>Base: último evento igual + expectativa do Luca</b> ("Atingimento de 350 vendas pelo comercial é o que o Luca espera, eu fiz uma média sobre isso", reunião 06/04). Não há fórmula escrita ligada ao faturamento de 2025.</li>
+    <li><b>Divisão quase sempre igual entre as closers</b>, meta menor para nova, júnior ou com outra função; depois vira unidades (meta ÷ ticket) e meta diária (falta ÷ dias úteis).</li>
+    <li><b>Segunda camada por evento:</b> meta em unidades do produto do lançamento (FEP, FEB, FEPX, Pós, ingressos) e, em alguns meses, meta de recebimento e "super meta" com prêmio.</li>
+    <li><b>Conversão só como referência</b> no Plano 2026 (fechamento geral 10 a 12%, lead quente 20%); a conversão real por vendedora aparece nos resumos até setembro, mas não vira meta individual.</li>
+  </ul>
+</div>
+
+<!-- 1 -->
+<section>
+  <h2><span class="num">1</span>Meta anual do time em 2026</h2>
+  <p>Doc "Meta time comercial 2026", criado em 23/09/2026 (Drive compartilhado). Valores como estão no doc, comparados com a meta apresentada ao time na reunião do mês (doc "Reuniões" e Painel).</p>
+  <div class="alerta"><b>Atenção:</b> o doc foi criado em setembro; janeiro a agosto foram escritos depois do mês.</div>
+  <div class="tw"><table>
+    <thead><tr><th>Mês</th><th class="r">Doc anual</th><th>Meta apresentada ao time (fonte)</th><th>Bate?</th></tr></thead>
+    <tbody>
+      <tr><td>Jan</td><td class="r">350k</td><td>500k: Paola 100k, Aline 200k, Mayara 200k (reunião 05/01)</td><td><span class="chip no">não</span></td></tr>
+      <tr><td>Fev</td><td class="r">500k</td><td>R$ 380.000 em vendas; super meta 600k vendidos e 500k recebidos (reunião 02/02)</td><td><span class="chip no">não</span></td></tr>
+      <tr><td>Mar</td><td class="r">300k</td><td>R$ 450k; super meta R$ 650k (reunião 04/03)</td><td><span class="chip no">não</span></td></tr>
+      <tr><td>Abr</td><td class="r">800k</td><td>Mínima R$ 1.000.000; super meta R$ 1.500.000 (reunião 06/04)</td><td><span class="chip no">não</span></td></tr>
+      <tr><td>Mai</td><td class="r">900k</td><td>R$ 900.000 (reunião 11/05)</td><td><span class="chip ok">sim</span></td></tr>
+      <tr><td>Jun</td><td class="r">650k</td><td>R$ 650.000 (reunião 02/06)</td><td><span class="chip ok">sim</span></td></tr>
+      <tr><td>Jul</td><td class="r">840k</td><td>800K; mínima R$ 800 mil e super meta R$ 1 milhão no lançamento FEP (reunião 01/07)</td><td><span class="chip no">não</span></td></tr>
+      <tr><td>Ago</td><td class="r">500k</td><td>R$ 500.000 (reunião 06/08)</td><td><span class="chip ok">sim</span></td></tr>
+      <tr><td>Set</td><td class="r">700k</td><td>R$ 700.000 (reunião 04/09)</td><td><span class="chip ok">sim</span></td></tr>
+      <tr><td>Out</td><td class="r">1.300M</td><td>R$ 1.300.000 (Painel, aba Metas: 300k + 300k + 300k + 200k + 200k)</td><td><span class="chip ok">sim</span></td></tr>
+      <tr><td>Nov</td><td class="r">1.500M</td><td>R$ 1.550.000 (Painel: 250k + 350k + 350k + 350k + 250k)</td><td><span class="chip no">não</span></td></tr>
+      <tr><td>Dez</td><td class="r">500k</td><td>Meta por vendedora: não encontrada</td><td>?</td></tr>
+      <tr class="total"><td>Ano</td><td class="r">R$ 8.840.000</td><td colspan="2">Soma feita aqui, não registrada no doc</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota"><b>Novembro, meta geral:</b> no grupo das meninas ela cita "FALTA PARA META GERAL R$14.433,30" (27/11) e "Faltam R$26.500,20" (30/11), sem o valor da meta. O vendido somado já passava de R$ 1,55 milhão (prévia de 01/12: R$ 1.632.196,81). Valor exato: não encontrado; perguntar à Sabrina.</div>
+</section>
+
+<!-- 2 -->
+<section>
+  <h2><span class="num">2</span>Regra do Plano de Ação 2026 x doc anual</h2>
+  <p>Doc "PLANO DE AÇÃO 2026" (01/12/2025), seção "Metas 2026 (trimestrais e anuais)".</p>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th>Plano de Ação 2026</th><th>Doc anual (conta feita aqui)</th></tr></thead>
+    <tbody>
+      <tr><td>Crescimento</td><td>50% sobre 2025</td><td>R$ 8,84 mi, abaixo dos cerca de R$ 10,77 mi que os 50% dariam</td></tr>
+      <tr><td>Q1</td><td class="r">20%</td><td class="r">13%</td></tr>
+      <tr><td>Q2</td><td class="r">25%</td><td class="r">27%</td></tr>
+      <tr><td>Q3</td><td class="r">25%</td><td class="r">23%</td></tr>
+      <tr><td>Q4 (Black)</td><td class="r">30%</td><td class="r">37%</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Metas mensais "baseadas em funil + volume de leads + capacidade do time".</li>
+    <li>Anotação dela: "(Falta fazer a soma dos lançamentos e sem lançamentos para encontrar o gargalo ideal)".</li>
+    <li>Base de 2025: "Fat. Total 2025" do comercial = R$ 7.178.307,72 (Geral de vendas, aba "Comparativo de vendas 2024/2025 e 2026", coluna de recebidos).</li>
+  </ul>
+  <h3>Divisão do faturamento por funil (Plano 2026)</h3>
+  <table>
+    <thead><tr><th>Funil</th><th class="r">Peso</th></tr></thead>
+    <tbody>
+      <tr><td>High ticket e mentorias</td><td class="r">35%</td></tr>
+      <tr><td>Lançamentos grandes</td><td class="r">30%</td></tr>
+      <tr><td>Produtos de entrada</td><td class="r">25%</td></tr>
+      <tr><td>Recompra e cross-sell</td><td class="r">10%</td></tr>
+    </tbody>
+  </table>
+  <div class="nota">Base anual é recebido ou vendido de 2025, e por que o doc ficou abaixo dos 50%: não encontrado; perguntar à Sabrina.</div>
+</section>
+
+<!-- 3 -->
+<section>
+  <h2><span class="num">3</span>Realizado em 2026, para comparar</h2>
+  <h3>Vendido pelo comercial (Geral de vendas, aba "Comparativo...")</h3>
+  <table>
+    <thead><tr><th>Mês</th><th class="r">Vendido</th><th class="r">Meta (doc anual)</th></tr></thead>
+    <tbody>
+      <tr><td>Janeiro</td><td class="r">R$ 374.887,00</td><td class="r">350k</td></tr>
+      <tr><td>Fevereiro</td><td class="r">R$ 724.439,00</td><td class="r">500k</td></tr>
+      <tr><td>Março</td><td class="r">R$ 244.813,50</td><td class="r">300k</td></tr>
+      <tr><td>Agosto (resumo executivo, vendido bruto)</td><td class="r">R$ 505.335,00</td><td class="r">500k</td></tr>
+      <tr><td>Setembro (resumo executivo, vendido bruto)</td><td class="r">R$ 840.540,50</td><td class="r">700k</td></tr>
+    </tbody>
+  </table>
+  <p class="fonte">Abril a dezembro não estão preenchidos na aba "Comparativo...".</p>
+  <h3>Por vendedora, janeiro a novembro parcial (aba "Vendas por vendedora mês a mês", lida em 24/11)</h3>
+  <table>
+    <thead><tr><th>Vendedora</th><th class="r">Total vendido</th></tr></thead>
+    <tbody>
+      <tr><td>Aline</td><td class="r">R$ 2.891.168,48</td></tr>
+      <tr><td>Mayara</td><td class="r">R$ 2.384.850,36</td></tr>
+      <tr><td>Paola</td><td class="r">R$ 1.944.461,90</td></tr>
+      <tr><td>Fran</td><td class="r">R$ 540.214,36</td></tr>
+      <tr><td>Carol</td><td class="r">R$ 483.680,04</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 4 -->
+<section>
+  <h2><span class="num">4</span>Base de 2027</h2>
+  <div class="card">
+    <p><b>Não encontrada.</b> O "Planejamento Anual FEA 2027" (atualizado em 27/10/2026) traz só o calendário, sem valor de meta.</p>
+    <p>Calendário: 40 eventos, 24 captações, 19 vendas, 5 desafios, 2 FEPX, Elite Injectors Congress 21 e 22/08, temporada Black de 28/09 a 24/11.</p>
+    <p class="fonte">Busca no Drive por "meta", "metas", "planejamento comercial", "orçamento", "forecast" e "2027": sem meta comercial de 2027. Perguntar à Sabrina.</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section>
+  <h2><span class="num">5</span>Meta por vendedora</h2>
+  <h3>Como é calculada (padrão observado; não existe regra escrita)</h3>
+  <ol class="passos">
+    <li>Parte da meta do mês do time (seção 1).</li>
+    <li>Divide entre as closers, em geral em partes iguais; meta menor para nova, júnior ou com outra função.</li>
+    <li>Converte em unidades do produto: meta ÷ ticket. Ex. (06/04): "R$ 1.000.000 ÷ 3.997 = 251 vendas (63 vendas para cada uma)".</li>
+    <li>Converte em meta diária: falta ÷ dias úteis. Ex. (16/03): "12 dias Por dia: R$27.971,00 / 4 vendedora: R$6.992,80".</li>
+    <li>Recalcula o "falta" a cada reunião e no grupo das meninas, às vezes em produto ("3 Vita a gente bate", 27/11).</li>
+  </ol>
+
+  <h3>Metas individuais por mês (doc "Reuniões")</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Mês (reunião)</th><th>Meta por vendedora</th><th>Observação</th></tr></thead>
+    <tbody>
+      <tr><td>Jan (05/01)</td><td>Aline 200k · Mayara 200k · Paola 100k</td><td>Total 500k</td></tr>
+      <tr><td>Fev (02/02)</td><td>Mayara 150k · Aline 150k · Paola 80k</td><td>Paola escrito "80"; em 20 e 23/02 aparece 100k. Iara: "trazer 100k de vendas dos leads do insta"</td></tr>
+      <tr><td>Mar (04/03)</td><td>Mayara 150k · Aline 150k · Paola 150k · Bárbara 100k · Iara 100k</td><td>Aline "se comprometeu com 200k"; Iara "se comprometeu com 150k"</td></tr>
+      <tr><td>Abr (06/04)</td><td>Mayara, Aline, Paola 90 × R$ 3.997 = R$ 359.730 cada · Bárbara 80 × R$ 3.997 = R$ 319.760 · Iara R$ 200.000 (50 vendas do Instagram)</td><td>Montada por unidades de FEP. No fechamento do mês: 250k para as quatro</td></tr>
+      <tr><td>Jun (02/06)</td><td>Mayara, Aline, Paola, Bárbara 163k cada · Ester 82k (metade) · Iara 100k</td><td>Soma R$ 734 mil (conta feita aqui), acima da meta do mês de R$ 650 mil</td></tr>
+      <tr><td>Jul (01/07 e 22/07)</td><td>"200 k para cada vendedora", total 800K · lançamento FEP: 51 × R$ 3.997 = R$ 203.847 para cada uma das quatro</td><td></td></tr>
+      <tr><td>Ago (26/08, reta final)</td><td>Meta diária: Aline, Mayara, Paola R$ 2.169 · Lara, Carol, Fran R$ 1.000</td><td></td></tr>
+      <tr><td>Set (04/09)</td><td>Mayara, Paola, Aline R$ 160.000 · Carol, Franciele R$ 130.000 · Lara R$ 100.000</td><td>Outra versão no mesmo doc: Mayara 150k, Paola 145k, Aline 140k, Carol 135k, Franciele 130k. A reunião de 11/09 usa 160k/130k/100k</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota">Critério da meta diferente: só aparece "Ester 82k" ao lado das outras em 163k e a meta menor de quem entrou depois (Carol, Fran, Lara em setembro). Tempo de casa, histórico ou volume de leads: não encontrado; perguntar à Sabrina.</div>
+
+  <h3>Outubro e novembro de 2026: meta x realizado</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Vendedora</th><th class="r">Meta out</th><th class="r">Realizado out</th><th class="r">Meta nov</th><th class="r">Realizado nov</th></tr></thead>
+    <tbody>
+      <tr><td>Aline</td><td class="r">R$ 300.000</td><td class="r">R$ 539.862,48</td><td class="r">R$ 350.000</td><td class="r">R$ 450.650,00 (128,8%)</td></tr>
+      <tr><td>Mayara</td><td class="r">R$ 300.000</td><td class="r">R$ 353.721,00</td><td class="r">R$ 350.000</td><td class="r">R$ 380.257,36 (108,6%)</td></tr>
+      <tr><td>Paola</td><td class="r">R$ 300.000</td><td class="r">R$ 358.343,50</td><td class="r">R$ 350.000</td><td class="r">R$ 299.130,40 (85,5%)</td></tr>
+      <tr><td>Fran</td><td class="r">R$ 200.000</td><td class="r">R$ 268.454,50</td><td class="r">R$ 250.000</td><td class="r">R$ 240.984,01 (96,4%)</td></tr>
+      <tr><td>Carol</td><td class="r">R$ 200.000</td><td class="r">R$ 230.533,00</td><td class="r">R$ 250.000</td><td class="r">R$ 261.175,04 (104,5%)</td></tr>
+      <tr><td>Sabrina</td><td class="r">(sem linha)</td><td class="r">(sem linha)</td><td class="r">R$ 0</td><td class="r">(sem linha)</td></tr>
+      <tr class="total"><td>Total</td><td class="r">R$ 1.300.000</td><td class="r">R$ 1.750.914,48 (~135%)</td><td class="r">R$ 1.550.000</td><td class="r">R$ 1.632.196,81 (105,3%)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="fonte">Metas: Painel Comercial FEA, aba Metas. Realizado outubro: Geral de vendas, aba "Vendas por vendedora mês a mês" (soma e % feitos aqui). Realizado novembro: prévia de 01/12, soma das abas de novembro das planilhas individuais.</p>
+  <p>De outubro para novembro todas subiram R$ 50 mil, mantendo R$ 100 mil de diferença entre Aline, Mayara e Paola e o grupo Fran e Carol.</p>
+
+  <h3>Referência de 2025</h3>
+  <p>Doc "resultado de novembro" (nov/2025): "Meta Novembro: R$1.800,00" (escrito assim; pelo contexto, R$ 1,8 milhão) e "Meta mensal de R$ 450K" para cada closer (Aline, Mayara, Patricia, Flávio).</p>
+  <p>Quatro vezes R$ 450 mil fecha R$ 1,8 milhão: confirma o padrão de partes iguais.</p>
+</section>
+
+<!-- 6 -->
+<section>
+  <h2><span class="num">6</span>Meta por evento pago</h2>
+  <p>Metas em unidades por evento, registradas nas pautas de reunião. Não há tabela de metas por evento nem regra fixa.</p>
+  <h3>Imersões e cursos de entrada, com venda da FEP ou da Pós</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Evento</th><th>Meta</th><th>Resultado / comentário</th></tr></thead>
+    <tbody>
+      <tr><td>IFF 5ml fev/2026 (imersão 09 e 10/02) + Pós</td><td>02/02: "Último lançamento: comercial vendeu 86 Pós. Nesse lançamento nossa meta é vender 112. 112x 1250= 140k". 09/02: "Meta da Pós: 112 vendas até 28/02". 13 a 23/02: "Meta 1: 60, Meta 2: 70"</td><td>Meta de recebimento do mês: "Meta mínima: R$ 380.000,00" (16/02)</td></tr>
+      <tr><td>IFF 10ml abr (imersão 07 e 08/04) + FEP</td><td>Ticket R$ 3.997. Mínima R$ 1.000.000 (251 vendas, 63 por closer); super meta R$ 1.500.000 (376 vendas, 94 por closer)</td><td>"Atingimento de 350 vendas pelo comercial é o que o Luca espera, eu fiz uma média sobre isso". Final de abril: "FEP: 257 Meta batida" e "FEB: 315 Meta batida"</td></tr>
+      <tr><td>PSP mai (aulas 05 a 07/05) + FEP (11 a 27/05)</td><td>Mês R$ 900.000 · FEP 201 · FEB 350 · FEPX 6 (depois 8)</td><td>"96 FEP - 49% precisamos chegar a 60%"; "95 FEB - Representou 30% do lançamento precisa melhorar para ficar pelo menos em 45%"</td></tr>
+      <tr><td>IFF jul + FEP (22/07)</td><td>Ticket R$ 3.997. Mínima R$ 800 mil (201 vendas, 51 por closer); super meta R$ 1 milhão</td><td>"se atingirmos 131 já batemos nossa meta do mês (34 fep para cada)"; "Atingimento de 300 vendas geral é o que o Luca espera"</td></tr>
+      <tr><td>Lançamento FEP set (04/09)</td><td>"FEP - 210 vendas", ticket R$ 4.000: Mayara, Paola, Aline 40; Carol, Franciele, Lara 30</td><td>No "painel de head" do mesmo doc: "FEP Meta: 129"</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>FEP Experience (FEPX, high ticket): só closers seniores, em unidades</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Mês (reunião)</th><th>Meta</th></tr></thead>
+    <tbody>
+      <tr><td>Fev (02/02)</td><td>"8 FEPX MÊS": 4 Aline e 4 Mayara no valor inteiro (R$ 184 mil), mais 4 com entrada e parcelamento</td></tr>
+      <tr><td>Abr (20/04 e final de abril)</td><td>15 FEPX = R$ 345 mil (Aline 5, Mayara 4, Bárbara 3, Paola 3)</td></tr>
+      <tr><td>Mai (11 e 21/05)</td><td>6, depois 8</td></tr>
+      <tr><td>Jun (02/06; 08 a 24/06)</td><td>"9 FEPX MÊS á 23k recebidas"; depois 5 FEPX com ticket de R$ 18.000</td></tr>
+      <tr><td>Set (04/09)</td><td>8 FEPX, ticket R$ 23.000 (Mayara 3, Paola 3, Aline 3 ou 2, conforme a versão)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="fonte">Relatório de vendas pós FEPX: só lista vendas por edição; sem meta.</p>
+
+  <h3>Congresso (Elite Injectors Congress)</h3>
+  <ul>
+    <li>Reunião 04/09: "Congresso Elite e Elite VIP - 350 ingressos, sendo total de 700 ingressos, ou seja 140 ingressos para cada closer até novembro" (Mayara, Paola, Aline, Carol, Franciele, Lara).</li>
+    <li>"Painel de head" do mesmo doc: "CONGRESSO Meta: 1.000, Realizado: 300, Gap: 700".</li>
+    <li>Planilha "Congresso Vendas": controle de vendas (PIX, Hotmart Elite, VIP, Upgrade), sem meta.</li>
+    <li>Meta de receita e resultado final contra a meta: não encontrados; perguntar à Sabrina.</li>
+  </ul>
+
+  <h3>Elite Mentoring e Sessão Estratégica</h3>
+  <ul>
+    <li>Sabrina, no Claude comercial e enviada ao Luca no Coordenação (24/11/2026): "Metas iniciais (revisar em 4 semanas): 70% de comparecimento e 10 a 25% de conversão da sessão em vendas" (o rascunho dizia 10 a 12%; ela ajustou).</li>
+    <li>Condições: R$ 25.000 à vista ou R$ 30.000 parcelado; 10 sessões por semana.</li>
+    <li>Meta em número de vendas ou em reais: não encontrada.</li>
+  </ul>
+
+  <h3>Black da FEP (dez/2025, reabertura)</h3>
+  <p>Doc "Fechar dezembro com excelência e bater a meta da Black da FEP": "266 feps vendidas".</p>
+  <table>
+    <thead><tr><th>Período</th><th>Meta</th></tr></thead>
+    <tbody>
+      <tr><td>Semana 01 a 07/12</td><td>R$ 250.000 (Mayara e Aline R$ 125.000 cada)</td></tr>
+      <tr><td>Semana 08 a 14/12</td><td>R$ 383.000</td></tr>
+      <tr><td>Diária por vendedora (falta ÷ 7 dias)</td><td>Mayara R$ 25.560 · Aline R$ 30.931</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 7 -->
+<section>
+  <h2><span class="num">7</span>Meta por evento gratuito (masterclass, CPL, Black)</h2>
+  <p>Mesma lógica: meta do produto vendido depois da aula gratuita, em unidades e reais, quase sempre pelo histórico.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Evento</th><th>Meta</th><th>Resultado / comentário</th></tr></thead>
+    <tbody>
+      <tr><td>Masterclass Toxina jan/2026 (captação 05 a 12/01, vendas FEB 12 a 14/01)</td><td>Mês R$ 500 mil; "Meta: 483 FEB" (12/01); "9 FEB/dia" Mayara e Aline, "5 FEB/dia" Paola</td><td>Resumo de janeiro: "339 FEB vendidas no total, 175 pelo comercial, Comercial representou 52%"</td></tr>
+      <tr><td>Masterclass Toxina fev (vendas FEB, 23/02)</td><td>"Objetivo Geral 350 FEB (MKT + Comercial)"; "Meta realista do Comercial no mês: 180 a 190 FEB"; 48 FEB por vendedora</td><td>Leads com conversão de 2%: "15 ÷ 2% = 1.000 leads na semana", "200 leads por dia"</td></tr>
+      <tr><td>Masterclass Preenchimento Labial mar (IPL, 16/03 em diante)</td><td>"Meta de vendas: 50 IPL para cada uma"</td><td></td></tr>
+      <tr><td>Masterclass Anatomia e Bioestimulador jun (02/06)</td><td>"200 anatomia e 150 Bioestimulador" (Anatomia R$ 1.997, Bioestimulador R$ 997)</td><td>08 a 24/06: FEA "Meta mínima: 108 a 120 vendas"</td></tr>
+      <tr><td>Lançamento R$ 997 e 1º Latam ago (10/08)</td><td>Sem meta; expectativa: "80 vendas × R$997 = R$79.760"; Latam "50 vendas × R$997 = R$49.850"</td><td>Meta do mês (R$ 500 mil) "continua sendo responsabilidade do COMERCIAL"</td></tr>
+      <tr><td>Black Friday 2025</td><td>"Meta total Black Friday: R$ 5.000.000,00" (empresa); "Faltante para bater a meta Black: R$ 2.316.562,66" = o que "o comercial da FEA precisa entregar"</td><td>Dezembro: R$ 1.000.000 (R$ 500 mil/mês, R$ 125 mil/semana, R$ 17.857,14/dia) ou R$ 1.500.000 (R$ 750 mil/mês, R$ 187.500/semana, R$ 26.785,71/dia); "fechar a Black com R$ 3.5 á 4 milhões" (doc "Apresentação do mês de dezembro")</td></tr>
+      <tr><td>Black 2026 (vendas 20/10 a 20/11, Vitalícia)</td><td>Meta do comercial = meta mensal: out R$ 1,3 mi; nov R$ 1,5 mi (doc anual) ou R$ 1,55 mi (Painel)</td><td>Meta da empresa em reais, em unidades de Vitalício e da reabertura: não encontradas; perguntar à Sabrina</td></tr>
+      <tr><td>Dez/2026: Masterclass Toxina, Master Bio, Elite Experience, Masterclass Anatomia</td><td>Nenhuma meta registrada</td><td>Doc anual: 500k para dezembro</td></tr>
+      <tr><td>Pós-Graduação (doc "Notion Melina &amp; Sabrina")</td><td>"Meta ambiciosa: converter 5% dos leads do lançamento pago"</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Black: histórico (planilha Geral de vendas)</h3>
+  <table>
+    <thead><tr><th>Ano</th><th class="r">Vendido</th></tr></thead>
+    <tbody>
+      <tr><td>Black 2024</td><td class="r">R$ 4.633.769,74</td></tr>
+      <tr><td>Black 2025</td><td class="r">R$ 3.385.866,00</td></tr>
+      <tr class="total"><td>2025 x 2024</td><td class="r">R$ 1.247.930,74 a menos</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 8 -->
+<section>
+  <h2><span class="num">8</span>Metas de conversão</h2>
+  <h3>Referência do Plano de Ação 2026 (dez/2025)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>KPI oficial do time</th><th>Meta</th></tr></thead>
+    <tbody>
+      <tr><td>Taxa de apresentação</td><td>60%</td></tr>
+      <tr><td>Fechamento de lead quente</td><td>20%</td></tr>
+      <tr><td>Fechamento geral</td><td>10 a 12%</td></tr>
+      <tr><td>Recompra</td><td>8 a 12%</td></tr>
+      <tr><td>Recuperação de boleto</td><td>20%</td></tr>
+      <tr><td>Tempo de resposta</td><td>abaixo de 5 minutos</td></tr>
+      <tr><td>Follow-ups</td><td>mínimo de 5</td></tr>
+      <tr><td>Ligação</td><td>1 hora por dia por vendedor</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tw"><table>
+    <thead><tr><th>Tipo de lead</th><th>Fechamento</th></tr></thead>
+    <tbody>
+      <tr><td>Quente</td><td>20% a 50%</td></tr>
+      <tr><td>Morno</td><td>12% a 20%</td></tr>
+      <tr><td>Frio</td><td>3% a 10%</td></tr>
+      <tr><td>Ex-alunos e lista velha</td><td>8% a 10%</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Perfil de cargo:</b> closer sênior "Taxa mínima de 18%"; high ticket "Taxa ideal: 20 a 30%".</li>
+    <li><b>Volume:</b> 40 a 60 atendimentos/dia por júnior; 5 a 10 calls por closer; mínimo de 30 follow-ups; 8.000 a 12.000 leads novos por mês.</li>
+    <li>Essas taxas não aparecem depois como meta individual nas reuniões nem no Painel.</li>
+  </ul>
+
+  <h3>Metas de atividade usadas nas reuniões</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Quando</th><th>Meta de atividade</th></tr></thead>
+    <tbody>
+      <tr><td>Dez/2025 (doc Black da FEP)</td><td>Mayara: 110 atendimentos novos e 100 follow-ups/dia "para fazer 3 vendas dia em ticket médio de 8k". Aline: 300 atendimentos e 230 follow-ups/dia "para fazer 5 vendas dias ticket de 7k"</td></tr>
+      <tr><td>Abr (10/04)</td><td>30 a 50 contatos/dia, 10 ou mais áudios, 5 ou mais chamadas por vendedora; "2 vendas por dia por pessoa"</td></tr>
+      <tr><td>Jun (08/06)</td><td>50 contatos novos, 30 follow-ups antigos e 5 convites para reunião estratégica FEPX por dia</td></tr>
+      <tr><td>Jul (27/07)</td><td>40 contatos novos, mínimo de 80 follow-ups e 20 ligações nos 5 dias seguintes</td></tr>
+      <tr><td>Ago (06/08)</td><td>Lead novo respondido em até 5 minutos</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Conversão realizada por vendedora (resumos executivos: vendas ÷ conversas iniciadas)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Vendedora</th><th class="r">Jan/26</th><th class="r">Ago/26</th><th class="r">Set/26</th></tr></thead>
+    <tbody>
+      <tr><td>Mayara</td><td class="r">65%</td><td class="r">30,14%</td><td class="r">30%</td></tr>
+      <tr><td>Aline</td><td class="r">65%</td><td class="r">31,30%</td><td class="r">30%</td></tr>
+      <tr><td>Paola</td><td class="r">35%</td><td class="r">27,54%</td><td class="r">26%</td></tr>
+      <tr><td>Iara</td><td class="r">-</td><td class="r">13,11%</td><td class="r">21%</td></tr>
+      <tr><td>Lara</td><td class="r">-</td><td class="r">17%</td><td class="r">15,44%</td></tr>
+      <tr><td>Franciele</td><td class="r">-</td><td class="r">17,74%</td><td class="r">26%</td></tr>
+      <tr><td>Carol</td><td class="r">-</td><td class="r">27,84%</td><td class="r">25%</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Junho/2026 (doc Reuniões): "Conversão geral de 28,35%" (292 clientes de 1.030 conversas).</li>
+    <li>Dez/2025, sobre leads chamados (doc Black da FEP): Mayara 1,43% geral e 4,5% sobre conversas; Aline 1,32% e 3,4%.</li>
+    <li>Correção da prévia de 01/12: existe dado de conversão por vendedora, nos resumos até setembro. Resumos de outubro e novembro: não encontrados.</li>
+  </ul>
+  <div class="alerta"><b>Denominadores diferentes:</b> resumos (vendas ÷ conversas, 25% a 31%) x Plano (fechamento geral 10 a 12%). Não dá para dizer se o time está acima ou abaixo da meta. Perguntar à Sabrina o denominador oficial.</div>
+</section>
+
+<!-- 9 -->
+<section>
+  <h2><span class="num">9</span>Como a meta é cobrada no dia a dia</h2>
+  <ul>
+    <li><b>Ritual:</b> daily 9h e fechamento 20h com resultado no grupo; segunda revisão de metas, quarta treinamento, sexta análise de números; report mensal ao Luca.</li>
+    <li><b>Em cada reunião:</b> ranking (vendido e recebido), "falta" do time e por pessoa, falta em vendas por dia. Em lançamento: metas atualizadas a cada 2 horas e metas por hora nas 48h finais (Plano de Ação).</li>
+    <li><b>Compromisso público:</b> "Quanto você entrega até sexta? Elas respondem em valor" (27/07); "Eu vou entregar R$ ___ em faturamento, ___ FEPX e ___ ingressos do congresso" (04/09).</li>
+    <li><b>Grupo das meninas (nov/2026):</b> confere as planilhas no fim do dia e posta o que falta para a meta geral, em vitalícios (prévia de 01/12).</li>
+    <li><b>Planilha individual é a prova:</b> "Planilha sem preenchimento correto não será mais validada venda!!!" (16/03).</li>
+  </ul>
+
+  <h3>Score semanal de performance (doc Reuniões, jan/2026), 0 a 100</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Componente</th><th class="r">Pontos</th></tr></thead>
+    <tbody>
+      <tr><td>Execução diária</td><td class="r">30</td></tr>
+      <tr><td>Atividade comercial (propostas e follow-up)</td><td class="r">20</td></tr>
+      <tr><td>Resultado contra a meta semanal (100% ou mais vale 30; abaixo de 40% vale 0)</td><td class="r">30</td></tr>
+      <tr><td>Recebimento</td><td class="r">20</td></tr>
+    </tbody>
+  </table></div>
+  <p>Faixas: 90 a 100 alta performance · 75 a 89 boa · 60 a 74 alerta · abaixo de 60 crítico, com plano de reação. Se ainda é usado: não encontrado; perguntar à Sabrina.</p>
+
+  <h3>Comissão e prêmios ligados à meta</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Fonte</th><th>Regra</th></tr></thead>
+    <tbody>
+      <tr><td>Plano de Ação 2026: comissão</td><td>2% no crédito e 1,8% no boleto</td></tr>
+      <tr><td>Plano de Ação 2026: bônus semanal fora de lançamento</td><td>R$ 250 com 50k na semana; R$ 500 com 70k</td></tr>
+      <tr><td>Plano de Ação 2026: bônus semanal em lançamento</td><td>100k na semana (escrito "R$250k", provavelmente R$ 250); R$ 500 com 150k. "Black abaixa comissão e não entra regra da bonificação semanal"</td></tr>
+      <tr><td>Resumos de agosto e setembro/2026</td><td>Comissão em duas faixas (1,5% e 2%) e bônus de R$ 250 ou R$ 500. Critério da faixa de 1,5%: não encontrado</td></tr>
+      <tr><td>Super meta de fevereiro</td><td>"600K Vendidos, 500K Recebidos", prêmio "PIX de R$ 100,00 + 1 Folga"; bônus relâmpago "5 pós no dia = PIX R$ 50", "3 dias seguidos batendo meta = café pago"</td></tr>
+      <tr><td>"Desafio dos primeiros 30 dias de 2026"</td><td>Prioridade em leads, prioridade em high ticket, recompensa em dinheiro e destaque oficial</td></tr>
+      <tr><td>Modelo de 2024 ("Metas comercial (mensal).xlsx" e "Comissionamento de venderores.xlsx")</td><td>Escalonada por produto e meta. FEP perpétuo: 2% padrão, 2,5% a partir de R$ 8.000, 4% a partir de R$ 12.000. FEP em pico: 2,5% a partir de R$ 120.000, 4% a partir de R$ 230.000. Bônus de pico do time: de R$ 100 com 50 mil até R$ 400 com 1 milhão. Se ainda vale: não encontrado</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota"><b>Meta e condução:</b> quem está mais longe da meta ganha conversa 1:1 e meta diária mínima (doc Reuniões, jan). A meta define a distribuição de listas (FEPX só para seniores; follow-up separado por vendedora em 04/03) e o foco do mês (venda, recebimento ou produto).</div>
+</section>
+
+<!-- 10 -->
+<section>
+  <h2><span class="num">10</span>Lacunas</h2>
+  <ol>
+    <li>Nenhum documento explica como a meta anual e mensal são calculadas; o doc anual (escrito em setembro) diverge da meta do time em janeiro, fevereiro, março, abril, julho e novembro.</li>
+    <li>Regra do Plano (50% sobre 2025; trimestres 20/25/25/30) não aplicada no doc anual; ela mesma anotou que faltava "fazer a soma dos lançamentos e sem lançamentos".</li>
+    <li>Meta por vendedora sem critério escrito; muda a cada mês, com duas versões no mesmo doc (setembro) ou soma acima do time (junho).</li>
+    <li>Meta geral de novembro/2026 citada no grupo sem valor; o vendido já passa da soma do Painel.</li>
+    <li>Sem meta de dezembro/2026 por vendedora nem para os eventos de dezembro (Masterclass Toxina, Master Bio, Elite Experience, Masterclass Anatomia).</li>
+    <li>Sem meta de 2027 (anual ou por evento).</li>
+    <li>Metas de conversão só como referência geral; não viram meta individual e usam outro denominador.</li>
+    <li>Resumos executivos de outubro e novembro/2026 não encontrados.</li>
+    <li>Painel Comercial FEA: aba Metas só com outubro e novembro, aba Lançamentos vazia; última edição em 09/11.</li>
+    <li>Meta de evento vive em pauta de reunião, não em planilha: comparar meta e realizado por evento exige reler as pautas.</li>
+  </ol>
+</section>
+
+<!-- 11 -->
+<section>
+  <h2><span class="num">11</span>Método recomendado para criar as metas (proposta)</h2>
+  <div class="nota">Proposta de método para a gestão, com dados que já existem nas planilhas da Sabrina. <b>Não é o método dela hoje</b> (seções 5 a 7). Números de entrada reais e com fonte; resultados são ilustração, não meta.</div>
+
+  <h3>11.1 Princípio: duas contas que se encontram</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Conta</th><th>O que responde</th></tr></thead>
+    <tbody>
+      <tr><td>De cima para baixo</td><td>Quanto a empresa quer faturar no ano pelo comercial (decisão do Luca e da gestão), distribuído pelos meses conforme o calendário de eventos</td></tr>
+      <tr><td>De baixo para cima</td><td>Quanto o funil de cada vendedora produz com o volume de leads, a conversão e o ticket que ela tem hoje</td></tr>
+    </tbody>
+  </table></div>
+  <p>Se a de cima for maior, a diferença vira ação antes de virar meta: mais leads (tráfego, disparo, social sell), mais conversão (treino, script, velocidade), ticket maior (FEPX e high ticket) ou mais gente no time.</p>
+  <p>Meta só de cima vira cobrança sem plano; meta só de baixo deixa crescimento na mesa.</p>
+
+  <h3>11.2 Dados de base que já existem</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Dado</th><th>Onde</th></tr></thead>
+    <tbody>
+      <tr><td>Histórico mensal comercial e Hotmart 2024, 2025, 2026 (vendido e recebido). Totais: Hotmart R$ 10.474.120,84 (2024) e R$ 12.699.258,91 (2025); comercial R$ 3.975.908,00 (2024) e R$ 7.178.307,72 (2025). 2026 só até março</td><td>Geral de vendas 24/25 e 26, aba "Comparativo de vendas 2024/2025 e 2026"</td></tr>
+      <tr><td>Vendas por vendedora mês a mês em 2026, vendido e recebido</td><td>Mesma planilha, aba "Vendas por vendedora mês a mês"</td></tr>
+      <tr><td>Ticket, mix e conversão por vendedora (mensagens, conversas, vendas, ticket, conversão, unidades, lançamento x interno, custo e ROI)</td><td>Resumos executivos de janeiro a setembro/2026</td></tr>
+      <tr><td>Ticket e mix de nov/2026: ticket de R$ 4.016 a R$ 4.753; 330 de 366 vendas foram Vitalício</td><td>Planilhas individuais, prévia de 01/12</td></tr>
+      <tr><td>Sazonalidade por evento: vendas FEP em fev, mar, mai, jul e set; FEPX em mar e out; congresso em ago; Black de 28/09 a 24/11; FEB, FeBio e FEA nas masterclasses</td><td>Planejamento Anual FEA 2027 e pautas de 2026 (seções 6 e 7)</td></tr>
+      <tr><td>Cobrança: out 3.474 chamados, 610 respondidos, 184 pagos, R$ 80.179,71; nov até 27/11 3.666, 560, 195, R$ 71.205,07</td><td>Planilha Cobrança 2026, aba Total diário</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Faltam (separam meta de palpite)</h3>
+  <ul>
+    <li>Leads recebidos por vendedora por mês (na Clint, sem acesso).</li>
+    <li>Taxa de resposta e conversão por etapa na Clint (lead, conversa, proposta, venda) e motivo de perda.</li>
+    <li>Reembolso e cancelamento por vendedora e produto (Hotmart, só leitura, ou registro da Sabrina).</li>
+    <li>Resumos de outubro e novembro/2026.</li>
+    <li>Meta e realizado por evento numa planilha única.</li>
+  </ul>
+
+  <h3>11.3 Passo a passo de cálculo</h3>
+  <ol class="passos">
+    <li><b>Meta anual (de cima):</b> realizado do comercial no ano anterior + crescimento decidido. Definir antes se a base é vendido ou recebido, e manter o ano todo.</li>
+    <li><b>Meta por mês pelo tipo de evento:</b> (a) evento pago e ticket alto (FEP, FEPX, congresso, Pós); (b) evento gratuito e ticket de entrada (masterclass com FEB, FeBio, FEA, Black); (c) sem lançamento (perpétuo, recompra, cobrança). Peso = o que o mesmo tipo de evento teve no histórico, não o mês do ano anterior.</li>
+    <li><b>Meta por evento:</b> unidades = último evento igual + crescimento (como ela já faz na Pós: 86 no último, meta de 112). Somar a parte perpétua do mês (recompra, FEPX, cobrança).</li>
+    <li><b>Meta por vendedora (de baixo):</b> capacidade = conversas no mês × conversão dela × ticket do mix, com o histórico de meses do mesmo tipo. Nova recebe fração da média até 3 meses de histórico (critério a definir com a Sabrina). Soma comparada com o passo 2.</li>
+    <li><b>Encontro das contas:</b> se a capacidade for menor que a meta, a diferença vira plano (leads a mais, lista de cada uma, produto de ticket maior). Só então fecha a meta individual.</li>
+    <li><b>Meta de atividade:</b> vendas = meta ÷ ticket; conversas = vendas ÷ conversão; mensagens = conversas ÷ taxa de resposta; dividir por dias úteis. É o que a vendedora controla.</li>
+  </ol>
+
+  <h3>11.4 Exemplo numérico (ilustração)</h3>
+  <p><b>Passo 1:</b> base comercial 2025 = R$ 7.178.307,72 (Geral de vendas, recebido) + 50% (Plano 2026) = R$ 10.767.461,58.</p>
+  <p><b>Passo 2, peso pelo vendido do comercial em 2025</b> (mesma aba, soma de R$ 7.587.280,77, conta feita aqui):</p>
+  <div class="tw"><table>
+    <thead><tr><th>Jan</th><th>Fev</th><th>Mar</th><th>Abr</th><th>Mai</th><th>Jun</th><th>Jul</th><th>Ago</th><th>Set</th><th>Out</th><th>Nov</th><th>Dez</th></tr></thead>
+    <tbody><tr><td>0,8%</td><td>4,9%</td><td>3,0%</td><td>4,7%</td><td>4,7%</td><td>7,6%</td><td>15,3%</td><td>10,9%</td><td>7,7%</td><td>16,4%</td><td>17,6%</td><td>6,5%</td></tr></tbody>
+  </table></div>
+  <p>Sobre R$ 10,77 milhões: novembro cerca de R$ 1,90 milhão, janeiro cerca de R$ 82 mil.</p>
+  <div class="alerta"><b>Limite do mês do calendário:</b> janeiro/2025 teve só R$ 57.771 vendidos pelo comercial; janeiro/2026 teve R$ 374.887 com a Masterclass em Toxina. Por isso o peso deve ser por tipo de evento.</div>
+
+  <p><b>Passos 4 e 6, Aline:</b> setembro/2026 (resumo executivo) com 1.956 mensagens, 689 conversas, 206 vendas, ticket R$ 1.191,78, conversão 30%. Meta de referência: R$ 300.000 (meta dela em outubro, Painel).</p>
+  <div class="tw"><table>
+    <thead><tr><th>Conta</th><th class="r">Ticket de setembro (R$ 1.191,78)</th><th class="r">Ticket da Black (R$ 4.744, nov/2026)</th></tr></thead>
+    <tbody>
+      <tr><td>Vendas = R$ 300.000 ÷ ticket</td><td class="r">cerca de 252</td><td class="r">cerca de 63</td></tr>
+      <tr><td>Conversas = vendas ÷ 30%</td><td class="r">cerca de 839</td><td class="r">cerca de 211</td></tr>
+      <tr><td>Taxa de resposta em set (689 ÷ 1.956)</td><td class="r">35,2%</td><td class="r">35,2%</td></tr>
+      <tr><td>Mensagens = conversas ÷ 35,2%</td><td class="r">cerca de 2.382</td><td class="r">cerca de 598</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>A mesma meta em reais pede um quarto do volume quando o mix vira Vitalício: a meta de atividade se recalcula por evento.</li>
+    <li>Em setembro ela fez 1.956 mensagens; para R$ 300 mil precisaria de cerca de 2.382 (22% a mais, conta feita aqui). É essa diferença que o passo 5 vira plano.</li>
+  </ul>
+
+  <h3>11.5 Cadência de revisão</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Quando</th><th>O que olhar</th></tr></thead>
+    <tbody>
+      <tr><td>Diária</td><td>Vendido e recebido por vendedora; atividade x meta de atividade (mensagens, conversas, propostas, follow-ups); conversas sem resposta na Clint</td></tr>
+      <tr><td>Semanal</td><td>Segunda: meta da semana, falta do mês, ajuste de listas. Sexta: score semanal e funil de cada uma (onde caiu: lead, resposta, proposta ou fechamento)</td></tr>
+      <tr><td>Por evento</td><td>Meta em unidades e reais antes da captação; fechamento com meta x realizado e participação do comercial, numa planilha única de eventos</td></tr>
+      <tr><td>Mensal</td><td>Resumo executivo (o modelo de 2026 serve), meta do mês seguinte com o calendário, report ao Luca</td></tr>
+      <tr><td>Trimestral</td><td>Comparação com a meta anual e o mesmo trimestre do ano anterior; ajuste da meta anual se a conta de baixo não fechar</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Indicadores</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Grupo</th><th>Indicadores</th></tr></thead>
+    <tbody>
+      <tr><td>Resultado</td><td>Vendido, recebido, % da meta (time e vendedora), participação do comercial no total Hotmart e em cada evento</td></tr>
+      <tr><td>Funil por vendedora</td><td>Leads recebidos, taxa de resposta, conversas, propostas, conversão, tempo de primeira resposta, motivo de perda</td></tr>
+      <tr><td>Valor</td><td>Ticket médio e mix por vendedora, % de FEPX e high ticket</td></tr>
+      <tr><td>Qualidade da venda</td><td>Reembolso, cancelamento, inadimplência, valor recuperado pela cobrança (resposta e pagos sobre chamados)</td></tr>
+      <tr><td>Eficiência</td><td>Custo do comercial sobre faturamento, CAC comercial e ROI (já nos resumos de 2026)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 12 -->
+<section class="check">
+  <h2>Checklist: a perguntar à Sabrina</h2>
+  <ul>
+    <li><span class="box"></span><span>Qual é a meta anual do comercial em 2026 e como chegou nela: crescimento sobre o vendido ou o recebido de 2025? O doc "Meta time comercial 2026" é a meta oficial?</span></li>
+    <li><span class="box"></span><span>Por que a meta de janeiro, fevereiro, março, abril, julho e novembro no doc anual difere da apresentada ao time na reunião do mês?</span></li>
+    <li><span class="box"></span><span>Qual foi a meta geral de novembro/2026 usada no grupo das meninas (o "falta para meta geral")?</span></li>
+    <li><span class="box"></span><span>Quais são as metas de dezembro/2026, do time e de cada vendedora?</span></li>
+    <li><span class="box"></span><span>Qual o critério para metas diferentes entre vendedoras (tempo de casa, histórico, volume de leads, tipo de lista)?</span></li>
+    <li><span class="box"></span><span>Quem define a meta do mês: você, o Luca ou os dois? A "expectativa do Luca" é sempre o ponto de partida?</span></li>
+    <li><span class="box"></span><span>Já existe meta de 2027 (anual e por evento) a partir do Planejamento Anual 2027?</span></li>
+    <li><span class="box"></span><span>Qual a meta de cada tipo de evento (imersões, FEP Experience, congresso, desafios, masterclasses, Black)? Existe planilha com meta e realizado por evento?</span></li>
+    <li><span class="box"></span><span>Qual foi a meta da Black 2026 em reais e em unidades de Vitalício, e a da reabertura?</span></li>
+    <li><span class="box"></span><span>Qual foi a meta e o resultado final de ingressos do Elite Injectors Congress?</span></li>
+    <li><span class="box"></span><span>Qual a meta de conversão oficial por vendedora e o denominador: leads recebidos, conversas iniciadas ou propostas?</span></li>
+    <li><span class="box"></span><span>Os resumos executivos de outubro e novembro/2026 foram feitos? Onde estão?</span></li>
+    <li><span class="box"></span><span>A comissão em duas faixas (1,5% e 2%) e os bônus semanais de 2026 seguem qual critério? O modelo de 2024 por produto ainda vale?</span></li>
+    <li><span class="box"></span><span>O score semanal de performance (0 a 100) ainda é usado?</span></li>
+    <li><span class="box"></span><span>A aba Metas do Painel Comercial FEA vai continuar sendo atualizada todo mês?</span></li>
+  </ul>
+</section>
+
+<!-- anexo -->
+<section class="anexo">
+  <h2><span class="num">A</span>Anexo: fontes lidas</h2>
+  <p class="fonte">Todas no Drive do comercial (pasta "Vendas" da Sabrina) e no Drive compartilhado da FEA.</p>
+  <div class="card">
+  <ul>
+    <li><a href="https://docs.google.com/spreadsheets/d/1LfKjw4kdSH0-lstE328v5XKcFJt8Z09xy-XQxPY3LlY/edit">Painel Comercial FEA</a> (abas Metas, Vendedoras, Lançamentos e Config)</li>
+    <li><a href="https://docs.google.com/document/d/1BtSMeWfoPGUZyq5gu9i8E-tKNJg4J9ZbGXi7efdSMe4/edit">Doc "Meta time comercial 2026"</a> (criado em 23/09/2026)</li>
+    <li><a href="https://docs.google.com/document/d/1RpYBY5TXcz9EAAU3PjZ84ojwN9n3a1xmOrDhIl1nt0M/edit">Doc "PLANO DE AÇÃO 2026 REESTRUTURAÇÃO E EXPANSÃO DO COMERCIAL FEA"</a> (01/12/2025)</li>
+    <li><a href="https://docs.google.com/document/d/15-tUnypo9vQavSBsR08XOIgDlfi9AB-bg1wI_j_Bfrw/edit">Doc "Reuniões"</a> (pautas de 15/01 a 11/09/2026)</li>
+    <li>Docs <a href="https://docs.google.com/document/d/1FcTh5zYDU1yPUZkwqJnBuWMovhwUzkH_XJg1SVU36sY/edit">"Reunião 05/01"</a> e <a href="https://docs.google.com/document/d/1WewfRkWCVc04e1OrZH3OFRSi7-WPs8aM9L3d8xBfRg8/edit">"Reunião 12/01"</a></li>
+    <li>Docs "Resumo Executivo - Resultados de [mês] de 2026" (janeiro a setembro), por exemplo <a href="https://docs.google.com/document/d/17CYL-OAab-Amx-GPLfmPQoH-wZAJy0tJBkPBRg9YFDc/edit">setembro</a> e <a href="https://docs.google.com/document/d/1JPlWlW78Q--CZ9AEvf3wKY6tgHqG7G45cbBvcuJ7IUo/edit">agosto</a></li>
+    <li>Docs de dezembro de 2025: <a href="https://docs.google.com/document/d/1kCP_97UGv_vQI-ULM6Z85kuCct6iwQRMLXhaA8otsQQ/edit">"Apresentação do mês de dezembro"</a>, <a href="https://docs.google.com/document/d/1ISCR0EWKP4lRCR9zkU2mrNhof4HCav39p7z2D_oo70Y/edit">"Fechar dezembro com excelência e bater a meta da Black da FEP"</a> e <a href="https://docs.google.com/document/d/1wQKsgEgkcn7PqGGsoU48k_PP7dbogKZaE9EJMy2bBZc/edit">"resultado de novembro"</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/1DrCHXMhJyBhfeOl9PXhPzXfIK-4atselBX_19NsAlD0/edit">Planilha "Geral de vendas 24/25 e 26"</a></li>
+    <li>Planilhas de 2024 (modelo antigo): <a href="https://drive.google.com/file/d/1D4J4AJyMKcFjz7RRjD1cNI0j33xcjQUe/view">"Metas comercial (mensal).xlsx"</a> e <a href="https://drive.google.com/file/d/10G01CnG6_9n44cH6MsHlKlzd-YQFEuY6/view">"Comissionamento de venderores.xlsx"</a></li>
+    <li><a href="https://docs.google.com/document/d/1uXyABl0H3-XfT9FHypSy4NjaZzYGHx0khJsa2KuiOLY/edit">Planejamento Anual FEA 2027</a></li>
+    <li>WhatsApp: grupos Meninas Equipe comercial FEA, Comercial | FEA, Claude comercial | FEA e Coordenação | FEA (busca por "meta", mensagens até 30/11/2026)</li>
+    <li>Prévia anterior: FEA-analise-comercial-previa.md (01/12/2026)</li>
+    <li>Também citados no texto: planilha Cobrança 2026 (aba Total diário) e doc "Notion Melina &amp; Sabrina"</li>
+    <li>Abertas, sem registro de meta: planilha "Sabrina" (vendas dela, abas mensais), "Congresso Vendas" (abas PIX, Hotmart Elite, VIP, Upgrade, Ganhou, Cancelados) e "Relatório de vendas pós FEPX"</li>
+  </ul>
+  </div>
+</section>
+
+<p class="fecho">Sem métrica, otimização é palpite.</p>
+<footer>FEA · Comercial · documento interno · levantamento de 01/12/2026</footer>
+</div>
+</body>
+</html>

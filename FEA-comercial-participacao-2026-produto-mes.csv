@@ -1,0 +1,137 @@
+Produto,Mês,Nº vendas (linhas com valor total > 0),Valor total vendido (R$),Ticket médio (R$),Linhas só de recebimento de parcela (valor total 0)
+Vitalício (combo),mar/26,1,8997.0,8997.0,0
+Vitalício (combo),mai/26,2,28000.0,14000.0,0
+Vitalício (combo),jun/26,1,12000.0,12000.0,0
+Vitalício (combo),jul/26,2,19997.0,9998.5,0
+Vitalício (combo),out/26,313,1414338.0,4518.65,6
+Vitalício (combo),nov/26,335,1595760.0,4763.46,18
+FEP,jan/26,4,18988.0,4747.0,0
+FEP,fev/26,3,13991.0,4663.67,0
+FEP,mar/26,4,16239.5,4059.88,0
+FEP,abr/26,169,662768.5,3921.71,29
+FEP,mai/26,98,381321.0,3891.03,5
+FEP,jun/26,5,19985.0,3997.0,0
+FEP,jul/26,131,517616.0,3951.27,31
+FEP,ago/26,13,50961.0,3920.08,0
+FEP,set/26,114,452667.0,3970.76,45
+FEP,nov/26,2,7994.0,3997.0,0
+FEPX (FEP Experience),jan/26,7,158000.0,22571.43,1
+FEPX (FEP Experience),fev/26,5,85006.0,17001.2,0
+FEPX (FEP Experience),mar/26,2,47000.0,23500.0,2
+FEPX (FEP Experience),abr/26,8,139503.0,17437.88,12
+FEPX (FEP Experience),mai/26,8,182000.0,22750.0,11
+FEPX (FEP Experience),jun/26,16,277012.0,17313.25,12
+FEPX (FEP Experience),jul/26,8,182000.0,22750.0,7
+FEPX (FEP Experience),ago/26,12,259000.0,21583.33,11
+FEPX (FEP Experience),set/26,5,113000.0,22600.0,1
+FEPX (FEP Experience),out/26,11,149497.04,13590.64,1
+FEB,jan/26,175,174475.0,997.0,0
+FEB,fev/26,147,146559.0,997.0,0
+FEB,mar/26,17,16949.0,997.0,0
+FEB,abr/26,122,124634.0,1021.59,13
+FEB,mai/26,151,149650.0,991.06,5
+FEB,jun/26,14,14958.0,1068.43,0
+FEB,jul/26,26,25922.0,997.0,2
+FEB,ago/26,129,128513.0,996.22,27
+FEB,set/26,20,19940.0,997.0,1
+FEB,out/26,4,3988.0,997.0,0
+FEB,nov/26,5,8985.0,1797.0,0
+Pós-graduação (inclui pré/pós-matrícula),fev/26,49,464000.0,9469.39,11
+Pós-graduação (inclui pré/pós-matrícula),mar/26,12,84829.0,7069.08,28
+Pós-graduação (inclui pré/pós-matrícula),abr/26,9,90750.0,10083.33,24
+Pós-graduação (inclui pré/pós-matrícula),jun/26,1,15000.0,15000.0,29
+Pós-graduação (inclui pré/pós-matrícula),out/26,2,4500.0,2250.0,15
+Pós-graduação (inclui pré/pós-matrícula),nov/26,1,3000.0,3000.0,18
+Elite Mentoring (Mentoria),nov/26,14,352000.0,25142.86,0
+Congresso Elite,jun/26,4,3988.0,997.0,0
+Congresso Elite,jul/26,16,15952.0,997.0,3
+Congresso Elite,ago/26,9,8973.0,997.0,0
+Congresso Elite,set/26,106,101435.5,956.94,3
+Congresso Elite,out/26,78,70785.5,907.51,2
+Congresso Elite,nov/26,2,1491.0,745.5,0
+Congresso Elite VIP,jun/26,2,3994.0,1997.0,0
+Congresso Elite VIP,jul/26,2,3994.0,1997.0,1
+Congresso Elite VIP,ago/26,6,9985.0,1664.17,0
+Congresso Elite VIP,set/26,55,103235.0,1877.0,2
+Congresso Elite VIP,out/26,23,45428.0,1975.13,1
+Congresso Elite VIP,nov/26,1,1997.0,1997.0,0
+FEBio,jun/26,133,133601.0,1004.52,9
+FEBio,jul/26,13,15961.0,1227.77,3
+FEBio,ago/26,11,10967.0,997.0,6
+FEBio,set/26,6,5982.0,997.0,0
+IFF (Imersão Full Face 5 e 10 ml),jan/26,61,5917.0,97.0,1
+IFF (Imersão Full Face 5 e 10 ml),fev/26,239,22483.0,94.07,0
+IFF (Imersão Full Face 5 e 10 ml),mar/26,634,61198.0,96.53,5
+IFF (Imersão Full Face 5 e 10 ml),abr/26,59,5723.0,97.0,3
+IFF (Imersão Full Face 5 e 10 ml),mai/26,1,97.0,97.0,0
+IFF (Imersão Full Face 5 e 10 ml),jun/26,12,804.0,67.0,1
+IFF (Imersão Full Face 5 e 10 ml),jul/26,83,5621.0,67.72,3
+IFF (Imersão Full Face 5 e 10 ml),ago/26,72,6954.0,96.58,3
+IFF (Imersão Full Face 5 e 10 ml),set/26,204,17308.0,84.84,9
+FEA (Anatomia),jun/26,49,100359.0,2048.14,7
+CPX,jan/26,45,14065.0,312.56,0
+CPX,fev/26,36,10692.0,297.0,0
+CPX,mar/26,3,891.0,297.0,1
+CPX,abr/26,29,8613.0,297.0,0
+CPX,mai/26,16,4752.0,297.0,0
+CPX,jun/26,39,11583.0,297.0,1
+CPX,jul/26,5,1485.0,297.0,0
+CPX,ago/26,22,6534.0,297.0,1
+CPX,set/26,6,1782.0,297.0,0
+CPX,nov/26,2,364.0,182.0,0
+FEP Latam,out/26,20,49857.0,2492.85,0
+FEB Latam,ago/26,13,12961.0,997.0,0
+FEB Latam,set/26,18,17946.0,997.0,0
+FEB Latam,out/26,3,2991.0,997.0,0
+FEB Latam,nov/26,1,1204.65,1204.65,0
+Combo Latam,nov/26,13,34380.84,2644.68,0
+Ebook,jan/26,36,2492.0,69.22,0
+Ebook,fev/26,15,1305.0,87.0,0
+Ebook,mar/26,177,8919.0,50.39,3
+Ebook,abr/26,14,1008.0,72.0,0
+Ebook,mai/26,15,4855.0,323.67,0
+Ebook,jun/26,29,2563.0,88.38,0
+Ebook,jul/26,16,1252.0,78.25,1
+Ebook,ago/26,30,2710.0,90.33,0
+Ebook,set/26,19,1093.0,57.53,1
+Ebook,out/26,2,194.0,97.0,0
+Ebook,nov/26,2,194.0,97.0,0
+FEF,jan/26,1,997.0,997.0,0
+FEF,fev/26,1,997.0,997.0,0
+FEF,mar/26,5,4985.0,997.0,0
+FEF,abr/26,4,3988.0,997.0,1
+FEF,mai/26,1,997.0,997.0,0
+FEF,jun/26,1,997.0,997.0,0
+FEF,jul/26,2,1994.0,997.0,0
+FEF,ago/26,4,3988.0,997.0,0
+FEF,nov/26,1,997.0,997.0,0
+FEBio Latam,ago/26,17,16149.0,949.94,3
+Latam sem produto especificado,jul/26,14,13958.0,997.0,0
+Congresso Elite · upgrade VIP,set/26,1,997.0,997.0,0
+Congresso Elite · upgrade VIP,out/26,10,10678.94,1067.89,0
+Sem produto informado,fev/26,1,6250.0,6250.0,0
+Combo misto (FEB+CPX+Ebook / FEP+FEB),mar/26,1,1241.0,1241.0,0
+Combo misto (FEB+CPX+Ebook / FEP+FEB),abr/26,1,4491.0,4491.0,0
+CAC,jan/26,1,997.0,997.0,0
+CAC,jun/26,1,997.0,997.0,0
+CAC,jul/26,1,997.0,997.0,0
+CAC,ago/26,1,997.0,997.0,0
+CAC,set/26,1,997.0,997.0,0
+FEC,abr/26,1,1997.0,1997.0,0
+FEC,jul/26,1,1997.0,1997.0,1
+Fios,ago/26,1,997.0,997.0,0
+Fios,set/26,2,1994.0,997.0,0
+IPL,mar/26,1,497.0,497.0,0
+IPL,jul/26,1,497.0,497.0,0
+IPL,nov/26,3,1491.0,497.0,0
+IFF Latam,set/26,16,1561.0,97.56,0
+IFF Latam,out/26,8,776.0,97.0,0
+CPX Latam,jul/26,3,891.0,297.0,0
+CPX Latam,ago/26,4,988.0,247.0,0
+Rinomodelação (IAR),mar/26,2,994.0,497.0,0
+Rinomodelação (IAR),set/26,1,497.0,497.0,0
+PLX (Preenchimento Labial Express),ago/26,5,1485.0,297.0,0
+CTX,ago/26,1,67.0,67.0,0
+CTX,set/26,9,603.0,67.0,1
+CTX,out/26,7,469.0,67.0,0
+CTX,nov/26,4,268.0,67.0,0
