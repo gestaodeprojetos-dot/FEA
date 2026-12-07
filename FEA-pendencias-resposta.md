@@ -428,3 +428,6 @@
 - [RESOLVIDO 07/12 10h00: pausada, Leo avisado] 07/12 09h50 · Master Bio 12/26 · Gabi decidir (GERAL-1531): pausar a task dos 15 criativos estáticos de captação do Leo (17th71zcjne, prazo 11/12 depois do fim da captação em 08/12) ou pedir alguns para hoje. Depois avisar o Leo no privado.
 - 07/12 09h50 · Gabi (Gestão 09h40): Ligue Lead ainda não integrada, ela vai ver a conexão. Confirmação dos 3 envios de 08/12 segue pendente.
 - 07/12 10h00 · Jaqueline (privado): títulos dos vídeos do YouTube de 07 a 11/12 pedidos (Gabi, Gestão 09h56). Ao chegar: passar ao Leo (task 17th71zbj8u) e agradecer.
+- 07/12 10h20 · Master Bio 12/26 · André (Web): página de vendas do Combo ainda 404 às 10h18 (previsão era ~10h). Perguntada nova previsão.
+- 07/12 10h20 · Ebook Intercorrências Brasil · capa do grupo entregue pelo Leo, aguardando aprovação da Gabi (GERAL-1537).
+- 07/12 10h20 · PLX Latam · Leo sem copy nova de captação desta semana (task de manutenção 86ak4v8ne). Ver com a gestão/Copy se haverá copy e avisar o Leo.
