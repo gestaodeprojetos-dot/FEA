@@ -1,0 +1,13 @@
+# FEA · Índice de entregas (listas, relatórios, dossiês)
+
+Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão nova: procurar aqui antes de dizer que não tem acesso.
+
+| Data | Assunto | Código | Onde está |
+|---|---|---|---|
+| 06/12 | Pagamentos fora da Hotmart · lista nominal (aba IMPORTADOS MANUAL) | GERAL-1501 | https://docs.google.com/spreadsheets/d/1OWT9P8sICDF_tRIdlIhOCeg-Itvf3zt5tGH1kjz0wiM/edit |
+| 06/12 | 25 alunos "PIX na conta" (Pós), aluno a aluno | GERAL-1512/1513 | texto no Gestão FEA; fonte: planilha [PÓS] Controle Comercial (13aExRMUPpWqNC2dYvOoo9vmBqhJNMmZw, .xlsx) |
+| 06/12 | 15 alunos da Pós sem lastro, com valores (R$ 186 mil) | GERAL-1514/1516, reenviada GERAL-1559 | texto no Gestão FEA; arquivo no Drive pendente (Keila define a pasta, dado sensível) |
+| 06/12 | Curadoria de alunos (35.061, últimos 12 meses) | GERAL-1550 | https://docs.google.com/spreadsheets/d/1-fN4JgbSqjrjvLejfz_NOrTQKcCdbeVSxfFesk38pdw/edit |
+| 07/12 | Listas de leads dos eventos do último ano (índice) | GERAL-1553 | texto no Gestão FEA; cópia para a pasta da gestão pedida (GERAL-1554), pendente |
+| 07/12 | Aplicações Elite Experience 12/26 | (Web, à Adri) | https://docs.google.com/spreadsheets/d/121Ev2d1eN-0cAJmyajbKkxRZQ62mMs-1ff1fLA6sHdE/edit |
+| 07/12 | Inventário de páginas (ronda semanal) | GERAL-1526 | https://docs.google.com/spreadsheets/d/1Zel6JTdwHAoYunkiA-p_Iq38zCTIV3q4-QfUhyzbb3k/edit |
