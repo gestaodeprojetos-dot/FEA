@@ -31,6 +31,16 @@ Passos extras, depois do alinhamento (passo 3):
 - Todos os clipes de origem precisam estar em MJPEG (`rawm/<id>.avi`), inclusive os B-rolls.
 - **Pílula falsa**: a caneta de marcação vermelha era confundida com a pílula final e sumia a legenda na abertura. A pílula agora só vale no trecho final contínuo do vídeo.
 
+## Base da imagem: o editado, nunca o vídeo do HeyGen (07/12/2026)
+
+O vídeo do HeyGen **não** é quadro a quadro igual ao editado, mesmo com duração fixa: em 10 a 30% dos quadros ele reamostra o tempo e mistura quadros vizinhos (luva "transparente" sobre o rosto da paciente, foi a sombra que a Keila viu). Por isso:
+
+1. A limpeza roda sobre o **editado em português** (`fea_tr_limpar_texto.py e/NN.mp4 ...`), que veio dos brutos; o alinhamento já foi feito contra ele.
+2. `fea_tr_deslocamento_heygen.py NN` mede, quadro a quadro, se o HeyGen deslocou o tempo.
+3. `fea_tr_boca_heygen.py NN limpo_base.mp4 limpo.mp4` cola **só a boca** do Dr. João vinda do HeyGen (sincronia labial em espanhol), e só quando o quadro não foi deslocado (±2 quadros), o bloco alterado é compacto e está dentro de um rosto detectado (Haar `haarcascade_frontalface_default.xml`). Correção de cor linear por canal. Paciente, produto e cartela final nunca recebem a boca. Trechos a excluir à mão: `code/nolip.json`.
+4. O áudio é sempre o espanhol do HeyGen já gerado.
+5. Legenda em tela dividida: sempre sobre a linha vermelha (o detector perde a legenda original quando as letras encostam na linha).
+
 ## Limites conhecidos
 
 - Os caminhos dos scripts apontam para o scratchpad da sessão (variável `B`): ajustar antes de reutilizar.

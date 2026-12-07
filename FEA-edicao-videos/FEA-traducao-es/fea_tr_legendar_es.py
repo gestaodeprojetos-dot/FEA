@@ -30,6 +30,10 @@ capy=np.full(N,np.nan)
 for k,inf in enumerate(INFO):
     cs=[c for c in inf["comps"] if centered(c) and 40<=c[3]<=120 and not (k<=head_end and c[1]<720)]
     if cs: capy[k]=max(cs,key=lambda c:c[2]*c[3])[1]+max(cs,key=lambda c:c[2]*c[3])[3]/2
+# tela dividida: a legenda original fica sobre a linha vermelha (a deteccao falha quando as letras encostam na linha)
+for a_,b_,y_ in json.load(open(B+"src/splits.json")).get(n,[]):
+    for k in range(a_,min(b_+1,N)):
+        if np.isnan(capy[k]) or abs(capy[k]-y_)>90: capy[k]=y_
 idx=np.where(~np.isnan(capy))[0]
 def cap_y(k):
     if len(idx)==0: return 1340
