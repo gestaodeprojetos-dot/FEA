@@ -422,3 +422,6 @@
 - (05/12 14h26) Sabrina confirmou no Automações que avisa a hora do disparo do downsell Elite Injectors 2027.
 - (05/12 14h36) Combo: Adri confirmou só os 6 bônus do briefing (sem os da FEB), FEB R$ 1.697, renovações ilustrativas; André recebeu total R$ 20.858. Pendente: parcelas 12x R$ 198 no checkout; cabeçalho do briefing ainda diz 'confirmar todos'.
 - 07/12 09h10 · Master Bio 12/26 · André (Web | FEA): previsão da página de vendas do Combo (lp /febio/combo/ 404). Pedido a mando da Gabi ("quero" à GERAL-1520). Retorno à Gabi no Gestão FEA (GERAL-1522).
+- 07/12 09h20 · Master Bio 12/26 · André (Web 09h11): página de vendas do Combo no ar em ~50 min. Conferir no ar ~10h e avisar Gabi (GERAL-1523).
+- 07/12 09h20 · Master Bio 12/26 · Luca (Artes 09h19): copy dos slides pedida para hoje (GERAL-1524).
+- 07/12 09h20 · Master Bio 12/26 · Gabi: confirmar se URA 9h, SMS 12h e URA 20h de 08/12 estão agendados na Ligue Lead (GERAL-1525).
