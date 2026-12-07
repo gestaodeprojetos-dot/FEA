@@ -431,3 +431,6 @@
 - 07/12 10h20 · Master Bio 12/26 · André (Web): página de vendas do Combo ainda 404 às 10h18 (previsão era ~10h). Perguntada nova previsão.
 - 07/12 10h20 · Ebook Intercorrências Brasil · capa do grupo entregue pelo Leo, aguardando aprovação da Gabi (GERAL-1537).
 - 07/12 10h20 · PLX Latam · Leo sem copy nova de captação desta semana (task de manutenção 86ak4v8ne). Ver com a gestão/Copy se haverá copy e avisar o Leo.
+- 07/12 10h30 · Master Bio 12/26 · Iara: enviar o link traqueado do TikTok da página de vendas do Combo para a bio, assim que a página estiver no ar (André: ainda na fila às 10h19). Prazo: amanhã 08/12, na abertura do carrinho.
+- 07/12 10h30 · Master Bio 12/26 · Matheus: copy de API de captação para a Lista BFV enviada no privado (10h31); ele revisa e pede o disparo à automação (Adri sugeriu 11h30).
+- 07/12 10h30 · Ebook Intercorrências Brasil · banner de checkout do Leo aguardando aprovação da Gabi (GERAL-1540).
