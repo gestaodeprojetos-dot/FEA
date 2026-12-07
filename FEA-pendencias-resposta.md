@@ -434,6 +434,6 @@
 - 07/12 10h30 · Master Bio 12/26 · Iara: enviar o link traqueado do TikTok da página de vendas do Combo para a bio, assim que a página estiver no ar (André: ainda na fila às 10h19). Prazo: amanhã 08/12, na abertura do carrinho.
 - 07/12 10h30 · Master Bio 12/26 · Matheus: copy de API de captação para a Lista BFV enviada no privado (10h31); ele revisa e pede o disparo à automação (Adri sugeriu 11h30).
 - 07/12 10h30 · Ebook Intercorrências Brasil · banner de checkout do Leo aguardando aprovação da Gabi (GERAL-1540).
-- [07/12 10h50] Matheus: revisão do doc [MBC DEZ/26] API - Captação (https://docs.google.com/document/d/1wzZjsmSi7gLOsfmUC9LG4TEb2_GbFH9HZuPzxUaUzDc/edit) e pedido de disparo à Automação.
+- [07/12 10h50] Matheus: revisão do doc [MBC DEZ/26] API - Captação (https://docs.google.com/document/d/1wzZjsmSi7gLOsfmUC9LG4TEb2_GbFH9HZuPzxUaUzDc/edit) e pedido de disparo à Automação. [RESOLVIDO 11h15: Matheus revisou e pediu o disparo; Dani vai agendar. Conferir o status na Planilha de Disparos perto das 11h30.]
 - [07/12 10h50] Vivi/Dani: ok das páginas novas da MTB Latam (task 17th71zcr36, vence hoje). Com o ok: redirecionar feb.joaopithon.com.br/mtb-latam/ pelo Redirection e avisar o André no privado.
 - [07/12 10h45] Leo: thumbs Planejamento e Preenchimento full face 5ml (task 17th71zbj8u, entrega 08/12); entregue = Gabi aprova e segue à Jaqueline. [Jaqueline: títulos recebidos, RESOLVIDO]
