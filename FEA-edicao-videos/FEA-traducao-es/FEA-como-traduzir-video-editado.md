@@ -17,7 +17,21 @@ Criado em 04/12/2026 para os 11 criativos PLX. Usar quando a Keila pedir "a mesm
 
 Fonte Ubuntu Bold 70 a 71 px; vermelho `#EF383C`; legenda branca com contorno preto 5 px e sombra (4,5); título com sombra suave, entrelinha ~113 px; rótulos G' em caixa vermelha com texto branco.
 
+## Regra principal (Keila, 07/12/2026): nada de sombra da edição em português
+
+A primeira entrega (04/12) deixou "sombras" do português: onde o bruto principal não cobria (abertura com faixa escura, transições com desfoque, metade de cima das telas divididas com B-roll), o texto era apagado por inpaint e ficava um borrão. A Keila mandou os brutos justamente para isso não acontecer. Desde 07/12 **todo pixel remendado vem de um vídeo de origem** (bruto ou B-roll), nunca de inpaint, exceto a faixa de poucos pixels da linha vermelha, que é repintada.
+
+**Áudio**: reaproveitar sempre o espanhol que já existe (`es/NN.mp4` do HeyGen). Nunca chamar o HeyGen de novo para refazer edição: gasta crédito à toa (pedido da Keila).
+
+Passos extras, depois do alinhamento (passo 3):
+
+- **3b. Localizar a origem de cada trecho sem bruto**: `fea_tr_localizar_fonte.py NN` busca cada quadro em um índice ORB de todos os brutos e de todos os B-rolls da pasta "analise visual" (B1 a B9). Gera `src/loc_NN.json`.
+- **3c. Realinhar com desfoque**: `fea_tr_realinhar_trechos.py NN` acha quadro, transformação (ORB + ECC) e o desfoque gaussiano que a edição aplicou (sigma escolhido pelo menor erro). Grava `src`, `j`, `A` e `sig` no al.json; o limpador confia no bruto nesses quadros.
+- **3d. Telas divididas**: `fea_tr_telas_divididas.py` acha a linha vermelha (y ≈ 956) e `fea_tr_alinhar_broll.py NN` alinha a metade de cima ao clipe de origem (B-roll ou outro bruto), seguindo o clipe quadro a quadro. Grava `al[k]["top"]`. O limpador usa duas camadas: em cima o B-roll, embaixo o bruto principal.
+- Todos os clipes de origem precisam estar em MJPEG (`rawm/<id>.avi`), inclusive os B-rolls.
+- **Pílula falsa**: a caneta de marcação vermelha era confundida com a pílula final e sumia a legenda na abertura. A pílula agora só vale no trecho final contínuo do vídeo.
+
 ## Limites conhecidos
 
 - Os caminhos dos scripts apontam para o scratchpad da sessão (variável `B`): ajustar antes de reutilizar.
-- Onde a legenda original passava sobre B-roll que não está nos brutos, o fundo é reconstruído por inpaint (fica levemente borrado, coberto pela legenda nova na maior parte do tempo).
+- Se algum trecho não tiver origem em nenhum bruto ou B-roll, o limpador ainda cai no inpaint: conferir na folha de contato e pedir à Keila o clipe que falta.

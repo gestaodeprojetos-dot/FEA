@@ -8,13 +8,16 @@ ap=argparse.ArgumentParser(); ap.add_argument("base"); ap.add_argument("raw"); a
 ap.add_argument("--debug"); ap.add_argument("--ini",type=int,default=0); ap.add_argument("--fim",type=int,default=10**9); ap.add_argument("--logo",type=int,default=250); ap.add_argument("--force"); ap.add_argument("--stopat",type=int,default=-1); ap.add_argument("--ref",type=int,default=25)
 a=ap.parse_args()
 AL=json.load(open(a.al))
-cap=cv2.VideoCapture(a.raw); cache={}
-def rawf(j):
-    if j in cache: return cache[j]
-    cap.set(cv2.CAP_PROP_POS_FRAMES,j); ok,f=cap.read()
+caps={}; cache={}
+RAWID=os.path.basename(a.raw).replace(".avi","")
+def rawf(j,src=None):
+    src=src or RAWID; key=(src,j)
+    if key in cache: return cache[key]
+    if src not in caps: caps[src]=cv2.VideoCapture(os.path.join(os.path.dirname(a.raw),src+".avi"))
+    c=caps[src]; c.set(cv2.CAP_PROP_POS_FRAMES,j); ok,f=c.read()
     if not ok: return None
     if len(cache)>8: cache.pop(next(iter(cache)))
-    cache[j]=f; return f
+    cache[key]=f; return f
 K9=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9))
 def textmask(f):
     global comps
@@ -36,7 +39,7 @@ def textmask(f):
         if 28<=h<=170 and w>=40 and ar>400 and dens>0.12:
             keep[y:y+h,x:x+w]|=cand[y:y+h,x:x+w]
             comps.append([int(x),int(y),int(w),int(h),float(((r[y:y+h,x:x+w]>180)&(g[y:y+h,x:x+w]<110)&cand[y:y+h,x:x+w].astype(bool)).sum()/max(1,cand[y:y+h,x:x+w].sum()))])
-    m=cv2.dilate(keep,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(25,25)))
+    m=cv2.dilate(keep,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(41,41)))
     return m
 INFO=[]
 def labels(f):
@@ -92,29 +95,42 @@ def process(f,i):
     out=f.copy()
     ys,xs=np.where(m>0); y0,y1=max(0,ys.min()-80),min(H,ys.max()+81); x0,x1=max(0,xs.min()-80),min(W,xs.max()+81)
     F=f[y0:y1,x0:x1].astype(np.float32); M=m[y0:y1,x0:x1]
-    usar=np.zeros(M.shape,np.float32); P=None
-    rec=AL[i] if i<len(AL) else {"j":None}
-    if rec["j"] is not None:
-        R=rawf(rec["j"])
-        if R is not None:
-            A=np.array(rec["A"],np.float32); A2=A.copy(); A2[:,2]-=[x0,y0]
-            Rw=cv2.warpAffine(R,A2,(x1-x0,y1-y0),flags=cv2.INTER_CUBIC,borderValue=(0,0,0)).astype(np.float32)
-            foot=cv2.warpAffine(np.ones(R.shape[:2],np.uint8),A2,(x1-x0,y1-y0),flags=cv2.INTER_NEAREST)
-            foot=cv2.erode(foot,K9)
-            nt=((M==0)&(foot>0)).astype(np.float32)
-            # ganho local (grading/gradiente)
-            sz=(F.shape[1],F.shape[0]); q=(max(1,sz[0]//4),max(1,sz[1]//4))
-            Fs=cv2.resize(F*nt[...,None],q,interpolation=cv2.INTER_AREA); Rs=cv2.resize(Rw*nt[...,None],q,interpolation=cv2.INTER_AREA)
-            num=cv2.GaussianBlur(Fs,(0,0),6); den=cv2.GaussianBlur(Rs,(0,0),6)
-            G=np.where(den>1,num/np.maximum(den,1e-3),1)
-            G=np.clip(cv2.resize(G,sz,interpolation=cv2.INTER_LINEAR),0.2,3)
-            P=Rw*G
-            d=np.abs(F-P).mean(2)
-            agree=((d<14)&(nt>0)).astype(np.float32)
-            ag=cv2.resize(agree,q,interpolation=cv2.INTER_AREA); ns=cv2.resize(nt,q,interpolation=cv2.INTER_AREA)
-            wsum=cv2.GaussianBlur(ns,(0,0),5); usar=np.where(wsum>0.02,cv2.GaussianBlur(ag,(0,0),5)/np.maximum(wsum,1e-3),0)
-            usar=cv2.resize(usar.astype(np.float32),sz,interpolation=cv2.INTER_LINEAR)
-            usar=(usar>0.6).astype(np.float32)*(foot>0)
+    rec=AL[i] if i<len(AL) and AL[i] else {"j":None}
+    def layer(rec,trust):
+        usar=np.zeros(M.shape,np.float32); P=None
+        if rec.get("j") is None: return P,usar
+        R=rawf(rec["j"],rec.get("src"))
+        if R is None: return P,usar
+        A=np.array(rec["A"],np.float32); A2=A.copy(); A2[:,2]-=[x0,y0]
+        Rw=cv2.warpAffine(R,A2,(x1-x0,y1-y0),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+        foot=cv2.warpAffine(np.ones(R.shape[:2],np.uint8),A2,(x1-x0,y1-y0),flags=cv2.INTER_NEAREST)
+        sg=rec.get("sig",0)
+        if sg>0: Rw=cv2.GaussianBlur(Rw,(0,0),sg)
+        foot=cv2.erode(foot,K9)
+        nt=((M==0)&(foot>0)).astype(np.float32)
+        sz=(F.shape[1],F.shape[0]); q=(max(1,sz[0]//4),max(1,sz[1]//4))
+        Fs=cv2.resize(F*nt[...,None],q,interpolation=cv2.INTER_AREA); Rs=cv2.resize(Rw*nt[...,None],q,interpolation=cv2.INTER_AREA)
+        num=cv2.GaussianBlur(Fs,(0,0),6); den=cv2.GaussianBlur(Rs,(0,0),6)
+        G=np.where(den>1,num/np.maximum(den,1e-3),1)
+        G=np.clip(cv2.resize(G,sz,interpolation=cv2.INTER_LINEAR),0.2,3)
+        P=Rw*G
+        if trust: return P,(foot>0).astype(np.float32)
+        d=np.abs(F-P).mean(2)
+        agree=((d<14)&(nt>0)).astype(np.float32)
+        ag=cv2.resize(agree,q,interpolation=cv2.INTER_AREA); ns=cv2.resize(nt,q,interpolation=cv2.INTER_AREA)
+        wsum=cv2.GaussianBlur(ns,(0,0),5); u=np.where(wsum>0.02,cv2.GaussianBlur(ag,(0,0),5)/np.maximum(wsum,1e-3),0)
+        u=cv2.resize(u.astype(np.float32),sz,interpolation=cv2.INTER_LINEAR)
+        return P,(u>0.6).astype(np.float32)*(foot>0)
+    P,usar=layer(rec,"sig" in rec)
+    tp=rec.get("top")
+    if tp:
+        # tela dividida: metade de cima vem do B-roll, metade de baixo do bruto
+        yd=tp["y"]-y0; rows=np.arange(M.shape[0])[:,None]
+        if P is not None: usar=usar*(rows>=yd+6)
+        P2,u2=layer(tp,True); u2=u2*(rows<yd-4)
+        if P2 is not None:
+            if P is None: P=P2.copy()
+            sel2=u2>=0.5; P[sel2]=P2[sel2]; usar=np.maximum(usar,u2)
     # inpaint para o resto
     need=((M>0)&(usar<0.5)).astype(np.uint8)
     res=F.copy()
@@ -157,4 +173,12 @@ while True:
     if i%200==0: print(i,flush=True)
     i+=1
 if enc: enc.stdin.close(); enc.wait()
-if not a.debug: json.dump(INFO,open(a.out+'.info.json','w'))
+if not a.debug:
+    p=[k for k,x in enumerate(INFO) if x["pill"]]
+    if p:
+        st=p[-1]
+        for k in reversed(p):
+            if st-k<=5: st=k
+            else: break
+        for k in range(st): INFO[k]["pill"]=None
+    json.dump(INFO,open(a.out+'.info.json','w'))
