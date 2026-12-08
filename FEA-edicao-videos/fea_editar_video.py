@@ -60,24 +60,21 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-# Modelo "yap" (Yap session: Dr. João falando para a câmera, sem procedimento), medido no
-# "28- Yap Black" entregue em setembro: headline menor, em até 3 linhas curtas, com contorno
-# fino e sombra preta deslocada; legenda sem contorno grosso, só sombra leve.
+# Modelo "yap" (Yap session: Dr. João falando para a câmera, sem procedimento): headline no
+# PADRÃO (Keila, 08/12/2026: a headline menor e espaçada "ficou feia", "sempre no padrão");
+# só a legenda é mais leve, sem contorno grosso, como no "28- Yap Black" de setembro.
 MODELO = "procedimento"
-YAP = dict(TITULO_TAM=104, ENTRELINHA_TITULO=0.95, LIMITE_TITULO=18)
 
 
 def aplicar_modelo(v):
-    global MODELO, TITULO_TAM, ENTRELINHA_TITULO
+    global MODELO
     MODELO = v.get("modelo", "procedimento")
-    if MODELO == "yap":
-        TITULO_TAM, ENTRELINHA_TITULO = YAP["TITULO_TAM"], YAP["ENTRELINHA_TITULO"]
 
 
 def ass_header():
     if MODELO == "yap":
-        estilos = (f"Style: Titulo,Montserrat ExtraBold,{TITULO_TAM},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,"
-                   f"0,0,0,0,100,100,0,0,1,3,5,5,80,80,0,1\n"
+        titulo = [l for l in ass_header_base().splitlines() if l.startswith("Style: Titulo")][0]
+        estilos = (titulo + "\n" +
                    f"Style: Legenda,Montserrat Bold,{LEGENDA_TAM},&H00FFFFFF,&H00FFFFFF,&H40000000,&H60000000,"
                    f"0,0,0,0,100,100,0,0,1,1.5,2,2,90,90,{H - LEGENDA_Y - 20},1\n")
         return ass_header_base().split("Style: Titulo")[0] + estilos + "\n[Events]" + ass_header_base().split("[Events]")[1]
@@ -475,7 +472,7 @@ def formatar_titulo(v):
         texto, mudou = condensar_titulo(texto)
         if mudou:
             print(f"  Headline condensada: \"{v['titulo']}\" → \"{texto}\"")
-    titulo = quebrar_titulo(texto, YAP["LIMITE_TITULO"]) if MODELO == "yap" else quebrar_titulo(texto)
+    titulo = quebrar_titulo(texto)
     linhas = titulo.split(r"\N")
     if len(linhas) > 3 or max(map(len, linhas)) > MAX_CHARS_LINHA + 3:
         ps = texto.split()
