@@ -78,7 +78,10 @@ Nunca: desativar plugin, mudar tema, apagar conteúdo, mexer em usuário ou senh
 | 30/11/2026 | feb | /mtb-latam/ (page 7), countdown 45398db: data e rótulo | 2026-07-07 21:00, "dias" | 2026-12-01 21:05 (UTC-3), "días" | Keila (ok 1059) |
 | 30/11/2026 | feb, iff, pl | _elementor_data das pages feb 1156, iff 4139, iff 5000, pl 388 | tres pontinhos | três pontinhos | Keila (ok 1059) |
 | 30/11/2026 | feb, pl | Webhook do formulário: feb 1116 (/pesquisa/) e pl 346 (/pesquisa-mpl/) | .../webhook/mtb-1126-pesquisa, .../mpl-1126-pesquisa | .../webhook/mtb-0127-pesquisa, .../mpl-0127-pesquisa | Keila (ok 1059) |
+| 08/12/2026 | main | Pretty Link 286 masterclass-grupo-2 (PUT /wp-json/pretty-links/v1/links/286 com {"url":...}) | sndflw.com/i/masterclass-em-preenchimento-labial-nov-26 | sndflw.com/i/mzf0KSbawzM7kHwQAbOk (grupo MPL 01/27) | André Vivas, privado 08/12 18h58 |
 | 30/11/2026 | eb | Condições do Custom Code 755 "Script Vendas \| VK Digital" (pixel de vendas VK Metrics no head) | só ebook-pto-a a h (322, 431 a 434, 480, 481, 494) | + intercorrencias 208, intercorrencias-l 152, ebook-pto 8, ebook-pto-l 93 | Keila (30/11, "VK Metrics: você consegue resolver") |
+
+Pretty Links (main): ler `GET /wp-json/pretty-links/v1/links?search=<slug>`; alterar destino com `PUT /wp-json/pretty-links/v1/links/<id>` e JSON `{"url":"..."}`; conferir com curl sem seguir redirecionamento (307 + redirect_url).
 
 Pixel VK no eb: fica no Elementor Pro > Custom Code (post type `elementor_snippet`, id 755), com condição de exibição por página. Ler condições: `GET /wp-json/elementor/v1/site-editor/templates-conditions/755`; gravar: `PUT` no mesmo endpoint com `{"conditions":[...]}` (lista inteira). Depois limpar o cache e conferir no público.
 
