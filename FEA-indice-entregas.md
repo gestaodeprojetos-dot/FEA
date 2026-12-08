@@ -11,3 +11,5 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 07/12 | Listas de leads dos eventos do último ano (índice) | GERAL-1553 | texto no Gestão FEA; cópia para a pasta da gestão pedida (GERAL-1554), pendente |
 | 07/12 | Aplicações Elite Experience 12/26 | (Web, à Adri) | https://docs.google.com/spreadsheets/d/121Ev2d1eN-0cAJmyajbKkxRZQ62mMs-1ff1fLA6sHdE/edit |
 | 07/12 | Inventário de páginas (ronda semanal) | GERAL-1526 | https://docs.google.com/spreadsheets/d/1Zel6JTdwHAoYunkiA-p_Iq38zCTIV3q4-QfUhyzbb3k/edit |
+| 07/12 | Alunos sem lastro de pagamento · Pós (15, R$ 186.000); outros cursos pendentes | GERAL-1562 | https://docs.google.com/spreadsheets/d/1vq-7Imgr_dYqKxS3YaZ_qfZ7xOz6OwR574jFxhx31Vc/edit |
+| 07/12 | Materiais para o Luca criar Ebook Intercorrências Latam e Ebook Olheiras Latam na Hotmart | GERAL-1570 | texto no Gestão FEA (links do Drive na mensagem) |
