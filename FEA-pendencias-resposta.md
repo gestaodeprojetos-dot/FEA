@@ -455,3 +455,4 @@
 - 08/12 10h25 · 1606a enviada à Carol (ok Keila). GERAL-1608: quem pôs data na task Hotclub 17th71zae31 (03/12 11h31) não aparece na API; link enviado à Keila. BIO-1609: Matheus fará disparos de carrinho só até 09/12 se o Luca não responder até 12h30. Lembrar às 12h30 de conferir.
 - 08/12 11h00 · GERAL-1615: checkouts do Combo (src=comercial) + combo-comercial enviados à Sabrina no Claude comercial (pedido da Keila 07/12 'precisa criar pra sabrina'). Aprendizado: pedido da Keila com 2 caminhos possíveis = entregar o mais simples na hora e oferecer o outro, não esperar resposta.
 - 08/12 11h20 · BIO-1616: divergências slides x página Combo (preço ref. FEB 1.697 vs 1.997; bônus com prazo 08/12 23h59; FEB '1 ano de acesso'). Leo orientado a perguntar ao Luca no Artes.
+- 08/12 12h16 · Adri (Artes 12h02): se carrinho for 24h, avisar o tráfego (Saar). Recebido enviado. Ao confirmar a data: avisar Saar no The Tracker + André (página com bônus de escassez) + Matheus.
