@@ -222,3 +222,5 @@ Quando finalizar, comentar aqui na tarefa, marcando a Íris.
 ```
 
 Checklist "✅ Checklist da entrega" em toda subtarefa (3 a 5 itens + "Entrega comentada na tarefa"), via POST /task/{id}/checklist e /checklist/{id}/checklist_item. Tarefa-mãe: só cabeçalho, resumo e Documentação, sem checklist. Nunca: prazo, "depende de", processo interno, regras de arte. Depois de atualizar, abrir 2 tarefas e conferir.
+
+Rótulo de link sempre específico (Keila, 08/12 15h25): designer lê "✍️ Documento com a copy das artes"; copy escreve em "📄 Documento para escrever a copy". Nunca rótulo genérico como "Doc de copy".
