@@ -456,3 +456,4 @@
 - 08/12 11h00 · GERAL-1615: checkouts do Combo (src=comercial) + combo-comercial enviados à Sabrina no Claude comercial (pedido da Keila 07/12 'precisa criar pra sabrina'). Aprendizado: pedido da Keila com 2 caminhos possíveis = entregar o mais simples na hora e oferecer o outro, não esperar resposta.
 - 08/12 11h20 · BIO-1616: divergências slides x página Combo (preço ref. FEB 1.697 vs 1.997; bônus com prazo 08/12 23h59; FEB '1 ano de acesso'). Leo orientado a perguntar ao Luca no Artes.
 - 08/12 12h16 · Adri (Artes 12h02): se carrinho for 24h, avisar o tráfego (Saar). Recebido enviado. Ao confirmar a data: avisar Saar no The Tracker + André (página com bônus de escassez) + Matheus.
+- 08/12 13h02 · Combo · link de recorrência (Sabrina 12h46, Keila 12h57): depende de oferta de recorrência criada na Hotmart (Luca). Pedido formato à Sabrina. Quando vier o link: fazer traqueados por vendedora (paola, aline, mayara, franciele, carol, sabrina).
