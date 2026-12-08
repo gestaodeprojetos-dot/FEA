@@ -446,3 +446,4 @@
 - [07/12 22h52] Leo entregou Ebook Intercorrências Brasil: criativo de vendas (1PP8eQxL6e5cUBykuo8uFOYvjnYCBtbvL) e remarketing (1x40EGeob0TsmRXGhc5XdWojxyOdWVMbC). ClickUp 86akb8tgj/86akb8thm em revisão. ÀS 8h: agradecer o Leo no privado e levar à Gabi para aprovação.
 - [07/12 23h45] Leo entregou banner do canal do YouTube (1TqY8aelTgz7gRSgghc1ZCv7IjhsEqr1C), task 17th71z7yff em revisão. ÀS 8h: agradecer o Leo e levar à Gabi para aprovação (e à Jaqueline, que posta no YouTube).
 - 08/12 08h12 · GERAL-1591 alerta de atrasadas enviado ao Gestão FEA. Privados de alerta (Leo, Saar, IAutomate) segurados até a Gabi conferir o que já foi entregue. Esperando resposta da Gabi.
+- 08/12 08h55 · GERAL-1592 ronda de retornos enviada. Abertos: Gabi (1540, 1589, criativos ebook, 1591), Keila (1573, 1570), André (pesquisa-latam: Vivi confirmou 01/12 que é da MTB Latam; falta ok para redirecionar), Grazi/Carol (grupo Latam ebook, prazo hoje; lembrete 14h).
