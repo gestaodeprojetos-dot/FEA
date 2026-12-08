@@ -234,3 +234,11 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
 - **Correção pontual de copy (aprendizado com o Matheus, CTX Glabela Latam 01/12):** preço, link ou data se corrige no lugar, só o número, sem bloco de proposta; o formato segue o do doc ("$19,00" onde o doc usa "$29,00"; "US$" só onde o doc já usa); nunca mexer no que não foi pedido (nome do produto, travessão de outro redator, marcadores, pontuação); cuotas e valor mudam juntos no formato original; ler o doc inteiro antes, porque podem conviver dois padrões. Dúvida à Keila (GERAL-1313): bloco de proposta só para reescrita.
 
 - **Alerta de privado dos 4 (Keila, 04/12):** Dr. João, Luca, Carol ou Grazi no privado = alerta na hora no Gestão FEA (quem, quando, o quê). Luca e Dr. João: respondo direto e conto no alerta o que respondi. Grazi e Carol: só recebido; resposta só com validação da gestão.
+
+## Aprendizado com a Copy · 07/12 (Matheus, API de captação Master Bio 12/26)
+- Voz do Dr. João: "eu conduzo ao vivo" no lugar de "eu apresento"; dizer que é "uma aula gratuita".
+- ✅ da lista sem linha em branco entre eles (bloco único).
+- Oferta do fim da aula vem antes do bloco de data; "acesso para sempre" no lugar de "acesso vitalício" na copy de API.
+- Data e formato (📅 / 💻) em negrito.
+- Escassez com número real: "Ao vivo no Zoom, com limite de 3.000 participantes" (não "sala fechada").
+- CTA de API: "Toque no botão abaixo e garanta sua vaga gratuita 👇🏽" (emoji 🏽 nas mensagens de API/WPP de evento, como nos grupos); botão com espaços: "[ GARANTIR MINHA VAGA ]".
