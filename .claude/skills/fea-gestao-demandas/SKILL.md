@@ -169,32 +169,56 @@ Conferir o status "Agendado" direto na Planilha de Disparos. Não pedir confirma
 ## Demanda pelo privado (Keila, 01/12, falha grave)
 Demanda que chega no privado (Carol, Grazi ou qualquer pessoa) nunca vira task nem é repassada. Resposta: a solicitação precisa ser feita no grupo do projeto, onde a gestão acompanha. Várias opções de copy sem escolha: não passar ao designer; aguardar e cobrar a escolha de quem dirige a tarefa.
 
-## Diagramação da descrição de tarefa (Keila, 08/12, regra)
+## Diagramação da descrição de tarefa (Keila, 08/12 13h54, regra; substitui a versão anterior)
 
-Toda tarefa criada ou atualizada no ClickUp leva descrição diagramada, enviada pela API em `markdown_content`:
+Vale para todas as tarefas do backlog, novas e existentes; só a descrição muda. Modelo em markdown_content:
 
 ```
-# 🧾 Nome da tarefa
+> 🗓️ **Nome do evento**
+> data, dia da semana, horário · canal
 
-> 🎯 **Objetivo:** ...
-> 📅 **Prazo:** dia, **dd/mm**
-> 👤 **Responsável:** ...
-> ✍️ **Como entregar:** ...
+⠀
+* * *
+⠀
 
----
+### 🎯 O que é
 
-## 🔴 Pendentes
+Frase curta com **ponto principal**.
 
-- [ ] **1. Item**
-  🔗 [Rótulo](link) · [Rótulo](link)
+⠀
+* * *
+⠀
 
-- [ ] **2. Item**
+### 📌 Orientações
 
----
+✍️ [Doc de copy](link)
 
-## ✅ Feito
+⠀
 
-- [x] Item
+📁 [Pasta para salvar a entrega](link)
+
+⠀
+
+🎨 [Identidade visual do evento](link)
+
+⠀
+* * *
+⠀
+
+### 📤 Como entregar
+
+Quando finalizar, comentar aqui na tarefa, marcando a Íris.
+
+⠀
+* * *
+⠀
+
+### 📚 Documentação do lançamento
+
+📘 [Guia do lançamento](link)
+📁 [Pasta do Drive](link)
+🔗 [Links úteis](link)
+📄 [Briefing](link)
 ```
 
-Linha em branco entre os itens. Modelo vivo: https://app.clickup.com/t/17th71zbkah
+Checklist "✅ Checklist da entrega" em toda subtarefa (3 a 5 itens + "Entrega comentada na tarefa"), via POST /task/{id}/checklist e /checklist/{id}/checklist_item. Tarefa-mãe: só cabeçalho, resumo e Documentação, sem checklist. Nunca: prazo, "depende de", processo interno, regras de arte. Depois de atualizar, abrir 2 tarefas e conferir.
