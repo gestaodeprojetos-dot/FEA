@@ -460,3 +460,4 @@
 - [RESOLVIDO 08/12 13h16] Link de recorrência = checkout boleto/Pix parcelado off=e33cm9pa (Luca no Comercial); links por vendedora já enviados.
 - [REABERTO 08/12 14h16] Recorrência do Combo: Sabrina precisa de oferta NOVA na recorrência, R$ 2.697 com taxa (não é a de boleto). Pedido ao Luca no Comercial pela outra sessão. Quando vier o link: traqueados por vendedora.
 - [RESOLVIDO 08/12 14h21] Recorrência: era link do Combo Vitalício (Black) para uma aluna, Sabrina pediu direto ao Luca no privado. Não é conosco.
+- [RESOLVIDO 08/12 17h56] Carrinho Master Bio: Luca decidiu no Artes (comunicação 24h até 09/12 23h59, checkout aberto até o recesso). Copy e gestão avisadas pela outra sessão (BIO-1656); Matheus viu no Artes.
