@@ -60,7 +60,31 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
+# Modelo "yap" (Yap session: Dr. João falando para a câmera, sem procedimento), medido no
+# "28- Yap Black" entregue em setembro: headline menor, em até 3 linhas curtas, com contorno
+# fino e sombra preta deslocada; legenda sem contorno grosso, só sombra leve.
+MODELO = "procedimento"
+YAP = dict(TITULO_TAM=104, ENTRELINHA_TITULO=0.95, LIMITE_TITULO=18)
+
+
+def aplicar_modelo(v):
+    global MODELO, TITULO_TAM, ENTRELINHA_TITULO
+    MODELO = v.get("modelo", "procedimento")
+    if MODELO == "yap":
+        TITULO_TAM, ENTRELINHA_TITULO = YAP["TITULO_TAM"], YAP["ENTRELINHA_TITULO"]
+
+
 def ass_header():
+    if MODELO == "yap":
+        estilos = (f"Style: Titulo,Montserrat ExtraBold,{TITULO_TAM},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,"
+                   f"0,0,0,0,100,100,0,0,1,3,5,5,80,80,0,1\n"
+                   f"Style: Legenda,Montserrat Bold,{LEGENDA_TAM},&H00FFFFFF,&H00FFFFFF,&H40000000,&H60000000,"
+                   f"0,0,0,0,100,100,0,0,1,1.5,2,2,90,90,{H - LEGENDA_Y - 20},1\n")
+        return ass_header_base().split("Style: Titulo")[0] + estilos + "\n[Events]" + ass_header_base().split("[Events]")[1]
+    return ass_header_base()
+
+
+def ass_header_base():
     return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -451,7 +475,7 @@ def formatar_titulo(v):
         texto, mudou = condensar_titulo(texto)
         if mudou:
             print(f"  Headline condensada: \"{v['titulo']}\" → \"{texto}\"")
-    titulo = quebrar_titulo(texto)
+    titulo = quebrar_titulo(texto, YAP["LIMITE_TITULO"]) if MODELO == "yap" else quebrar_titulo(texto)
     linhas = titulo.split(r"\N")
     if len(linhas) > 3 or max(map(len, linhas)) > MAX_CHARS_LINHA + 3:
         ps = texto.split()
@@ -654,6 +678,7 @@ def encaixar_cortes(manter, db, passo, palavras=None):
 
 
 def renderizar(cfg, v, previa=False):
+    aplicar_modelo(v)
     ff = cfg["ffmpeg"]
     ganho = v.get("volume_db", 0)
     db_voz = perfil_voz(ff, v["entrada"], ganho_db=ganho)
