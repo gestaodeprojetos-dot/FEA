@@ -242,3 +242,4 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
 - Data e formato (📅 / 💻) em negrito.
 - Escassez com número real: "Ao vivo no Zoom, com limite de 3.000 participantes" (não "sala fechada").
 - CTA de API: "Toque no botão abaixo e garanta sua vaga gratuita 👇🏽" (emoji 🏽 nas mensagens de API/WPP de evento, como nos grupos); botão com espaços: "[ GARANTIR MINHA VAGA ]".
+- **Live patrocinada (Gabi, 08/12):** toda masterclass: perguntar ao Luca no The Tracker se terá live patrocinada; se sim, página do Zoom ao Saar.
