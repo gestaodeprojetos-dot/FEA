@@ -168,3 +168,33 @@ Conferir o status "Agendado" direto na Planilha de Disparos. Não pedir confirma
 
 ## Demanda pelo privado (Keila, 01/12, falha grave)
 Demanda que chega no privado (Carol, Grazi ou qualquer pessoa) nunca vira task nem é repassada. Resposta: a solicitação precisa ser feita no grupo do projeto, onde a gestão acompanha. Várias opções de copy sem escolha: não passar ao designer; aguardar e cobrar a escolha de quem dirige a tarefa.
+
+## Diagramação da descrição de tarefa (Keila, 08/12, regra)
+
+Toda tarefa criada ou atualizada no ClickUp leva descrição diagramada, enviada pela API em `markdown_content`:
+
+```
+# 🧾 Nome da tarefa
+
+> 🎯 **Objetivo:** ...
+> 📅 **Prazo:** dia, **dd/mm**
+> 👤 **Responsável:** ...
+> ✍️ **Como entregar:** ...
+
+---
+
+## 🔴 Pendentes
+
+- [ ] **1. Item**
+  🔗 [Rótulo](link) · [Rótulo](link)
+
+- [ ] **2. Item**
+
+---
+
+## ✅ Feito
+
+- [x] Item
+```
+
+Linha em branco entre os itens. Modelo vivo: https://app.clickup.com/t/17th71zbkah
