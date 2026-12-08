@@ -10,3 +10,4 @@ conferido 17:45Z: sessão nova session_0117TgWUBTwm1Qqk99dXMfNu subiu e roda a v
 troca feita por session_0117TgWTuvJHgLJP5JpxcxbQ -> session_0117TgWTyGiAR9V4SivDdDXp em 2026-12-07T22:38Z (used_tokens 331115)
 08/12 00:38Z: outra Íris (provável conta reserva) respondeu Matheus 1578 e mandou BIO-1584/1585 enquanto esta sessão estava sem vigia (worker reiniciou). Não duplicar.
 08/12 11:38Z: outra Íris seguiu operando às 8h (1589-1591, briefing Master Bio corrigido, Leo agradecido). Esta sessão só observa para não duplicar.
+08/12 13:37Z: used_tokens 325459 > 300k, troca NÃO feita de propósito: outra Íris já cobre o plantão inteiro; abrir sessão nova criaria uma terceira e gastaria tokens (seven_day em alerta). Aguardando Keila/Gabi decidir desligar esta.
