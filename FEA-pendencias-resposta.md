@@ -440,3 +440,4 @@
 
 - BIO-1657 (08/12 18h10): divergências da página de vendas do Combo Master Bio (bônus com prazo x briefing sem prazo; valores R$ 3.694/3.994; UTMs FBIO0626). Perguntado à Gabi se levo ao André e ao Luca. Esperando resposta.
 - MPL-1658 (08/12 18h16): André cobrou o artefato da pesquisa MPL 01/27 (PR 47) no Claude Design. Tarefa 17th71zcxgj "a fazer", prazo 09/12. Prometido: conferir e enviar link ao André no privado.
+- RESOLVIDO 08/12 19h25: Automação (Dani) confirmou formato JSON dos webhooks mtb-0127-pesquisa e mpl-0127-pesquisa; André avisado.
