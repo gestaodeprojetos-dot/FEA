@@ -60,7 +60,28 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
+# Modelo "yap" (Yap session: Dr. João falando para a câmera, sem procedimento): headline no
+# PADRÃO (Keila, 08/12/2026: a headline menor e espaçada "ficou feia", "sempre no padrão");
+# só a legenda é mais leve, sem contorno grosso, como no "28- Yap Black" de setembro.
+MODELO = "procedimento"
+
+
+def aplicar_modelo(v):
+    global MODELO
+    MODELO = v.get("modelo", "procedimento")
+
+
 def ass_header():
+    if MODELO == "yap":
+        titulo = [l for l in ass_header_base().splitlines() if l.startswith("Style: Titulo")][0]
+        estilos = (titulo + "\n" +
+                   f"Style: Legenda,Montserrat Bold,{LEGENDA_TAM},&H00FFFFFF,&H00FFFFFF,&H40000000,&H60000000,"
+                   f"0,0,0,0,100,100,0,0,1,1.5,2,2,90,90,{H - LEGENDA_Y - 20},1\n")
+        return ass_header_base().split("Style: Titulo")[0] + estilos + "\n[Events]" + ass_header_base().split("[Events]")[1]
+    return ass_header_base()
+
+
+def ass_header_base():
     return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -654,6 +675,7 @@ def encaixar_cortes(manter, db, passo, palavras=None):
 
 
 def renderizar(cfg, v, previa=False):
+    aplicar_modelo(v)
     ff = cfg["ffmpeg"]
     ganho = v.get("volume_db", 0)
     db_voz = perfil_voz(ff, v["entrada"], ganho_db=ganho)

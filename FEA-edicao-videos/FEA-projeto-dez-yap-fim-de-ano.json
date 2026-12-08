@@ -1,0 +1,18 @@
+{
+  "ffmpeg": "/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+  "fontsdir": "/tmp/claude-0/s/996962802400/scratchpad/fonts",
+  "videos": [
+    {
+      "modelo": "yap",
+      "entrada": "/tmp/claude-0/s/996962802400/scratchpad/brutos/IMG_0299.MOV",
+      "transcricao": "/tmp/claude-0/s/996962802400/scratchpad/tr/IMG_0299.json",
+      "saida": "/tmp/claude-0/s/996962802400/scratchpad/out/1- Fim de ano não é hora de inventar moda.mp4",
+      "titulo": "Fim de ano não é hora de inventar moda",
+      "titulo_origem": "inventado",
+      "parte": null,
+      "cartela_final": null,
+      "manter": [[0.0, 71.75]],
+      "remover_legenda": []
+    }
+  ]
+}
