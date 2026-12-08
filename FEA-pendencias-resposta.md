@@ -458,3 +458,4 @@
 - 08/12 12h16 · Adri (Artes 12h02): se carrinho for 24h, avisar o tráfego (Saar). Recebido enviado. Ao confirmar a data: avisar Saar no The Tracker + André (página com bônus de escassez) + Matheus.
 - 08/12 13h02 · Combo · link de recorrência (Sabrina 12h46, Keila 12h57): depende de oferta de recorrência criada na Hotmart (Luca). Pedido formato à Sabrina. Quando vier o link: fazer traqueados por vendedora (paola, aline, mayara, franciele, carol, sabrina).
 - [RESOLVIDO 08/12 13h16] Link de recorrência = checkout boleto/Pix parcelado off=e33cm9pa (Luca no Comercial); links por vendedora já enviados.
+- [REABERTO 08/12 14h16] Recorrência do Combo: Sabrina precisa de oferta NOVA na recorrência, R$ 2.697 com taxa (não é a de boleto). Pedido ao Luca no Comercial pela outra sessão. Quando vier o link: traqueados por vendedora.
