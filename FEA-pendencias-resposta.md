@@ -437,3 +437,5 @@
 - [07/12 10h50] Matheus: revisão do doc [MBC DEZ/26] API - Captação (https://docs.google.com/document/d/1wzZjsmSi7gLOsfmUC9LG4TEb2_GbFH9HZuPzxUaUzDc/edit) e pedido de disparo à Automação. [RESOLVIDO 11h15: Matheus revisou e pediu o disparo; Dani vai agendar. Conferir o status na Planilha de Disparos perto das 11h30.]
 - [07/12 10h50] Vivi/Dani: ok das páginas novas da MTB Latam (task 17th71zcr36, vence hoje). Com o ok: redirecionar feb.joaopithon.com.br/mtb-latam/ pelo Redirection e avisar o André no privado.
 - [07/12 10h45] Leo: thumbs Planejamento e Preenchimento full face 5ml (task 17th71zbj8u, entrega 08/12); entregue = Gabi aprova e segue à Jaqueline. [Jaqueline: títulos recebidos, RESOLVIDO]
+
+- BIO-1657 (08/12 18h10): divergências da página de vendas do Combo Master Bio (bônus com prazo x briefing sem prazo; valores R$ 3.694/3.994; UTMs FBIO0626). Perguntado à Gabi se levo ao André e ao Luca. Esperando resposta.
