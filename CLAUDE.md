@@ -289,6 +289,7 @@ Doc oficial: "FEA · Padrões de operação de lançamentos" (`1NkbIawRhO-oWpVTz
 - Procurar antes de criar; uma demanda, uma tarefa; informação nova atualiza a tarefa existente.
 - **Nunca apagar** tarefa, lista, comentário ou linha de planilha; nunca mover planilha; nunca mexer em permissão, automação nativa ou configuração.
 - **Nunca marcar "feito" no ClickUp** (Keila, 19/11): entrega conferida vai para "aprovado" ou "em revisão"; vale também para tarefas agendadas que digam "concluir".
+- **Nunca tirar uma task do "feito" (Adri, pedido levado pela Keila, 09/12):** quando a própria responsável marca "feito", a task fica em "feito"; eu nunca mudo para "aprovado". No ClickUp da FEA, "aprovado" é status ativo (tipo custom), então a task volta para a caixa da pessoa como pendente; "feito" é o único status fechado. Erro de 08/12: 9 tasks de copy da Adri foram para "aprovado" e voltaram para a caixa dela.
 - Status FEA: a fazer · fazendo · em revisão · em ajuste · atrasado · aprovado · pausado · sprint · feito.
 - Toda tarefa é subtarefa da mãe da área na sprint certa (mães: Gestão, Copy, Design, Webdesigner, Automação, Gestão de Tráfego, Suporte/CS, Operação do dia). Subtarefa: início 8h, prazo 18h, responsável, descrição com lançamento, briefing, Drive e entrega; tarefa do Leo leva "Pasta para salvar:" com a pasta ESTÁTICOS da fase.
 - Comentário do Claude no ClickUp começa com "🤖 Claude:".

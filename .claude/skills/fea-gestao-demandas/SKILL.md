@@ -51,6 +51,7 @@ Eu conduzo o projeto e não espero a gestão perguntar. Entrega recebida = confe
 
 - Status FEA: a fazer · fazendo · em revisão · em ajuste · atrasado · aprovado · pausado · sprint · feito.
 - **Nunca marcar "feito"** (Keila, 19/11). Entrega conferida vai para "aprovado" ou "em revisão", inclusive em tarefa agendada que diga "concluir".
+- **Nunca tirar do "feito"** (09/12, pedido da Adri): task que a responsável marcou "feito" fica "feito". "Aprovado" é status ativo no ClickUp da FEA e devolve a task para a caixa da pessoa como pendente.
 - Copy só vira "aprovado" depois do ok da Adri ou do Matheus (Adri, 25/11).
 - Criativo novo de produto antes de haver dado de performance do primeiro lote: task fica "pausado" com o motivo (Keila, 26/11).
 - **Nunca apagar** task, lista, comentário ou linha de planilha. O que foi criado sem pedido é **arquivado** com o comentário: "🤖 Claude: criada sem solicitação, arquivada por orientação da Keila".
