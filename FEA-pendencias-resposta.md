@@ -508,3 +508,8 @@
 - 28 cliques do SMS de 08/12: pedida confirmação à Ligue Lead (grupo Liguelead 🤝 FEA), trazer à Keila (BIO).
 - GERAL-1724: PDF debriefing Webinários MTB Latam (16 MB) não subiu pelo conector; pedido à Keila/Gabi para subir na 9. DEBRIEFING (1rzl9HmS8IDLlFmT_fSrcp-xV5CgxCtVn).
 - GERAL-1721: pedido à Keila para parar a Íris da conta reserva.
+
+## 09/12 15h40
+- PLX-1730: Saar sem UTMs de vendas do PLX Brasil; task 17th71zd36m criada (vence 10/12) e pedido no The Tracker. Cobrar amanhã se não vier.
+- André cancelou o artefato da pesquisa MPL (PR 47): task 17th71zcxgj pausada, sem tag claude-design. Pendência MPL-1658 encerrada.
+- Grazi respondeu os 7 itens no Claude CS (15h32): analisar material e trazer à Keila o que falta (aba Cargo e função quase vazia; docs de dúvidas médicas têm dados de alunas).
