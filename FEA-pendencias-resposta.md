@@ -502,3 +502,8 @@
 ## 09/12 15h05
 - Claude CS: rascunho 1719 (substitui 1717, áudio da Keila 14h53) + GERAL-1720 (origem dos itens) aguardando ok da Keila.
 - Pix dos alunos (GERAL-1718): Keila sugeriu Clint e grupo comercial; a Gabi já auditou (Clint, DigiSac, Hotmart) os 15 alunos da Pós "PIX na conta" e depende do extrato C6 do financeiro. Sem ação minha por enquanto.
+
+## 09/12 15h15
+- Ligue Lead: perguntado ao Diego se os 28 cliques (ligue.ly/aulazoom) são do SMS de 08/12 e se são únicos (BIO-1722). Aguardando.
+- Claude CS: 1723 (substitui 1719: sem área, tudo de uma vez, 7 itens) + GERAL-1724 (leitura sobre Carol/Grazi, sugestão de prazo) aguardando Keila.
+- GERAL-1721: debriefing Webinários MTB LATAM salvo no Drive (9. DEBRIEFING do Webinário Gravado FEB Latam), versão comprimida.
