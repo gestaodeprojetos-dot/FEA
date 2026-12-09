@@ -484,3 +484,7 @@
 - **09/12 12h50:** task live patrocinada 17th71zd1tw arquivada e pedido ao Saar apagado (Keila). Ligue Lead: número da FEA não aparece em nenhum grupo da Ligue Lead (Keila diz que o Diego deu boas-vindas); perguntado (GERAL-1708). Rascunho 1707 (Grazi, Claude CS: continuar processo ou encerrar grupo) aguardando ok.
 - **09/12 13h20:** André pediu (Web 12h48/12h49) FEB a R$ 1.997 no Combo e títulos 3 e 4 do MTB: PR #52 (Combo, prévia ok) e PR #53 (títulos, prévia ok) enviadas a ele no Web para publicar. Depois de publicadas: conferir no ar e fechar 17th71zcjp7 e 17th71z9ebh. Bônus vencidos do Combo seguem aguardando Luca.
 - **09/12 13h28:** 1707 enviada à Grazi (Claude CS, ok Keila 13h25). Aguardando: continuar processo dos agentes ou encerrar o grupo; trazer resposta à Keila.
+
+## 09/12 14h10
+- Ligue Lead: Íris adicionada ao grupo "Liguelead 🤝 Keila" (120363428540157598@g.us) pela Keila. Pedido ao Diego Santos (5519998976121) o reporte URA/SMS da Masterclass em Bioestimuladores (08/12), 14h09. Aguardando; quando chegar, trazer ao Gestão FEA para a Keila.
+- Claude CS: GERAL-1711 (frentes) e rascunho 1712 (pergunta à Grazi qual frente) no Gestão FEA, aguardando ok da Keila. 1709 (acessos à Carol) substituída pela 1712.
