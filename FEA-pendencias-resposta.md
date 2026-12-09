@@ -476,3 +476,4 @@
 - **09/12 10h55:** COMERCIAL-1686 apagada (Keila). 1688 (privado Mayara, padrão Carol) aguardando ok; Keila vai passar a resposta do certificado CTX à Mayara.
 - [RESOLVIDO 09/12 11h18] 1685 enviada à Mayara (ok Keila 11h08); 1688 descartada. Pendente: resposta do certificado CTX à Mayara (Keila vai passar).
 - **09/12 11h55:** ronda por projeto enviada (BIO-1692, MTB-1693, MPL-1694, ELITE-1695, GERAL-1696). ELITE-1695 pergunta se atribui 4 tarefas sem responsável do pós-evento.
+- **09/12 12h10 (GERAL-1697):** executado: Combo reforçado no Web e privado André; 12 tasks MBC/MTB/MPL feitas; 12 tasks para 04-08/01; relatórios MBC criados (Saar 17th71zd1tw cobrado no Tracker; URA/SMS Gabi 17th71zd1tx); páginas MTB/MPL passadas no Web (sexta); UTMs MTB/MPL perguntadas ao Saar.
