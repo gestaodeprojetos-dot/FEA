@@ -539,4 +539,4 @@
 - 09/12 20h25 · EBOOK INTERCORRÊNCIA BRASIL · página no ar com R$ 97 (feito). 1769b rascunho ao Saar (com UTMs, task 86akb8rye) · só após listboss confirmado pela Vivi · aguardando ok Keila. Área de membros: Carol.
 - 09/12 20h20 · CTX Latam: pedido de urgência máxima ao André no privado (Keila) · aguardando André.
 - 09/12 20h20 · Vivi: listboss Ebook Intercorrências Brasil ativo? (pergunta da Gabi) · aguardando Vivi.
-- 09/12 20h25 · listboss de todos os perpétuos BR/Latam (pedido Keila) · agente conferindo. CTX Latam: André perguntou se tenho acesso; respondi que não e pedi a troca agora + senha de aplicativo (WP_PASS_CTX).
+- 09/12 20h30 · GERAL-1771 · listboss dos perpétuos: nenhum com prova de ativo. Pedido à Vivi produto por produto (Automações) · aguardando Vivi. CTX Latam: André perguntou se tenho acesso; respondi que não e pedi a troca agora + senha de aplicativo (WP_PASS_CTX).
