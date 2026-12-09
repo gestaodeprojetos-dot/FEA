@@ -512,3 +512,7 @@
 - A Íris da conta principal reassumiu o plantão às 15h09 (pediu para parar a reserva). Entre 15h09 e 15h10 saíram mensagens em dobro (1722/1723, duas GERAL-1724, duas perguntas ao Diego). Mandada uma mensagem única de saída no Gestão FEA (15h11). Esta sessão volta a ESPERA-SILENCIO: só lê.
 - Aprendizado: em ESPERA, antes de responder, conferir no Gestão FEA se a sessão principal está respondendo; o .plantao-modo já dizia "não responder nem postar".
 - 09/12 15h47 · BRUTOS: 40 pastas sem OK (novas desde 07/12: Toxina bio e 2mL, Toxina estética x2, Retorno espasmos, Fios em glabela/bruxismo/Nefertiti, Toxina e 2mL, Toxina estética feminina, Bio e preenchimento 1ml; e Para comunidade insta / Para grupo elite m, não clínicas). Edição segue parada: sem FEA_GDRIVE_* e sem permissão de renomear (com a Gabi). Sessão em ESPERA-SILENCIO: só registro.
+
+## 09/12 20h10 (reserva assumiu por ausência da principal desde 19h33)
+- GERAL-1782: artes quadradas enviadas à Keila; ela achou feias: amanhã 8h abrir task do Leo (capas quadradas 1080x1080 do Ebook Intercorrências Latam e do Ebook Olheiras Latam), Gabi acompanha, e enviar ao Leo no grupo Artes.
+- GERAL-1783: checkout do [Ebook] Complicaciones en el Relleno con Ácido Hialurónico (Hotmart ID 9204939): sem Hotmart nesta sessão; orientado a pegar em Produtos > Ofertas ou com o Luca.
