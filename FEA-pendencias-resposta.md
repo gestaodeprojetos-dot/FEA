@@ -540,6 +540,6 @@
 - 09/12 20h20 · CTX Latam: pedido de urgência máxima ao André no privado (Keila) · aguardando André.
 - 09/12 20h20 · Vivi: listboss Ebook Intercorrências Brasil ativo? (pergunta da Gabi) · aguardando Vivi.
 - 09/12 20h30 · GERAL-1771 · listboss dos perpétuos: nenhum com prova de ativo. Pedido à Vivi produto por produto (Automações) · aguardando Vivi. CTX Latam: André perguntou se tenho acesso; respondi que não e pedi a troca agora + senha de aplicativo (WP_PASS_CTX).
-- 09/12 20h50 · CTX Latam: página 100% em US$ 19 (botões trocados pela Íris via WP ctx, acesso conectado). 1770 aguarda listboss Vivi ou ok Keila.
+- 09/12 20h52 · CTX Latam: 1770 ok Keila, enviado ao Saar ✔
 - 09/12 20h40 · Vivi: listboss de todos os perpétuos até 10/12 fim do dia.
-- 09/12 20h50 · MASTER BIO · capa formulário matrícula (Leo entregou) · aguardando aprovação Gabi → enviar ao CS no Sucesso do Cliente.
+- 09/12 20h52 · MASTER BIO · capa formulário matrícula aprovada e enviada à Carol ✔
