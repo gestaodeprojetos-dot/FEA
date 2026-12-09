@@ -13,3 +13,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 07/12 | Inventário de páginas (ronda semanal) | GERAL-1526 | https://docs.google.com/spreadsheets/d/1Zel6JTdwHAoYunkiA-p_Iq38zCTIV3q4-QfUhyzbb3k/edit |
 | 07/12 | Alunos sem lastro de pagamento · Pós (15, R$ 186.000); outros cursos pendentes | GERAL-1562 | https://docs.google.com/spreadsheets/d/1vq-7Imgr_dYqKxS3YaZ_qfZ7xOz6OwR574jFxhx31Vc/edit |
 | 07/12 | Materiais para o Luca criar Ebook Intercorrências Latam e Ebook Olheiras Latam na Hotmart | GERAL-1570 | texto no Gestão FEA (links do Drive na mensagem) |
+- 09/12/2026 · Painel da pesquisa de leads · Masterclass em Bioestimuladores 12/26 (pedido do Luca, privado 22h09) · BIO-1672 · PDF https://drive.google.com/file/d/1e42SLCx9I_tqPmIeNS2Fsc3SWee7VKeI/view · Tabelas https://docs.google.com/spreadsheets/d/1lsgPcNezEjVYWmXg2UbqueTAqWf5fT_LLtobxFTAJlY/edit · repo FEA-dash-pesquisa-mbc-1226/
