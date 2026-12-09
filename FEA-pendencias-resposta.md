@@ -525,7 +525,7 @@
 - 09/12 19h45 · 1758 · rascunho ao Saar (liberação tráfego PLX BR/Latam + UTMs Latam) · aguardando ok da Keila.
 - 09/12 19h45 · copys PLX Latam (pedido Gabi 19h35) · agente ajustando preço US$ 19 nos docs · depois revisão da Copy.
 - 09/12 19h43 · 1761 · Matheus no privado: aprovar 3 propostas de preço PLX Latam (página, criativos vendas, remarketing) · se não resolver, grupo Copy (Gabi).
-- 09/12 19h50 · PLX-1762 · mover artes antigas PLX Latam (sem v2) para FORA DO TRÁFEGO · Keila/Gabi (Drive não deixa a Íris).
+- 09/12 19h50 · PLX-1762 · artes antigas PLX Latam: Gabi resolveu (20h00) ✔
 - 09/12 19h50 · GERAL-1763 · 4 perpétuos urgentes (CTX Latam preço, Intercorrências BR aprovação Gabi, páginas Latam dos 2 ebooks) · aguardando Keila: sigo com as páginas?
 - 09/12 19h58 · 1764 · rascunho ao Saar PLX BR+Latam (substitui 1758) · aguardando ok Keila.
 - 09/12 19h58 · Carol (Sucesso do Cliente): áreas de membros CTX Latam, Intercorrências BR, Olheiras Latam, Intercorrências Latam + valor do checkout CTX Latam · aguardando Carol.
