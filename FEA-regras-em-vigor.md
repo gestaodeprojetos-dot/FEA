@@ -250,3 +250,5 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
   - B (acompanhar pasta ou Drive): "Oi, [nome]! 😊 Eu acompanho as tarefas pelo ClickUp, não pelas pastas do Drive. Para isso, preciso do processo completo descrito e das tarefas cadastradas lá. Sem a tarefa, não consigo acompanhar, porque é por ali que faço a minha ronda. Consigo te ajudar em algo nesse sentido?"
   - C (cobrança ou prazo): "Oi, [nome]! 😊 A cobrança e os prazos de entrega das demandas são acompanhados nos grupos onde todo o time está, assim todo mundo acompanha junto. Consigo te ajudar em algo mais?"
   - D (dúvida ou link): "Oi, [nome]! 😊 Aqui o link de [o que pediu]: [link]"
+
+- **Entrega revisada e ok vai para "feito" no ClickUp** (Keila, Gestão FEA 09/12 9h37, substitui a regra de 19/11): "aprovado" vem antes de "feito" e deixa a task aberta na caixa da pessoa; task revisada e ok é marcada como feito, sem passar por aprovado. Em dúvida se está ok, "em revisão".
