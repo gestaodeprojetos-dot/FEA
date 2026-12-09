@@ -461,4 +461,4 @@
 - [REABERTO 08/12 14h16] Recorrência do Combo: Sabrina precisa de oferta NOVA na recorrência, R$ 2.697 com taxa (não é a de boleto). Pedido ao Luca no Comercial pela outra sessão. Quando vier o link: traqueados por vendedora.
 - [RESOLVIDO 08/12 14h21] Recorrência: era link do Combo Vitalício (Black) para uma aluna, Sabrina pediu direto ao Luca no privado. Não é conosco.
 - [RESOLVIDO 08/12 17h56] Carrinho Master Bio: Luca decidiu no Artes (comunicação 24h até 09/12 23h59, checkout aberto até o recesso). Copy e gestão avisadas pela outra sessão (BIO-1656); Matheus viu no Artes.
-- [09/12 21h] GERAL-1669 · rascunho à Carol (Hotclub do Combo entregue pelo Leo) para enviar amanhã cedo (09/12 manhã), aguardando ok 1669 da Keila.
+- [09/12 21h30] GERAL-1670 (Hotclub, substitui 1669) e GERAL-1671 (aula Rodrigo Grossi, resposta B) · rascunhos à Carol para enviar 09/12 manhã, aguardando ok da Keila. Matheus (privado 21h21 "rolou?") perguntado se é sobre as datas das copys MTB/MPL 01/27 (GERAL-1655, gestão sem resposta).
