@@ -502,3 +502,9 @@
 ## 09/12 15h05
 - Claude CS: rascunho 1719 (substitui 1717, áudio da Keila 14h53) + GERAL-1720 (origem dos itens) aguardando ok da Keila.
 - Pix dos alunos (GERAL-1718): Keila sugeriu Clint e grupo comercial; a Gabi já auditou (Clint, DigiSac, Hotmart) os 15 alunos da Pós "PIX na conta" e depende do extrato C6 do financeiro. Sem ação minha por enquanto.
+
+## 09/12 15h15 (plantão voltou para session_0117TgWTyGiAR9V4SivDdDXp)
+- 1722 (Carol, todas as áreas, substitui 1719) aguardando ok da Keila.
+- 28 cliques do SMS de 08/12: pedida confirmação à Ligue Lead (grupo Liguelead 🤝 FEA), trazer à Keila (BIO).
+- GERAL-1724: PDF debriefing Webinários MTB Latam (16 MB) não subiu pelo conector; pedido à Keila/Gabi para subir na 9. DEBRIEFING (1rzl9HmS8IDLlFmT_fSrcp-xV5CgxCtVn).
+- GERAL-1721: pedido à Keila para parar a Íris da conta reserva.
