@@ -466,3 +466,4 @@
 
 - **GERAL-1674 (09/12 8h20, Gestão FEA):** alerta de atrasadas postado; privados com 🔔 aguardam a Gabi confirmar o que já foi feito (dela, IAutomate, Saar). Lembrar se não responder.
 - **GERAL-1675 (09/12 8h50):** Adri pediu (Gestão Keila 8h46) que tasks "aprovado" não voltem à caixa dela; respondi "vamos verificar com a gestão". Aguardando Keila/Gabi escolher (status aprovado como Done ou exceção). Retornar à Adri no Gestão Keila.
+- **GERAL-1676 (09/12 8h55):** ronda de retornos enviada (11 itens). 1676a lembrete à Automação (formato/URL webhooks pesquisas MTB e MPL 01/27) aguardando ok. BIO-1657 (divergências página Combo) urgente: carrinho fecha hoje 23h59.
