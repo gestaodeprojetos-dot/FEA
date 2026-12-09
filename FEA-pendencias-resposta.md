@@ -559,3 +559,4 @@
 - 09/12 22h50 · GERAL-1781 curadoria Íris entregue (PDF 150OkGUA9ACoY-dYBhvAgZKjqrwdj7DER) ✔ · GERAL-1779 automação pendente enviado · CPX: pronto, nada a fazer ✔ · Gabi: primeira dobra Intercorrências Latam = frase do Brasil traduzida (agente) · Matheus: doc API inscrições abertas MTB 01/27 (agente, base MTB com pitch FEB).
 - 09/12 22h40 · Matheus: doc API inscrições abertas MTB 01/27 enviado para revisão (1dhQYxH6Sz-LrYG4eZp4k9YZBJiEptAgb94Q7eM3XH-Q); depois do ok: link na planilha de disparos (linha 04) e Links úteis (aba COPY); msg 04 BFV no doc API Lembrete a decidir.
 - 09/12 22h45 · GERAL-1780 · datas das tasks de automação dos perpétuos sem data (proposta à Gabi: BR 16/12, PLX Latam 11/12, Olheiras Latam 18/12) · aguardando ok Gabi → ClickUp + aviso Vivi.
+- 09/12 22h55 · Intercorrências Latam: primeira dobra = Brasil traduzida (6ff64b2), prévia à Gabi; decidir 29 x 30 e contador. Copy revisa 3 frases novas (Matheus amanhã).
