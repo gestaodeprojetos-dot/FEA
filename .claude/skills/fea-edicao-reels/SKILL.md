@@ -128,6 +128,17 @@ Planilha `1RYzwrbbCFZCTVZ-pJosMhDpwNdSDLoFEZVHpIQjWzNQ`, aba EDIÇÕES. Atualiza
 
 Atualizar com `python3 FEA-edicao-videos/fea_atualizar_planilha.py append ...` (mesmas chaves do Drive, escopo `spreadsheets`). Links sempre clicáveis: a planilha vai para quem posta nas redes.
 
+## Versão em espanhol de vídeo já editado
+
+**Regra (Keila, 07/12/2026, depois de 2 entregas reprovadas): nunca apagar texto do vídeo editado em português.** Apagar deixa sombra e borrão onde não há filmagem por baixo (fundo azul, painéis, CTA), e a legenda nova vira tapa-buraco. "A mesma edição em espanhol" significa **montar de novo a partir do bruto** com os mesmos elementos, e o texto em espanhol entra uma vez só, sobre imagem limpa.
+
+1. Achar o projeto da edição em português no git, em todos os branches (`git grep` pelo nome do bruto, ex. `IMG_9704`). Edições feitas pelo Claude ficam em projeto JSON + motor (ex.: `fea_criativo_ebook.py` + `FEA-projeto-criativos-ebook-intercorrencias.json`).
+2. Copiar o projeto para `...-ES.json` com `"idioma": "es"`, títulos, chips e legendas das fotos traduzidos, `"palavras"` (lista plana do Whisper sobre o áudio em espanhol) e `"audio_pronto"` (áudio dublado do HeyGen, que já traz trilha e efeitos no tempo da edição). Recursos (capa ES, banner, fotos do livro com `pdfimages -png -p -f N -l N`, numeradas por página) baixados do Drive.
+3. Renderizar com o mesmo motor e comparar quadro a quadro com o editado em português.
+4. Só se não existir projeto (edição feita fora, à mão): pedir à Keila o projeto ou a exportação sem texto da editora (Gabriela). Nunca cair no atalho de apagar texto.
+
+O `fea_versao_espanhol.py` (remoção de texto) fica só como referência do que **não** fazer para entrega.
+
 ## Armadilhas
 
 - Nunca `pkill -f`/`pgrep -f` com o nome do script dentro do mesmo comando: casa com o próprio shell e mata a sessão. Pegar o PID com `ps -eo pid,args` e dar `kill PID`.

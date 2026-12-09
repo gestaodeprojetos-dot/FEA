@@ -57,3 +57,11 @@ As referências analisadas foram as pastas de setembro "2- Full face 3ml", "4- F
 5. Revisão da Keila, correções, render final e envio para a pasta de destino no Drive.
 
 Passo a passo completo na skill `.claude/skills/fea-edicao-reels/SKILL.md`.
+
+## Versão em espanhol de criativo já editado (atualizado 07/12/2026)
+
+Pedido da Keila: "a mesma edição, só que dublado e legendado em espanhol".
+
+**Reprovado duas vezes (04 e 07/12):** usar o vídeo editado em português como base e apagar o texto (`fea_versao_espanhol.py`). Fica sombra e borrão onde não há filmagem por baixo, e a legenda nova parece tapa-buraco. Não usar esse caminho para entrega.
+
+**Jeito certo:** montar de novo a partir do bruto com o motor e o projeto da edição original (ex.: `fea_criativo_ebook.py` + `FEA-projeto-criativos-ebook-intercorrencias-ES.json`, com `"idioma": "es"`). Títulos, chips, legendas das fotos, botão do CTA e legenda falada entram direto em espanhol. Áudio: a dublagem do HeyGen sobre o vídeo editado (`audio_pronto`), que já tem trilha e efeitos no mesmo tempo. Capa do livro: `CAPA ARTI_02 ES.png` do Drive.

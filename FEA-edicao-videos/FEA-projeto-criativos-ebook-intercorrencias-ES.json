@@ -1,0 +1,539 @@
+{
+ "ffmpeg": "/usr/local/lib/python3.13/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+ "fontes": "/tmp/claude-0/s/476286321647/scratchpad/fonts",
+ "capa": "/tmp/claude-0/s/476286321647/scratchpad/esr/idv/CAPA ARTI_02 ES.png",
+ "fundo": "/tmp/claude-0/s/476286321647/scratchpad/esr/idv/INTERCORRENCIA_banner_1920x640.png",
+ "imagens": "/tmp/claude-0/s/476286321647/scratchpad/esr/img",
+ "legendas_fig": {
+  "031": "Isquemia en punta nasal",
+  "034": "Oclusión arterial con evolución a necrosis",
+  "042": "Necrosis cutánea en párpado inferior",
+  "044": "Necrosis cutánea tras relleno labial",
+  "047": "Evolución clínica de necrosis perioral",
+  "048": "Territorios arteriales y áreas de riesgo",
+  "054": "Capas anatómicas y planos de riesgo",
+  "055": "Necrosis en la punta nasal",
+  "065": "Hallazgos retinianos tras oclusión arterial",
+  "072": "Alteraciones cutáneas y oculares",
+  "093": "Edema agudo transitorio",
+  "097": "Angioedema en labio superior",
+  "131": "Compresión y ultrasonografía",
+  "135": "Compromiso isquémico perioral",
+  "140": "Resolución de necrosis nasal",
+  "148": "Infección bacteriana periorbitaria",
+  "158": "Absceso estéril",
+  "167": "Edema tardío intermitente persistente",
+  "177": "Migración del ácido hialurónico",
+  "179": "Nódulo labial",
+  "185": "Edema tardío y ultrasonografía"
+ },
+ "videos": [
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9704.MOV",
+   "inicio": 0,
+   "fim": 56.9,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/1- Más de 200 páginas sobre complicaciones.mp4",
+   "titulo": "Más de 200 páginas sobre complicaciones",
+   "destaque": [
+    "200",
+    "complicaciones"
+   ],
+   "cenas": [
+    [
+     0,
+     3,
+     "full"
+    ],
+    [
+     3,
+     6.5,
+     "livro",
+     "+200 páginas"
+    ],
+    [
+     6.5,
+     10.4,
+     "full"
+    ],
+    [
+     10.4,
+     15.2,
+     "split",
+     [
+      "034-003",
+      "093-002"
+     ]
+    ],
+    [
+     15.2,
+     18.4,
+     "full"
+    ],
+    [
+     18.4,
+     22.2,
+     "split",
+     [
+      "140-002",
+      "047-005"
+     ]
+    ],
+    [
+     22.2,
+     27.3,
+     "livro",
+     "Acceso inmediato y vitalicio"
+    ],
+    [
+     27.3,
+     32.0,
+     "full"
+    ],
+    [
+     32.0,
+     38.1,
+     "split",
+     [
+      "055-003",
+      "097-002",
+      "185-002"
+     ]
+    ],
+    [
+     38.1,
+     43.6,
+     "full"
+    ],
+    [
+     43.6,
+     48.6,
+     "split",
+     [
+      "048-002"
+     ]
+    ],
+    [
+     48.6,
+     56.9,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/1.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/1.m4a"
+  },
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9705.MOV",
+   "inicio": 0,
+   "fim": 42.5,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/2- Mis protocolos de complicaciones.mp4",
+   "titulo": "Mis protocolos de complicaciones",
+   "destaque": [
+    "protocolos",
+    "complicaciones"
+   ],
+   "cenas": [
+    [
+     0,
+     3,
+     "full"
+    ],
+    [
+     3,
+     5.6,
+     "livro",
+     "Protocolos completos"
+    ],
+    [
+     5.6,
+     9.7,
+     "split",
+     [
+      "034-004",
+      "167-002"
+     ]
+    ],
+    [
+     9.7,
+     14.3,
+     "split",
+     [
+      "044-002",
+      "135-002"
+     ]
+    ],
+    [
+     14.3,
+     21.1,
+     "full"
+    ],
+    [
+     21.1,
+     27.1,
+     "livro",
+     "+200 páginas"
+    ],
+    [
+     27.1,
+     33.0,
+     "full"
+    ],
+    [
+     33.0,
+     37.4,
+     "split",
+     [
+      "072-002",
+      "148-002"
+     ]
+    ],
+    [
+     37.4,
+     42.5,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/2.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/2.m4a"
+  },
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9707.MOV",
+   "inicio": 0,
+   "fim": 38.7,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/3- La mayor pesadilla del inyector.mp4",
+   "titulo": "La mayor pesadilla del inyector",
+   "destaque": [
+    "pesadilla"
+   ],
+   "cenas": [
+    [
+     0,
+     2.4,
+     "full"
+    ],
+    [
+     2.4,
+     6.3,
+     "split",
+     [
+      "047-007",
+      "055-004"
+     ]
+    ],
+    [
+     6.3,
+     12.7,
+     "livro",
+     "Diagnóstico y tratamiento"
+    ],
+    [
+     12.7,
+     18.4,
+     "full"
+    ],
+    [
+     18.4,
+     22.3,
+     "split",
+     [
+      "034-003",
+      "093-002"
+     ]
+    ],
+    [
+     22.3,
+     25.6,
+     "split",
+     [
+      "065-002",
+      "072-002"
+     ]
+    ],
+    [
+     25.6,
+     28.4,
+     "full"
+    ],
+    [
+     28.4,
+     38.7,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/3.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/3.m4a"
+  },
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9708.MOV",
+   "inicio": 0,
+   "fim": 45.1,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/4- Sabes tratar una complicación.mp4",
+   "titulo": "¿Sabes tratar una complicación?",
+   "destaque": [
+    "tratar",
+    "complicación?"
+   ],
+   "cenas": [
+    [
+     0,
+     3,
+     "full"
+    ],
+    [
+     3,
+     5.1,
+     "split",
+     [
+      "044-002"
+     ]
+    ],
+    [
+     5.1,
+     9.3,
+     "livro",
+     "Libro completo"
+    ],
+    [
+     9.3,
+     13.1,
+     "full"
+    ],
+    [
+     13.1,
+     16.4,
+     "split",
+     [
+      "048-002"
+     ]
+    ],
+    [
+     16.4,
+     22.4,
+     "full"
+    ],
+    [
+     22.4,
+     25.2,
+     "split",
+     [
+      "140-002",
+      "177-002"
+     ]
+    ],
+    [
+     25.2,
+     29.4,
+     "full"
+    ],
+    [
+     29.4,
+     33.8,
+     "livro",
+     "Acceso inmediato y vitalicio"
+    ],
+    [
+     33.8,
+     36.5,
+     "full"
+    ],
+    [
+     36.5,
+     45.1,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/4.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/4.m4a"
+  },
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9709.MOV",
+   "inicio": 0,
+   "fim": 49.5,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/5- Hinchazón, angioedema o necrosis.mp4",
+   "titulo": "¿Hinchazón, angioedema o necrosis?",
+   "destaque": [
+    "necrosis?"
+   ],
+   "cenas": [
+    [
+     0,
+     3,
+     "full"
+    ],
+    [
+     3,
+     5.6,
+     "split",
+     [
+      "093-002"
+     ]
+    ],
+    [
+     5.6,
+     9.9,
+     "split",
+     [
+      "097-002"
+     ]
+    ],
+    [
+     9.9,
+     14.8,
+     "split",
+     [
+      "055-003",
+      "047-006"
+     ]
+    ],
+    [
+     14.8,
+     22.3,
+     "full"
+    ],
+    [
+     22.3,
+     26.5,
+     "livro",
+     "Libro completo"
+    ],
+    [
+     26.5,
+     30.8,
+     "full"
+    ],
+    [
+     30.8,
+     35.0,
+     "split",
+     [
+      "167-003",
+      "179-002"
+     ]
+    ],
+    [
+     35.0,
+     37.6,
+     "full"
+    ],
+    [
+     37.6,
+     49.5,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/5.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/5.m4a",
+   "cta": "HAGA CLIC EN SABER MÁS"
+  },
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9710.MOV",
+   "inicio": 0,
+   "fim": 25.4,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/6- 5 años de estudio en un solo libro.mp4",
+   "titulo": "5 años de estudio en un solo libro",
+   "destaque": [
+    "5",
+    "años"
+   ],
+   "cenas": [
+    [
+     0,
+     3,
+     "full"
+    ],
+    [
+     3,
+     8.1,
+     "livro",
+     "5 años de estudio"
+    ],
+    [
+     8.1,
+     13.8,
+     "split",
+     [
+      "034-002",
+      "140-002"
+     ]
+    ],
+    [
+     13.8,
+     19.7,
+     "full"
+    ],
+    [
+     19.7,
+     25.4,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/6.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/6.m4a"
+  },
+  {
+   "entrada": "/tmp/claude-0/s/476286321647/scratchpad/es/raw/IMG_9711.MOV",
+   "inicio": 0,
+   "fim": 40.4,
+   "saida": "/tmp/claude-0/s/476286321647/scratchpad/esr/out/7- El relleno no es un juego.mp4",
+   "titulo": "El relleno no es un juego",
+   "destaque": [
+    "un",
+    "juego"
+   ],
+   "cenas": [
+    [
+     0,
+     3,
+     "full"
+    ],
+    [
+     3,
+     8.3,
+     "split",
+     [
+      "047-004",
+      "055-004",
+      "135-002"
+     ]
+    ],
+    [
+     8.3,
+     12.1,
+     "livro",
+     "Protocolos y videoclases"
+    ],
+    [
+     12.1,
+     18.3,
+     "full"
+    ],
+    [
+     18.3,
+     26.2,
+     "split",
+     [
+      "072-002",
+      "148-002",
+      "158-002"
+     ]
+    ],
+    [
+     26.2,
+     30.8,
+     "split",
+     [
+      "185-002",
+      "131-002"
+     ]
+    ],
+    [
+     30.8,
+     40.4,
+     "cta"
+    ]
+   ],
+   "palavras": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/7.words.json",
+   "audio_pronto": "/tmp/claude-0/s/476286321647/scratchpad/es/hg/7.m4a"
+  }
+ ],
+ "idioma": "es"
+}
