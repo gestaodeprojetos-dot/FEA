@@ -18,6 +18,7 @@ Skill do projeto FEA (Dr. João Pithon). Responder em português, sem em-dash, s
 | pl.joaopithon.com.br | Joao Pithon | `WP_USER` | `WP_PASS_PL` |
 | eb.joaopithon.com.br | Ebook - João Pithon | `WP_USER` | `WP_PASS_EB` |
 | fep.joaopithon.com.br | João Pithon | **`WP_USER_FEP` (admin)** | `WP_PASS_FEP` |
+| ctx.joaopithon.com.br | (Toxina Express) | Pithon (administrator) | **credencial injetada pelo proxy**: curl com `-u "proxy:injected"`, o proxy troca pelo usuário e senha reais; nunca ler nem gravar a senha |
 
 Regras de credencial:
 - As senhas são **senhas de aplicativo** do WordPress (geradas em Usuários > Perfil > Senhas de aplicativo). Elas só funcionam na API, não no login da tela `wp-login.php`.
@@ -80,6 +81,7 @@ Nunca: desativar plugin, mudar tema, apagar conteúdo, mexer em usuário ou senh
 | 30/11/2026 | feb, pl | Webhook do formulário: feb 1116 (/pesquisa/) e pl 346 (/pesquisa-mpl/) | .../webhook/mtb-1126-pesquisa, .../mpl-1126-pesquisa | .../webhook/mtb-0127-pesquisa, .../mpl-0127-pesquisa | Keila (ok 1059) |
 | 08/12/2026 | main | Pretty Link 286 masterclass-grupo-2 (PUT /wp-json/pretty-links/v1/links/286 com {"url":...}) | sndflw.com/i/masterclass-em-preenchimento-labial-nov-26 | sndflw.com/i/mzf0KSbawzM7kHwQAbOk (grupo MPL 01/27) | André Vivas, privado 08/12 18h58 |
 | 09/12/2026 | eb | Preço no _elementor_data das pages 208 (/intercorrencias/) e 152 (/intercorrencias-l/), widget d3d7e97 | R$47,00 | R$97,00 (checkout Q108587831O?off=0ek9rexm); "De R$200,00" mantido. Backup em FEA-backups/FEA-eb-intercorrencias-page{208,152}-elementor-antes-2026-12-09.json | Keila (Gestão FEA 09/12 20h10) |
+| 09/12/2026 | ctx | /curso-de-toxina-express-latam/ (page 468), _elementor_data, texto dos 4 botões (widgets 4dc76d37, 68ff3fc3, 37129c20, 7f177255; link #oferta, caixa de oferta leva ao checkout E107212688I?off=bfsu34ha) | ASEGURAR PROTOCOLO GLABELA POR $29,99 | ASEGURAR PROTOCOLO GLABELA POR US$ 19. Backup em FEA-backups/FEA-ctx-latam-elementor-antes-2026-12-09.json. post_content não alterado | Keila |
 | 30/11/2026 | eb | Condições do Custom Code 755 "Script Vendas \| VK Digital" (pixel de vendas VK Metrics no head) | só ebook-pto-a a h (322, 431 a 434, 480, 481, 494) | + intercorrencias 208, intercorrencias-l 152, ebook-pto 8, ebook-pto-l 93 | Keila (30/11, "VK Metrics: você consegue resolver") |
 
 Pretty Links (main): ler `GET /wp-json/pretty-links/v1/links?search=<slug>`; alterar destino com `PUT /wp-json/pretty-links/v1/links/<id>` e JSON `{"url":"..."}`; conferir com curl sem seguir redirecionamento (307 + redirect_url).
