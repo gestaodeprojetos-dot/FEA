@@ -530,3 +530,6 @@
 - 09/12 19h58 · 1764 · rascunho ao Saar PLX BR+Latam (substitui 1758) · aguardando ok Keila.
 - 09/12 19h58 · Carol (Sucesso do Cliente): áreas de membros CTX Latam, Intercorrências BR, Olheiras Latam, Intercorrências Latam + valor do checkout CTX Latam · aguardando Carol.
 - 09/12 19h58 · GERAL-1765 · criar task Leo remarketing Intercorrências Latam (entrega 11/12)? · aguardando Keila. Revisão dos estáticos Intercorrências BR em andamento (agente).
+- 09/12 20h10 · Leo: enviar demanda no grupo Artes (task 17th71zd3n2, remarketing Intercorrências Latam, entrega 11/12) · falta o JID do grupo Artes.
+- 09/12 20h10 · EBOOK INTERCORRÊNCIA BRASIL · estáticos: preço (12x 9,68 x R$ 47), urgência falsa, bônus inexistente, paciente identificável · aguardando Keila.
+- 09/12 20h10 · Hotmart: criar produtos Ebook Olheiras Latam e Ebook Intercorrências Latam (Carol: não existem).
