@@ -536,6 +536,7 @@
 - 09/12 20h12 · EBOOK INTERCORRÊNCIA BRASIL · checkout R$ 97 (venda 05/12) x página R$ 47: qual vale? · aguardando Keila. Itens 2-4 da revisão excluídos pela Keila.
 - 09/12 20h20 · 1766 e 1767 · rascunhos ao Luca (criar produtos Hotmart Olheiras Latam e Intercorrências Latam) · aguardando ok Keila. GERAL-1768 · faltas (banner checkout e pop-up Intercorrências Latam, áreas de membros, páginas Latam).
 - 09/12 20h22 · CTX GLABELA LATAM · checkout US$ 19 / 2x 9,98 (conferido); página com $29,99: André (task 17th71zd3pu, entrega 10/12, grupo Web). Depois: área de membros (Carol) e liberar Saar.
-- 09/12 20h25 · EBOOK INTERCORRÊNCIA BRASIL · página no ar com R$ 97 (feito). 1769 rascunho ao Saar · aguardando ok Keila. Área de membros: Carol.
+- 09/12 20h25 · EBOOK INTERCORRÊNCIA BRASIL · página no ar com R$ 97 (feito). 1769b rascunho ao Saar (com UTMs, task 86akb8rye) · só após listboss confirmado pela Vivi · aguardando ok Keila. Área de membros: Carol.
 - 09/12 20h20 · CTX Latam: pedido de urgência máxima ao André no privado (Keila) · aguardando André.
 - 09/12 20h20 · Vivi: listboss Ebook Intercorrências Brasil ativo? (pergunta da Gabi) · aguardando Vivi.
+- 09/12 20h25 · listboss de todos os perpétuos BR/Latam (pedido Keila) · agente conferindo. CTX Latam: André perguntou se tenho acesso; respondi que não e pedi a troca agora + senha de aplicativo (WP_PASS_CTX).
