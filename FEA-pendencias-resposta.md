@@ -524,3 +524,4 @@
 - 09/12 19h30 · GERAL-1754 · divergências CTX Latam (preço) e Elite Mentoring (vagas) · aguardando Keila.
 - 09/12 19h45 · 1758 · rascunho ao Saar (liberação tráfego PLX BR/Latam + UTMs Latam) · aguardando ok da Keila.
 - 09/12 19h45 · copys PLX Latam (pedido Gabi 19h35) · agente ajustando preço US$ 19 nos docs · depois revisão da Copy.
+- 09/12 19h43 · 1761 · Matheus no privado: aprovar 3 propostas de preço PLX Latam (página, criativos vendas, remarketing) · se não resolver, grupo Copy (Gabi).
