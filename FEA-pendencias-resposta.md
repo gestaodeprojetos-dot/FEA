@@ -522,3 +522,5 @@
 - 09/12 19h30 · PLX-1752 · Carol (Sucesso do Cliente): conferir área de membros PLX BR/Latam antes da captação de 10/12 · pedido da Keila 19h25 · aguardando Carol.
 - 09/12 19h30 · 1753 · rascunho lista de perpétuos ao Luca · aguardando ok da Keila.
 - 09/12 19h30 · GERAL-1754 · divergências CTX Latam (preço) e Elite Mentoring (vagas) · aguardando Keila.
+- 09/12 19h45 · 1758 · rascunho ao Saar (liberação tráfego PLX BR/Latam + UTMs Latam) · aguardando ok da Keila.
+- 09/12 19h45 · copys PLX Latam (pedido Gabi 19h35) · agente ajustando preço US$ 19 nos docs · depois revisão da Copy.
