@@ -545,9 +545,10 @@
 - 09/12 20h52 · MASTER BIO · capa formulário matrícula aprovada e enviada à Carol ✔
 - 09/12 21h10 · GERAL-1772 · Mayara: Keila liberou verificar e responder no privado; pedi nome ou número do aluno · aguardando Mayara.
 - 09/12 21h20 · EBOOK INTERCORRÊNCIA LATAM · Gabi pediu organizar e deixar pronto: mapa enviado; páginas sendo criadas (agente, PR draft); travas: produto Hotmart (1767), automação (depende do produto), grupo alunos (Grazi/Carol desde 07/12), banner checkout/pop-up (pergunta à Gabi).
-- 09/12 21h40 · Mayara: busca ampla sem achar; possibilidades (Thais Mesquita/Realce, keylaok_96) enviadas · aguardando Mayara.
+- 09/12 22h05 · GERAL-1776 · Mayara pede nome e telefone de todos os compradores do Combo Vitalício na noite de 24/11 · dado de aluno: aguardando ok Keila.
 - 09/12 21h35 · EBOOK INTERCORRÊNCIA LATAM: doc automação enviado à Vivi (5 tasks, entrega 11/12); banner checkout+pop-up incluídos na task do Leo; preço US$ pendente Luca (trava artes com preço).
 - 09/12 21h32 · GERAL-1773 status perpétuos enviado à Keila. Doc automação Intercorrências Latam: rediagramando (pedido Gabi). Mayara: não é a Priscila; busca ampla na Clint (agente). Banner checkout ES já existia: fica só o pop-up com o Leo.
 - 09/12 21h50 · COMERCIAL-1774 · lista de 11 pendências enviada à Sabrina · aguardando ela marcar o que já resolveu. André ligou webhook pesquisa Intercorrências BR: confirmar com automação se respostas chegam. Mensagem ao Leo corrigida (só pop-up).
 - 09/12 21h55 · 1775 status perpétuos para o Luca (versão objetiva) · aguardando ok Keila. CPX: perguntado onde está o material. UTM Intercorrências BR: não achada (Keila acha que Saar fez). Sabrina: item 3 (relatório/certificados) é do CS. Mensagem com número errado da Sabrina apagada.
 - 09/12 22h00 · EBOOK INTERCORRÊNCIA LATAM · PR #58 (PR-INTERCORRENCIAS-LATAM-1) prévias enviadas ao André (Web) e à Gabi; textos do design traduzidos enviados ao Matheus (privado) para revisão. Falta: checkout/preço US$ (Luca), grupo alunos (Automação), onboarding Latam sem copy.
+- 09/12 22h05 · Matheus revisa os textos traduzidos das páginas Intercorrências Latam amanhã (10/12).
