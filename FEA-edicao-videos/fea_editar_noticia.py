@@ -512,12 +512,13 @@ def main():
         quadros = [float(x) for x in args[args.index("--quadros") + 1].split(",")]
     cfg = json.load(open([a for a in args if a.endswith(".json")][0], encoding="utf-8"))
     ff, v = cfg["ffmpeg"], cfg["video"]
-    global ESTILO_TITULO, DR_ESCALA, DR_TOPO, DR_CABECA_Y, EMPURRAR
+    global ESTILO_TITULO, DR_ESCALA, DR_TOPO, DR_CABECA_Y, EMPURRAR, DESCE
     ESTILO_TITULO = v.get("estilo_titulo", "nativo")
     DR_ESCALA = v.get("dr_escala", DR_ESCALA)
     DR_TOPO = v.get("dr_topo", DR_TOPO)
     DR_CABECA_Y = v.get("dr_cabeca_y", DR_CABECA_Y)
     EMPURRAR = v.get("empurrar", EMPURRAR)
+    DESCE = v.get("dr_desce", DESCE)   # Dr. em largura total, mais baixo (sem bordas desfocadas)
     os.makedirs(os.path.dirname(os.path.abspath(v["saida"])), exist_ok=True)
     fonte = cfg["fonte_headline"]
 

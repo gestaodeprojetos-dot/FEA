@@ -15,6 +15,11 @@
   "manter": [
    [
     1.06,
+    59.3,
+    "exato"
+   ],
+   [
+    60.48,
     90.85,
     "exato"
    ]
@@ -123,10 +128,10 @@
    {
     "ini": 29.3,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
-    "src": 1,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/rad_prep.mov",
+    "src": 52.5,
     "cx": 0.5,
-    "cy": 0.35,
+    "cy": 0.62,
     "zoom": 1.0
    },
    {
@@ -222,6 +227,7 @@
     "tipo": "cheio"
    }
   ],
-  "dr_escala": 0.68
+  "dr_escala": 1.0,
+  "dr_desce": 720
  }
 }
