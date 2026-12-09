@@ -553,3 +553,4 @@
 - 09/12 22h00 · EBOOK INTERCORRÊNCIA LATAM · PR #58 (PR-INTERCORRENCIAS-LATAM-1) prévias enviadas ao André (Web) e à Gabi; textos do design traduzidos enviados ao Matheus (privado) para revisão. Falta: checkout/preço US$ (Luca), grupo alunos (Automação), onboarding Latam sem copy.
 - 09/12 22h05 · Matheus revisa os textos traduzidos das páginas Intercorrências Latam amanhã (10/12).
 - 09/12 22h10 · Gabi: primeira dobra da página de vendas Intercorrências Latam com muito texto → enxugar (PR #58) · a fazer. Luca no The Tracker: consultoria gratuita/sessão estratégica (alerta enviado à Keila/Gabi).
+- 09/12 22h15 · GERAL-1777 faltas por perpétuo enviado. Mayara resolvido (foi Valdirene) ✔. Oferta: montar página de vendas Olheiras Latam · aguardando Keila.
