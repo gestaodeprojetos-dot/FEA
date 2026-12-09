@@ -188,6 +188,41 @@ def render_headline(linhas, fonte):
     return np.asarray(camadas).astype(np.float32), np.asarray(barra).astype(np.float32), larg_total
 
 
+def equilibrar_linhas(linhas, ft, d, larg_max=900):
+    """Redistribui as palavras do título em linhas de largura parecida (Gabi, 09/12/2026: "linha grande,
+    linha pequena, linha grande fica feio"). Quebra de preferência depois de ":" ou "?", nunca deixa
+    artigo ou preposição no fim da linha, e usa 2 ou 3 linhas, a combinação mais equilibrada."""
+    import itertools
+    pal = " ".join(linhas).split()
+    fracas = {"a", "o", "as", "os", "de", "do", "da", "dos", "das", "e", "em", "no", "na", "para", "com",
+              "por", "que", "um", "uma", "se", "ao", "à"}
+    larg = lambda s: d.textbbox((0, 0), s, font=ft)[2]
+    melhor = None
+    for n in (1, 2, 3):
+        if n > len(pal):
+            break
+        for cortes in itertools.combinations(range(1, len(pal)), n - 1):
+            ls = [" ".join(pal[a:b]) for a, b in zip((0,) + cortes, cortes + (len(pal),))]
+            ws = [larg(s) for s in ls]
+            if max(ws) > larg_max:
+                continue
+            nota = max(ws) - min(ws) if n > 1 else 0
+            for s in ls[:-1]:
+                ult = s.split()[-1]
+                if ult.lower() in fracas:
+                    nota += 400
+                if ult[-1] in ":?!,":
+                    nota -= 120
+            if n == 1 and ws[0] > 620:
+                nota += 300            # uma linha só, comprida demais
+            nota += 60 * (n - 2) if n > 2 else 0
+            if n == 3 and ws[1] < min(ws[0], ws[2]) - 60:
+                nota += 600            # linha do meio mais curta que as outras duas: o que a Gabi reprovou
+            if melhor is None or nota < melhor[0]:
+                melhor = (nota, ls)
+    return melhor[1] if melhor else linhas
+
+
 def render_headline_nativo(linhas, fonte):
     """Título "nativo" (Dr. João, 02/12/2026: a barra dourada com caixas "tem muita cara de edição de
     inteligência artificial"; escolheu o modelo "A dupla que transforma a pele da noite para o dia"):
@@ -197,6 +232,7 @@ def render_headline_nativo(linhas, fonte):
     ft = ImageFont.truetype(fonte, NAT_FONTE)
     camadas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(camadas)
+    linhas = equilibrar_linhas(linhas, ft, d)
     alt = len(linhas) * NAT_LINHA_H
     # o bloco termina acima do Dr. (Gabi, 02/12/2026: "o título ficou na cara do doutor"): a última linha
     # encosta no fim do esfumaçado, sobre a parte de baixo da imagem de cima, como na referência aprovada
