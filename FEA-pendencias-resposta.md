@@ -548,4 +548,4 @@
 - 09/12 21h40 · Mayara: busca ampla sem achar; possibilidades (Thais Mesquita/Realce, keylaok_96) enviadas · aguardando Mayara.
 - 09/12 21h35 · EBOOK INTERCORRÊNCIA LATAM: doc automação enviado à Vivi (5 tasks, entrega 11/12); banner checkout+pop-up incluídos na task do Leo; preço US$ pendente Luca (trava artes com preço).
 - 09/12 21h32 · GERAL-1773 status perpétuos enviado à Keila. Doc automação Intercorrências Latam: rediagramando (pedido Gabi). Mayara: não é a Priscila; busca ampla na Clint (agente). Banner checkout ES já existia: fica só o pop-up com o Leo.
-- 09/12 21h45 · Sabrina (Claude comercial 21h30) pediu todas as pendências dela com Gabi/Keila · agente levantando. André ligou webhook pesquisa Intercorrências BR: confirmar com automação se respostas chegam. Mensagem ao Leo corrigida (só pop-up).
+- 09/12 21h50 · COMERCIAL-1774 · lista de 11 pendências enviada à Sabrina · aguardando ela marcar o que já resolveu. André ligou webhook pesquisa Intercorrências BR: confirmar com automação se respostas chegam. Mensagem ao Leo corrigida (só pop-up).
