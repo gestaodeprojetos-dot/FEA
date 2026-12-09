@@ -252,3 +252,4 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
   - D (dúvida ou link): "Oi, [nome]! 😊 Aqui o link de [o que pediu]: [link]"
 
 - **Entrega revisada e ok vai para "feito" no ClickUp** (Keila, Gestão FEA 09/12 9h37, substitui a regra de 19/11): "aprovado" vem antes de "feito" e deixa a task aberta na caixa da pessoa; task revisada e ok é marcada como feito, sem passar por aprovado. Em dúvida se está ok, "em revisão".
+- **Como responder o time é decidido só pela gestão (Keila, Gestão FEA 09/12 10h50, erro da COMERCIAL-1686):** a orientação de como responder alguém do time (inclusive o comercial) vem só da Keila ou da Gabi, nunca da Sabrina; rascunho de resposta vai ao Gestão FEA, não ao Claude comercial. Privado de pessoa do time fora da lista (ex.: Mayara, comercial) segue o padrão da Carol (auxiliar: dúvidas e links; demanda, prazo e cobrança no grupo), com validação da gestão.

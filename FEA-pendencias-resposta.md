@@ -473,3 +473,4 @@
 - [RESOLVIDO 09/12 10h10] GERAL-1655: datas copys MTB 01/27 (11/12) e MPL 01/27 (18/12) ajustadas no ClickUp; Matheus avisado (MPL-1682).
 - **09/12 10h20:** BIO-1683 Saar (The Tracker) pedido para trocar UTMs FBIO0626 dos 4 redirecionadores fbio-* (carrinho fecha hoje). GERAL-1684: Mayara (comercial) pediu atendimento no privado; aguardando gestão liberar ou não.
 - **09/12 10h50:** COMERCIAL-1686: carga horária do certificado CTX (pergunta da Mayara no Meninas comercial; recebido enviado). Sem fonte; rascunho à Sabrina aguardando ok. 1685 (privado Mayara) aguardando ok da Keila.
+- **09/12 10h55:** COMERCIAL-1686 apagada (Keila). 1688 (privado Mayara, padrão Carol) aguardando ok; Keila vai passar a resposta do certificado CTX à Mayara.
