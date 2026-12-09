@@ -22,6 +22,14 @@
     "remover_legenda": [],
     "correcoes": [
       [
+        "\\bcom aço\\b",
+        "com ácido"
+      ],
+      [
+        "\\baço\\b",
+        "ácido"
+      ],
+      [
         "\\bhidrox?apatita\\b",
         "hidroxiapatita"
       ],
