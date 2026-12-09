@@ -513,3 +513,9 @@
 - PLX-1730: Saar sem UTMs de vendas do PLX Brasil; task 17th71zd36m criada (vence 10/12) e pedido no The Tracker. Cobrar amanhã se não vier.
 - André cancelou o artefato da pesquisa MPL (PR 47): task 17th71zcxgj pausada, sem tag claude-design. Pendência MPL-1658 encerrada.
 - Grazi respondeu os 7 itens no Claude CS (15h32): analisar material e trazer à Keila o que falta (aba Cargo e função quase vazia; docs de dúvidas médicas têm dados de alunas).
+
+## 09/12 16h15
+- PLX-1743: grupo de alunos PLX Latam (chat.whatsapp.com/FTeQGHMTacu8gG7ohzcpOW) REVOGADO; precisa link novo para trocar no obrigado e onboarding Latam (lp-joaopithon) e Links úteis Latam GERAL. Aguardando Gabi dizer quem tem o grupo. 1739 (Luca) segurar até isso.
+- PLX Latam sem UTMs (task Saar 86ak4v8kz).
+- Vivi: confirmar listboss PLX Latam com checkout X108571796G (pedido 16h05 no Automações).
+- Combo no ar com FEB R$ 1.997 (16h08); bônus aguardam Luca.
