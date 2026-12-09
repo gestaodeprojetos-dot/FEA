@@ -168,3 +168,6 @@ Conferir o status "Agendado" direto na Planilha de Disparos. Não pedir confirma
 
 ## Demanda pelo privado (Keila, 01/12, falha grave)
 Demanda que chega no privado (Carol, Grazi ou qualquer pessoa) nunca vira task nem é repassada. Resposta: a solicitação precisa ser feita no grupo do projeto, onde a gestão acompanha. Várias opções de copy sem escolha: não passar ao designer; aguardar e cobrar a escolha de quem dirige a tarefa.
+
+## Entrega recebida (Keila, 09/12 12h18)
+Revisar contra o pedido. Tudo ok: fechar a tarefa na hora como feito, com comentário. Com ajuste: avisar a pessoa no grupo com a lista exata e mudar a tarefa para "em ajuste" com comentário. Atrasada: alerta diário com "Consegue entregar hoje? Tem algum impedimento para entregar essa tarefa? Em que eu consigo te ajudar?". Conferir eu mesma o que dá para conferir antes de perguntar a alguém.
