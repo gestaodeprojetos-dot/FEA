@@ -435,9 +435,70 @@
 - 07/12 10h30 · Master Bio 12/26 · Matheus: copy de API de captação para a Lista BFV enviada no privado (10h31); ele revisa e pede o disparo à automação (Adri sugeriu 11h30).
 - 07/12 10h30 · Ebook Intercorrências Brasil · banner de checkout do Leo aguardando aprovação da Gabi (GERAL-1540).
 - [07/12 10h50] Matheus: revisão do doc [MBC DEZ/26] API - Captação (https://docs.google.com/document/d/1wzZjsmSi7gLOsfmUC9LG4TEb2_GbFH9HZuPzxUaUzDc/edit) e pedido de disparo à Automação. [RESOLVIDO 11h15: Matheus revisou e pediu o disparo; Dani vai agendar. Conferir o status na Planilha de Disparos perto das 11h30.]
-- [07/12 10h50] Vivi/Dani: ok das páginas novas da MTB Latam (task 17th71zcr36, vence hoje). Com o ok: redirecionar feb.joaopithon.com.br/mtb-latam/ pelo Redirection e avisar o André no privado.
+- [07/12 10h50] Vivi/Dani: ok das páginas novas da MTB Latam (task 17th71zcr36, vence hoje). Com o ok: redirecionar feb.joaopithon.com.br/mtb-latam/ pelo Redirection e avisar o André no privado. → OK da IAutomate 07/12 15h40; redirecionamento da captura feito por mim no Redirection (id 3, 16h05, conferido). Aguardando André: /pesquisa-latam/ é da MTB Latam?
 - [07/12 10h45] Leo: thumbs Planejamento e Preenchimento full face 5ml (task 17th71zbj8u, entrega 08/12); entregue = Gabi aprova e segue à Jaqueline. [Jaqueline: títulos recebidos, RESOLVIDO]
+- [07/12 16h12] Keila: lista de alunos sem lastro de TODOS os cursos na pasta 1. Gestão. Pós entregue na planilha 1vq-7Imgr_dYqKxS3YaZ_qfZ7xOz6OwR574jFxhx31Vc (GERAL-1562). Outros cursos: depende da sessão com Hotmart (outra conta); quando chegar, uma aba por curso nessa mesma planilha.
+- [07/12 16h50] André: webhooks Ebook Intercorrências BR (17th71zcu5n, 09/12) e Latam (17th71zbkm7, vencida 04/12) pedidos à Automação. Quando vier a URL, enviar ao André no privado.
+- [07/12 17h30] MBC: UTMs resolvidas (bio /fbio/ = Combo). Pendente: 08/12 na abertura do carrinho, enviar à Iara o link traqueado do TikTok (bio.joaopithon.com.br/fbio-tiktok) com prazo. Webhooks Ebook Intercorrências BR/Latam entregues e repassados ao André (17h30).
+- [07/12 21h08] Matheus (privado 21h00): carrinho Combo Master Bio 24h ou até 15/12? Urgente p/ disparos. Levado à Keila/Gabi (BIO-1585). Ao responderem: enviar ao Matheus no privado e atualizar briefing.
+- [07/12 21h50] RESOLVIDO BIO-1585: Combo Master Bio até qua 09/12 23h59 (slides Luca), enviado ao Matheus. PENDENTE 08/12 manhã: corrigir briefing Master Bio (1lnS96kWlCtGEPBnWEurvjNtYuHGqQNuxlB3kzgUPsYg) de 15/12 para 09/12 23h59. · FEITO 08/12 (BIO-1590)
+- [07/12 21h59] PENDENTE 08/12 manhã · Master Bio: ajustar com o Matheus a Planilha de Disparos (vendas terminando qua 09/12 23h59, não 15/12) e avisar a Automação. Briefing também (item acima).
+- [07/12 22h52] Leo entregou Ebook Intercorrências Brasil: criativo de vendas (1PP8eQxL6e5cUBykuo8uFOYvjnYCBtbvL) e remarketing (1x40EGeob0TsmRXGhc5XdWojxyOdWVMbC). ClickUp 86akb8tgj/86akb8thm em revisão. ÀS 8h: agradecer o Leo no privado e levar à Gabi para aprovação.
+- [07/12 23h45] Leo entregou banner do canal do YouTube (1TqY8aelTgz7gRSgghc1ZCv7IjhsEqr1C), task 17th71z7yff em revisão. ÀS 8h: agradecer o Leo e levar à Gabi para aprovação (e à Jaqueline, que posta no YouTube).
+- 08/12 08h12 · GERAL-1591 alerta de atrasadas enviado ao Gestão FEA. Privados de alerta (Leo, Saar, IAutomate) segurados até a Gabi conferir o que já foi entregue. Esperando resposta da Gabi.
+- 08/12 08h55 · GERAL-1592 ronda de retornos enviada. Abertos: Gabi (1540, 1589, criativos ebook, 1591), Keila (1573, 1570), André (pesquisa-latam: Vivi confirmou 01/12 que é da MTB Latam; falta ok para redirecionar), Grazi/Carol (grupo Latam ebook, prazo hoje; lembrete 14h).
+- 08/12 09h05 · Áudio Gabi (1591): 68 tasks Elite Experience + 3 MBC → aprovado. Pendentes: 1594 (links captação ao Luca, aguardando ok), GERAL-1595 (canal/número da Iara para fbio-tiktok), Luca no The Tracker: live patrocinada? (se sim, página do Zoom ao Saar), URA/SMS com a Gabi.
+- 08/12 09h10 · Iara recebeu fbio-tiktok (número 5511974965834, passado pela Gabi). Matheus (privado): guia de lançamento ainda com 15/12; aguardo qual guia e a resposta do Luca no Artes; outro lançamento este ano? perguntar à gestão. 1594a aguardando ok.
+- 08/12 09h20 · Carol privado (9h12): Zoom+horário e task Hotclub Combo (17th71zae31, Leo, vence hoje). Recebido enviado; resposta no rascunho 1600 aguardando ok (GERAL-1599). Guia de Lançamento MBC (ClickUp doc 8ckhche-22353) corrigido para carrinho 08/12 a 09/12 23h59; Matheus avisado.
+- 08/12 09h42 · Matheus: aviso amigável à Automação (disparos Master Bio aguardando confirmação) reescrito e enviado a ele para ok; ao receber o ok, enviar no grupo Automações marcando Vivi e Dani. URA/SMS agendados pela Gabi (9h34), agradecido GERAL-1601.
+- 08/12 10h05 · combo-comercial criado no Pretty Links (joaopithon.com.br, id 302) a pedido do André/Matheus (Web 9h50), testado e registrado Links úteis GERAL A37. 1600 enviada à Carol. Criativos ebook BR aprovados → Saar no The Tracker. GERAL-1603: planejamento 2026 diz vendas Combo 08/12 a 23/12 (3ª versão; aguardando Luca/gestão). Matheus respondido: próximo lançamento MTB 01/27 (12/01).
+- 08/12 10h25 · 1606a enviada à Carol (ok Keila). GERAL-1608: quem pôs data na task Hotclub 17th71zae31 (03/12 11h31) não aparece na API; link enviado à Keila. BIO-1609: Matheus fará disparos de carrinho só até 09/12 se o Luca não responder até 12h30. Lembrar às 12h30 de conferir.
+- 08/12 11h00 · GERAL-1615: checkouts do Combo (src=comercial) + combo-comercial enviados à Sabrina no Claude comercial (pedido da Keila 07/12 'precisa criar pra sabrina'). Aprendizado: pedido da Keila com 2 caminhos possíveis = entregar o mais simples na hora e oferecer o outro, não esperar resposta.
+- 08/12 11h20 · BIO-1616: divergências slides x página Combo (preço ref. FEB 1.697 vs 1.997; bônus com prazo 08/12 23h59; FEB '1 ano de acesso'). Leo orientado a perguntar ao Luca no Artes.
+- 08/12 12h16 · Adri (Artes 12h02): se carrinho for 24h, avisar o tráfego (Saar). Recebido enviado. Ao confirmar a data: avisar Saar no The Tracker + André (página com bônus de escassez) + Matheus.
+- 08/12 13h02 · Combo · link de recorrência (Sabrina 12h46, Keila 12h57): depende de oferta de recorrência criada na Hotmart (Luca). Pedido formato à Sabrina. Quando vier o link: fazer traqueados por vendedora (paola, aline, mayara, franciele, carol, sabrina).
+- [RESOLVIDO 08/12 13h16] Link de recorrência = checkout boleto/Pix parcelado off=e33cm9pa (Luca no Comercial); links por vendedora já enviados.
+- [REABERTO 08/12 14h16] Recorrência do Combo: Sabrina precisa de oferta NOVA na recorrência, R$ 2.697 com taxa (não é a de boleto). Pedido ao Luca no Comercial pela outra sessão. Quando vier o link: traqueados por vendedora.
+- [RESOLVIDO 08/12 14h21] Recorrência: era link do Combo Vitalício (Black) para uma aluna, Sabrina pediu direto ao Luca no privado. Não é conosco.
+- [RESOLVIDO 08/12 17h56] Carrinho Master Bio: Luca decidiu no Artes (comunicação 24h até 09/12 23h59, checkout aberto até o recesso). Copy e gestão avisadas pela outra sessão (BIO-1656); Matheus viu no Artes.
+- [09/12 21h30] GERAL-1670 (Hotclub, substitui 1669) e GERAL-1671 (aula Rodrigo Grossi, resposta B) · rascunhos à Carol para enviar 09/12 manhã, aguardando ok da Keila. Matheus (privado 21h21 "rolou?") perguntado se é sobre as datas das copys MTB/MPL 01/27 (GERAL-1655, gestão sem resposta).
+- [09/12 21h45] Sabrina (privado 21h33) pediu o link das fotos do Elite Experience 12/26. Não achei no Drive (10. ELITE EXPERIENCE 12/26) nem nos grupos. Prometido: confirmar com a gestão amanhã cedo e enviar a ela.
 
-- BIO-1657 (08/12 18h10): divergências da página de vendas do Combo Master Bio (bônus com prazo x briefing sem prazo; valores R$ 3.694/3.994; UTMs FBIO0626). Perguntado à Gabi se levo ao André e ao Luca. Esperando resposta.
-- MPL-1658 (08/12 18h16): André cobrou o artefato da pesquisa MPL 01/27 (PR 47) no Claude Design. Tarefa 17th71zcxgj "a fazer", prazo 09/12. Prometido: conferir e enviar link ao André no privado.
-- RESOLVIDO 08/12 19h25: Automação (Dani) confirmou formato JSON dos webhooks mtb-0127-pesquisa e mpl-0127-pesquisa; André avisado.
+- **GERAL-1674 (09/12 8h20, Gestão FEA):** alerta de atrasadas postado; privados com 🔔 aguardam a Gabi confirmar o que já foi feito (dela, IAutomate, Saar). Lembrar se não responder.
+- **GERAL-1675 (09/12 8h50):** Adri pediu (Gestão Keila 8h46) que tasks "aprovado" não voltem à caixa dela; respondi "vamos verificar com a gestão". Aguardando Keila/Gabi escolher (status aprovado como Done ou exceção). Retornar à Adri no Gestão Keila.
+- **GERAL-1676 (09/12 8h55):** ronda de retornos enviada (11 itens). 1676a lembrete à Automação (formato/URL webhooks pesquisas MTB e MPL 01/27) aguardando ok. BIO-1657 (divergências página Combo) urgente: carrinho fecha hoje 23h59.
+- **MPL-1677 (09/12 9h17):** André (privado) espera o link do artefato da pesquisa MPL 01/27 (PR 47, task 17th71zcxgj, Claude Design, a fazer, vence hoje). Ao entregar: conferir e enviar a ele no privado.
+- **09/12 9h50 (GERAL-1679/1680):** áudios Keila executados: Carol 1670/1671 enviadas; 1676a enviada; Sabrina respondida (Grazi deve ter as fotos); Adri avisada (feito, sem aprovado); Master Bio divergências no Artes (Adri, André, Luca); Matheus perguntado no privado (datas copys MTB/MPL 01/27); GERAL-1680 com Gabi. Pendentes: resposta do Luca sobre bônus da página do Combo (carrinho fecha hoje 23h59); Saar criativos Olheiras até fim do dia (reforçar no The Tracker se não vier); Keila: trecho "de olheira".
+- **09/12 10h00:** webhooks pesquisa MTB/MPL 01/27 entregues (Dani) e comentados nas tasks 17th71zcjp7/17th71zcjpg. Artefato vendas FEB aberto no Claude Design (17th71zd0x2, até 10/12) a pedido do André; enviar link a ele quando chegar (junto com o PR 47). Adri (Gestão Keila) esclarecida: fbio-* levam ao Combo, só a UTM é de junho (FBIO0626); correção da UTM depende de quem gerencia os redirecionadores do bio.
+- [RESOLVIDO 09/12 10h10] GERAL-1655: datas copys MTB 01/27 (11/12) e MPL 01/27 (18/12) ajustadas no ClickUp; Matheus avisado (MPL-1682).
+- **09/12 10h20:** BIO-1683 Saar (The Tracker) pedido para trocar UTMs FBIO0626 dos 4 redirecionadores fbio-* (carrinho fecha hoje). GERAL-1684: Mayara (comercial) pediu atendimento no privado; aguardando gestão liberar ou não.
+- **09/12 10h50:** COMERCIAL-1686: carga horária do certificado CTX (pergunta da Mayara no Meninas comercial; recebido enviado). Sem fonte; rascunho à Sabrina aguardando ok. 1685 (privado Mayara) aguardando ok da Keila.
+- **09/12 10h55:** COMERCIAL-1686 apagada (Keila). 1688 (privado Mayara, padrão Carol) aguardando ok; Keila vai passar a resposta do certificado CTX à Mayara.
+- [RESOLVIDO 09/12 11h18] 1685 enviada à Mayara (ok Keila 11h08); 1688 descartada. Pendente: resposta do certificado CTX à Mayara (Keila vai passar).
+- **09/12 11h55:** ronda por projeto enviada (BIO-1692, MTB-1693, MPL-1694, ELITE-1695, GERAL-1696). ELITE-1695 pergunta se atribui 4 tarefas sem responsável do pós-evento.
+- **09/12 12h10 (GERAL-1697):** executado: Combo reforçado no Web e privado André; 12 tasks MBC/MTB/MPL feitas; 12 tasks para 04-08/01; relatórios MBC criados (Saar 17th71zd1tw cobrado no Tracker; URA/SMS Gabi 17th71zd1tx); páginas MTB/MPL passadas no Web (sexta); UTMs MTB/MPL perguntadas ao Saar.
+- **09/12 12h15:** webhooks Ebook Intercorrências fechados (entregues 07/12). 1700 (Leo, PLX Latam 32 artes, sexta) aguardando ok da Gabi. GERAL-1701 escopo enviado à Gabi. André (Web) detalhado ponto 2 do Combo; valor da FEB e bônus aguardam o Luca.
+
+- **09/12 12h35:** 1700 enviada ao Leo (privado, ✅). MTB-1702: UTMs antigas MTB/MPL conferidas (redirecionam com UTMs), tasks 17th71zcjp4/zcjpd feitas, Saar avisado para desconsiderar. Web: André entregou 1, 3, 4, 9: 9 feito; 1 (thumb MTB), 3 (travessão no título), 4 (título da aba) em ajuste, André avisado no Web.
+- **09/12 12h40:** Keila pediu cobrar o Diego no grupo da Ligue Lead (report URA/SMS de 08/12): o número da FEA não está nesse grupo; perguntado à Keila (GERAL-1705). Live patrocinada: Keila nunca viu o Saar trazer dados; esclarecido (GERAL-1705). Claude CS: aguardando Carol desde 02/12 (DigiSac e conta Claude do Suporte), GERAL-1704.
+- **09/12 12h50:** task live patrocinada 17th71zd1tw arquivada e pedido ao Saar apagado (Keila). Ligue Lead: número da FEA não aparece em nenhum grupo da Ligue Lead (Keila diz que o Diego deu boas-vindas); perguntado (GERAL-1708). Rascunho 1707 (Grazi, Claude CS: continuar processo ou encerrar grupo) aguardando ok.
+- **09/12 13h20:** André pediu (Web 12h48/12h49) FEB a R$ 1.997 no Combo e títulos 3 e 4 do MTB: PR #52 (Combo, prévia ok) e PR #53 (títulos, prévia ok) enviadas a ele no Web para publicar. Depois de publicadas: conferir no ar e fechar 17th71zcjp7 e 17th71z9ebh. Bônus vencidos do Combo seguem aguardando Luca.
+- **09/12 13h28:** 1707 enviada à Grazi (Claude CS, ok Keila 13h25). Aguardando: continuar processo dos agentes ou encerrar o grupo; trazer resposta à Keila.
+
+## 09/12 14h10
+- Ligue Lead: Íris adicionada ao grupo "Liguelead 🤝 Keila" (120363428540157598@g.us) pela Keila. Pedido ao Diego Santos (5519998976121) o reporte URA/SMS da Masterclass em Bioestimuladores (08/12), 14h09. Aguardando; quando chegar, trazer ao Gestão FEA para a Keila.
+- Claude CS: GERAL-1711 (frentes) e rascunho 1712 (pergunta à Grazi qual frente) no Gestão FEA, aguardando ok da Keila. 1709 (acessos à Carol) substituída pela 1712.
+
+## 09/12 14h42
+- Ligue Lead: reporte de 08/12 (Master Bio) recebido da Lorena às 14h36 e levado ao Gestão FEA (BIO-1715: SMS 8.638 enviados, 7.994 entregues, R$ 561,70; URA 17.276 enviados, 14.233 atendidos, R$ 2.135,45). Resolvido.
+- Claude CS: 1714 (texto final da Keila) enviada à Grazi e à Carol às 14h39. Aguardando a ordem de prioridade dos processos.
+- Vigia reserva caiu 14h31 e voltou 14h38 (jobs recriados).
+
+## 09/12 14h55
+- Ligue Lead: pedidos os cliques no link do SMS de 08/12 (Keila, 14h41). Aguardando; trazer ao Gestão FEA (BIO-1716).
+- Claude CS: Carol ordenou (14h40): 1 CS, 2 Suporte médico, 3 Suporte ao aluno, 4 Qualidade educacional. Rascunho 1717 (acessos Claude e DigiSac administrativo, processos mapeados, planilhas de função e responsabilidade) aguardando ok da Keila.
+- GERAL-1718: Keila perguntou a chave Pix dos alunos; não registrada. Perguntei se consulto a Sabrina.
+
+## 09/12 15h05
+- Claude CS: rascunho 1719 (substitui 1717, áudio da Keila 14h53) + GERAL-1720 (origem dos itens) aguardando ok da Keila.
+- Pix dos alunos (GERAL-1718): Keila sugeriu Clint e grupo comercial; a Gabi já auditou (Clint, DigiSac, Hotmart) os 15 alunos da Pós "PIX na conta" e depende do extrato C6 do financeiro. Sem ação minha por enquanto.
