@@ -147,3 +147,21 @@ Sem métrica, otimização é palpite.
 2. Topar a série com casos de evolução parcial e manejo (ajuste 4.1).
 3. Prazo padrão de retorno por procedimento, para a cartela e para a planilha de casos.
 4. Quem lança o caso na planilha no D0 (sugestão: Projetos).
+
+## 12. Variante "comentários no gancho" (modelo enviado pela Keila, 09/12/2026)
+
+Pedido do Dr. João: vídeos de antes e depois que abrem com os comentários de quem cobrou o resultado. O modelo enviado (vídeo de 03/12, 15h17) tem esta estrutura, que o script `fea_antes_depois.py` reproduz:
+
+| Momento | O que aparece |
+|---------|---------------|
+| 0 a 0,3 s | Rosto da paciente no dia do procedimento (antes), sem texto |
+| 0,3 a ~2,5 s | Comentários surgindo um a um por cima, a cada 0,35 s, em cascata até cobrir a tela |
+| ~2,5 s | Clarão branco de transição |
+| 2,5 s em diante | Retorno com o áudio original do Dr. avaliando o resultado |
+
+**Como gerar:** preencher um `projeto.json` com o trecho do antes, o trecho do depois e os comentários (texto copiado do post) e rodar `python3 fea_antes_depois.py projeto.json --previa`. Os cartões são redesenhados no estilo do Instagram, não são print.
+
+**Três cuidados (recomendação):**
+1. **Anonimizar por padrão.** O script oculta parte do @ e troca a foto por um círculo com a inicial. A maioria de quem comentou é médica, dentista ou biomédica, ou seja, público-alvo da FEA. Mostrar nome e foto para rebater em público expõe colegas, o que vai contra a regra FEA de atacar o sistema e nunca a pessoa, e abre espaço para reclamação ética. Para mostrar o @ inteiro: `"anonimizar": false`, só com decisão do Dr. João.
+2. **Não chamar de "hater" no vídeo.** Quem pede o resultado não é hater: é a objeção mais curtida do post (213 curtidas). O enquadramento que converte é "vocês pediram, aqui está", não "olha os haters". Deboche puro ("o mais maluco do Instagram") não entra: amplifica quem só quer provocar.
+3. **Escolher comentários que o resultado responde.** "Cadê o depois?" e "o resultado não compensa o risco" funcionam porque o retorno responde na mesma hora. Comentário que o vídeo não responde vira munição contra.
