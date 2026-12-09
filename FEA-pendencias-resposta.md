@@ -498,3 +498,7 @@
 - Ligue Lead: pedidos os cliques no link do SMS de 08/12 (Keila, 14h41). Aguardando; trazer ao Gestão FEA (BIO-1716).
 - Claude CS: Carol ordenou (14h40): 1 CS, 2 Suporte médico, 3 Suporte ao aluno, 4 Qualidade educacional. Rascunho 1717 (acessos Claude e DigiSac administrativo, processos mapeados, planilhas de função e responsabilidade) aguardando ok da Keila.
 - GERAL-1718: Keila perguntou a chave Pix dos alunos; não registrada. Perguntei se consulto a Sabrina.
+
+## 09/12 15h05
+- Claude CS: rascunho 1719 (substitui 1717, áudio da Keila 14h53) + GERAL-1720 (origem dos itens) aguardando ok da Keila.
+- Pix dos alunos (GERAL-1718): Keila sugeriu Clint e grupo comercial; a Gabi já auditou (Clint, DigiSac, Hotmart) os 15 alunos da Pós "PIX na conta" e depende do extrato C6 do financeiro. Sem ação minha por enquanto.
