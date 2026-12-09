@@ -481,3 +481,4 @@
 
 - **09/12 12h35:** 1700 enviada ao Leo (privado, ✅). MTB-1702: UTMs antigas MTB/MPL conferidas (redirecionam com UTMs), tasks 17th71zcjp4/zcjpd feitas, Saar avisado para desconsiderar. Web: André entregou 1, 3, 4, 9: 9 feito; 1 (thumb MTB), 3 (travessão no título), 4 (título da aba) em ajuste, André avisado no Web.
 - **09/12 12h40:** Keila pediu cobrar o Diego no grupo da Ligue Lead (report URA/SMS de 08/12): o número da FEA não está nesse grupo; perguntado à Keila (GERAL-1705). Live patrocinada: Keila nunca viu o Saar trazer dados; esclarecido (GERAL-1705). Claude CS: aguardando Carol desde 02/12 (DigiSac e conta Claude do Suporte), GERAL-1704.
+- **09/12 12h50:** task live patrocinada 17th71zd1tw arquivada e pedido ao Saar apagado (Keila). Ligue Lead: número da FEA não aparece em nenhum grupo da Ligue Lead (Keila diz que o Diego deu boas-vindas); perguntado (GERAL-1708). Rascunho 1707 (Grazi, Claude CS: continuar processo ou encerrar grupo) aguardando ok.

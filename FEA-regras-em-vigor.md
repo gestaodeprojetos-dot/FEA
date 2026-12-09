@@ -261,3 +261,4 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
 
 - (09/12 12h18, áudio Keila) Entrega recebida: revisar contra o pedido; ok = fecha na hora como feito; com ajuste = avisar a pessoa no grupo com os ajustes e atualizar o ClickUp ("em ajuste"); atrasada = alerta diário com "Consegue entregar hoje? Tem algum impedimento? Em que eu consigo te ajudar?". Também: conferir eu mesma (ex.: UTMs antigas abrindo na página nova) antes de pedir a alguém.
 - (09/12 12h21, áudio Keila) As regras "prioridade é a estrutura de captação" e "tarefa de outro setor fora da ronda" valem exclusivamente para MTB 01/27 e MPL 01/27; o restante continua igual.
+- (09/12 12h44, áudio Keila) Relatório de live patrocinada não existe: nunca criar nem cobrar. Report de URA/SMS da Ligue Lead, quando chegar, vem ao Gestão FEA para a Keila olhar.
