@@ -533,3 +533,5 @@
 - 09/12 20h12 · Leo: demanda remarketing Intercorrências Latam enviada no Artes (task 17th71zd3n2, entrega 11/12) · aguardando entrega.
 - 09/12 20h10 · EBOOK INTERCORRÊNCIA BRASIL · estáticos: preço (12x 9,68 x R$ 47), urgência falsa, bônus inexistente, paciente identificável · aguardando Keila.
 - 09/12 20h10 · Hotmart: criar produtos Ebook Olheiras Latam e Ebook Intercorrências Latam (Carol: não existem).
+- 09/12 20h12 · EBOOK INTERCORRÊNCIA BRASIL · checkout R$ 97 (venda 05/12) x página R$ 47: qual vale? · aguardando Keila. Itens 2-4 da revisão excluídos pela Keila.
+- 09/12 20h12 · banners/infos Hotmart Ebook Olheiras Latam e Intercorrências Latam para o Luca criar os produtos · agente levantando.
