@@ -1,0 +1,170 @@
+{
+  "ffmpeg": "/usr/bin/ffmpeg",
+  "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+  "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+  "video": {
+    "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/IMG_0036.MOV",
+    "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/a16.json",
+    "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/out/2- Pithon avalia: Revanesse Kiss.mp4",
+    "titulo": "Pithon avalia: Revanesse Kiss",
+    "headline": [
+      "Pithon avalia:",
+      "Revanesse Kiss"
+    ],
+    "headline_fim": 4.6,
+    "manter": [
+      [
+        0.62,
+        38.6,
+        "exato"
+      ],
+      [
+        40.2,
+        146.4,
+        "exato"
+      ]
+    ],
+    "remover_legenda": [],
+    "correcoes": [
+      [
+        "\\bPiton\\b",
+        "Pithon"
+      ],
+      [
+        "\\bRevaness?e? ?[Kk]iss[ye]?\\b",
+        "Revanesse Kiss"
+      ],
+      [
+        "\\bRevanesk?ice\\b",
+        "Revanesse Kiss"
+      ],
+      [
+        "\\bHallowd ?map\\b",
+        "Reology Map"
+      ],
+      [
+        "\\bgelinh[ao]s?\\b",
+        "G'"
+      ],
+      [
+        "\\bG2 linhas\\b",
+        "G''"
+      ],
+      [
+        "\\b[Tt]an ?[Dd]elta\\b",
+        "tan delta"
+      ],
+      [
+        "\\b(Ivoar|Invoar)\\b",
+        "Yvoire"
+      ],
+      [
+        "\\bBiogeliz\\b",
+        "Biogelis"
+      ],
+      [
+        "\\bRestylane Lift\\b",
+        "Restylane Lyft"
+      ],
+      [
+        "\\bo Lift\\b",
+        "o Lyft"
+      ],
+      [
+        "\\bcom o Lift\\b",
+        "com o Lyft"
+      ],
+      [
+        "\\bpra\\b",
+        "para"
+      ]
+    ],
+    "fundo_produto": {
+      "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/quadro.png",
+      "crop": [
+        0,
+        0,
+        1080,
+        460
+      ]
+    },
+    "musica": {
+      "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_cat_walk_371.mp3",
+      "ini": 12,
+      "abaixo_da_voz_db": 28,
+      "nivelar": true
+    },
+    "tirar_silencios": {
+      "minimo": 0.18,
+      "folga": 0.06,
+      "limiar_db": 50
+    },
+    "cenas": [
+      {
+        "ini": 0.62,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/prod/clips/v_app.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 6.98,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 23.26,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/prod/clips/v_numeros.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 36.94,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 42.52,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/prod/clips/v_g.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 64.94,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 68.3,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/prod/clips/v_tan.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 85.98,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 101.96,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/prod/clips/v_radar.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 131.24,
+        "tipo": "cheio"
+      }
+    ]
+  }
+}
