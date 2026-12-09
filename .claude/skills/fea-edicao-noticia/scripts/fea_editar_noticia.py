@@ -69,6 +69,12 @@ HL_DOURADO = (219, 208, 147)
 ESTILO_TITULO = "nativo"
 NAT_FONTE, NAT_LINHA_H, NAT_PAD = 62, 84, 20
 NAT_BASE = 985          # y da base do título nativo (fim do esfumaçado; o Dr. começa logo abaixo)
+# Dr. menor na tela dividida (Gabi, 09/12/2026, nódulos: "o doutor ficou muito perto, o rosto compete com as
+# imagens"): o quadro do Dr. encolhe para DR_ESCALA, centrado, com o topo da cabeça em DR_CABECA_Y; as
+# laterais ficam com o próprio Dr. desfocado e escurecido. DR_TOPO = y do topo do cabelo no bruto 1080x1920.
+DR_ESCALA, DR_TOPO, DR_CABECA_Y = 0.72, 260, 1085
+VELOCIDADE = 1.1         # Gabi, 09/12/2026: "aumentar para 1.1 a velocidade do doutor falando", em todos
+EMPURRAR = 0.07          # zoom lento em toda imagem do painel (Gabi: "tá muito parado numa mesma imagem")
 ROXO = (91, 69, 153)     # #5B4599, identidade FEA
 LAVANDA = (208, 209, 233)
 
@@ -109,7 +115,9 @@ def legenda_no_meio(ass, cenas):
         cortes = sorted({a, b, *[t for d in dividida for t in d if a < t < b]})
         for t0, t1 in zip(cortes, cortes[1:]):
             meio = (t0 + t1) / 2
-            yy = y - 1560 + ESF_FIM + 20 if any(d0 <= meio < d1 for d0, d1 in dividida) else y
+            # Dr. reduzido (DR_ESCALA < 1): a cabeça fica mais baixa e a legenda sobe para o esfumaçado,
+            # sem encostar no cabelo (Gabi, 09/12/2026: "a legenda quase na cara do doutor")
+            yy = (y - 1560 + ESF_FIM + (20 if DR_ESCALA >= 0.999 else -5)) if any(d0 <= meio < d1 for d0, d1 in dividida) else y
             saida.append(f"{m.group(1)},{fmt(t0)},{fmt(t1)},{m.group(4)}{yy}{m.group(6)}")
     open(ass, "w", encoding="utf-8").writelines(saida)
 
@@ -391,12 +399,20 @@ class Broll:
                                    "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE,
                                   stderr=subprocess.DEVNULL)   # fechado no meio de propósito
         self.ultimo = np.zeros((PAINEL_H, W, 3), np.float32)
+        self.dur, self.emp = max(dur, 0.5), cena.get("empurrar", EMPURRAR)
 
     def quadro(self, tl):
         b = self.p.stdout.read(W * PAINEL_H * 3)
         if len(b) == W * PAINEL_H * 3:
             self.ultimo = np.frombuffer(b, np.uint8).reshape(PAINEL_H, W, 3).astype(np.float32)
-        return self.ultimo
+        f = 1 + self.emp * min(1.0, max(0.0, tl / self.dur))
+        if f < 1.002:
+            return self.ultimo
+        cw, ch = W / f, PAINEL_H / f
+        im = Image.fromarray(self.ultimo.astype(np.uint8))
+        im = im.resize((W, PAINEL_H), Image.BILINEAR, box=((W - cw) / 2, (PAINEL_H - ch) / 2,
+                                                          (W + cw) / 2, (PAINEL_H + ch) / 2))
+        return np.asarray(im).astype(np.float32)
 
     def fechar(self):
         self.p.stdout.close()
@@ -412,6 +428,25 @@ def mascara_esfumado():
     return m[:, None, None]
 
 
+def dr_reduzido(dr, p):
+    """p = 0: Dr. em tela cheia; p = 1: Dr. encolhido e com a cabeça logo abaixo do esfumaçado."""
+    s = 1 - (1 - DR_ESCALA) * p
+    y0 = (DR_CABECA_Y - DR_ESCALA * DR_TOPO) * p
+    im = Image.fromarray(np.clip(dr, 0, 255).astype(np.uint8))
+    fundo = im.resize((W // 24, H // 24), Image.BILINEAR).resize((W, H), Image.BILINEAR)
+    out = np.asarray(fundo).astype(np.float32) * 0.45
+    sw, sh = int(round(W * s)), int(round(H * s))
+    peq = np.asarray(im.resize((sw, sh), Image.BILINEAR)).astype(np.float32)
+    x0, yy = (W - sw) // 2, int(round(y0))
+    h = min(sh, H - yy)
+    borda = 48
+    rampa = np.clip(np.minimum(np.arange(sw), np.arange(sw)[::-1]) / borda, 0, 1).astype(np.float32)
+    rampa = (rampa * rampa * (3 - 2 * rampa))[None, :, None] if s < 0.999 else np.ones((1, sw, 1), np.float32)
+    reg = out[yy:yy + h, x0:x0 + sw]
+    out[yy:yy + h, x0:x0 + sw] = reg * (1 - rampa) + peq[:h] * rampa
+    return out
+
+
 def compor(dr, painel, desce, dx_painel, mascara):
     """dr: quadro inteiro do Dr.; painel: imagem do painel de cima (ou None); desce: quanto o Dr.
     desceu (0 = tela cheia); dx_painel: deslocamento horizontal do painel (transição)."""
@@ -419,7 +454,9 @@ def compor(dr, painel, desce, dx_painel, mascara):
         return dr
     out = np.empty((H, W, 3), np.float32)
     d = int(round(desce))
-    if d > 0:
+    if d > 0 and DR_ESCALA < 0.999:
+        out = dr_reduzido(dr, desce / DESCE)
+    elif d > 0:
         out[d:] = dr[:H - d]
         out[:d] = dr[d - 1::-1] if d <= H - d else dr[0:1]   # topo espelhado (fica por baixo do painel)
     else:
@@ -475,6 +512,12 @@ def main():
         quadros = [float(x) for x in args[args.index("--quadros") + 1].split(",")]
     cfg = json.load(open([a for a in args if a.endswith(".json")][0], encoding="utf-8"))
     ff, v = cfg["ffmpeg"], cfg["video"]
+    global ESTILO_TITULO, DR_ESCALA, DR_TOPO, DR_CABECA_Y, EMPURRAR
+    ESTILO_TITULO = v.get("estilo_titulo", "nativo")
+    DR_ESCALA = v.get("dr_escala", DR_ESCALA)
+    DR_TOPO = v.get("dr_topo", DR_TOPO)
+    DR_CABECA_Y = v.get("dr_cabeca_y", DR_CABECA_Y)
+    EMPURRAR = v.get("empurrar", EMPURRAR)
     os.makedirs(os.path.dirname(os.path.abspath(v["saida"])), exist_ok=True)
     fonte = cfg["fonte_headline"]
 
@@ -525,8 +568,6 @@ def main():
         v = dict(v, headline_fim=max(1.5, cheio[0] - TRANS))
     legenda_depois_headline(ass, v["headline_fim"] + TRANS)
 
-    global ESTILO_TITULO
-    ESTILO_TITULO = v.get("estilo_titulo", "nativo")
     hl = render_headline(v["headline"], fonte)
     fundo = fundo_produto(v["fundo_produto"])
     mascara = mascara_esfumado()
@@ -684,6 +725,18 @@ def main():
     if enc:
         enc.stdin.close()
         enc.wait()
+        vel = v.get("velocidade", VELOCIDADE)
+        if abs(vel - 1) > 1e-3:
+            tmp = saida.rsplit(".", 1)[0] + "_1x.mp4"
+            os.replace(saida, tmp)
+            subprocess.run([ff, "-y", "-v", "error", "-i", tmp, "-filter_complex",
+                            f"[0:v]setpts=PTS/{vel}[v];[0:a]atempo={vel}[a]", "-map", "[v]", "-map", "[a]",
+                            "-r", str(FPS), "-c:v", "libx264", "-preset", "fast" if previa else "medium",
+                            "-crf", "23" if previa else "18", "-profile:v", "high", "-pix_fmt", "yuv420p",
+                            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", saida],
+                           check=True)
+            os.remove(tmp)
+            dur = dur / vel
         print(f"{saida}: {dur:.1f}s", flush=True)
 
 

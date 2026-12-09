@@ -15,17 +15,30 @@ Este estilo foi construído em revisões com a Gabi e a Keila entre outubro e no
 |---|---|---|
 | **Melhores produtos** | takes do procedimento + foto oficial do produto sem fundo, com etiqueta roxa, na hora em que o Dr. fala o nome; grade numerada no resumo | `references/projetos-exemplo/FEA-projeto-noticia-mandibula.json` |
 | **Melhores tratamentos** | takes do procedimento + cartão branco com número em círculo roxo ("1 Ácido hialurônico"); os 3 cartões empilhados no fim | `references/projetos-exemplo/FEA-projeto-tratamento-codigo-barras.json` |
-| **Vídeo de artigo** | fotos e figuras do artigo, página rolando com destaque roxo nos trechos que o Dr. comenta, takes clínicos do tema | `references/projetos-exemplo/FEA-projeto-artigo-palpebra.json` |
+| - **Ritmo de imagem** (Gabi, 09/12/2026: "tá muito parado numa mesma imagem", "precisa ser um vídeo que as pessoas ficam de boca aberta"): trocar de imagem a cada 3 a 5 s; nenhum gráfico ou figura mais de ~6 s seguidos; alternar gráfico, take de procedimento, textura e Dr. em tela cheia.
+- **Inserts do Dr. fazendo o procedimento** sempre que ele fala da técnica ou do produto em uso (brutos de aula e de live com agulha ou cânula na região; ex.: lábio com Revanesse Kiss, mento com Yvoire Contour). Sem quadro com sangue.
+- **Abertura bonita**: o primeiro quadro é a imagem mais bonita e chamativa do tema (ex.: boca vermelha bem desenhada para produto labial), nunca gráfico ou texto.
+- **Cartões** (`cartao()` em `scripts/fea_artigo_lib.py`): figura de artigo e caixa de produto entram num cartão branco arredondado com sombra sobre gradiente lavanda e etiqueta roxa; a função corta as margens brancas da foto sozinha. Nunca a página crua com linhas do PDF aparecendo.
+- **Gráfico em português no lugar de figura em inglês**: refazer o dado como barras (`fea_grafico_reologia.py`, `FEA_X0` para rótulos longos), citando a fonte no subtítulo.
+
+**Série Pithon avalia: obrigatório**
+- **Caixa do produto** na tela nos primeiros 5 s e de novo quando ele cita o nome (Gabi, 09/12/2026: "cadê? que produto é esse?"). Foto oficial em cartão.
+- **Textura do gel** do próprio produto quando existir (ex.: Yvoire Contour na bandeja e entre os dedos), senão a da pasta de G' correspondente.
+- Insert do Dr. aplicando (ou de procedimento na região de indicação do produto).
+
+**Vídeo de artigo** | fotos e figuras do artigo, página rolando com destaque roxo nos trechos que o Dr. comenta, takes clínicos do tema | `references/projetos-exemplo/FEA-projeto-artigo-palpebra.json` |
 
 ## Padrão visual (não mudar sem pedido)
 
 | Item | Regra |
 |---|---|
 | Formato | 1080x1920, 30 fps, H.264 CRF 18, AAC 192k. Nunca HEVC |
-| Tela dividida | painel de cima de 1000 px; esfumaçado de 820 a 1000 px; o Dr. desce 480 px |
+| Tela dividida | painel de cima de 1000 px; esfumaçado de 820 a 1000 px. **O Dr. fica reduzido** (Gabi, 09/12/2026: "o doutor muito perto, competindo com as imagens"): `dr_escala` 0,68 a 0,72 (padrão 0,72), centralizado, com fundo do próprio quadro desfocado nas laterais; cabeça em y ~1085 (`dr_cabeca_y`). Bruto já aberto (Dr. de corpo inteiro na mesa): `dr_escala` 1,0 |
+| **Velocidade** | **1,1x em todos os vídeos** (Gabi, 09/12/2026: "tá muito devagar"): o render acelera vídeo e voz no final (`atempo`), padrão `velocidade` 1,1. Os tempos do projeto continuam sendo do bruto; `--quadros` usa o tempo antes de acelerar |
+| Movimento | todo insert tem um empurrão lento de 7% (`empurrar` 0,07), nada fica parado |
 | Transição | deslizante de 0,38 s, o painel novo empurra o antigo pela direita |
 | **Título** | **Estilo "nativo"** (escolhido pelo Dr. João em 02/12/2026: a barra dourada com caixas "tem muita cara de edição de inteligência artificial"; referência aprovada: "A dupla que transforma a pele da noite para o dia"): caixas brancas **retas**, coladas uma na outra, texto preto em negrito (Sora Bold 62), **cada linha centralizada**, **sem barra dourada**, bloco **acima da cabeça do Dr.**: a última linha termina no fim do esfumaçado (y 985), sobre a parte de baixo da imagem de cima (Gabi, 02/12/2026: "o título ficou na cara do doutor"; conferir o quadro de 1 s, porque em brutos com o Dr. enquadrado alto o meio da tela cai na testa). Entra e sai com fade curto, como texto de stories. **Linhas equilibradas** (Gabi, 09/12/2026: "grande na primeira, pequeno na segunda, grande na terceira fica feio"): o script redistribui as palavras sozinho (`equilibrar_linhas`): 2 ou 3 linhas de largura parecida, quebra de preferência depois de ":" ou "?", nunca artigo ou preposição no fim da linha, nunca linha do meio mais curta que as outras. Fica ~5 s (`headline_fim` 4,6). Nunca no topo. O estilo antigo (barra dourada deslizando) só volta com `"estilo_titulo": "telejornal"` no projeto, se pedirem |
-| Legenda | padrão FEA (Montserrat Bold 56, contorno preto). **Na tela dividida fica no meio, sobre o esfumaçado** (nunca no rosto do Dr.); em tela cheia, na altura padrão. **Sem legenda enquanto o título está na tela** |
+| Legenda | padrão FEA (Montserrat Bold 56, contorno preto). **Na tela dividida fica no meio, sobre o esfumaçado, acima do cabelo do Dr.** (nunca na cabeça ou no rosto; conferir um quadro de tela dividida antes do render); em tela cheia, na altura padrão. **Sem legenda enquanto o título está na tela** |
 | Título x tela cheia | se a cena vira `cheio` antes do fim do título, o título sai antes (automático), para não passar pelo rosto do Dr. |
 | Produto | foto oficial (pasta do Drive `2. Produtos > REOLOGY MAP > 30. Imagens de produtos` ou site do fabricante), recortada sem fundo (`scripts/fea_recortar_produto.py`), etiqueta roxa `#5B4599` com o nome oficial. **Mostrar todos os produtos que o Dr. cita**: a grade tem o mesmo número que ele fala |
 | Cartão de tratamento | `scripts/fea_cartoes_tratamento.py` (número em círculo roxo, texto Sora azul-escuro) |
@@ -94,7 +107,9 @@ Este estilo foi construído em revisões com a Gabi e a Keila entre outubro e no
 | `scripts/fea_cartoes_tratamento.py` | cartões numerados dos tratamentos e resumo dos 3 |
 | `scripts/fea_recortar_produto.py` | foto de produto sem fundo |
 | `scripts/fea_cartao_foto.py`, `scripts/fea_antes_depois.py` | cartão de foto e quadro de antes e depois |
-| `scripts/fea_artigo_lib.py` | clipes de artigo (rolagem com destaque, figuras, fotos, faixa) |
+| `scripts/fea_artigo_lib.py` | clipes de artigo (rolagem com destaque, figuras, fotos, faixa, cartão de figura ou produto) |
+| `scripts/fea_grafico_reologia.py` | gráfico de barras em português (G', oclusão, comparativos) |
+| `scripts/fea_ilustracao_particulas.py` | ilustração vetorial de morfologia de partículas (sem IA) |
 | `references/exemplos-clipes-artigo/` | scripts reais dos vídeos de artigo já aprovados |
 
 Requisitos: Python 3 com numpy, pillow, scipy, faster-whisper (PyAV entre 12 e 14), ffmpeg com `arnndn` e `libass`, poppler-utils (pdftoppm, pdftotext) para artigos.

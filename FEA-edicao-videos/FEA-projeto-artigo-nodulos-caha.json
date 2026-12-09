@@ -60,57 +60,53 @@
       {
         "ini": 1.06,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_pescoco.mp4",
-        "src": 0.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+        "src": 2,
         "cx": 0.5,
-        "cy": 0.5,
+        "cy": 0.45,
         "zoom": 1.0
       },
       {
-        "ini": 3.6,
+        "ini": 4.2,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_fig1.mp4",
-        "src": 0.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_fig2.mp4",
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
       },
       {
-        "ini": 5.9,
+        "ini": 8.0,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_capsula.mp4",
-        "src": 0.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_capsula.mp4",
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
       },
       {
-        "ini": 9.3,
+        "ini": 13.8,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_capsula_zoom.mp4",
-        "src": 0.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_dispersao.mp4",
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
       },
       {
-        "ini": 13.77,
+        "ini": 17.5,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_dispersao_zoom.mp4",
-        "src": 0.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+        "src": 36,
         "cx": 0.5,
-        "cy": 0.5,
+        "cy": 0.45,
         "zoom": 1.0
       },
       {
-        "ini": 17.9,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 21.85,
+        "ini": 21.9,
         "tipo": "broll",
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/s_titulo.mp4",
-        "src": 0.0,
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
@@ -119,68 +115,86 @@
         "ini": 25.2,
         "tipo": "broll",
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
-        "src": 36.0,
+        "src": 30,
+        "cx": 0.5,
+        "cy": 0.4,
+        "zoom": 1.0
+      },
+      {
+        "ini": 29.3,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
+        "src": 1,
+        "cx": 0.5,
+        "cy": 0.35,
+        "zoom": 1.0
+      },
+      {
+        "ini": 33.0,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 36.6,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_massagem.mp4",
+        "src": 0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 41.0,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+        "src": 58,
         "cx": 0.5,
         "cy": 0.45,
         "zoom": 1.0
       },
       {
-        "ini": 29.31,
+        "ini": 46.8,
         "tipo": "cheio"
       },
       {
-        "ini": 33.0,
+        "ini": 50.5,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
-        "src": 9.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_part.mp4",
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
       },
       {
-        "ini": 36.65,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_fig3.mp4",
-        "src": 0.0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 46.79,
+        "ini": 61.8,
         "tipo": "cheio"
       },
       {
-        "ini": 54.51,
+        "ini": 66.5,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
-        "src": 13.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_part_plla.mp4",
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
       },
       {
-        "ini": 58.6,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 66.51,
+        "ini": 71.9,
         "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
-        "src": 26.0,
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_capsula.mp4",
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
       },
       {
-        "ini": 71.91,
+        "ini": 77.9,
         "tipo": "cheio"
       },
       {
         "ini": 81.19,
         "tipo": "broll",
         "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/s_conclusao.mp4",
-        "src": 0.0,
+        "src": 0,
         "cx": 0.5,
         "cy": 0.5,
         "zoom": 1.0
@@ -189,6 +203,7 @@
         "ini": 86.13,
         "tipo": "cheio"
       }
-    ]
+    ],
+    "dr_escala": 0.68
   }
 }

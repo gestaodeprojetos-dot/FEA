@@ -112,3 +112,54 @@ def video_baixo(nome, arq, ini, dur, cx, cy, frac=0.86):
         f"crop='iw*{frac}':'iw*{frac}*{PH}/{W}':'(iw-iw*{frac})*{cx}':'ih*{cy}-iw*{frac}*{PH}/{W}/2',"
         f"scale={W}:{PH}:flags=lanczos,unsharp=5:5:0.6,fps=30,format=yuv420p",
         "-c:v", "libx264", "-crf", "16", _o(nome, "mp4"))
+
+
+def cartao(nome, im, dur=6, rotulo=None, fonte=None, fundo_img=None):
+    """Figura inteira num cartão branco de cantos arredondados, com sombra, sobre fundo lavanda (ou sobre
+    uma foto desfocada em `fundo_img`), e um selo roxo com o rótulo em cima (Gabi, 09/12/2026: figuras
+    recortadas cruas "ficaram feias, dá uma caprichada"). Zoom lento como as demais."""
+    from PIL import ImageFont
+    w, h = int(W * 1.08), int(PH * 1.08)
+    if fundo_img:
+        bg = Image.open(fundo_img).convert("RGB")
+        s = max(w / bg.width, h / bg.height)
+        bg = bg.resize((round(bg.width * s), round(bg.height * s))).crop((0, 0, w, h))
+        bg = bg.filter(ImageFilter.GaussianBlur(28))
+        bg = Image.blend(bg, Image.new("RGB", (w, h), (40, 30, 70)), 0.45)
+    else:
+        bg = Image.new("RGB", (w, h))
+        dd = ImageDraw.Draw(bg)
+        for y in range(h):                       # lavanda #D0D1E9 -> off-white #F9F9F9
+            f = y / h
+            dd.line([(0, y), (w, y)], fill=tuple(int(a + (b - a) * f) for a, b in zip((208, 209, 233), (249, 249, 249))))
+    from PIL import ImageChops
+    im = im.convert("RGB")
+    caixa = ImageChops.difference(im, Image.new("RGB", im.size, (255, 255, 255))).convert("L").point(lambda v: 255 if v > 18 else 0).getbbox()
+    if caixa:                                    # foto de produto em fundo branco: tira a margem branca
+        m = 12
+        im = im.crop((max(0, caixa[0] - m), max(0, caixa[1] - m), min(im.width, caixa[2] + m), min(im.height, caixa[3] + m)))
+    topo = 150 if rotulo else 70
+    mw, mh = w - 150, h - topo - 80
+    s = min(mw / im.width, mh / im.height)
+    im = im.convert("RGB").resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    im = im.filter(ImageFilter.UnsharpMask(2, 60, 2))
+    pad = 26
+    cw, ch = im.width + 2 * pad, im.height + 2 * pad
+    x0, y0 = (w - cw) // 2, topo + (h - topo - 50 - ch) // 2
+    sombra = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).rounded_rectangle([x0 + 6, y0 + 14, x0 + cw + 6, y0 + ch + 14], 28, fill=(30, 20, 60, 90))
+    sombra = sombra.filter(ImageFilter.GaussianBlur(18))
+    tela = Image.alpha_composite(bg.convert("RGBA"), sombra)
+    card = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(card).rounded_rectangle([x0, y0, x0 + cw, y0 + ch], 28, fill=(255, 255, 255, 255))
+    tela = Image.alpha_composite(tela, card)
+    tela.paste(im, (x0 + pad, y0 + pad))
+    if rotulo:
+        ft = ImageFont.truetype(fonte, 44)
+        d = ImageDraw.Draw(tela)
+        l, t, r, b = d.textbbox((0, 0), rotulo, font=ft)
+        bw, bh = r - l + 64, 78
+        bx, by = (w - bw) // 2, max(30, y0 - bh - 22)
+        d.rounded_rectangle([bx, by, bx + bw, by + bh], bh // 2, fill=ROXO + (255,))
+        d.text((bx + 32 - l, by + (bh - (b - t)) / 2 - t), rotulo, font=ft, fill=(255, 255, 255))
+    _zoom(nome, tela.convert("RGB"), dur)
