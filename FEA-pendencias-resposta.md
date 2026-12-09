@@ -558,3 +558,4 @@
 - 09/12 22h25 · Matheus: links MTB 01/27 enviados; perguntado se crio o doc API inscrições abertas MTB 01/27 (não existe).
 - 09/12 22h35 · Keila: curadoria + apresentação de desempenho da Íris (agente, PDF no Drive) · GERAL-1779 automação pendente enviado · CPX: pronto, nada a fazer ✔ · Gabi: primeira dobra Intercorrências Latam = frase do Brasil traduzida (agente) · Matheus: doc API inscrições abertas MTB 01/27 (agente, base MTB com pitch FEB).
 - 09/12 22h40 · Matheus: doc API inscrições abertas MTB 01/27 enviado para revisão (1dhQYxH6Sz-LrYG4eZp4k9YZBJiEptAgb94Q7eM3XH-Q); depois do ok: link na planilha de disparos (linha 04) e Links úteis (aba COPY); msg 04 BFV no doc API Lembrete a decidir.
+- 09/12 22h45 · GERAL-1780 · datas das tasks de automação dos perpétuos sem data (proposta à Gabi: BR 16/12, PLX Latam 11/12, Olheiras Latam 18/12) · aguardando ok Gabi → ClickUp + aviso Vivi.
