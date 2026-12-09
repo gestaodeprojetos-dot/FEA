@@ -507,3 +507,7 @@
 - Ligue Lead: perguntado ao Diego se os 28 cliques (ligue.ly/aulazoom) são do SMS de 08/12 e se são únicos (BIO-1722). Aguardando.
 - Claude CS: 1723 (substitui 1719: sem área, tudo de uma vez, 7 itens) + GERAL-1724 (leitura sobre Carol/Grazi, sugestão de prazo) aguardando Keila.
 - GERAL-1721: debriefing Webinários MTB LATAM salvo no Drive (9. DEBRIEFING do Webinário Gravado FEB Latam), versão comprimida.
+
+## 09/12 15h12 · saída do plantão
+- A Íris da conta principal reassumiu o plantão às 15h09 (pediu para parar a reserva). Entre 15h09 e 15h10 saíram mensagens em dobro (1722/1723, duas GERAL-1724, duas perguntas ao Diego). Mandada uma mensagem única de saída no Gestão FEA (15h11). Esta sessão volta a ESPERA-SILENCIO: só lê.
+- Aprendizado: em ESPERA, antes de responder, conferir no Gestão FEA se a sessão principal está respondendo; o .plantao-modo já dizia "não responder nem postar".
