@@ -1,351 +1,427 @@
 {
-  "ffmpeg": "/usr/bin/ffmpeg",
-  "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
-  "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
-  "video": {
-    "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/IMG_9969.MOV",
-    "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/a16.json",
-    "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/out/4- Pithon avalia: Yvoire Contour.mp4",
-    "titulo": "Pithon avalia: Yvoire Contour",
-    "headline": [
-      "Pithon avalia:",
-      "Yvoire Contour"
-    ],
-    "headline_fim": 4.6,
-    "manter": [
-      [
-        0.3,
-        192.5,
-        "exato"
-      ]
-    ],
-    "remover_legenda": [],
-    "correcoes": [
-      [
-        "\\bYvoire com Tour\\b",
-        "Yvoire Contour"
-      ],
-      [
-        "\\b(Ivoar|Evoar|Invoar|Ivor) com Tour\\b",
-        "Yvoire Contour"
-      ],
-      [
-        "\\bPiton\\b",
-        "Pithon"
-      ],
-      [
-        "\\b(Ivoar|Evoar|Invoar|Ivor)( com Tour| Contour)?\\b",
-        "Yvoire Contour"
-      ],
-      [
-        "\\bBellotero\\b",
-        "Belotero"
-      ],
-      [
-        "\\bRestylane Define\\b",
-        "Restylane Defyne"
-      ],
-      [
-        "\\bgelinh[ao]s?\\b",
-        "G'"
-      ],
-      [
-        "\\bG'', G''\\b",
-        "G', G''"
-      ],
-      [
-        "\\b[Tt]an ?[Dd]elta\\b",
-        "tan delta"
-      ],
-      [
-        "\\bé o N aqui\\b",
-        "é o η* aqui"
-      ],
-      [
-        "\\bpra\\b",
-        "para"
-      ]
-    ],
-    "fundo_produto": {
-      "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/quadro.png",
-      "crop": [
-        0,
-        0,
-        1080,
-        460
-      ]
-    },
-    "musica": {
-      "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_cat_walk_371.mp3",
-      "ini": 12,
-      "abaixo_da_voz_db": 28,
-      "nivelar": true
-    },
-    "tirar_silencios": {
-      "minimo": 0.18,
-      "folga": 0.06,
-      "limiar_db": 50
-    },
-    "cenas": [
-      {
-        "ini": 0.3,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
-        "src": 110,
-        "cx": 0.48,
-        "cy": 0.62,
-        "zoom": 1.1
-      },
-      {
-        "ini": 3.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/prod/clips/p_yc_caixa.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 6.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_reol.mp4",
-        "src": 22,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 10.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 14.1,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yv_adp.mov",
-        "src": 38,
-        "cx": 0.5,
-        "cy": 0.4,
-        "zoom": 1.0
-      },
-      {
-        "ini": 17.9,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 26.7,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
-        "src": 92,
-        "cx": 0.5,
-        "cy": 0.45,
-        "zoom": 1.0
-      },
-      {
-        "ini": 30.9,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 41.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
-        "src": 30,
-        "cx": 0.48,
-        "cy": 0.62,
-        "zoom": 1.1
-      },
-      {
-        "ini": 46.3,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 51.1,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 66.1,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 71.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_gel.mov",
-        "src": 16,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 76.34,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 82.6,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
-        "src": 104,
-        "cx": 0.48,
-        "cy": 0.62,
-        "zoom": 1.1
-      },
-      {
-        "ini": 88.7,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 92.92,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g2.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 100.4,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
-        "src": 92,
-        "cx": 0.5,
-        "cy": 0.45,
-        "zoom": 1.0
-      },
-      {
-        "ini": 103.6,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g2.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 117.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g3.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 123.7,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_reol.mp4",
-        "src": 40,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 132.8,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 142.9,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
-        "src": 60,
-        "cx": 0.48,
-        "cy": 0.62,
-        "zoom": 1.1
-      },
-      {
-        "ini": 149.32,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 155.5,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 158.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
-        "src": 76,
-        "cx": 0.5,
-        "cy": 0.55,
-        "zoom": 1.0
-      },
-      {
-        "ini": 162.2,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
-        "src": 0,
-        "cx": 0.5,
-        "cy": 0.5,
-        "zoom": 1.0
-      },
-      {
-        "ini": 167.6,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
-        "src": 305,
-        "cx": 0.5,
-        "cy": 0.45,
-        "zoom": 1.0
-      },
-      {
-        "ini": 171.0,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
-        "src": 156,
-        "cx": 0.48,
-        "cy": 0.62,
-        "zoom": 1.1
-      },
-      {
-        "ini": 174.88,
-        "tipo": "cheio"
-      },
-      {
-        "ini": 182.1,
-        "tipo": "broll",
-        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yv_adp.mov",
-        "src": 10,
-        "cx": 0.5,
-        "cy": 0.4,
-        "zoom": 1.0
-      },
-      {
-        "ini": 186.7,
-        "tipo": "cheio"
-      }
-    ],
-    "dr_escala": 0.68
-  }
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+ "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+ "video": {
+  "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/IMG_9969.MOV",
+  "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/a16.json",
+  "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/out/4- Pithon avalia: Yvoire Contour.mp4",
+  "titulo": "Pithon avalia: Yvoire Contour",
+  "headline": [
+   "Pithon avalia:",
+   "Yvoire Contour"
+  ],
+  "headline_fim": 4.6,
+  "manter": [
+   [
+    0.3,
+    192.5,
+    "exato"
+   ]
+  ],
+  "remover_legenda": [],
+  "correcoes": [
+   [
+    "\\bYvoire com Tour\\b",
+    "Yvoire Contour"
+   ],
+   [
+    "\\b(Ivoar|Evoar|Invoar|Ivor) com Tour\\b",
+    "Yvoire Contour"
+   ],
+   [
+    "\\bPiton\\b",
+    "Pithon"
+   ],
+   [
+    "\\b(Ivoar|Evoar|Invoar|Ivor)( com Tour| Contour)?\\b",
+    "Yvoire Contour"
+   ],
+   [
+    "\\bBellotero\\b",
+    "Belotero"
+   ],
+   [
+    "\\bRestylane Define\\b",
+    "Restylane Defyne"
+   ],
+   [
+    "\\bgelinh[ao]s?\\b",
+    "G'"
+   ],
+   [
+    "\\bG'', G''\\b",
+    "G', G''"
+   ],
+   [
+    "\\b[Tt]an ?[Dd]elta\\b",
+    "tan delta"
+   ],
+   [
+    "\\bé o N aqui\\b",
+    "é o η* aqui"
+   ],
+   [
+    "\\bpra\\b",
+    "para"
+   ]
+  ],
+  "fundo_produto": {
+   "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/quadro.png",
+   "crop": [
+    0,
+    0,
+    1080,
+    460
+   ]
+  },
+  "musica": {
+   "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_cat_walk_371.mp3",
+   "ini": 12,
+   "abaixo_da_voz_db": 28,
+   "nivelar": true
+  },
+  "tirar_silencios": {
+   "minimo": 0.18,
+   "folga": 0.06,
+   "limiar_db": 50
+  },
+  "cenas": [
+   {
+    "ini": 0.3,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
+    "src": 110,
+    "cx": 0.48,
+    "cy": 0.62,
+    "zoom": 1.1
+   },
+   {
+    "ini": 2.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/prod/clips/p_yc_caixa.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 6.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_reol.mp4",
+    "src": 22,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 10.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 14.1,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yv_adp.mov",
+    "src": 38,
+    "cx": 0.5,
+    "cy": 0.4,
+    "zoom": 1.0
+   },
+   {
+    "ini": 17.9,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 22.4,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_gel.mov",
+    "src": 24,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 26.7,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
+    "src": 92,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 30.9,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
+    "src": 13,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 35.8,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_reol.mp4",
+    "src": 28,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 41.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
+    "src": 30,
+    "cx": 0.48,
+    "cy": 0.62,
+    "zoom": 1.1
+   },
+   {
+    "ini": 46.3,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 51.1,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
+    "src": 33,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 56.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
+    "src": 36.5,
+    "cx": 0.48,
+    "cy": 0.62,
+    "zoom": 1.1
+   },
+   {
+    "ini": 60.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
+    "src": 42.6,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 66.1,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 71.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_gel.mov",
+    "src": 16,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 76.34,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 82.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
+    "src": 104,
+    "cx": 0.48,
+    "cy": 0.62,
+    "zoom": 1.1
+   },
+   {
+    "ini": 88.7,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 92.92,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g2.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 96.2,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/rneu.mp4",
+    "src": 18,
+    "cx": 0.5,
+    "cy": 0.42,
+    "zoom": 1.0
+   },
+   {
+    "ini": 100.4,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
+    "src": 92,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 103.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g2.mp4",
+    "src": 10.7,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 108.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
+    "src": 15,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 112.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g2.mp4",
+    "src": 19,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 117.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g3.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 123.7,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_reol.mp4",
+    "src": 40,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 132.8,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 137.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/yc_gel.mov",
+    "src": 32,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 142.9,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
+    "src": 60,
+    "cx": 0.48,
+    "cy": 0.62,
+    "zoom": 1.1
+   },
+   {
+    "ini": 149.32,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_g1.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 155.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 158.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/rkiss/b/r0666.MOV",
+    "src": 76,
+    "cx": 0.5,
+    "cy": 0.55,
+    "zoom": 1.0
+   },
+   {
+    "ini": 162.2,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/yvoire/prod/clips/v_radar.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 167.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
+    "src": 305,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 171.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/mento1080.mp4",
+    "src": 156,
+    "cx": 0.48,
+    "cy": 0.62,
+    "zoom": 1.1
+   },
+   {
+    "ini": 174.88,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 178.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/prod/clips/p_yc_caixa.mp4",
+    "src": 1,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 182.1,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 186.7,
+    "tipo": "cheio"
+   }
+  ],
+  "dr_escala": 0.68
+ }
 }
