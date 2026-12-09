@@ -465,3 +465,4 @@
 - [09/12 21h45] Sabrina (privado 21h33) pediu o link das fotos do Elite Experience 12/26. Não achei no Drive (10. ELITE EXPERIENCE 12/26) nem nos grupos. Prometido: confirmar com a gestão amanhã cedo e enviar a ela.
 
 - **GERAL-1674 (09/12 8h20, Gestão FEA):** alerta de atrasadas postado; privados com 🔔 aguardam a Gabi confirmar o que já foi feito (dela, IAutomate, Saar). Lembrar se não responder.
+- **GERAL-1675 (09/12 8h50):** Adri pediu (Gestão Keila 8h46) que tasks "aprovado" não voltem à caixa dela; respondi "vamos verificar com a gestão". Aguardando Keila/Gabi escolher (status aprovado como Done ou exceção). Retornar à Adri no Gestão Keila.
