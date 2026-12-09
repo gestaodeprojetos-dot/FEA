@@ -493,3 +493,8 @@
 - Ligue Lead: reporte de 08/12 (Master Bio) recebido da Lorena às 14h36 e levado ao Gestão FEA (BIO-1715: SMS 8.638 enviados, 7.994 entregues, R$ 561,70; URA 17.276 enviados, 14.233 atendidos, R$ 2.135,45). Resolvido.
 - Claude CS: 1714 (texto final da Keila) enviada à Grazi e à Carol às 14h39. Aguardando a ordem de prioridade dos processos.
 - Vigia reserva caiu 14h31 e voltou 14h38 (jobs recriados).
+
+## 09/12 14h55
+- Ligue Lead: pedidos os cliques no link do SMS de 08/12 (Keila, 14h41). Aguardando; trazer ao Gestão FEA (BIO-1716).
+- Claude CS: Carol ordenou (14h40): 1 CS, 2 Suporte médico, 3 Suporte ao aluno, 4 Qualidade educacional. Rascunho 1717 (acessos Claude e DigiSac administrativo, processos mapeados, planilhas de função e responsabilidade) aguardando ok da Keila.
+- GERAL-1718: Keila perguntou a chave Pix dos alunos; não registrada. Perguntei se consulto a Sabrina.
