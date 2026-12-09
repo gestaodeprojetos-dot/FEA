@@ -269,10 +269,10 @@
    {
     "ini": 70.9,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
-    "src": 660,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/labio/naturais.mp4",
+    "src": 12,
     "cx": 0.5,
-    "cy": 0.42,
+    "cy": 0.5,
     "zoom": 1.0
    },
    {
@@ -323,19 +323,19 @@
    {
     "ini": 95.74,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
-    "src": 620,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/labio/naturais.mp4",
+    "src": 70.2,
     "cx": 0.5,
-    "cy": 0.42,
+    "cy": 0.5,
     "zoom": 1.0
    },
    {
     "ini": 97.9,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
-    "src": 292,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/labio/naturais.mp4",
+    "src": 19.5,
     "cx": 0.5,
-    "cy": 0.42,
+    "cy": 0.5,
     "zoom": 1.0
    },
    {
@@ -386,10 +386,10 @@
    {
     "ini": 127.8,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
-    "src": 385,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/labio/naturais.mp4",
+    "src": 144.0,
     "cx": 0.5,
-    "cy": 0.45,
+    "cy": 0.5,
     "zoom": 1.0
    },
    {
@@ -408,10 +408,19 @@
    {
     "ini": 137.0,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/kiss_live.mp4",
-    "src": 331,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/labio/naturais.mp4",
+    "src": 146.2,
     "cx": 0.5,
-    "cy": 0.35,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 140.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/labio/naturais.mp4",
+    "src": 12.8,
+    "cx": 0.5,
+    "cy": 0.5,
     "zoom": 1.0
    },
    {
