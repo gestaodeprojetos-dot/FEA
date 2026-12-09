@@ -11,3 +11,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 07/12 | Listas de leads dos eventos do último ano (índice) | GERAL-1553 | texto no Gestão FEA; cópia para a pasta da gestão pedida (GERAL-1554), pendente |
 | 07/12 | Aplicações Elite Experience 12/26 | (Web, à Adri) | https://docs.google.com/spreadsheets/d/121Ev2d1eN-0cAJmyajbKkxRZQ62mMs-1ff1fLA6sHdE/edit |
 | 07/12 | Inventário de páginas (ronda semanal) | GERAL-1526 | https://docs.google.com/spreadsheets/d/1Zel6JTdwHAoYunkiA-p_Iq38zCTIV3q4-QfUhyzbb3k/edit |
+| 09/12 | Curadoria de desempenho e desenvolvimento da Íris (PDF, 16 slides) | pedido da Keila, áudio 09/12 | https://drive.google.com/file/d/150OkGUA9ACoY-dYBhvAgZKjqrwdj7DER/view |
