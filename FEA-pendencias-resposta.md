@@ -535,3 +535,5 @@
 - 09/12 20h10 · Hotmart: criar produtos Ebook Olheiras Latam e Ebook Intercorrências Latam (Carol: não existem).
 - 09/12 20h12 · EBOOK INTERCORRÊNCIA BRASIL · checkout R$ 97 (venda 05/12) x página R$ 47: qual vale? · aguardando Keila. Itens 2-4 da revisão excluídos pela Keila.
 - 09/12 20h20 · 1766 e 1767 · rascunhos ao Luca (criar produtos Hotmart Olheiras Latam e Intercorrências Latam) · aguardando ok Keila. GERAL-1768 · faltas (banner checkout e pop-up Intercorrências Latam, áreas de membros, páginas Latam).
+- 09/12 20h22 · CTX GLABELA LATAM · checkout US$ 19 / 2x 9,98 (conferido); página com $29,99: André (task 17th71zd3pu, entrega 10/12, grupo Web). Depois: área de membros (Carol) e liberar Saar.
+- 09/12 20h22 · EBOOK INTERCORRÊNCIA BRASIL · trocando página para R$ 97 (agente, WordPress eb) · depois: liberar estáticos ao Saar.
