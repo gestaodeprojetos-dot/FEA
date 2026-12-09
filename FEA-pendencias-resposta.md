@@ -516,3 +516,4 @@
 ## 09/12 20h10 (reserva assumiu por ausência da principal desde 19h33)
 - GERAL-1782: artes quadradas enviadas à Keila; ela achou feias: amanhã 8h abrir task do Leo (capas quadradas 1080x1080 do Ebook Intercorrências Latam e do Ebook Olheiras Latam), Gabi acompanha, e enviar ao Leo no grupo Artes.
 - GERAL-1783: checkout do [Ebook] Complicaciones en el Relleno con Ácido Hialurónico (Hotmart ID 9204939): sem Hotmart nesta sessão; orientado a pegar em Produtos > Ofertas ou com o Luca.
+- 09/12 20h18 · GERAL-1785: a pedido da Keila (urgente, privado), task 17th71zd45p criada (Leo, capas quadradas Ebook Intercorrências Latam ID 9204939 e Ebook Olheiras Latam ID 9205014, prazo 10/12 9h) e mensagem enviada ao Leo no privado. Lembrete das 8h apagado. Conferir entrega amanhã e passar à Gabi/Keila.
