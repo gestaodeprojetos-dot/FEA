@@ -554,3 +554,4 @@
 - 09/12 22h05 · Matheus revisa os textos traduzidos das páginas Intercorrências Latam amanhã (10/12).
 - 09/12 22h10 · Gabi: primeira dobra da página de vendas Intercorrências Latam com muito texto → enxugar (PR #58) · a fazer. Luca no The Tracker: consultoria gratuita/sessão estratégica (alerta enviado à Keila/Gabi).
 - 09/12 22h15 · GERAL-1777 faltas por perpétuo enviado. Mayara resolvido (foi Valdirene) ✔. Oferta: montar página de vendas Olheiras Latam · aguardando Keila.
+- 09/12 22h20 · GERAL-1778 vendas Elite Mentoring 2026 (43, R$ 254 mil) enviado. CPX: perguntado à Gabi se roda só como upsell. Página de vendas Olheiras Latam: agente montando (PR draft).
