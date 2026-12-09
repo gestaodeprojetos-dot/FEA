@@ -22,6 +22,14 @@
     "remover_legenda": [],
     "correcoes": [
       [
+        "\\bYvoire com Tour\\b",
+        "Yvoire Contour"
+      ],
+      [
+        "\\b(Ivoar|Evoar|Invoar|Ivor) com Tour\\b",
+        "Yvoire Contour"
+      ],
+      [
         "\\bPiton\\b",
         "Pithon"
       ],
