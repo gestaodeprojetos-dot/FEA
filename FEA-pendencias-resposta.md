@@ -534,4 +534,4 @@
 - 09/12 20h10 · EBOOK INTERCORRÊNCIA BRASIL · estáticos: preço (12x 9,68 x R$ 47), urgência falsa, bônus inexistente, paciente identificável · aguardando Keila.
 - 09/12 20h10 · Hotmart: criar produtos Ebook Olheiras Latam e Ebook Intercorrências Latam (Carol: não existem).
 - 09/12 20h12 · EBOOK INTERCORRÊNCIA BRASIL · checkout R$ 97 (venda 05/12) x página R$ 47: qual vale? · aguardando Keila. Itens 2-4 da revisão excluídos pela Keila.
-- 09/12 20h12 · banners/infos Hotmart Ebook Olheiras Latam e Intercorrências Latam para o Luca criar os produtos · agente levantando.
+- 09/12 20h20 · 1766 e 1767 · rascunhos ao Luca (criar produtos Hotmart Olheiras Latam e Intercorrências Latam) · aguardando ok Keila. GERAL-1768 · faltas (banner checkout e pop-up Intercorrências Latam, áreas de membros, páginas Latam).
