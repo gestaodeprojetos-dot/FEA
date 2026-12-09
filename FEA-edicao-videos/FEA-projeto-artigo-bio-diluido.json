@@ -1,0 +1,196 @@
+{
+  "ffmpeg": "/usr/bin/ffmpeg",
+  "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+  "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+  "video": {
+    "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/IMG_9961.MOV",
+    "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/a16.json",
+    "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/out/3- Bioestimulador puro ou diluído: o que diz o artigo.mp4",
+    "titulo": "Bioestimulador puro ou diluído: o que diz o artigo",
+    "headline": [
+      "Bioestimulador puro ou diluído?",
+      "O que diz o artigo"
+    ],
+    "headline_fim": 4.6,
+    "manter": [
+      [
+        0.72,
+        127.3,
+        "exato"
+      ]
+    ],
+    "remover_legenda": [],
+    "correcoes": [
+      [
+        "\\bhidrox?apatita\\b",
+        "hidroxiapatita"
+      ],
+      [
+        "\\bbicho motor\\b",
+        "bioestimulador"
+      ],
+      [
+        "\\bpuro não me estimula\\b",
+        "puro não me estimula"
+      ],
+      [
+        "\\b[aá]ço? ?(alur|lor|lur)[ôo]nico\\b",
+        "ácido hialurônico"
+      ],
+      [
+        "\\b(alur|lor|lur)[ôo]nico\\b",
+        "hialurônico"
+      ],
+      [
+        "\\bcomentar colágeno\\b",
+        "comentar COLÁGENO"
+      ],
+      [
+        "\\b[Cc]omenta colágeno\\b",
+        "Comenta COLÁGENO"
+      ],
+      [
+        "\\bpra\\b",
+        "para"
+      ]
+    ],
+    "fundo_produto": {
+      "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/quadro.png",
+      "crop": [
+        0,
+        0,
+        1080,
+        460
+      ]
+    },
+    "musica": {
+      "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_747.mp3",
+      "ini": 0,
+      "abaixo_da_voz_db": 30,
+      "nivelar": true
+    },
+    "tirar_silencios": {
+      "minimo": 0.18,
+      "folga": 0.06,
+      "limiar_db": 50
+    },
+    "limpar_ruido": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/models/sh.rnnn",
+    "limpar_ruido_forte": true,
+    "cenas": [
+      {
+        "ini": 0.72,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
+        "src": 36.0,
+        "cx": 0.5,
+        "cy": 0.45,
+        "zoom": 1.0
+      },
+      {
+        "ini": 3.6,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/prod/clips/s_titulo.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 11.9,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 12.14,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/prod/clips/v_f6.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 29.96,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 38.4,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
+        "src": 60.0,
+        "cx": 0.5,
+        "cy": 0.45,
+        "zoom": 1.0
+      },
+      {
+        "ini": 43.76,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_capsula.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 50.08,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/v_capsula_zoom.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 58.26,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 64.84,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/prod/clips/v_f7.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 70.5,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/prod/clips/v_f8.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 76.38,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 91.68,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+        "src": 13.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 97.0,
+        "tipo": "cheio"
+      },
+      {
+        "ini": 107.34,
+        "tipo": "broll",
+        "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/biodil/prod/clips/s_resumo.mp4",
+        "src": 0.0,
+        "cx": 0.5,
+        "cy": 0.5,
+        "zoom": 1.0
+      },
+      {
+        "ini": 117.4,
+        "tipo": "cheio"
+      }
+    ]
+  }
+}
