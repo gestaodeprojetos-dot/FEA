@@ -552,6 +552,7 @@
 - 09/12 21h55 · 1775 status perpétuos para o Luca (versão objetiva) · aguardando ok Keila. CPX: perguntado onde está o material. UTM Intercorrências BR: não achada (Keila acha que Saar fez). Sabrina: item 3 (relatório/certificados) é do CS. Mensagem com número errado da Sabrina apagada.
 - 09/12 22h00 · EBOOK INTERCORRÊNCIA LATAM · PR #58 (PR-INTERCORRENCIAS-LATAM-1) prévias enviadas ao André (Web) e à Gabi; textos do design traduzidos enviados ao Matheus (privado) para revisão. Falta: checkout/preço US$ (Luca), grupo alunos (Automação), onboarding Latam sem copy.
 - 09/12 22h05 · Matheus revisa os textos traduzidos das páginas Intercorrências Latam amanhã (10/12).
-- 09/12 22h10 · Gabi: primeira dobra da página de vendas Intercorrências Latam com muito texto → enxugar (PR #58) · a fazer. Luca no The Tracker: consultoria gratuita/sessão estratégica (alerta enviado à Keila/Gabi).
+- 09/12 22h25 · Primeira dobra Intercorrências Latam enxuta (ecff99d), prévia enviada à Gabi. Avisar André: nomes de arquivos CSS/JS do build Brasil mudaram (conteúdo igual). Luca no The Tracker: consultoria gratuita/sessão estratégica (alerta enviado à Keila/Gabi).
 - 09/12 22h15 · GERAL-1777 faltas por perpétuo enviado. Mayara resolvido (foi Valdirene) ✔. Oferta: montar página de vendas Olheiras Latam · aguardando Keila.
 - 09/12 22h20 · GERAL-1778 vendas Elite Mentoring 2026 (43, R$ 254 mil) enviado. CPX: perguntado à Gabi se roda só como upsell. Página de vendas Olheiras Latam: agente montando (PR draft).
+- 09/12 22h25 · Matheus: links MTB 01/27 enviados; perguntado se crio o doc API inscrições abertas MTB 01/27 (não existe).
