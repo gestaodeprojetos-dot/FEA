@@ -477,3 +477,4 @@
 - [RESOLVIDO 09/12 11h18] 1685 enviada à Mayara (ok Keila 11h08); 1688 descartada. Pendente: resposta do certificado CTX à Mayara (Keila vai passar).
 - **09/12 11h55:** ronda por projeto enviada (BIO-1692, MTB-1693, MPL-1694, ELITE-1695, GERAL-1696). ELITE-1695 pergunta se atribui 4 tarefas sem responsável do pós-evento.
 - **09/12 12h10 (GERAL-1697):** executado: Combo reforçado no Web e privado André; 12 tasks MBC/MTB/MPL feitas; 12 tasks para 04-08/01; relatórios MBC criados (Saar 17th71zd1tw cobrado no Tracker; URA/SMS Gabi 17th71zd1tx); páginas MTB/MPL passadas no Web (sexta); UTMs MTB/MPL perguntadas ao Saar.
+- **09/12 12h15:** webhooks Ebook Intercorrências fechados (entregues 07/12). 1700 (Leo, PLX Latam 32 artes, sexta) aguardando ok da Gabi. GERAL-1701 escopo enviado à Gabi. André (Web) detalhado ponto 2 do Combo; valor da FEB e bônus aguardam o Luca.
