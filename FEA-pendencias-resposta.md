@@ -556,3 +556,4 @@
 - 09/12 22h15 · GERAL-1777 faltas por perpétuo enviado. Mayara resolvido (foi Valdirene) ✔. Oferta: montar página de vendas Olheiras Latam · aguardando Keila.
 - 09/12 22h20 · GERAL-1778 vendas Elite Mentoring 2026 (43, R$ 254 mil) enviado. CPX: perguntado à Gabi se roda só como upsell. Página de vendas Olheiras Latam: agente montando (PR draft).
 - 09/12 22h25 · Matheus: links MTB 01/27 enviados; perguntado se crio o doc API inscrições abertas MTB 01/27 (não existe).
+- 09/12 22h35 · Keila: curadoria + apresentação de desempenho da Íris (agente, PDF no Drive) · GERAL-1779 automação pendente enviado · CPX: pronto, nada a fazer ✔ · Gabi: primeira dobra Intercorrências Latam = frase do Brasil traduzida (agente) · Matheus: doc API inscrições abertas MTB 01/27 (agente, base MTB com pitch FEB).
