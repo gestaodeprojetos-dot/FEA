@@ -546,4 +546,4 @@
 - 09/12 21h10 · GERAL-1772 · Mayara: Keila liberou verificar e responder no privado; pedi nome ou número do aluno · aguardando Mayara.
 - 09/12 21h20 · EBOOK INTERCORRÊNCIA LATAM · Gabi pediu organizar e deixar pronto: mapa enviado; páginas sendo criadas (agente, PR draft); travas: produto Hotmart (1767), automação (depende do produto), grupo alunos (Grazi/Carol desde 07/12), banner checkout/pop-up (pergunta à Gabi).
 - 09/12 21h25 · Mayara: possibilidade enviada (Priscila Aguiar Meyer, negócio FEPX 23/11); comprovante não está na Clint · aguardando Mayara.
-- 09/12 21h25 · EBOOK INTERCORRÊNCIA LATAM: doc da automação sendo completado (agente) → enviar à Vivi; banner checkout+pop-up incluídos na task do Leo; preço US$ pendente Luca (trava artes com preço).
+- 09/12 21h35 · EBOOK INTERCORRÊNCIA LATAM: doc automação enviado à Vivi (5 tasks, entrega 11/12); banner checkout+pop-up incluídos na task do Leo; preço US$ pendente Luca (trava artes com preço).
