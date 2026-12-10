@@ -649,3 +649,4 @@
 - 10/12 15h29 · erro: escrevi um @número inventado para a Sabrina no Claude comercial (de novo, como em 08/12); apaguei na hora e reenviei só com o nome. Sabrina continua sem número confirmado: nunca escrever @número para ela.
 - 10/12 15h38 · GERAL-1916/1917 · Keila: planilha links centrais CS e Suporte + o que falta (agente em andamento). Acessos: sem Claude do Suporte e sem DigiSac adm.
 - 10/12 15h50 · Rascunho 1919 atualizado com o link da planilha (GERAL-1920 enviada à Keila) · aguardando ok 1919.
+- 10/12 15h52 · Sabrina (Claude comercial) mandou docx 'Respostas às lacunas do dossiê de prospecção' (valores validados por ela 10/12); falta prints das respostas. A fazer: incorporar no dossiê de prospecção (Drive 4. Comercial) e enviar link à Sabrina. Arquivo: scratchpad/sab/doc.docx.
