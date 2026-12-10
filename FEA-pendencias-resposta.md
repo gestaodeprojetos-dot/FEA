@@ -590,3 +590,4 @@
 - 10/12 11h17 · Gabi: criativos Intercorrências Latam ficam como estão. Próximo: quando PR #58 publicada → status Agendar + rascunho ao Saar (pastas + UTMs).
 - 10/12 11h25 · Olheiras Latam gracias: falta grupo + webhook pesquisa (pedido à Automação 11h25); André perguntou. Intercorrências: GERAL-1841 aguardando ok 29/sem contador.
 - 10/12 11h35 · 1844 rascunho à Grazi (Coordenação): Intercorrências pronto? Brasil/Latam/os dois + entregas que faltam e caminho do lead · aguardando ok Keila (pedido Keila 11h30).
+- 10/12 11h41 · André (privado): gracias Intercorrências Latam conferida e respondida (links ok). Avisar quando prévia da primeira dobra atualizar.
