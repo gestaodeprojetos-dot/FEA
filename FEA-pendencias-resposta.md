@@ -657,3 +657,4 @@
 - 10/12 16h48 · 1932 enviada (número dedicado CS, item 15 da planilha); aguardando Grazi e Carol.
 - 10/12 17h00 · MTB 01/27 captação: 01.2 inserido (16 disparos). Perguntado ao Matheus: 01 para 11h30? emoji 🏾→🏽 no resto do doc?
 - 10/12 16h55 · MTB 01/27 captação: 17 tons 🏾→🏽 trocados (Matheus ok). Perguntado se 01 vai para 11h30. GERAL-1934 Grazi resistiu (atendimento humanizado, sem IA) levado à Keila.
+- 10/12 16h57 · Rascunho 1935 (resposta à Grazi: é processo, não insistência) aguardando ok Keila.
