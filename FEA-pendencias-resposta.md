@@ -577,3 +577,4 @@
 - 10/12 10h55 · Número FEA no grupo alunos Intercorrências Latam: convite deu erro; pedi à Automação adicionar direto (membro).
 - 10/12 10h56 · ERRO: entendi 'número da FEA' como o meu (+55 11 3280-4911); Gabi: é um dos números da FEA do Dr. João. Mensagem à Vivi corrigida; aguardando Gabi o número certo para corrigir o doc da automação e passar à Vivi.
 - 10/12 10h58 · Grupo alunos Intercorrências Latam: número que entra = um dos números da FEA do SendFlow (Gabi); doc da automação corrigido (3 trechos) e Vivi avisada. Aprendizado: em grupo de ALUNOS de perpétuo, não é o número da Íris (+55 11 3280-4911).
+- 10/12 11h · Elite diagnóstico: PR #60 pronta (obrigado único + evento). Falta: revisor (rodando), André publicar, dono do Apps Script colar trecho e nova versão (GERAL-1824 pergunta quem é). Saar avisado da regra do evento.
