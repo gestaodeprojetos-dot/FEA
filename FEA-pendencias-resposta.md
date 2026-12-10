@@ -569,3 +569,4 @@
 - 10/12 10h00 · Matheus confirmou: masterclass-grupo pode mudar; André avisado (pode trocar os dois).
 - 10/12 10h15 · Ebook Intercorrências Latam: checkout US$ pendente (Gabi/Luca copiar na Hotmart, ID 9204939); preencher nos listboss API/e-mail (4 eventos) + Links úteis + página PR #58. GERAL-1812: urgência 'tiempo limitado' no A05, aguardando Gabi para levar à Copy.
 - 10/12 10h25 · André: task Elite NPS criada (17th71zd5jp, vence 11/12). Pendente Luca: páginas do Elite (/b,/c,/d) e data da próxima edição; perguntei ao André se cobro.
+- 10/12 10h22 · GERAL-1814 Saar: diagnóstico Elite Mentoring trava pós-envio + precisa obrigado p/ evento de lead. Agente investigando (PR draft). Depois: retornar ao Saar no The Tracker e à gestão.
