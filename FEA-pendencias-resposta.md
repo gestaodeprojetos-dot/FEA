@@ -585,3 +585,4 @@
 - 10/12 11h10 · GERAL-1827 Intercorrências BR compra aprovada sem teste: cobrado à Vivi. GERAL-1828 calendário da FEA (Elite 18-20/02/27): qual? (Planejamento 2027 só leitura).
 - 10/12 11h15 · Olheiras Latam: checkout nos listboss e PR #59 (d779077). GERAL-1830: pago único x 2x US$9,98 (Gabi). Pendentes: grupo alunos + gracias nos listboss; Automação do Olheiras Latam.
 - 10/12 11h20 · Elite Experience 18-20/02/27 no Planejamento 2027 (fevereiro, CONGRESSO) + agenda Keila. Feito.
+- 10/12 11h15 · GERAL-1835 Keila: ebooks Latam 100% hoje. Aguardando 3 decisões (29/30+contador; pago único x 2x; liberar criativos prontos). Acionar André, Copy, Automação, Carol, Saar.
