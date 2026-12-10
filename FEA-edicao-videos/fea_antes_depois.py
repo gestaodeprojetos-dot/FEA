@@ -28,7 +28,10 @@ projeto.json:
   ],
   "intervalo": 0.35,          # s entre um comentário e o próximo
   "anonimizar": true,
-  "titulo_depois": "Retorno, 15 dias depois"   # opcional, cartela nos 2 s iniciais do depois
+  "titulo_depois": "Retorno, 15 dias depois",  # opcional, cartela nos 2 s iniciais do depois
+  "trilha": true,             # trilha e efeitos sintetizados (fea_trilha.py), sem direito autoral
+  "volume_trilha": 0.9,
+  "comparativo": {"duracao": 3.0, "antes_t": 0.0, "depois_t": 3.5}   # false para tirar o quadro final
 }
 """
 import json
@@ -145,55 +148,119 @@ def montar(cfg, previa=False):
         y += im.height + gap
     a, dps = cfg["antes"], cfg["depois"]
     dur_antes = a.get("duracao") or (a["fim"] - a["inicio"])
-    dur_antes = max(dur_antes, passo * len(coms) + 1.2)
+    dur_antes = max(dur_antes, passo * len(coms) + 1.8)   # cascata + riser
+    dur_depois = dps["fim"] - dps["inicio"]
+    comp = cfg.get("comparativo", {})
+    dur_comp = comp.get("duracao", 3.0) if comp is not False else 0
     scale = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=30"
+    fa = int(dur_antes * 30)
     ins, filt = [], []
     if "imagem" in a:
         ins += ["-loop", "1", "-t", f"{dur_antes}", "-i", a["imagem"]]
-        filt.append(f"[0:v]{scale},trim=0:{dur_antes},setpts=PTS-STARTPTS[a0]")
+        filt.append(f"[0:v]{scale},trim=0:{dur_antes},setpts=PTS-STARTPTS[a00]")
     else:
         # congela o último quadro se o trecho for mais curto que a cascata
         ins += ["-ss", str(a["inicio"]), "-t", str(a["fim"] - a["inicio"]), "-i", a["arquivo"]]
-        filt.append(f"[0:v]{scale},tpad=stop_mode=clone:stop_duration={dur_antes},trim=0:{dur_antes},setpts=PTS-STARTPTS[a0]")
-    ins += ["-ss", str(dps["inicio"]), "-t", str(dps["fim"] - dps["inicio"]), "-i", dps["arquivo"]]
+        filt.append(f"[0:v]{scale},tpad=stop_mode=clone:stop_duration={dur_antes},trim=0:{dur_antes},setpts=PTS-STARTPTS[a00]")
+    # aproximação lenta (8%) durante a tensão; sem mexer em cor nem luz (CFM 2.336, art. 14, II, f)
+    filt.append(f"[a00]zoompan=z='1+0.08*on/{fa}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30[a0]")
+    ins += ["-ss", str(dps["inicio"]), "-t", str(dur_depois), "-i", dps["arquivo"]]
+    base_png = 2
     for p in pngs:
-        ins += ["-i", p]
+        ins += ["-loop", "1", "-t", f"{dur_antes}", "-i", p]
     ultimo = "a0"
+    tempos_pop = []
     for i, (x, yy) in enumerate(pos):
         t0 = 0.25 + i * passo
-        filt.append(f"[{ultimo}][{i + 2}:v]overlay={x}:{yy}:enable='gte(t,{t0:.2f})'[a{i + 1}]")
+        tempos_pop.append(t0)
+        k = base_png + i
+        # cartão entra subindo 40 px e aparecendo em 0,15 s
+        filt.append(f"[{k}:v]format=rgba,fade=t=in:st={t0:.2f}:d=0.15:alpha=1[c{i}]")
+        filt.append(f"[{ultimo}][c{i}]overlay=x={x}:y='{yy}+40*max(0,1-(t-{t0:.2f})/0.15)':"
+                    f"enable='gte(t,{t0:.2f})'[a{i + 1}]")
         ultimo = f"a{i + 1}"
     # clarão: branco nos 0,25 s finais do antes e nos 0,35 s iniciais do depois
-    filt.append(f"[{ultimo}]fade=t=out:st={dur_antes - 0.25:.2f}:d=0.25:color=white[av]")
-    filt.append(f"[1:v]{scale},fade=t=in:st=0:d=0.35:color=white[dv0]")
+    filt.append(f"[{ultimo}]fade=t=out:st={dur_antes - 0.25:.2f}:d=0.25:color=white,setsar=1[av]")
+    # depois: "soco" de aproximação (15% para 0% em 0,4 s) e tremor junto com o boom
+    filt.append(f"[1:v]{scale},zoompan=z='if(lt(on,12),1.15-0.0125*on,1)':x='iw/2-(iw/zoom/2)':"
+                f"y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,scale={W + 48}:{H + 84},"
+                f"crop={W}:{H}:x='24+if(lt(t,0.45),18*sin(t*75)*(1-t/0.45),0)':"
+                f"y='42+if(lt(t,0.45),14*cos(t*90)*(1-t/0.45),0)',"
+                f"fade=t=in:st=0:d=0.35:color=white,setsar=1[dv0]")
     dv = "dv0"
+    prox = base_png + len(pngs)
     if cfg.get("titulo_depois"):
         cp = os.path.join(tmpd, "cartela.png")
         cartela(cfg["titulo_depois"]).save(cp)
-        ins += ["-i", cp]
-        filt.append(f"[dv0][{len(pngs) + 2}:v]overlay=0:0:enable='between(t,0.3,2.3)'[dv1]")
+        ins += ["-loop", "1", "-t", f"{dur_depois}", "-i", cp]
+        filt.append(f"[{prox}:v]format=rgba,fade=t=in:st=0.4:d=0.3:alpha=1,fade=t=out:st=2.4:d=0.4:alpha=1[ct]")
+        filt.append(f"[dv0][ct]overlay=0:0:enable='between(t,0.4,2.8)',setsar=1[dv1]")
         dv = "dv1"
-    # áudio: silêncio no antes (o modelo não tem fala no gancho), original no depois
+        prox += 1
+    # comparativo final: antes em cima, retorno embaixo, quadros sem tratamento
+    segs_v = ["[av]", f"[{dv}]"]
+    if dur_comp:
+        cpng = os.path.join(tmpd, "comparativo.png")
+        comparativo(ff, a, dps, comp, cpng, tmpd)
+        ins += ["-loop", "1", "-t", f"{dur_comp}", "-i", cpng]
+        filt.append(f"[{prox}:v]scale={W}:{H},setsar=1,fps=30,fade=t=in:st=0:d=0.3[cv]")
+        segs_v.append("[cv]")
+        prox += 1
+    total = dur_antes + dur_depois + dur_comp
+    # áudio: voz original só no depois; trilha sintetizada por baixo, abaixando quando o Dr. fala
     filt.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{dur_antes}[sa]")
-    filt.append("[1:a]aresample=48000,aformat=channel_layouts=stereo[da]")
-    filt.append(f"[av][sa][{dv}][da]concat=n=2:v=1:a=1[vo][ao]")
+    filt.append(f"[1:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur={dur_depois + dur_comp}[da]")
+    filt.append("[sa][da]concat=n=2:v=0:a=1,asplit=2[voz][vozsc]")
+    if cfg.get("trilha", True):
+        from fea_trilha import gerar
+        wav = os.path.join(tmpd, "trilha.wav")
+        gerar(wav, dur_antes, dur_depois + dur_comp, tempos_pop)
+        ins += ["-i", wav]
+        filt.append(f"[{prox}:a]volume={cfg.get('volume_trilha', 0.9)}[mus]")
+        filt.append("[mus][vozsc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[musd]")
+        filt.append(f"[voz][musd]amix=inputs=2:normalize=0,alimiter=limit=0.95,atrim=0:{total}[ao]")
+    else:
+        filt.append("[vozsc]anullsink;[voz]anull[ao]")
+    filt.append(f"{''.join(segs_v)}concat=n={len(segs_v)}:v=1:a=0[vo0]")
+    filt.append("[vo0]scale=720:1280[vo]" if previa else "[vo0]null[vo]")
     saida = cfg["saida"]
     if previa:
         saida = saida.replace(".mp4", "-previa.mp4")
     os.makedirs(os.path.dirname(saida) or ".", exist_ok=True)
-    vq = ["-crf", "28", "-preset", "veryfast", "-vf", "scale=720:1280"] if previa else ["-crf", "18", "-preset", "medium"]
+    vq = ["-crf", "28", "-preset", "veryfast"] if previa else ["-crf", "18", "-preset", "medium"]
     cmd = [ff, "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(filt), "-map", "[vo]", "-map", "[ao]",
-           "-c:v", "libx264", "-pix_fmt", "yuv420p", *vq, "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", saida]
-    if previa:
-        # -vf não combina com -filter_complex: aplica a escala no fim do grafo
-        cmd = [x for x in cmd]
-        i = cmd.index("-vf")
-        del cmd[i:i + 2]
-        fc = cmd.index("-filter_complex") + 1
-        cmd[fc] = cmd[fc].replace("[vo][ao]", "[vo0][ao]") + ";[vo0]scale=720:1280[vo]"
+           "-c:v", "libx264", "-pix_fmt", "yuv420p", *vq, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", saida]
     subprocess.run(cmd, check=True)
     return saida
 
+
+def quadro(ff, arquivo, t, destino):
+    subprocess.run([ff, "-y", "-loglevel", "error", "-ss", str(t), "-i", arquivo, "-frames:v", "1", destino], check=True)
+    return Image.open(destino).convert("RGB")
+
+
+def comparativo(ff, a, dps, comp, destino, tmpd):
+    """Antes em cima, retorno embaixo, mesmo recorte e sem nenhum ajuste de imagem."""
+    if "imagem" in a:
+        im_a = Image.open(a["imagem"]).convert("RGB")
+    else:
+        im_a = quadro(ff, a["arquivo"], comp.get("antes_t", a["inicio"]), os.path.join(tmpd, "qa.png"))
+    im_d = quadro(ff, dps["arquivo"], comp.get("depois_t", dps["inicio"] + 1.0), os.path.join(tmpd, "qd.png"))
+    tela = Image.new("RGB", (W, H), (10, 10, 14))
+    meia = H // 2
+    for i, im in enumerate((im_a, im_d)):
+        r = max(W / im.width, meia / im.height)
+        im = im.resize((int(im.width * r + 0.5), int(im.height * r + 0.5)))
+        cx, cy = (im.width - W) // 2, int((im.height - meia) * comp.get("foco_y", 0.35))
+        tela.paste(im.crop((cx, cy, cx + W, cy + meia)), (0, i * meia))
+    d = ImageDraw.Draw(tela)
+    f = ImageFont.truetype(FONTE_TIT, 64)
+    rotulos = (comp.get("rotulo_antes", "Antes"), comp.get("rotulo_depois", "Retorno"))
+    for i, txt in enumerate(rotulos):
+        d.text((48, i * meia + 40), txt, font=f, fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
+    d.rectangle([0, meia - 3, W, meia + 3], fill=(255, 255, 255))
+    tela.save(destino)
+    return destino
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:

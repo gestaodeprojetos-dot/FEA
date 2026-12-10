@@ -165,3 +165,19 @@ Pedido do Dr. João: vídeos de antes e depois que abrem com os comentários de 
 1. **Anonimizar por padrão.** O script oculta parte do @ e troca a foto por um círculo com a inicial. A maioria de quem comentou é médica, dentista ou biomédica, ou seja, público-alvo da FEA. Mostrar nome e foto para rebater em público expõe colegas, o que vai contra a regra FEA de atacar o sistema e nunca a pessoa, e abre espaço para reclamação ética. Para mostrar o @ inteiro: `"anonimizar": false`, só com decisão do Dr. João.
 2. **Não chamar de "hater" no vídeo.** Quem pede o resultado não é hater: é a objeção mais curtida do post (213 curtidas). O enquadramento que converte é "vocês pediram, aqui está", não "olha os haters". Deboche puro ("o mais maluco do Instagram") não entra: amplifica quem só quer provocar.
 3. **Escolher comentários que o resultado responde.** "Cadê o depois?" e "o resultado não compensa o risco" funcionam porque o retorno responde na mesma hora. Comentário que o vídeo não responde vira munição contra.
+
+### 12.1 Versão 2: trilha, efeitos e impacto (10/12/2026)
+
+Pedido da Keila: o vídeo precisava de efeito sonoro e música, algo mais impactante e emocionante. O `fea_antes_depois.py` agora monta:
+
+| Momento | Imagem | Som |
+|---------|--------|-----|
+| Antes | aproximação lenta de 8%, cartões subindo e aparecendo | drone grave crescendo, batida de coração que acelera, "pop" a cada comentário |
+| 1,6 s finais do antes | cascata completa | riser subindo, respiro de silêncio |
+| Virada | clarão branco, "soco" de zoom e tremor | boom grave com cauda |
+| Depois | cartela opcional ("O retorno") | trilha emocional (Lá menor, Fá, Dó, Sol) que abaixa sozinha quando o Dr. fala |
+| Final | comparativo antes em cima, retorno embaixo, mesma expressão | trilha fechando em fade |
+
+A trilha e os efeitos são sintetizados por código (`fea_trilha.py`), sem música de terceiros: não há risco de bloqueio por direito autoral no Instagram, anúncio ou YouTube. Se preferirem um áudio em alta do Instagram, dá para gerar sem trilha (`"trilha": false`) e adicionar a música no app na hora de postar.
+
+Nada altera cor, luz ou nitidez da paciente (só zoom e tremor), para respeitar o art. 14, II, f da CFM 2.336/2023. O quadro comparativo usa quadros sem tratamento.
