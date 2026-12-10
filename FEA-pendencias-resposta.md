@@ -571,3 +571,4 @@
 - 10/12 10h25 · André: task Elite NPS criada (17th71zd5jp, vence 11/12). Pendente Luca: páginas do Elite (/b,/c,/d) e data da próxima edição; perguntei ao André se cobro.
 - 10/12 10h22 · GERAL-1814 Saar: diagnóstico Elite Mentoring trava pós-envio + precisa obrigado p/ evento de lead. Agente investigando (PR draft). Depois: retornar ao Saar no The Tracker e à gestão.
 - 10/12 10h40 · Sabrina (privado): copys da Adri do disparo do comercial Elite Mentoring; enviei 2 candidatos e perguntei qual. Aguardando.
+- 10/12 10h45 · GERAL-1818 Intercorrências Latam estáticos: aguardando Gabi (copy preço US$19, 4 remkt sem preço, fotos 005/067, liberar prontos ao Saar).
