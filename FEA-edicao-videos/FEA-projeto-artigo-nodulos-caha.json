@@ -1,0 +1,233 @@
+{
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+ "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+ "video": {
+  "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/IMG_9963.MOV",
+  "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/a16.json",
+  "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/out/1- Nódulos de bioestimulador: como se formam.mp4",
+  "titulo": "Nódulos de bioestimulador: como se formam",
+  "headline": [
+   "Nódulos de bioestimulador:",
+   "como se formam"
+  ],
+  "headline_fim": 4.6,
+  "manter": [
+   [
+    1.06,
+    59.3,
+    "exato"
+   ],
+   [
+    60.48,
+    90.85,
+    "exato"
+   ]
+  ],
+  "remover_legenda": [],
+  "correcoes": [
+   [
+    "\\bhidrox?apatita\\b",
+    "hidroxiapatita"
+   ],
+   [
+    "\\bcomentar nódulos\\b",
+    "comentar NÓDULOS"
+   ],
+   [
+    "\\bpra\\b",
+    "para"
+   ]
+  ],
+  "fundo_produto": {
+   "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/quadro.png",
+   "crop": [
+    0,
+    0,
+    1080,
+    460
+   ]
+  },
+  "musica": {
+   "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_747.mp3",
+   "ini": 0,
+   "abaixo_da_voz_db": 30,
+   "nivelar": true
+  },
+  "tirar_silencios": {
+   "minimo": 0.18,
+   "folga": 0.06,
+   "limiar_db": 50
+  },
+  "limpar_ruido": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/models/sh.rnnn",
+  "limpar_ruido_forte": true,
+  "cenas": [
+   {
+    "ini": 1.06,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+    "src": 2,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 4.2,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_fig2.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 8.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_capsula.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 13.8,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_dispersao.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 17.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+    "src": 36,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 21.9,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/s_titulo.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 25.2,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
+    "src": 30,
+    "cx": 0.5,
+    "cy": 0.4,
+    "zoom": 1.0
+   },
+   {
+    "ini": 29.3,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/rad_prep.mov",
+    "src": 52.5,
+    "cx": 0.5,
+    "cy": 0.62,
+    "zoom": 1.0
+   },
+   {
+    "ini": 33.0,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 36.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_massagem.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 41.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4718.MOV",
+    "src": 58,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 46.8,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 50.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_part.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 54.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/b/r4714.MOV",
+    "src": 61,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.0
+   },
+   {
+    "ini": 58.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_part.mp4",
+    "src": 7.5,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 61.8,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 66.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_part_plla.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 71.9,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod2/clips/k_capsula.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 77.9,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 81.19,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/nod2/prod/clips/s_conclusao.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 86.13,
+    "tipo": "cheio"
+   }
+  ],
+  "dr_escala": 1.0,
+  "dr_desce": 720
+ }
+}

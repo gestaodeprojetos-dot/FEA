@@ -1,0 +1,220 @@
+{
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+ "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+ "video": {
+  "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/dl/IMG_7929.MOV",
+  "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/tr/IMG_7929.json",
+  "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/out29/6- Ruga profunda na glabela: como tratar.mp4",
+  "titulo": "Ruga profunda na glabela: como tratar",
+  "headline": [
+   "Ruga profunda",
+   "na glabela:",
+   "como tratar"
+  ],
+  "headline_fim": 4.6,
+  "manter": [
+   [
+    0.37,
+    80.75,
+    "exato"
+   ]
+  ],
+  "remover_legenda": [],
+  "correcoes": [
+   [
+    "\\b(lor|alur|lur|hilur|halur)[ôo]nicos\\b",
+    "hialurônicos"
+   ],
+   [
+    "\\b(lor|alur|lur|hilur|halur)[ôo]nico\\b",
+    "hialurônico"
+   ],
+   [
+    "\\bTiamidol\\b",
+    "Thiamidol"
+   ],
+   [
+    "\\bpra\\b",
+    "para"
+   ],
+   [
+    "\\ba colagem\\b",
+    "o colágeno"
+   ],
+   [
+    "\\bcolagem\\b",
+    "colágeno"
+   ],
+   [
+    "\\b(acilurônico|acelerônico|acido hialurônico|ácido lurônico)\\b",
+    "ácido hialurônico"
+   ],
+   [
+    "\\bencoragem\\b",
+    "ancoragem"
+   ],
+   [
+    "\\btendo marcado\\b",
+    "tudo marcado"
+   ],
+   [
+    "\\bna dama propriamente dita\\b",
+    "na derme propriamente dita"
+   ],
+   [
+    "\\bQual que é a tua opinião\\b",
+    "Qual é a sua opinião"
+   ]
+  ],
+  "fundo_produto": {
+   "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/q_IMG_7929.png",
+   "crop": [
+    0,
+    0,
+    1080,
+    460
+   ]
+  },
+  "musica": {
+   "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_cat_walk_371.mp3",
+   "ini": 12,
+   "abaixo_da_voz_db": 28,
+   "nivelar": true
+  },
+  "tirar_silencios": {
+   "minimo": 0.18,
+   "folga": 0.06,
+   "limiar_db": 50
+  },
+  "cenas": [
+   {
+    "ini": 0.37,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_tox.mp4",
+    "src": 3,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 3.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 11.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_pad.mp4",
+    "src": 12,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 14.31,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/p29/t1.png"
+   },
+   {
+    "ini": 17.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_tox.mp4",
+    "src": 10,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 21.3,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_pad.mp4",
+    "src": 35,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 24.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 32.33,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/p29/t2.png"
+   },
+   {
+    "ini": 35.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_fios.mp4",
+    "src": 30,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 38.79,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/p29/t3.png"
+   },
+   {
+    "ini": 42.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_can.mp4",
+    "src": 34,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 45.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 49.2,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_can.mp4",
+    "src": 42,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 52.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 55.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_fios.mp4",
+    "src": 58,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 59.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 67.89,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/p29/t4.png"
+   },
+   {
+    "ini": 74.55,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/p29/t_todos.png"
+   },
+   {
+    "ini": 79.85,
+    "tipo": "cheio"
+   }
+  ],
+  "limpar_ruido": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/models/sh.rnnn",
+  "limpar_ruido_forte": true,
+  "velocidade": 1.2,
+  "dr_escala": 1.0,
+  "dr_desce": 560,
+  "tirar_estalo": true
+ }
+}
