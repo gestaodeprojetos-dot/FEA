@@ -634,3 +634,4 @@
 - 10/12 14h45 · GERAL-1899 Gabi ok: agente ajustando ClickUp perpétuos Latam (datas, criar faltantes, arquivar sobras webinário). 1897 grupo ok.
 - 10/12 14h50 · Vivi (Automações): pesquisa Intercorrências Latam já cai na planilha e banco; falta cair na Clint. Keila: perpétuos também na VK.
 - 10/12 14h55 · GERAL-1900 VK perpétuos: Vivi confirmada, IDs passados, acompanhar. André: docs copy vendas longa/curta Intercorrências Latam enviados.
+- 10/12 15h00 · GERAL-1901 ClickUp perpétuos Latam organizado (64 datadas, 18 criadas, 33 arquivadas). Pendente Gabi: responsável parcelamento/legendas Olheiras, ebook final ES vencida, capas quadradas aprovação.
