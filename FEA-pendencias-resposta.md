@@ -566,3 +566,4 @@
 - 10/12 8h · Elite Experience: pedir as palestras (slides) do Flávio Gonssa, Rodrigo Grossi e Priscilla Toledo a quem operou o telão ou aos palestrantes, para o Luca (GERAL-1793, conta reserva).
 - 10/12 9h50 · GERAL-1803 Elite Mentoring fora da planilha Criativos para Tráfego - Perpétuo (sem permissão de edição); Gabi incluir linha ou dar acesso; materiais na pasta 1. CAPTAÇÃO 1fAVOUQxctxOK5KD6f4S7g5UQW8Zro9l_. Luca quer rodar (The Tracker 8h56).
 - 10/12 10h · André (privado): masterclass-grupo da MTB 01/27 aguarda confirmação do Matheus (privado, 10h) se algum disparo da Master Bio 12/26 ainda usa o link; depois avisar o André. aula-zoom liberado.
+- 10/12 10h00 · Matheus confirmou: masterclass-grupo pode mudar; André avisado (pode trocar os dois).
