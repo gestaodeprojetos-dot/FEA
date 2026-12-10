@@ -144,7 +144,7 @@ Profissional médico-científico, com peso de autoridade clínica. Didático mas
 ## Linha vermelha (nunca fazer)
 
 1. Nunca prometer resultado estético garantido (regulatório CFM/CFO/CFBM).
-2. Nunca usar imagem de paciente sem autorização (TCLE robusto). **Vídeos e imagens que a Keila envia já têm autorização de imagem** (Keila, 09/10/2026): não alertar sobre TCLE nesses arquivos.
+2. Nunca usar imagem de paciente sem autorização (TCLE robusto). **Vídeos e imagens que a Keila envia já têm autorização de imagem** (Keila, 09/10/2026): não alertar sobre TCLE nesses arquivos. Fotos de antes e depois de paciente que já estão no Drive da FEA também podem ser usadas em criativo (Keila, 10/12/2026), sem alerta.
 3. Nunca mencionar marca específica de ácido hialurônico ou toxina sem aprovação.
 4. Nunca minimizar risco de procedimento ("é fácil", "qualquer um faz").
 5. Nunca direcionar conteúdo técnico-cirúrgico para leigo (risco de auto-aplicação).
