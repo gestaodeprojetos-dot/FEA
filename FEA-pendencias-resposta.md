@@ -643,5 +643,5 @@
 - 10/12 14h40 · GERAL-1909 · Gabi decide 1ª dobra Intercorrências Latam (no ar x copy Adri); André espera no Web.
 - 10/12 14h50 · PR #63 (PR-INTERCORRENCIAS-LATAM-2, 1ª dobra copy Adri + título menor) aguardando build da prévia; depois enviar ao André (Web) com prévia + PR.
 - 10/12 15h00 · GERAL-1910 · Olheiras Latam: urgência pedida à Automação (grupo + webhook hoje); depois André publica vendas+gracias.
-- 10/12 15h00 · Rascunho 1911 · resposta à Adri sobre onboarding só Latam · aguardando ok Gabi.
+- 10/12 15h01 · 1911 enviada à Adri (Copy), resolvido.
 - 10/12 15h00 · GERAL-1912 · Keila: quem atualiza o Respondi (André ou Automação)?
