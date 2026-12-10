@@ -623,3 +623,4 @@
 - 10/12 14h05 · André: prévia corta (branch -corta) enviada. GERAL-1885 Olheiras Latam ajustes (títulos caixa alta, imagem, depoimentos ES) - agente. GERAL-1886 onboarding ebooks Latam: docs 1D-eN5nk (Ojeras) e 1ENs0oT9 (Intercurrencias), PR #62; Adri/Matheus revisão até 11/12.
 - 10/12 14h08 · GERAL-1887 doc automação Olheiras Latam (1sCev4sr) enviado à Automação, prazo 11/12; Links úteis A43.
 - 10/12 14h12 · Gabi aprovou onboarding (1886); Olheiras sem grupo até Automação. Automação: esclarecido doc = mesmo pedido.
+- 10/12 14h15 · Intercorrências Latam 12 links Saar: Luca recebeu 5, Links úteis A26:B38. André: ajuste de design com controle visual = Claude Design (não por mim). GERAL-1889 planilha tráfego: 4 pontos, aguardando ok Gabi (incluir Intercorrências BR; Olheiras Latam Em produção).
