@@ -597,3 +597,4 @@
 - 10/12 12h12 · GERAL-1853 Luca: links traqueados PLX BR enviados; Intercorrências BR sem UTMs (task 86akb8rye a fazer) · Saar cobrado no Tracker · aguardando canal do Luca e UTMs do Saar. GERAL-1851 briefing Desafio presencial: agente adaptando.
 - 10/12 12h14 · Luca: PLX Latam links enviados (Gabi 'manda dos dois'). Pendente: links traqueados Intercorrências BR (Saar) e Latam (após PR #58 no ar) para o Luca.
 - 10/12 12h17 · 1844b (Grazi, Coordenação) versão com espaço aguardando ok Keila. Saar: Intercorrências BR só 5 links (bio, manychat, live, stories, canal).
+- 10/12 12h20 · GERAL-1857 Intercorrências Latam: copy Adri + contador (commits 312a439, 9512ae6); 29 confirmado; aguardando Gabi: primeira dobra (BR x Adri) e 2º contador. Depois: Adri confere prévia, André publica.
