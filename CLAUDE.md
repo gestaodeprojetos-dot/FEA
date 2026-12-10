@@ -70,6 +70,7 @@ Nome de skill não aceita maiúscula nem espaço, então ali o prefixo vai minú
 - Toda entrega de conteúdo (relatório, planejamento, análise) deve ter também versão HTML interativa quando fizer sentido para apresentação a terceiros (equipe, cliente).
 - Após alteração em página ou LP que vai para o ar: verificar FTP, URL pública, headers de cache, limpar cache CDN se necessário e testar link de CTA, antes de avisar que "está no ar".
 - **Blindar a operação contra erros**: antes de qualquer ação que mexe em serviço ativo (API, webhook, conta, deploy em produção), mapear o estado atual, avaliar risco de quebrar algo funcionando, confirmar com a Keila se a ação afeta serviço ativo e ter plano de rollback. Nunca registrar ou desregistrar contas, números e pixels sem confirmar.
+- **Sem anotação em planilha nem em doc de copy da equipe** (Keila, 09/12/2026): ao preencher planilha (criativos para tráfego, links úteis, backlog) ou documento de copy e legenda, escrever só o dado que a coluna ou o campo pede, no padrão das linhas que já existem. Exemplo: na coluna Fase, só "Vendas" ou "Remarketing de vendas"; na coluna de criativos, só o nome da pasta com o link. Nada de observação, explicação, contagem de arquivos, data de ajuste, "pendente (fulano)", "ainda não publicada", "usar estes" ou prefixo como "Checkout:". Também não criar bloco de campanha que não pertence àquela planilha. Observação e status vão na resposta para a Keila ou no ClickUp, nunca dentro do material do time.
 
 ## Multi-cliente
 
@@ -143,7 +144,7 @@ Profissional médico-científico, com peso de autoridade clínica. Didático mas
 ## Linha vermelha (nunca fazer)
 
 1. Nunca prometer resultado estético garantido (regulatório CFM/CFO/CFBM).
-2. Nunca usar imagem de paciente sem autorização (TCLE robusto). **Vídeos e imagens que a Keila envia já têm autorização de imagem** (Keila, 09/10/2026): não alertar sobre TCLE nesses arquivos.
+2. Nunca usar imagem de paciente sem autorização (TCLE robusto). **Vídeos e imagens que a Keila envia já têm autorização de imagem** (Keila, 09/10/2026): não alertar sobre TCLE nesses arquivos. Fotos de antes e depois de paciente que já estão no Drive da FEA também podem ser usadas em criativo (Keila, 10/12/2026), sem alerta.
 3. Nunca mencionar marca específica de ácido hialurônico ou toxina sem aprovação.
 4. Nunca minimizar risco de procedimento ("é fácil", "qualquer um faz").
 5. Nunca direcionar conteúdo técnico-cirúrgico para leigo (risco de auto-aplicação).
