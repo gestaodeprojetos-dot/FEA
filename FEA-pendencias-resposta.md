@@ -610,3 +610,4 @@
 - 10/12 13h20 · GERAL-1866 Gabi: capas/artes área de membros Olheiras BR e Intercorrências BR (agente buscando). Saar: avisar quando Elite Mentoring diagnóstico (PR #60 + Apps Script) estiver ok.
 - 10/12 13h28 · GERAL-1867 artes área de membros Olheiras/Intercorrências BR enviadas à Gabi (falta capa quadrada, thumbs, trilha Intercorrências). GERAL-1868 alerta client_secret json na pasta Ebook - Intercorrências.
 - 10/12 13h22 · GERAL-1870 compra real teste Intercorrências Latam: quem faz? (Gabi). Vivi: pedi print do teste por tag.
+- 10/12 13h30 · GERAL-1871 áreas de membros Latam: links nas Links úteis (Intercorrências A17, Olheiras B25); agente: copys com link + onboarding pages (PR draft).
