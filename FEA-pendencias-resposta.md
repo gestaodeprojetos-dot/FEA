@@ -686,3 +686,4 @@
 - 10/12 20h13 · Carol: banner Intercorrências trocado, capa ok, banner Olheiras igual (responde 1879/1881). Agradecido; comentado ClickUp. Falta print para conferir.
 - 10/12 20h35 · GERAL-1952 · Adri entregou copy 20 criativos Olheiras BR (doc 1eYJTmq...); agradecida; comentado task Leo 86akb8nr7. Aguardando Gabi: recorrência semanal (tela) e prazo do Leo.
 - 10/12 20h52 · Matheus (privado): aprovou as 16 WPP captação MTB 01/27, pediu revisão. Recebido enviado; agente revisando; retornar a ele.
+- 10/12 21h00 · MTB 01/27 WPP: revisão ok enviada ao Matheus (privado); perguntado se limpo aviso EM REVISÃO, marca-texto vazio e espaço duplo nos títulos 03-07. Link mtb-wpp não testável por terminal (406): conferir no navegador antes de agendar.
