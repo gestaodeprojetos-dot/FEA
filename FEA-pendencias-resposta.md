@@ -664,3 +664,4 @@
 - 10/12 17h13 · MTB 01.2: sem opção de 1º dia nos MTB 2026; 3 opções de outros dias enviadas ao Matheus ou inédito. Aguardando.
 - 10/12 17h10 · MTB 01.2 → opção 3 'Os segredos da toxina...' (recomendei, Matheus aceitou usar uma; agente inserindo). GERAL-1939: Grazi pede e-mail para cadastrar como analista (DigiSac?), perguntado à Keila.
 - 10/12 17h15 · MTB 01.2 trocado (Os segredos da toxina...). Aguardando Matheus: título e-mail 06, gancho API, emoji e-mail/API.
+- 10/12 17h12 · Matheus: 01.2→02 renumerar até 16; trocar 11 de lugar (longe do 13); 10 repetida vira inédita (perguntei se uso opção 1 ou 2). Agente reorganizando. Rascunho 1940 (Grazi: login não chegou à Keila; qual ferramenta do e-mail de analista) aguardando ok.
