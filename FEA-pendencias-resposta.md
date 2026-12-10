@@ -672,3 +672,4 @@
 - 10/12 17h33 · GERAL-1943 · Carol expôs login/senha DigiSac (conta suporte@) no grupo Claude CS; não guardado nem usado; perguntado à Keila (usuário próprio + troca de senha; uso só com autorização).
 - 10/12 17h39 · MTB e-mail: Matheus ok 1 (variar 02/03), 5 (conferir promessa com página), 8 (🏽); recusou 2,3,4,7,9; item 6 explicado, aguardando. Agente aplicando.
 - 10/12 17h45 · MTB 01/27 e-mail: 1, 6, 8 aplicados (antigo embaixo); 5 mantido (página promete igual). Aguardando revisão final do Matheus (WPP + e-mail).
+- 10/12 17h49 · GERAL-1944 · Grazi entregou doc Funções e Responsabilidades CS (1APninApntCdqSfAT6B58QUlZirwTFG_7AnrmDJMjHQI); perguntado à Keila se atualizo planilha.
