@@ -535,7 +535,10 @@ def main():
             for w in seg["words"]:
                 for (a0, b0), (a1, b1) in zip(manter, manter[1:]):
                     if a1 - b0 < 0.6 and b0 <= (w["s"] + w["e"]) / 2 < a1:   # só respiro, não corte de edição
-                        if w["s"] < b0:
+                        # palavra que termina depois da pausa é falada depois dela (o Whisper puxa o
+                        # início para antes do respiro): vai para depois do corte, senão some da
+                        # legenda ("para", "produtos", "Pode"; Swift e Ammi, 10/12/2026)
+                        if w["s"] < b0 and w["e"] <= a1:
                             w["e"] = b0 - 0.01
                         else:
                             w["s"], w["e"] = a1 + 0.01, max(w["e"], a1 + 0.2)

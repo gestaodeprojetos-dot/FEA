@@ -13,7 +13,7 @@ f_t = ImageFont.truetype(f"{FT}/Sora-700.ttf", 64); f_s = ImageFont.truetype(f"{
 f_n = ImageFont.truetype(f"{FT}/Sora-700.ttf", 52); f_l = ImageFont.truetype(f"{FT}/Montserrat-Bold.ttf", 36)
 d.text((W / 2, 120), tit, font=f_t, fill=AZUL, anchor="mm"); d.text((W / 2, 185), sub, font=f_s, fill=(110, 110, 130), anchor="mm")
 x0, x1, y = int(os.environ.get("FEA_X0", 400)), W - int(os.environ.get("FEA_MD", 150)), 280
-vmax = max(v for _, v in dados); h = 150
+vmax = max(v for _, v in dados); h = int(os.environ.get("FEA_H", 150))   # 5 barras: FEA_H=130
 for i, (nome, v) in enumerate(dados):
     yc = y + i * (h + 30)
     cor = ROXO if i == 0 else CINZA

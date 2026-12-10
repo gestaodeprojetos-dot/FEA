@@ -69,6 +69,14 @@
    [
     "\\bpra\\b",
     "para"
+   ],
+   [
+    "\\bnasloabial\\b",
+    "nasolabial"
+   ],
+   [
+    "\\bammi\\b",
+    "Ammi"
    ]
   ],
   "fundo_produto": {
