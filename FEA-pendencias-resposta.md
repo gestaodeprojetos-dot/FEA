@@ -655,4 +655,4 @@
 - 10/12 16h40 · 1927 enviada à Grazi (Claude CS); aguardando retorno (DigiSac adm, cargo e função, caixa suporte@, docs médicos). André (16h26): Intercorrências longa/curta subindo pelo Claude Code dele; Olheiras vendas ok, publica depois; gracias aguarda grupo.
 - 10/12 16h35 · GERAL-1929 · Gabi pediu backlog ClickUp do CPX Brasil e Latam; perguntei data alvo (default 14/12 a 24/12). Criar no padrão do Perpétuo CTX Glabela Latam.
 - 10/12 16h48 · 1932 enviada (número dedicado CS, item 15 da planilha); aguardando Grazi e Carol.
-- 10/12 16h51 · Matheus (privado): MTB 01/27 captação precisa de 16 disparos; achar o que falta nos MTB anteriores e incluir como 01.2 (agente em andamento). Doc 1x-3fvvEqo8GNHQKV7k_WNIXlw7At2hjOvSU2KGToq98.
+- 10/12 17h00 · MTB 01/27 captação: 01.2 inserido (16 disparos). Perguntado ao Matheus: 01 para 11h30? emoji 🏾→🏽 no resto do doc?
