@@ -629,3 +629,4 @@
 - 10/12 14h28 · GERAL-1893 Olheiras Latam prévia (edeb085, revisor 93): títulos normais, imagem nítida; decisão depoimentos (1 manter /2 Leo /3 Grazi) aguardando Gabi.
 - 10/12 14h30 · GERAL-1894 retorno Automação Intercorrências Latam conferido; pergunta número no grupo (3280-4911 x número SendFlow).
 - 10/12 14h33 · GERAL-1895 status automação perpétuos + Olheiras Latam enviado à Keila.
+- 10/12 14h36 · GERAL-1896 Olheiras Latam topo = só capa (agente). Auditoria ClickUp perpétuos Latam (agente). Regra perpétuo 100% processo no CLAUDE.md.
