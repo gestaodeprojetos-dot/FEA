@@ -671,3 +671,4 @@
 - 10/12 17h30 · MTB WPP ajustes aplicados; parecer do e-mail (9 pontos) enviado ao Matheus; aguardando ok para aplicar.
 - 10/12 17h33 · GERAL-1943 · Carol expôs login/senha DigiSac (conta suporte@) no grupo Claude CS; não guardado nem usado; perguntado à Keila (usuário próprio + troca de senha; uso só com autorização).
 - 10/12 17h39 · MTB e-mail: Matheus ok 1 (variar 02/03), 5 (conferir promessa com página), 8 (🏽); recusou 2,3,4,7,9; item 6 explicado, aguardando. Agente aplicando.
+- 10/12 17h45 · MTB 01/27 e-mail: 1, 6, 8 aplicados (antigo embaixo); 5 mantido (página promete igual). Aguardando revisão final do Matheus (WPP + e-mail).
