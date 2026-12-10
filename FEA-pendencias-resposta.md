@@ -645,3 +645,4 @@
 - 10/12 15h00 · GERAL-1910 · Olheiras Latam: urgência pedida à Automação (grupo + webhook hoje); depois André publica vendas+gracias.
 - 10/12 15h01 · 1911 enviada à Adri (Copy), resolvido.
 - 10/12 15h00 · GERAL-1912 · Keila: quem atualiza o Respondi (André ou Automação)?
+- 10/12 15h12 · GERAL-1915 · pedi à Keila a mensagem citada pela Vivi (grupo/webhook Olheiras Latam); webhook não está em ClickUp/doc/planilha.
