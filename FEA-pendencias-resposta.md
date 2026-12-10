@@ -673,3 +673,4 @@
 - 10/12 17h39 · MTB e-mail: Matheus ok 1 (variar 02/03), 5 (conferir promessa com página), 8 (🏽); recusou 2,3,4,7,9; item 6 explicado, aguardando. Agente aplicando.
 - 10/12 17h45 · MTB 01/27 e-mail: 1, 6, 8 aplicados (antigo embaixo); 5 mantido (página promete igual). Aguardando revisão final do Matheus (WPP + e-mail).
 - 10/12 17h49 · GERAL-1944 · Grazi entregou doc Funções e Responsabilidades CS (1APninApntCdqSfAT6B58QUlZirwTFG_7AnrmDJMjHQI); perguntado à Keila se atualizo planilha.
+- 10/12 18h09 · GERAL-1945 · Luca (Web) quer oferecer raio-x de Marketing na próxima aula do Elite Experience; marcou Keila e André. Acompanhar o pedido completo.
