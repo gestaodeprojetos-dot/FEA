@@ -663,3 +663,4 @@
 - 10/12 17h10 · MTB 01/27 e-mail e API sem oferta; 01 às 11h30. Perguntado ao Matheus: título e-mail 06, gancho API, emoji 🏾→🏽 em e-mail/API. 01.2 em busca (agente). GERAL-1938: login Carol não confirmado, perguntado à Keila.
 - 10/12 17h13 · MTB 01.2: sem opção de 1º dia nos MTB 2026; 3 opções de outros dias enviadas ao Matheus ou inédito. Aguardando.
 - 10/12 17h10 · MTB 01.2 → opção 3 'Os segredos da toxina...' (recomendei, Matheus aceitou usar uma; agente inserindo). GERAL-1939: Grazi pede e-mail para cadastrar como analista (DigiSac?), perguntado à Keila.
+- 10/12 17h15 · MTB 01.2 trocado (Os segredos da toxina...). Aguardando Matheus: título e-mail 06, gancho API, emoji e-mail/API.
