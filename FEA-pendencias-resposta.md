@@ -582,3 +582,4 @@
 - 10/12 11h05 · PR #60 Elite diagnóstico: revisor 96/100, enviada ao André no Web (prioridade) + pergunta se tem acesso ao Apps Script.
 - 10/12 11h10 · PR #58: checkout+preço+grupo (commits 50a85ec, 0ca45a8, 7568fe2), revisor 95; enviada ao André para revisar/publicar. Pendentes Gabi: 29/30 e contador; Copy espanhol.
 - 10/12 11h05 · Elite Experience próxima edição 18-20/02/2027 (Luca). Registrado na task 17th71zd5jp, avisado André. GERAL-1825: perguntar à Vivi compra de teste Intercorrências Latam? aguardando Gabi.
+- 10/12 11h10 · GERAL-1827 Intercorrências BR compra aprovada sem teste: cobrado à Vivi. GERAL-1828 calendário da FEA (Elite 18-20/02/27): qual? (Planejamento 2027 só leitura).
