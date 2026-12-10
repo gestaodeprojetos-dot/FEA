@@ -618,3 +618,4 @@
 - 10/12 13h47 · GERAL-1876 Carol: áreas de membros ebooks Latam prontas. Intercorrências Latam só falta compra de teste (1870).
 - 10/12 13h50 · GERAL-1877 status ebooks Latam à Gabi. 1879 rascunho Carol (artes área membros fora do aprovado) aguardando ok Keila; pedi print Olheiras (1878).
 - 10/12 13h52 · 1879 enviada à Carol ✅; aguardando prints das áreas de membros ajustadas.
+- 10/12 13h55 · GERAL-1881 revisão artes área de membros (Olheiras Latam + perpétuos de ontem): sem acesso às imagens da Hotmart; pedi prints ou Carol confere com lista; agente levantando artes aprovadas.
