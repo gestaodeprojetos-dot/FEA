@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEA: Reels de retorno com recapitulação</title>
+<meta name="claude:search" content="Guia interno de um formato de vídeo vertical que junta o dia do procedimento e o resultado do retorno no mesmo Reels. Mostra o diagnóstico dos comentários, a linha do tempo de edição em sete blocos, regras de captação, checklist de conformidade e fluxo da equipe. Visual roxo e lavanda, estilo ficha clínica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clínico, sóbrio, de par profissional para par profissional
+   IDEA: ficha de caso clínico que liga o D0 ao retorno
+   PICTURE: régua do tempo do Reels, blocos proporcionais aos segundos, D0 em roxo e retorno em azul
+   COLOUR and TYPE: roxo #5B4599, azul-violeta #3846BB, lavanda #D0D1E9, vermelho só no crítico; Sora + Montserrat
+   LAYOUT: faixa de abertura roxa com a régua, depois seções em coluna única com tabelas de header roxo */
+:root{color-scheme:light dark;--bg:light-dark(#F9F9F9,#15122a);--card:light-dark(#fff,#1f1a3d);--ink:light-dark(#1d1a2b,#ecebf6);--mute:light-dark(#5d5a6e,#b4b2c9);--line:light-dark(#E9E9E9,#332c5c);--roxo:#5B4599;--azul:#3846BB;--lav:light-dark(#D0D1E9,#2c2752);--red:light-dark(#BB3838,#e07a7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Montserrat,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(30px,4.6vw,48px);font-weight:800}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:700;color:var(--roxo)}
+:root[data-theme=dark] h2{color:#b9a9f0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) h2{color:#b9a9f0}}
+h3{font-size:18px;font-weight:700}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:linear-gradient(135deg,#5B4599,#3846BB);color:#fff}
+.hero p{max-width:66ch;color:#e7e4fb;font-size:17px}
+.meta{font-size:13px;color:#cfc9f5;margin-bottom:14px}
+.ruler{margin-top:28px;background:rgba(255,255,255,.08);border-radius:12px;padding:18px}
+.bar{display:flex;gap:3px;height:96px}
+.seg{min-width:64px;border-radius:8px;padding:8px;display:flex;flex-direction:column;justify-content:space-between;font-size:12px;line-height:1.25;overflow:hidden;transition:transform .3s}
+.seg b{font-family:Sora,sans-serif;font-size:13px}
+.d0{background:#fff;color:#3b2d6a}.cut{background:#D0D1E9;color:#3b2d6a}.ret{background:#1e2680;color:#fff;border:1px solid #8f97ff}
+.seg:hover{transform:translateY(-3px)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:13px;color:#e7e4fb}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+nav.scroll{display:flex;gap:8px;padding:12px max(5vw,16px);background:var(--card);border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{flex:none;color:var(--azul);text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px;background:var(--lav)}
+:root[data-theme=dark] nav a{color:#c8ccff}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+.scroll{overflow-x:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.quote{background:var(--lav);border-radius:12px;padding:18px 20px;font-size:17px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
+th{background:var(--roxo);color:#fff;text-align:left;font-weight:600;padding:10px 12px}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.meter{height:10px;background:var(--lav);border-radius:99px;margin-top:6px}.meter span{display:block;height:100%;border-radius:99px;background:var(--azul)}
+.alert{border-left:4px solid var(--red);background:var(--card);border-radius:8px;padding:14px 16px}
+.alert b{color:var(--red)}
+ul.check{list-style:none;padding:0;margin:0}ul.check li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+ul.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--roxo);flex:none}
+.reply{position:relative}
+button{font:600 14px Montserrat,sans-serif;background:var(--roxo);color:#fff;border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8f97ff;outline-offset:2px}
+.small{font-size:13px;color:var(--mute)}
+@media(max-width:600px){.seg{min-width:0}.bar{flex-direction:column;height:auto}.seg{flex:none!important;min-height:44px;flex-direction:row;align-items:center;gap:10px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600;white-space:normal}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){.seg{transition:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+<div class="meta">FEA · Edição de vídeo · versão 1.0 · 09/12/2026</div>
+<h1>Todo retorno vira prova: procedimento e resultado no mesmo Reels</h1>
+<p>Formato proposto pelo Dr. João em 03/12: quando a paciente volta, a edição busca o vídeo do dia do procedimento e monta a recapitulação com o resultado do retorno. É a resposta direta ao comentário mais curtido do post, "Posta os resultados dessas aplicações" (213 curtidas).</p>
+<div class="ruler" aria-label="Linha do tempo do Reels de 75 segundos">
+<div class="bar" id="bar"></div>
+<div class="legend"><span><i style="background:#fff"></i>material do D0</span><span><i style="background:#D0D1E9"></i>cartela de edição</span><span><i style="background:#1e2680;border:1px solid #8f97ff"></i>material do retorno</span><span>Duração alvo: 45 a 90 s</span></div>
+</div>
+</div></header>
+
+<nav class="scroll" aria-label="Seções"><a href="#comentarios">Comentários</a><a href="#roteiro">Roteiro</a><a href="#ajustes">Ajustes</a><a href="#compliance">Compliance</a><a href="#captacao">Captação</a><a href="#fluxo">Fluxo</a><a href="#respostas">Respostas</a><a href="#checklist">Checklist</a><a href="#pendencias">Pendências</a></nav>
+
+<main>
+<section class="band" id="comentarios"><div class="wrap">
+<h2>O vazio do "depois" custa autoridade em dois públicos</h2>
+<p>Os prints mostram 23 comentários de terceiros. A maioria pede o resultado de forma legítima; os profissionais críticos usam a ausência dele para dizer que a técnica é arriscada. Os dois problemas têm a mesma solução.</p>
+<div class="grid" id="temas"></div>
+<p class="small" style="margin-top:12px">Contagem feita nos prints enviados em 03/12; curtidas no momento do print.</p>
+</div></section>
+
+<section class="band" id="roteiro" style="background:var(--card)"><div class="wrap">
+<h2>Roteiro em 7 blocos</h2>
+<p>Mesmo padrão visual dos Reels de procedimento: 1080x1920, Montserrat, título nos 3 primeiros segundos, legenda Bold 56 px. A regra que sustenta tudo: o bloco 5 repete as mesmas expressões do bloco 2.</p>
+<table class="stack"><thead><tr><th>Bloco</th><th>Tempo</th><th>Conteúdo</th><th>Material</th></tr></thead><tbody id="tb-roteiro"></tbody></table>
+</div></section>
+
+<section class="band" id="ajustes"><div class="wrap">
+<h2>Dois ajustes para a ideia funcionar com público técnico</h2>
+<div class="grid">
+<div class="card"><h3>Não mostrar só os casos que deram certo</h3><p>A Resolução CFM 2.336/2023 (art. 14, II, b) pede que o antes e depois venha em conjunto com evoluções satisfatórias, insatisfatórias e complicações. E a curadoria só de sucesso alimenta o "vai ver deu ruim". Proposta: a cada 4 ou 5 recaps, 1 retorno com ajuste ou evolução parcial, mostrando o manejo. É o diferencial da FEA virando conteúdo.</p></div>
+<div class="card"><h3>Resultado ancorado em segurança</h3><p>Fala e legenda ligadas a função: simetria preservada, sem queda de pálpebra, expressão natural. Nunca "ficou perfeita" ou promessa estética. É isso que responde ao "o resultado não compensa o risco" dos pares.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="compliance" style="background:var(--card)"><div class="wrap">
+<h2>Compliance: o que o art. 14 da CFM 2.336/2023 exige</h2>
+<p>Texto conferido no PDF oficial do CFM. A palavra final é do Dr. João ou do jurídico.</p>
+<table class="stack"><thead><tr><th>Exigência</th><th>Como aplicar no recap</th></tr></thead><tbody id="tb-comp"></tbody></table>
+<div class="alert" style="margin-top:16px"><b>Ponto em aberto:</b> o inciso II, e, veda imagens de procedimento que identifiquem o paciente. Os vídeos atuais já mostram o rosto inteiro durante a aplicação. É decisão de política editorial, para levar ao Dr. João.</div>
+</div></section>
+
+<section class="band" id="captacao"><div class="wrap">
+<h2>Captação: cerca de 1 minuto a mais por paciente</h2>
+<div class="grid" id="capt"></div>
+</div></section>
+
+<section class="band" id="fluxo" style="background:var(--card)"><div class="wrap">
+<h2>Fluxo da equipe, cerca de 1h30 por recap</h2>
+<table class="stack"><thead><tr><th>Etapa</th><th>Responsável</th><th>Tempo</th></tr></thead><tbody id="tb-fluxo"></tbody></table>
+<p class="small">Se o material do D0 não for encontrado: publicar o retorno simples com cartela "planejamento no vídeo anterior".</p>
+</div></section>
+
+<section class="band" id="respostas"><div class="wrap">
+<h2>Respostas aos comentários, depois que o recap estiver no ar</h2>
+<div class="grid" id="resp"></div>
+<p class="small">Dados clínicos da segunda resposta: confirmar com o Dr. João caso a caso. Não responder aos deboches.</p>
+</div></section>
+
+<section class="band" id="checklist" style="background:var(--card)"><div class="wrap">
+<h2>Checklist do editor</h2>
+<ul class="check" id="chk"></ul>
+<p class="small">As marcações ficam salvas só neste navegador.</p>
+</div></section>
+
+<section class="band" id="pendencias"><div class="wrap">
+<h2>Decisões que só a equipe ou o Dr. João podem tomar</h2>
+<ol>
+<li>Política de identificação da paciente em vídeo de procedimento (CFM art. 14, II, e).</li>
+<li>Topar a série com casos de evolução parcial e manejo.</li>
+<li>Prazo padrão de retorno por procedimento, para a cartela e a planilha de casos.</li>
+<li>Quem lança o caso na planilha no D0 (sugestão: Projetos).</li>
+</ol>
+<p><b>Métrica principal:</b> proporção de comentários "cadê o resultado" nos posts de retorno, com meta de menos de 10% em 30 dias, e UTM próprio (<code>utm_content=recap-retorno</code>) no link de cada recap. Sem métrica, otimização é palpite.</p>
+</div></section>
+</main>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const blocos=[
+['1','Gancho','0 a 3 s',3,'d0','Imagem mais forte do D0 (marcação, agulha perto da zona de risco) com o título. Opcional: print de um "cadê o resultado?" sem @','Vídeo D0'],
+['2','Queixa e planejamento','3 a 15 s',12,'d0','Repouso e contração da área, raciocínio anatômico: pontos, plano, dose','Vídeo D0'],
+['3','Procedimento','15 a 35 s',20,'d0','Só a aplicação nos pontos-chave, com a fala técnica; sem repetir o outro lado','Vídeo D0'],
+['4','Cartela','1 s',2,'cut','"Retorno, X dias depois" no estilo do título','Edição'],
+['5','Resultado','35 a 65 s',28,'ret','Mesmos ângulos e expressões do bloco 2, com a avaliação do Dr.','Vídeo do retorno'],
+['6','Lado a lado','3 a 5 s',4,'ret','Tela dividida D0 x retorno, mesmo quadro, sem filtro','Quadros dos dois'],
+['7','Fechamento técnico','5 a 10 s',7,'ret','O que garantiu a segurança, ex.: distância da borda orbital, sem difusão para o levantador da pálpebra','Fala do retorno']];
+document.getElementById('bar').innerHTML=blocos.map(b=>`<div class="seg ${b[4]}" style="flex:${b[3]}" title="${esc(b[1]+': '+b[5])}"><b>${b[0]}</b><span>${esc(b[1])}</span></div>`).join('');
+document.getElementById('tb-roteiro').innerHTML=blocos.map(b=>`<tr><td><b>${b[0]}. ${esc(b[1])}</b></td><td class="n">${esc(b[2])}</td><td>${esc(b[5])}</td><td>${esc(b[6])}</td></tr>`).join('');
+const temas=[['Cadê o resultado / o depois',13,288,'Objeção dominante, pedido legítimo de público técnico'],['Suspeita de que deu errado',4,9,'Sem o depois, o público supõe o pior'],['Crítica de risco por pares',3,24,'Profissionais verificados questionam a segurança da técnica'],['Deboche',2,0,'Ruído, não pede resposta'],['Defesa espontânea',1,0,'"No curso dele tem tudo": prova social escondida']];
+const max=288;
+document.getElementById('temas').innerHTML=temas.map(t=>`<div class="card"><h3>${esc(t[0])}</h3><div style="font-family:Sora;font-size:28px;font-weight:800">${t[1]} <span class="small" style="font-family:Montserrat;font-weight:500">comentários · ${t[2]} curtidas</span></div><div class="meter"><span style="width:${Math.max(2,t[2]/max*100)}%"></span></div><p class="small" style="margin:.6em 0 0">${esc(t[3])}</p></div>`).join('');
+const comp=[['Texto educativo com indicações, fatores que influenciam o resultado e complicações descritas na literatura (II, a)','Legenda do post com 3 linhas fixas: indicação, fatores (dose, anatomia, tempo de ação) e complicações possíveis'],['Conjunto com evoluções satisfatórias, insatisfatórias e complicações (II, b)','Série com casos parciais e manejo'],['Evolução imediata, mediata e tardia, quando aplicável (II, c)','O formato D0 + retorno atende; incluir segundo retorno quando houver'],['Vedada edição, manipulação ou melhoramento das imagens (II, f)','Sem filtro, sem beauty, mesma cor e mesma luz no D0 e no retorno'],['Depoimento sóbrio, sem promessa de resultado (II, g)','Cortar "milagre", "perfeito" na fala da paciente'],['Autorização de imagem','Confirmar que o termo cobre o uso combinado D0 + retorno']];
+document.getElementById('tb-comp').innerHTML=comp.map(c=>`<tr><td>${esc(c[0])}</td><td>${esc(c[1])}</td></tr>`).join('');
+const capt=[['No D0, antes de marcar','10 s da paciente em repouso, sorriso, contração da área e olhar para cima. De frente, a cerca de 50 cm, com a luz de sempre.'],['No retorno','Exatamente a mesma sequência, no mesmo lugar e com a mesma luz, antes de qualquer retoque.'],['Nome do arquivo','Código de caso, nunca o nome da paciente: 20261203-MS-toxina-terco-superior-D0 e ...-RET'],['Planilha de casos','Registrar no D0 a data prevista de retorno, para a equipe saber que o material vira recap.']];
+document.getElementById('capt').innerHTML=capt.map(c=>`<div class="card"><h3>${esc(c[0])}</h3><p style="margin:0">${esc(c[1])}</p></div>`).join('');
+const fluxo=[['1. Captação D0 padronizada','Dr. João ou assistente','~1 min'],['2. Lançar caso na planilha','Projetos (Gabrielle ou Livia)','~2 min'],['3. Captação no retorno','Dr. João ou assistente','~1 min'],['4. Localizar e parear o D0','Editor','~5 min'],['5. Edição nos 7 blocos','Gabriela Costa ou Weslei Sousa','40 a 60 min'],['◆ Checkpoint (checklist)','Editor','~3 min'],['6. Revisão de legenda e compliance','Keila','~10 min'],['7. Aprovação','Dr. João','~5 min'],['8. Publicação e respostas','Isabela Kuroda','~10 min']];
+document.getElementById('tb-fluxo').innerHTML=fluxo.map(f=>`<tr><td>${esc(f[0])}</td><td>${esc(f[1])}</td><td class="n">${esc(f[2])}</td></tr>`).join('');
+const resp=[['Para quem pediu o resultado','Pedido justo, e vocês têm razão: ver a técnica sem o desfecho ensina pela metade. Publiquei o retorno desta paciente com o comparativo no mesmo vídeo, no perfil. A partir de agora os retornos vão sair assim.'],['Para a crítica de risco','A preocupação com risco é exatamente o ponto. Nesse caso o planejamento respeitou a distância da borda orbital e a dose por ponto, e o retorno mostra a pálpebra sem ptose e a simetria preservada. Postei o comparativo completo no perfil, vale a discussão técnica por lá.']];
+document.getElementById('resp').innerHTML=resp.map((r,i)=>`<div class="card reply"><h3>${esc(r[0])}</h3><p class="quote" id="r${i}">${esc(r[1])}</p><button data-r="r${i}">Copiar resposta</button></div>`).join('');
+document.getElementById('resp').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(document.getElementById(b.dataset.r).textContent);b.textContent='Copiada'}catch{b.textContent='Selecione e copie o texto'}setTimeout(()=>b.textContent='Copiar resposta',2000)});
+const itens=['D0 e retorno do mesmo código de caso','Bloco 5 repete as expressões do bloco 2','Comparativo no mesmo quadro, sem filtro nem cor diferente','Cartela com o número real de dias','Fala e legenda ligadas a segurança, nenhuma promessa estética','Sem marca de produto falada sem aprovação','Legenda do post com indicação, fatores e complicações','Nenhum "pra" na legenda','Duração até 90 s','Enviado para revisão da Keila'];
+let saved={};try{saved=JSON.parse(localStorage.getItem('fea-recap-chk')||'{}')}catch{}
+const ul=document.getElementById('chk');
+ul.innerHTML=itens.map((t,i)=>`<li><input type="checkbox" id="c${i}" ${saved['c'+i]?'checked':''}><label for="c${i}">${esc(t)}</label></li>`).join('');
+ul.addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('fea-recap-chk',JSON.stringify(saved))}catch{}});
+}
+</script>
+</body>
+</html>

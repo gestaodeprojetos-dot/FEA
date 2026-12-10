@@ -1,0 +1,60 @@
+{
+ "ffmpeg": "ffmpeg",
+ "saida": "out/FEA-antes-depois-demo.mp4",
+ "antes": {
+  "arquivo": "raw/WhatsApp_Video_2026-12-03_at_15.17.14.mp4",
+  "inicio": 0.0,
+  "fim": 0.2
+ },
+ "depois": {
+  "arquivo": "raw/WhatsApp_Video_2026-12-03_at_15.17.14.mp4",
+  "inicio": 2.85,
+  "fim": 25.7
+ },
+ "anonimizar": true,
+ "intervalo": 0.5,
+ "comentarios": [
+  {
+   "usuario": "irla_cavalcante_",
+   "tempo": "22 h",
+   "texto": "Dr mostra para nós como fica o resultado dessa técnica",
+   "curtidas": 25
+  },
+  {
+   "usuario": "dra_pauliriamariz",
+   "tempo": "22 h",
+   "texto": "Posta os resultados dessas aplicações. A gente vê muito procedimento, muita técnica, mas nem sempre temos um feedback dos resultados.",
+   "curtidas": 213
+  },
+  {
+   "usuario": "mimesadri",
+   "tempo": "21 h",
+   "texto": "Cadê o pós? Vc nunca posta o depois...",
+   "curtidas": 0
+  },
+  {
+   "usuario": "dudabsl_",
+   "tempo": "20 h",
+   "texto": "Cadê o resultado, isso que importa. Dificilmente tem o depois dessas técnicas",
+   "curtidas": 18
+  },
+  {
+   "usuario": "dra.erikakugler",
+   "tempo": "18 h",
+   "texto": "Sinceramente o resultado estético não compensa o risco.",
+   "curtidas": 23
+  },
+  {
+   "usuario": "claufiev",
+   "tempo": "6 h",
+   "texto": "Nunca vi o depois, já fiz vários comentários sobre isso. Porque não mostra o DEPOIS?",
+   "curtidas": 0
+  }
+ ],
+ "comparativo": {
+  "duracao": 3.0,
+  "antes_t": 0.05,
+  "depois_t": 16.0
+ },
+ "abertura": "lado_a_lado"
+}

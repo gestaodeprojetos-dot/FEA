@@ -57,3 +57,7 @@ As referências analisadas foram as pastas de setembro "2- Full face 3ml", "4- F
 5. Revisão da Keila, correções, render final e envio para a pasta de destino no Drive.
 
 Passo a passo completo na skill `.claude/skills/fea-edicao-reels/SKILL.md`.
+
+## Formato derivado: retorno com recapitulação (09/12/2026)
+
+Quando o vídeo for de retorno, a edição junta no mesmo Reels o dia do procedimento (D0) e o resultado do retorno, com comparativo lado a lado. Roteiro, captação, compliance (CFM 2.336/2023, art. 14) e checklist em `FEA-formato-retorno-recap.md`.
