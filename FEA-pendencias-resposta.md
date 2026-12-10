@@ -678,3 +678,4 @@
 - 10/12 19h23 · Adri: correções ES da vendas Intercorrências Latam (doc 1nK6xqFz...) enviadas ao André; copy onboarding revisada → agente aplicando na PR #62.
 - 10/12 19h26 · PR #62 onboarding Latam com copy da Adri (8534576), enviada ao André para revisar.
 - 10/12 19h31 · Adri: correções ES vendas Olheiras Latam (doc 1Ib8DnMS...) → agente aplicando na PR #59; André avisado.
+- 10/12 19h35 · Olheiras Latam vendas em 'tú' (70b815b, PR #59); André avisado. Perguntado à Adri se gracias também vai para 'tú'.
