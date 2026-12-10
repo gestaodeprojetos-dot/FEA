@@ -110,3 +110,4 @@ Copy de criativo, página de vendas ou checkout só com checkout, valor e parcel
 ## Critérios da Adri (02/12/2026)
 
 Antes de entregar ou revisar qualquer copy, aplicar `referencias/FEA-criterios-adri.md` (48 critérios da Copy: voz, escrita, oferta, WhatsApp, e-mail, documento, criativo). Os 4 conflitos marcados ali ficam sinalizados no parecer até a Gabi decidir (GERAL-1350).
+- **Captação de MTB sem oferta (Matheus, privado 10/12 17h03):** na captação do MTB (WhatsApp, e-mail e API) nenhum disparo cita a oferta do final da aula; oferta só mais à frente, nunca na captação. Ao montar captação a partir de evento anterior, usar um MTB puro (sem Black) como referência.

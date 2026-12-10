@@ -659,4 +659,4 @@
 - 10/12 16h55 · MTB 01/27 captação: 17 tons 🏾→🏽 trocados (Matheus ok). Perguntado se 01 vai para 11h30. GERAL-1934 Grazi resistiu (atendimento humanizado, sem IA) levado à Keila.
 - 10/12 16h58 · 1935 enviada à Grazi; aguardando retorno do CS.
 - 10/12 17h01 · Rascunho 1937 (complemento Grazi: sem agente o processo está sendo construído; pedido do Luca) aguardando ok Keila. Matheus: tirar menções à Black da captação MTB 01/27 (agente em andamento).
-- 10/12 17h05 · MTB 01/27 captação sem Black (11 menções tiradas). Perguntado ao Matheus: 01 e 10 trocar?, fecho do 12, horário do 01.
+- 10/12 17h05 · MTB 01/27: Matheus definiu zero oferta na captação (WPP, e-mail, API) e 01 às 11h30; agente ajustando e-mail e API.
