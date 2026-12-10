@@ -75,3 +75,5 @@ Prazos ideais em dias úteis (urgência ainda é atendida, mas é exceção):
 - Sem nome e ID do produto, o listboss não sai.
 
 **Demanda x aviso:** tudo vai como **task no ClickUp** (link do doc, data e hora, público, quem aprovou) **+ aviso no grupo Automações com o link da task, marcando a Vivi**. Vale para demanda nova e para mudança de data, horário, link, copy, oferta ou valor (o que já está agendado não muda sozinho).
+
+- **Código da VK Metrics (Keila, 10/12, REGRA MÁXIMA):** todo perpétuo e todo lançamento tem, no ClickUp, uma subtarefa do Webdesigner (pixel da VK em todas as páginas: captura, vendas, obrigado, onboarding, Zoom) e uma da Automação (produto configurado na VK). Item também no guia "FEA · Padrões de operação de lançamentos", seção 2. Ao abrir projeto novo, criar as duas desde o início.
