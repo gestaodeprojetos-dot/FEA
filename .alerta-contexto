@@ -36,3 +36,4 @@ troca feita por session_0117TgWTuvJHgLJP5JpxcxbQ -> session_0117TgWTyGiAR9V4SivD
 09/12 20:40Z: worker reiniciou; vigias recriadas (d9e6fae3, d82fd6a6).
 10/12 00:40Z: sessão reiniciou de novo; vigias recriadas (cd4492ca, 3acaa61d).
 10/12 01:38Z: crons sumiram de novo (reinício); recriadas a3d42ab0 e 98de7356. Íris da conta reserva segue ativa no privado do Luca (GERAL-1791/1792); deixo o fio do Luca com ela para não duplicar.
+10/12 02:38Z: crons sumiram de novo (reinício a cada ~1h); recriadas c64ca33b e 8d46e308. Levar à Keila às 8h: vigia desta sessão cai a cada reinício; só o plano B horário recria.
