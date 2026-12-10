@@ -650,3 +650,4 @@
 - 10/12 15h38 · GERAL-1916/1917 · Keila: planilha links centrais CS e Suporte + o que falta (agente em andamento). Acessos: sem Claude do Suporte e sem DigiSac adm.
 - 10/12 15h50 · Rascunho 1919 atualizado com o link da planilha (GERAL-1920 enviada à Keila) · aguardando ok 1919.
 - 10/12 15h52 · Sabrina (Claude comercial) mandou docx 'Respostas às lacunas do dossiê de prospecção' (valores validados por ela 10/12); falta prints das respostas. A fazer: incorporar no dossiê de prospecção (Drive 4. Comercial) e enviar link à Sabrina. Arquivo: scratchpad/sab/doc.docx.
+- 10/12 16h02 · Sabrina: enviado o que falta (Prospecção 6 itens + 3 pedidos comuns aos outros 5 dossiês). Próximo: versão final do dossiê de Prospecção com o PDF (textos em scratchpad/sabpdf/resp.txt).
