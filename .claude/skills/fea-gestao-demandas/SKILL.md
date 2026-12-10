@@ -227,3 +227,5 @@ Checklist "✅ Checklist da entrega" em toda subtarefa (3 a 5 itens + "Entrega c
 Rótulo de link sempre específico (Keila, 08/12 15h25): designer lê "✍️ Documento com a copy das artes"; copy escreve em "📄 Documento para escrever a copy". Nunca rótulo genérico como "Doc de copy".
 
 - **Código da VK Metrics (Keila, 10/12, REGRA MÁXIMA):** todo perpétuo e todo lançamento tem, no ClickUp, uma subtarefa do Webdesigner (pixel da VK em todas as páginas: captura, vendas, obrigado, onboarding, Zoom) e uma da Automação (produto configurado na VK). Item também no guia "FEA · Padrões de operação de lançamentos", seção 2. Ao abrir projeto novo, criar as duas desde o início.
+
+- **Pedido à Automação sem repetição (Vivi, Automações 10/12 15h01):** antes de pedir algo à Automação, reler o que já foi pedido no grupo no dia; se o pedido já existe, só reforçar o que mudou (ex.: prazo antecipado), em uma linha, sem repetir a lista inteira.
