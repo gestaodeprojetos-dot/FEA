@@ -658,3 +658,4 @@
 - 10/12 17h00 · MTB 01/27 captação: 01.2 inserido (16 disparos). Perguntado ao Matheus: 01 para 11h30? emoji 🏾→🏽 no resto do doc?
 - 10/12 16h55 · MTB 01/27 captação: 17 tons 🏾→🏽 trocados (Matheus ok). Perguntado se 01 vai para 11h30. GERAL-1934 Grazi resistiu (atendimento humanizado, sem IA) levado à Keila.
 - 10/12 16h58 · 1935 enviada à Grazi; aguardando retorno do CS.
+- 10/12 17h01 · Rascunho 1937 (complemento Grazi: sem agente o processo está sendo construído; pedido do Luca) aguardando ok Keila. Matheus: tirar menções à Black da captação MTB 01/27 (agente em andamento).
