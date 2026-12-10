@@ -579,3 +579,4 @@
 - 10/12 10h58 · Grupo alunos Intercorrências Latam: número que entra = um dos números da FEA do SendFlow (Gabi); doc da automação corrigido (3 trechos) e Vivi avisada. Aprendizado: em grupo de ALUNOS de perpétuo, não é o número da Íris (+55 11 3280-4911).
 - 10/12 11h · Elite diagnóstico: PR #60 pronta (obrigado único + evento). Falta: revisor (rodando), André publicar, dono do Apps Script colar trecho e nova versão (GERAL-1824 pergunta quem é). Saar avisado da regra do evento.
 - 10/12 10h57 · Grazi no Coordenação (para Luca): 'Ebook de intercorrências já tá ok, pronto pra rodar' (provável área de membros; Brasil ou Latam não dito). Só acompanhar.
+- 10/12 11h05 · PR #60 Elite diagnóstico: revisor 96/100, enviada ao André no Web (prioridade) + pergunta se tem acesso ao Apps Script.
