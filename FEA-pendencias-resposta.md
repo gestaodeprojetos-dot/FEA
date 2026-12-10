@@ -647,3 +647,4 @@
 - 10/12 15h00 · GERAL-1912 · Keila: quem atualiza o Respondi (André ou Automação)?
 - 10/12 15h14 · Olheiras Latam: grupo + webhook ainda não entregues pela Automação; NÃO pedir de novo (já pedido 4x hoje), só acompanhar e aplicar na página quando chegar.
 - 10/12 15h29 · erro: escrevi um @número inventado para a Sabrina no Claude comercial (de novo, como em 08/12); apaguei na hora e reenviei só com o nome. Sabrina continua sem número confirmado: nunca escrever @número para ela.
+- 10/12 15h38 · GERAL-1916/1917 · Keila: planilha links centrais CS e Suporte + o que falta (agente em andamento). Acessos: sem Claude do Suporte e sem DigiSac adm.
