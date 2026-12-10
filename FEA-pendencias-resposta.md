@@ -575,3 +575,4 @@
 - 10/12 10h50 · Intercorrências Latam: checkout em listboss/doc automação/página (commit 50a85ec). Falta: revisor de páginas PR #58 + grupo de alunos Latam (Vivi). Olheiras Latam: agente aplicando checkout.
 - 10/12 10h50 · Intercorrências Latam: grupo alunos nos listboss + Links úteis. Pendente: página gracias (PR #58) com URL_GRUPO_ALUMNOS = sndflw.com/i/alumnos-ebook-intercurrencias depois do revisor; GERAL-1821 número FEA entra no grupo? (Gabi).
 - 10/12 10h55 · Número FEA no grupo alunos Intercorrências Latam: convite deu erro; pedi à Automação adicionar direto (membro).
+- 10/12 10h56 · ERRO: entendi 'número da FEA' como o meu (+55 11 3280-4911); Gabi: é um dos números da FEA do Dr. João. Mensagem à Vivi corrigida; aguardando Gabi o número certo para corrigir o doc da automação e passar à Vivi.
