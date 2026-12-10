@@ -593,3 +593,4 @@
 - 10/12 11h41 · André (privado): gracias Intercorrências Latam conferida e respondida (links ok). Avisar quando prévia da primeira dobra atualizar.
 - 10/12 11h45 · GERAL-1845 primeira dobra Intercorrências Latam padrão BR (commit 4041419) enviada à Gabi e ao André; aguardando André publicar PR #58.
 - 10/12 11h50 · GERAL-1847 páginas Intercorrências/Olheiras Latam: trocando textos pelas copies oficiais da Adri (agentes); André segurando PR #58/#59; Adri recebe prévias para conferência. Contador + 29x30 pendentes.
+- 10/12 11h58 · GERAL-1850 briefing Desafio Full Face Na Prática 02/27 (1BMxEcrS...) enviado à Keila; aguardando ok para incluir bloco 'Evento presencial'. Aprendizado: áudio da Keila 14:47:11Z caiu entre vigias (perdido 5s); vigia deve sobrepor 1 min.
