@@ -596,3 +596,4 @@
 - 10/12 11h58 · GERAL-1850 briefing Desafio Full Face Na Prática 02/27 (1BMxEcrS...) enviado à Keila; aguardando ok para incluir bloco 'Evento presencial'. Aprendizado: áudio da Keila 14:47:11Z caiu entre vigias (perdido 5s); vigia deve sobrepor 1 min.
 - 10/12 12h12 · GERAL-1853 Luca: links traqueados PLX BR enviados; Intercorrências BR sem UTMs (task 86akb8rye a fazer) · Saar cobrado no Tracker · aguardando canal do Luca e UTMs do Saar. GERAL-1851 briefing Desafio presencial: agente adaptando.
 - 10/12 12h14 · Luca: PLX Latam links enviados (Gabi 'manda dos dois'). Pendente: links traqueados Intercorrências BR (Saar) e Latam (após PR #58 no ar) para o Luca.
+- 10/12 12h17 · 1844b (Grazi, Coordenação) versão com espaço aguardando ok Keila. Saar: Intercorrências BR só 5 links (bio, manychat, live, stories, canal).
