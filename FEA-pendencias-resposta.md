@@ -573,3 +573,4 @@
 - 10/12 10h40 · Sabrina (privado): copys da Adri do disparo do comercial Elite Mentoring; enviei 2 candidatos e perguntei qual. Aguardando.
 - 10/12 10h45 · GERAL-1818 Intercorrências Latam estáticos: aguardando Gabi (copy preço US$19, 4 remkt sem preço, fotos 005/067, liberar prontos ao Saar).
 - 10/12 10h50 · Intercorrências Latam: checkout em listboss/doc automação/página (commit 50a85ec). Falta: revisor de páginas PR #58 + grupo de alunos Latam (Vivi). Olheiras Latam: agente aplicando checkout.
+- 10/12 10h50 · Intercorrências Latam: grupo alunos nos listboss + Links úteis. Pendente: página gracias (PR #58) com URL_GRUPO_ALUMNOS = sndflw.com/i/alumnos-ebook-intercurrencias depois do revisor; GERAL-1821 número FEA entra no grupo? (Gabi).
