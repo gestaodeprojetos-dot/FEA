@@ -619,3 +619,4 @@
 - 10/12 13h50 · GERAL-1877 status ebooks Latam à Gabi. 1879 rascunho Carol (artes área membros fora do aprovado) aguardando ok Keila; pedi print Olheiras (1878).
 - 10/12 13h52 · 1879 enviada à Carol ✅; aguardando prints das áreas de membros ajustadas.
 - 10/12 13h55 · GERAL-1881 revisão artes área de membros (Olheiras Latam + perpétuos de ontem): sem acesso às imagens da Hotmart; pedi prints ou Carol confere com lista; agente levantando artes aprovadas.
+- 10/12 14h00 · GERAL-1883 respostas Gabi; Saar todas UTMs Intercorrências Latam; André cobrado correções corta; vigiar vendas Hotmart 9204939 (avisar 1ª venda). GERAL-1884 artes perpétuos + sugestão task Leo (aguardando). Agente: doc automação Olheiras Latam.
