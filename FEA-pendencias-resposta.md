@@ -656,3 +656,4 @@
 - 10/12 16h35 · GERAL-1929 · Gabi pediu backlog ClickUp do CPX Brasil e Latam; perguntei data alvo (default 14/12 a 24/12). Criar no padrão do Perpétuo CTX Glabela Latam.
 - 10/12 16h48 · 1932 enviada (número dedicado CS, item 15 da planilha); aguardando Grazi e Carol.
 - 10/12 17h00 · MTB 01/27 captação: 01.2 inserido (16 disparos). Perguntado ao Matheus: 01 para 11h30? emoji 🏾→🏽 no resto do doc?
+- 10/12 16h55 · MTB 01/27 captação: 17 tons 🏾→🏽 trocados (Matheus ok). Perguntado se 01 vai para 11h30. GERAL-1934 Grazi resistiu (atendimento humanizado, sem IA) levado à Keila.
