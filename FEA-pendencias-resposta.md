@@ -675,3 +675,4 @@
 - 10/12 17h49 · GERAL-1944 · Grazi entregou doc Funções e Responsabilidades CS (1APninApntCdqSfAT6B58QUlZirwTFG_7AnrmDJMjHQI); perguntado à Keila se atualizo planilha.
 - 10/12 18h11 · GERAL-1946 · Luca: Raio-X de Marketing ao vivo (Elite Experience), briefing M5kiMrtiCeMrgBuQFNiJvu + protótipo X4duRu2hZ7afCP66cuD3z5. Em aberto: data da aula, URL, consentimento. Perguntado à gestão: abrir task André e perguntar data ao Luca?
 - 10/12 19h18 · Sabrina (privado 554884306231, número visto no chat dela) perguntou pendências Elite Mentoring Respondi; respondi (v3 Luca, quem edita, PR #60). Prometido avisar quando houver definição (GERAL-1912 sem resposta da Keila).
+- 10/12 19h23 · Adri: correções ES da vendas Intercorrências Latam (doc 1nK6xqFz...) enviadas ao André; copy onboarding revisada → agente aplicando na PR #62.
