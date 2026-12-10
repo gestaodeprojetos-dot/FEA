@@ -613,3 +613,4 @@
 - 10/12 13h30 · GERAL-1871 áreas de membros Latam: links nas Links úteis (Intercorrências A17, Olheiras B25); agente: copys com link + onboarding pages (PR draft).
 - 10/12 13h37 · GERAL-1872 banner área membros Intercorrências Latam: é ARTI_02 ES (tradução Claude 23/11), não Leo. Ofereci task ao Leo.
 - 10/12 13h40 · GERAL-1873 onboarding ebooks Latam sem copy: opção 1 (eu escrevo no modelo PLX Latam + Adri revisa) ou 2 (task Copy) · aguardando Gabi. Copys área de membros corrigidas (Ojeras descrição grupo + comunicações; Intercurrencias comunicações). Doc automação Intercorrências cita onboarding inexistente.
+- 10/12 13h42 · GERAL-1874 Gabi opção 1: agente escrevendo copy onboarding ES (2 docs) + páginas PR draft; depois Adri revisa e André.
