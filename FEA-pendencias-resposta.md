@@ -605,3 +605,4 @@
 - 10/12 12h25 · GERAL-1860 links ebint-* (Saar) enviados ao Luca + Links úteis Perpétuo + ClickUp. Falta ManyChat Olheiras BR (Saar).
 - 10/12 12h27 · ManyChat Olheiras BR entregue (Saar), registrado Links úteis Perpétuo; Luca já passou à Dani. PLX manychat enviado ao Luca.
 - 10/12 12h32 · GERAL-1861 PR #58 sem corta (a13ffaf; corta em branch claude/ebook-intercorrencias-latam-corta), ready for review, clean; merge bloqueado pela trava → André clicar Merge. Depois: conferir no ar, Agendar, Saar UTMs, links Luca.
+- 10/12 13h05 · GERAL-1865 Intercorrências Latam NO AR (vendas+gracias); planilha Agendar; Links úteis A23:A24; Saar acionado (criativos + 5 links Luca); Vivi: teste pesquisa + compra de teste. Pendentes: links traqueados ao Luca, área de membros, corta (André).
