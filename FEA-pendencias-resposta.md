@@ -636,3 +636,4 @@
 - 10/12 14h55 · GERAL-1900 VK perpétuos: Vivi confirmada, IDs passados, acompanhar. André: docs copy vendas longa/curta Intercorrências Latam enviados.
 - 10/12 15h00 · GERAL-1901 ClickUp perpétuos Latam organizado (64 datadas, 18 criadas, 33 arquivadas). Pendente Gabi: responsável parcelamento/legendas Olheiras, ebook final ES vencida, capas quadradas aprovação.
 - 10/12 15h15 · GERAL-1902 planilha: validações restauradas; Olheiras Latam status inválido (Em produção) aguardando Gabi; chips não criáveis via API (permissão). Regras Keila registradas. Próximo: VK no guia de operação + ClickUp de todos perpétuos/lançamentos.
+- 10/12 15h18 · GERAL-1903 Olheiras Latam primeira dobra só capa (c55b52c) prévia à Gabi; aprovada -> André.
