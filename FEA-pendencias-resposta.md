@@ -648,6 +648,6 @@
 - 10/12 15h56 · Olheiras Latam: webhook recebido e aplicado na PR #59 (69dac0f) + Links úteis + ClickUp; falta só o link do grupo (Automação envia em seguida). Depois: colocar URL_GRUPO_ALUMNOS e avisar André publicar.
 - 10/12 15h29 · erro: escrevi um @número inventado para a Sabrina no Claude comercial (de novo, como em 08/12); apaguei na hora e reenviei só com o nome. Sabrina continua sem número confirmado: nunca escrever @número para ela.
 - 10/12 15h38 · GERAL-1916/1917 · Keila: planilha links centrais CS e Suporte + o que falta (agente em andamento). Acessos: sem Claude do Suporte e sem DigiSac adm.
-- 10/12 15h50 · Rascunho 1919 atualizado com o link da planilha (GERAL-1920 enviada à Keila) · aguardando ok 1919.
+- 10/12 16h05 · Rascunho 1919 nova versão (aba O que falta + coluna Previsão de entrega) aguardando ok Keila.
 - 10/12 15h52 · Sabrina (Claude comercial) mandou docx 'Respostas às lacunas do dossiê de prospecção' (valores validados por ela 10/12); falta prints das respostas. A fazer: incorporar no dossiê de prospecção (Drive 4. Comercial) e enviar link à Sabrina. Arquivo: scratchpad/sab/doc.docx.
 - 10/12 16h02 · Sabrina: enviado o que falta (Prospecção 6 itens + 3 pedidos comuns aos outros 5 dossiês). Próximo: versão final do dossiê de Prospecção com o PDF (textos em scratchpad/sabpdf/resp.txt).
