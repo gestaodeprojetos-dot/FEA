@@ -632,3 +632,4 @@
 - 10/12 14h36 · GERAL-1896 Olheiras Latam topo = só capa (agente). Auditoria ClickUp perpétuos Latam (agente). Regra perpétuo 100% processo no CLAUDE.md.
 - 10/12 14h42 · GERAL-1897 link grupo Intercorrências Latam à Gabi; perguntei se peço à Automação confirmar número do Dr. João. GERAL-1898 auditoria ClickUp perpétuos Latam (FEA-auditoria-clickup-perpetuos-latam-2026-12-10.md); aguardando ok para datas/criar/arquivar.
 - 10/12 14h45 · GERAL-1899 Gabi ok: agente ajustando ClickUp perpétuos Latam (datas, criar faltantes, arquivar sobras webinário). 1897 grupo ok.
+- 10/12 14h50 · Vivi (Automações): pesquisa Intercorrências Latam já cai na planilha e banco; falta cair na Clint. Keila: perpétuos também na VK.
