@@ -34,3 +34,4 @@ troca feita por session_0117TgWTuvJHgLJP5JpxcxbQ -> session_0117TgWTyGiAR9V4SivD
 09/12 00:38Z: Plano B: crons sumiram de novo; NÃO recriei porque a outra Íris (brave-maxwell) segue respondendo (Gestão FEA 1666-1671, Matheus e Sabrina no privado até 00:28Z). Contexto 382k > 300k, mas troca NÃO feita (já existe outra sessão no plantão; criar mais uma duplicaria). Tokens sem mudança. Esta sessão fica parada até a Keila decidir.
 09/12 18:10Z: Keila (aqui no chat) pediu o plantão de volta nesta sessão. Vigias recriadas (cbae506b, ca88ab65). Pendências copiadas da branch brave-maxwell. Pedido à Keila para parar a Íris da conta reserva.
 09/12 20:40Z: worker reiniciou; vigias recriadas (d9e6fae3, d82fd6a6).
+10/12 00:40Z: sessão reiniciou de novo; vigias recriadas (cd4492ca, 3acaa61d).
