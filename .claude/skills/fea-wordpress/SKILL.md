@@ -83,8 +83,9 @@ Nunca: desativar plugin, mudar tema, apagar conteúdo, mexer em usuário ou senh
 | 09/12/2026 | eb | Preço no _elementor_data das pages 208 (/intercorrencias/) e 152 (/intercorrencias-l/), widget d3d7e97 | R$47,00 | R$97,00 (checkout Q108587831O?off=0ek9rexm); "De R$200,00" mantido. Backup em FEA-backups/FEA-eb-intercorrencias-page{208,152}-elementor-antes-2026-12-09.json | Keila (Gestão FEA 09/12 20h10) |
 | 09/12/2026 | ctx | /curso-de-toxina-express-latam/ (page 468), _elementor_data, texto dos 4 botões (widgets 4dc76d37, 68ff3fc3, 37129c20, 7f177255; link #oferta, caixa de oferta leva ao checkout E107212688I?off=bfsu34ha) | ASEGURAR PROTOCOLO GLABELA POR $29,99 | ASEGURAR PROTOCOLO GLABELA POR US$ 19. Backup em FEA-backups/FEA-ctx-latam-elementor-antes-2026-12-09.json. post_content não alterado | Keila |
 | 30/11/2026 | eb | Condições do Custom Code 755 "Script Vendas \| VK Digital" (pixel de vendas VK Metrics no head) | só ebook-pto-a a h (322, 431 a 434, 480, 481, 494) | + intercorrencias 208, intercorrencias-l 152, ebook-pto 8, ebook-pto-l 93 | Keila (30/11, "VK Metrics: você consegue resolver") |
-
 | 10/12/2026 | main | Pretty Links 226 masterclass-grupo e 240 aula-zoom | sndflw.com/i/masterclass-em-bioestimuladores-dez-26 · us06web.zoom.us/j/88201058257 | sndflw.com/i/kAmRKxx6Gx5BnkiQfZ5t (grupo MTB 01/27) · us06web.zoom.us/j/84324134358 (Zoom MTB 01/27). Backup FEA-backups/FEA-prettylinks-mtb-antes-2026-12-10.json | André (privado 10/12 10h02), Matheus confirmou que nenhum disparo da Bio usa |
+
+
 Pretty Links (main): ler `GET /wp-json/pretty-links/v1/links?search=<slug>`; alterar destino com `PUT /wp-json/pretty-links/v1/links/<id>` e JSON `{"url":"..."}`; conferir com curl sem seguir redirecionamento (307 + redirect_url).
 
 Pixel VK no eb: fica no Elementor Pro > Custom Code (post type `elementor_snippet`, id 755), com condição de exibição por página. Ler condições: `GET /wp-json/elementor/v1/site-editor/templates-conditions/755`; gravar: `PUT` no mesmo endpoint com `{"conditions":[...]}` (lista inteira). Depois limpar o cache e conferir no público.
