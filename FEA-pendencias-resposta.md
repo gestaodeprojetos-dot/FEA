@@ -683,3 +683,4 @@
 - 10/12 19h50 · Tasks de copy: 25 de 27 completadas com pasta+briefing. Perguntado à Adri pasta certa do CPX. Sem briefing: PLX BR/Latam, Ebook Intercorrências BR, Ebook Olheiras BR.
 - 10/12 20h10 · GERAL-1947/1948/1949/1950 · Ronda pedida pela Keila (Gestão FEA 20h04): 3 blocos enviados. 5 tasks Intercorrências Latam passadas para aprovado com comentário. Aguardando Keila nos 7 itens da 1948. Amanhã cedo: dossiê Prospecção + briefing das tasks de copy sem briefing.
 - 10/12 20h12 · GERAL-1951 · Adri: pasta certa do CPX é com a gestão; perguntado à Gabi (criar pasta padrão perpétuo ou usar existente).
+- 10/12 20h13 · Carol: banner Intercorrências trocado, capa ok, banner Olheiras igual (responde 1879/1881). Agradecido; comentado ClickUp. Falta print para conferir.
