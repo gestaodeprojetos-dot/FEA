@@ -638,3 +638,4 @@
 - 10/12 15h15 · GERAL-1902 planilha: validações restauradas; Olheiras Latam status inválido (Em produção) aguardando Gabi; chips não criáveis via API (permissão). Regras Keila registradas. Próximo: VK no guia de operação + ClickUp de todos perpétuos/lançamentos.
 - 10/12 15h18 · GERAL-1903 Olheiras Latam primeira dobra só capa (c55b52c) prévia à Gabi; aprovada -> André.
 - 10/12 15h25 · André: hero Intercorrências Latam = decisão Gabi (respondido). GERAL-1904 Olheiras status Keila. GERAL-1905 v3 Respondi Elite resumo; quem edita Respondi? aguardando Keila.
+- 10/12 17h3x · André (privado) apontou que a 1ª dobra do Ebook Intercorrências Latam não segue o visual do Brasil (foto do Dr. João com tablet, fonte, botão). Perguntei se ele ajusta fonte/botão e se peço ao Leo a foto com capa ES. Aguardando André.
