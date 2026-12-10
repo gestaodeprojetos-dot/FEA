@@ -214,6 +214,7 @@
   "limpar_ruido_forte": true,
   "velocidade": 1.2,
   "dr_escala": 1.0,
-  "dr_desce": 560
+  "dr_desce": 560,
+  "tirar_estalo": true
  }
 }

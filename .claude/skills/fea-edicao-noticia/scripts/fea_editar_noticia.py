@@ -595,6 +595,16 @@ def main():
     voz = os.path.join(tmpdir, "_voz.wav")
     subprocess.run([ff, "-y", "-v", "error", "-i", v["entrada"], "-filter_complex", fc_a, "-map", "[ac]",
                     "-ar", "48000", "-ac", "2", voz], check=True)
+    if v.get("tirar_estalo"):
+        # microfone sem fio estourando nas sílabas fortes: chiado de banda larga até 19 kHz colado na voz
+        # (Keila, 10/12/2026, tratamentos IMG_7928 e IMG_7929: "começa a chiar o microfone do doutor").
+        # Reconstrói o pico cortado (adeclip) e rebaixa o agudo só nos quadros estourados (fea_tirar_estalo)
+        import fea_tirar_estalo
+        sem_clip = os.path.join(tmpdir, "_voz_declip.wav")
+        subprocess.run([ff, "-y", "-v", "error", "-i", voz, "-af", "adeclip", "-ar", "48000", sem_clip], check=True)
+        y, _, _ = fea_tirar_estalo.tirar_estalo(fea_tirar_estalo.ler(sem_clip))
+        voz = os.path.join(tmpdir, "_voz_sem_estalo.wav")
+        fea_tirar_estalo.gravar(voz, y)
     if v.get("limpar_ruido"):
         # bruto com chiado de fundo (Gabi, 12/11/2026, IMG_7922: "chiado muito grande, deixa só a voz do
         # doutor"): RNNoise (arnndn) tira o que não é fala; o modelo é baixado uma vez (ver skill)
@@ -605,6 +615,11 @@ def main():
             # chiado também durante a fala (Gabi, 13/11/2026, IMG_7923: "isola mais a voz"): segunda passada
             # parcial do RNNoise e corte acima de 11 kHz, onde não há voz útil
             filtro = f"highpass=f=80,arnndn=m={modelo},arnndn=m={modelo}:mix=0.7,lowpass=f=11000"
+        if v.get("tirar_estalo"):
+            # depois do estalo: uma passada só do RNNoise (duas deixavam a voz metálica), redução espectral
+            # leve do chiado contínuo, sem agudo acima de 8 kHz e com de-esser
+            filtro = (f"highpass=f=80,afftdn=nr=12:nf=-45:tn=1,arnndn=m={modelo}:mix=0.9,"
+                      f"lowpass=f=8000,deesser=i=0.5")
         if v.get("limpar_ruido_suave_depois") is not None:
             # trecho final falado baixo (pergunta de engajamento): o filtro forte apagava a voz; dali em diante
             # passa só uma vez o RNNoise a 50%, emendado com crossfade curto
