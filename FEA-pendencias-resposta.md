@@ -601,3 +601,4 @@
 - 10/12 12h17 · GERAL-1858 PR #58 aprovada Gabi; enviada ao André publicar e à Adri conferir. Após no ar: status Agendar planilha + rascunho Saar + links traqueados ao Luca (5 canais).
 - 10/12 12h25 · Luca (Automações): link traqueado Olheiras BR enviado (eb.joaopithon.com.br/ebook-bio); Automação troca gatilho EBOOK; CTX gatilho com Automação. 1844b enviada à Grazi (Coordenação) ✅. André reforçado PR #58 prioridade máxima.
 - 10/12 12h22 · Luca: link ManyChat Olheiras BR pedido ao Saar (urgente). André publica PR #58 à tarde; perguntei correções da corta.
+- 10/12 12h28 · GERAL-1859 Olheiras Latam PR #59 (c6ea1a5) prévia à Gabi (aprovação) e à Adri (9 blocos sem copy). Falta grupo + webhook (Automação).
