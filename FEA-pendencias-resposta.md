@@ -652,5 +652,5 @@
 - 10/12 15h52 · Sabrina (Claude comercial) mandou docx 'Respostas às lacunas do dossiê de prospecção' (valores validados por ela 10/12); falta prints das respostas. A fazer: incorporar no dossiê de prospecção (Drive 4. Comercial) e enviar link à Sabrina. Arquivo: scratchpad/sab/doc.docx.
 - 10/12 16h02 · Sabrina: enviado o que falta (Prospecção 6 itens + 3 pedidos comuns aos outros 5 dossiês). Próximo: versão final do dossiê de Prospecção com o PDF (textos em scratchpad/sabpdf/resp.txt).
 - 10/12 16h13 · GERAL-1926 · CS: Claude do Suporte é login Google (suporte@), Carol passa à Keila; Grazi: itens 2,4,5 irrelevantes; pendente item 3 (docs médicos vigentes). Aguardando Keila.
-- 10/12 16h30 · Rascunho 1927 atualizado (acesso aos canais de atendimento e respostas) aguardando ok Keila. André (16h26): Intercorrências longa/curta subindo pelo Claude Code dele; Olheiras vendas ok, publica depois; gracias aguarda grupo.
+- 10/12 16h40 · 1927 enviada à Grazi (Claude CS); aguardando retorno (DigiSac adm, cargo e função, caixa suporte@, docs médicos). André (16h26): Intercorrências longa/curta subindo pelo Claude Code dele; Olheiras vendas ok, publica depois; gracias aguarda grupo.
 - 10/12 16h35 · GERAL-1929 · Gabi pediu backlog ClickUp do CPX Brasil e Latam; perguntei data alvo (default 14/12 a 24/12). Criar no padrão do Perpétuo CTX Glabela Latam.
