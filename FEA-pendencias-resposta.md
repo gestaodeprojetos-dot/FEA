@@ -630,3 +630,4 @@
 - 10/12 14h30 · GERAL-1894 retorno Automação Intercorrências Latam conferido; pergunta número no grupo (3280-4911 x número SendFlow).
 - 10/12 14h33 · GERAL-1895 status automação perpétuos + Olheiras Latam enviado à Keila.
 - 10/12 14h36 · GERAL-1896 Olheiras Latam topo = só capa (agente). Auditoria ClickUp perpétuos Latam (agente). Regra perpétuo 100% processo no CLAUDE.md.
+- 10/12 14h42 · GERAL-1897 link grupo Intercorrências Latam à Gabi; perguntei se peço à Automação confirmar número do Dr. João. GERAL-1898 auditoria ClickUp perpétuos Latam (FEA-auditoria-clickup-perpetuos-latam-2026-12-10.md); aguardando ok para datas/criar/arquivar.
