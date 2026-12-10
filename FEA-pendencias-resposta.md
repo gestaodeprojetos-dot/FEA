@@ -681,3 +681,4 @@
 - 10/12 19h35 · Olheiras Latam vendas em 'tú' (70b815b, PR #59); André avisado. Perguntado à Adri se gracias também vai para 'tú'.
 - 10/12 19h44 · Olheiras Latam gracias+pesquisa em tú (92e78ed); André avisado. PR #59 aguarda grupo de alunos (Automação) + revisão/publicação do André.
 - 10/12 19h50 · Tasks de copy: 25 de 27 completadas com pasta+briefing. Perguntado à Adri pasta certa do CPX. Sem briefing: PLX BR/Latam, Ebook Intercorrências BR, Ebook Olheiras BR.
+- 10/12 20h10 · GERAL-1947/1948/1949/1950 · Ronda pedida pela Keila (Gestão FEA 20h04): 3 blocos enviados. 5 tasks Intercorrências Latam passadas para aprovado com comentário. Aguardando Keila nos 7 itens da 1948. Amanhã cedo: dossiê Prospecção + briefing das tasks de copy sem briefing.
