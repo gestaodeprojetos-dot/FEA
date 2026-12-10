@@ -14,6 +14,7 @@ os.environ.setdefault("FEA_MD", "240")
 
 def barras(nome, tit, sub, dados, casas=2, h=150):
     env = dict(os.environ, FEA_H=str(h))
+    if h < 150: env.update(FEA_Y0="235", FEA_GAP="18")
     subprocess.run(["python3", f"{AQUI}/fea_grafico_reologia.py", FT, f"{P}/{nome}.png", tit, sub, json.dumps(dados), str(casas)], check=True, env=env)
     A.cheia(nome, f"{P}/{nome}.png", 8)
 
@@ -25,7 +26,7 @@ A.faixa("u_tabela", A.realce(t, [caixa("univ")]).crop((60, 250, 2920, 1300)), 10
 A.faixa("l_tabela", A.realce(t, [caixa("lips"), caixa("soft")]).crop((60, 250, 2920, 1300)), 10)
 
 # Universal
-barras("u_linha", "G' da linha Art Filler", "Medido a 0,7 Hz, em Pa", [["Universal", 155.06], ["Fine Lines", 66.12], ["Lips Soft", 144.10], ["Lips", 197.98], ["Volume", 433.04]], 2, 130)
+barras("u_linha", "G' da linha Art Filler", "Medido a 0,7 Hz, em Pa", [["Universal", 155.06], ["Fine Lines", 66.12], ["Lips Soft", 144.10], ["Lips", 197.98], ["Volume", 433.04]], 2, 105)
 barras("u_tan", "Tan delta", "Maior tan delta: espalha mais no tecido", [["Universal", 0.31], ["Lips", 0.18], ["Volume", 0.14]])
 A.cartao("u_caixa", Image.open(f"{P}/caixa_univ.png"), 6, "Art Filler Universal", f"{FT}/Sora-700.ttf")
 
@@ -33,5 +34,5 @@ A.cartao("u_caixa", Image.open(f"{P}/caixa_univ.png"), 6, "Art Filler Universal"
 barras("l_g", "G' (volumização)", "Medido a 0,7 Hz, em Pa", [["Lips", 197.98], ["Lips Soft", 144.10]])
 barras("l_tan", "Tan delta", "Maior tan delta: espalha mais no tecido", [["Lips", 0.18], ["Lips Soft", 0.30]])
 barras("l_eta", "Viscosidade complexa", "Quanto o gel fica no ponto, em Pa·s", [["Lips", 43.50], ["Lips Soft", 32.52]])
-barras("l_linha", "G' da linha Art Filler", "Medido a 0,7 Hz, em Pa", [["Lips", 197.98], ["Fine Lines", 66.12], ["Lips Soft", 144.10], ["Universal", 155.06], ["Volume", 433.04]], 2, 130)
+barras("l_linha", "G' da linha Art Filler", "Medido a 0,7 Hz, em Pa", [["Lips", 197.98], ["Fine Lines", 66.12], ["Lips Soft", 144.10], ["Universal", 155.06], ["Volume", 433.04]], 2, 105)
 A.cartao("l_caixa", Image.open(f"{P}/caixa_lips.png"), 6, "Art Filler Lips", f"{FT}/Sora-700.ttf")

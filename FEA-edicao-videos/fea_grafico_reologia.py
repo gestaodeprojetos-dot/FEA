@@ -12,10 +12,10 @@ im = Image.new("RGB", (W, H), (249, 249, 249)); d = ImageDraw.Draw(im)
 f_t = ImageFont.truetype(f"{FT}/Sora-700.ttf", 64); f_s = ImageFont.truetype(f"{FT}/Montserrat-SemiBold.ttf", 36)
 f_n = ImageFont.truetype(f"{FT}/Sora-700.ttf", 52); f_l = ImageFont.truetype(f"{FT}/Montserrat-Bold.ttf", 36)
 d.text((W / 2, 120), tit, font=f_t, fill=AZUL, anchor="mm"); d.text((W / 2, 185), sub, font=f_s, fill=(110, 110, 130), anchor="mm")
-x0, x1, y = int(os.environ.get("FEA_X0", 400)), W - int(os.environ.get("FEA_MD", 150)), 280
+x0, x1, y = int(os.environ.get("FEA_X0", 400)), W - int(os.environ.get("FEA_MD", 150)), int(os.environ.get("FEA_Y0", 280))
 vmax = max(v for _, v in dados); h = int(os.environ.get("FEA_H", 150))   # 5 barras: FEA_H=130
 for i, (nome, v) in enumerate(dados):
-    yc = y + i * (h + 30)
+    yc = y + i * (h + int(os.environ.get("FEA_GAP", 30)))   # 5 barras: FEA_Y0=235 FEA_H=105 FEA_GAP=18 (tudo acima do esfumaçado, y < 820)
     cor = ROXO if i == 0 else CINZA
     d.text((x0 - 25, yc + h / 2), nome, font=f_l, fill=AZUL if i == 0 else (90, 90, 105), anchor="rm")
     larg = max(8, (x1 - x0) * v / vmax)

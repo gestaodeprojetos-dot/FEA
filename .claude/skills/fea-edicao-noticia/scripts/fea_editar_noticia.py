@@ -534,7 +534,9 @@ def main():
         for seg in trans:
             for w in seg["words"]:
                 for (a0, b0), (a1, b1) in zip(manter, manter[1:]):
-                    if a1 - b0 < 0.6 and b0 <= (w["s"] + w["e"]) / 2 < a1:   # só respiro, não corte de edição
+                    # meio com o fim limitado a 1,2 s, como a legenda faz depois ("metodologia" esticada
+                    # sobre o respiro sumia; Artfiller Lips, 10/12/2026)
+                    if a1 - b0 < 0.6 and b0 <= (w["s"] + min(w["e"], w["s"] + 1.2)) / 2 < a1:   # só respiro, não corte de edição
                         # palavra que termina depois da pausa é falada depois dela (o Whisper puxa o
                         # início para antes do respiro): vai para depois do corte, senão some da
                         # legenda ("para", "produtos", "Pode"; Swift e Ammi, 10/12/2026)
