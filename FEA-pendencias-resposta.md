@@ -591,3 +591,4 @@
 - 10/12 11h25 · Olheiras Latam gracias: falta grupo + webhook pesquisa (pedido à Automação 11h25); André perguntou. Intercorrências: GERAL-1841 aguardando ok 29/sem contador.
 - 10/12 11h35 · 1844 rascunho à Grazi (Coordenação): Intercorrências pronto? Brasil/Latam/os dois + entregas que faltam e caminho do lead · aguardando ok Keila (pedido Keila 11h30).
 - 10/12 11h41 · André (privado): gracias Intercorrências Latam conferida e respondida (links ok). Avisar quando prévia da primeira dobra atualizar.
+- 10/12 11h45 · GERAL-1845 primeira dobra Intercorrências Latam padrão BR (commit 4041419) enviada à Gabi e ao André; aguardando André publicar PR #58.
