@@ -641,7 +641,7 @@
 - 10/12 17h3x · André (privado) apontou que a 1ª dobra do Ebook Intercorrências Latam não segue o visual do Brasil (foto do Dr. João com tablet, fonte, botão). Perguntei se ele ajusta fonte/botão e se peço ao Leo a foto com capa ES. Aguardando André.
 - 10/12 14h42 · GERAL-1907 · Gabi: NÃO publicar Olheiras Latam (PR #59) até a Automação enviar o que falta; André avisado.
 - 10/12 14h40 · GERAL-1909 · resolvido: Gabi escolheu copy Adri (PR #63).
-- 10/12 15h08 · PR #63 (Intercorrências Latam 1ª dobra copy Adri) enviada ao André no Web; aguardando revisão e publicação.
+- 10/12 15h26 · PR #63 fechada: André disse que as correções dele já ajustam a 1ª dobra.
 - 10/12 15h00 · GERAL-1910 · Olheiras Latam: urgência pedida à Automação (grupo + webhook hoje); depois André publica vendas+gracias.
 - 10/12 15h01 · 1911 enviada à Adri (Copy), resolvido.
 - 10/12 15h00 · GERAL-1912 · Keila: quem atualiza o Respondi (André ou Automação)?
