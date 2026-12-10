@@ -1,0 +1,309 @@
+{
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+ "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+ "video": {
+  "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/IMG_0037.MOV",
+  "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/tr/am.json",
+  "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/out/6- Pithon avalia: Ammi Defyne.mp4",
+  "titulo": "Pithon avalia: Ammi Defyne",
+  "headline": [
+   "Pithon avalia:",
+   "Ammi Defyne"
+  ],
+  "headline_fim": 4.6,
+  "manter": [
+   [
+    0.21,
+    8.7,
+    "exato"
+   ],
+   [
+    14.6,
+    95.5,
+    "exato"
+   ]
+  ],
+  "remover_legenda": [],
+  "correcoes": [
+   [
+    "\\b(Piton|Pyton)\\b",
+    "Pithon"
+   ],
+   [
+    "\\bAvalia\\b",
+    "avalia"
+   ],
+   [
+    "\\b(Amidefine|AmiDefine|Ami Define|Amidefini)\\b",
+    "Ammi Defyne"
+   ],
+   [
+    "\\bdo Define\\b",
+    "do Ammi Defyne"
+   ],
+   [
+    "\\bRestylane Lift\\b",
+    "Restylane Lyft"
+   ],
+   [
+    "\\bgelinh[ao]s?\\b",
+    "G'"
+   ],
+   [
+    "\\b[Tt]an ?[Dd]elta\\b",
+    "tan delta"
+   ],
+   [
+    "\\bsuco nasloabial\\b",
+    "sulco nasolabial"
+   ],
+   [
+    "\\blabimental\\b",
+    "labiomental"
+   ],
+   [
+    "\\bpara predio\\b",
+    "para pré-jowl"
+   ],
+   [
+    "\\bpra\\b",
+    "para"
+   ]
+  ],
+  "fundo_produto": {
+   "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/quadro.png",
+   "crop": [
+    0,
+    0,
+    1080,
+    460
+   ]
+  },
+  "musica": {
+   "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/musica/mixkit_cat_walk_371.mp3",
+   "ini": 12,
+   "abaixo_da_voz_db": 28,
+   "nivelar": true
+  },
+  "tirar_silencios": {
+   "minimo": 0.18,
+   "folga": 0.06,
+   "limiar_db": 50
+  },
+  "cenas": [
+   {
+    "ini": 0.21,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a24_com.mp4",
+    "src": 14,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 3.4,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/k_caixa.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 7.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 16.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/v_tabela.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 21.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/m0647.mov",
+    "src": 28,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 24.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/g_tan.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 30.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/g_faixa.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 36.6,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 38.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/m0647.mov",
+    "src": 56,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 41.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a22_sulco.mp4",
+    "src": 10,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 45.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a24_com.mp4",
+    "src": 26,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 48.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/m5825.mov",
+    "src": 64,
+    "cx": 0.5,
+    "cy": 0.4,
+    "zoom": 1.0
+   },
+   {
+    "ini": 51.8,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 55.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/m0647.mov",
+    "src": 40,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 58.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a12_lm.mp4",
+    "src": 12,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 61.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/g_cmp_g.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 65.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/g_cmp_t.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 69.3,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a22_sulco.mp4",
+    "src": 18,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 72.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a24_com.mp4",
+    "src": 18,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 75.8,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/k_caixa.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 79.1,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a22_sulco.mp4",
+    "src": 38,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 81.0,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a12_mand.mp4",
+    "src": 10,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 84.4,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 86.4,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/am/a22_temp.mp4",
+    "src": 8,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 89.9,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/ammi/prod/clips/k_caixa.mp4",
+    "src": 0,
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "ini": 93.2,
+    "tipo": "cheio"
+   }
+  ],
+  "dr_escala": 1.0,
+  "dr_desce": 620,
+  "velocidade": 1.2
+ }
+}

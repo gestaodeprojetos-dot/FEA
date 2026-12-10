@@ -12,7 +12,7 @@ im = Image.new("RGB", (W, H), (249, 249, 249)); d = ImageDraw.Draw(im)
 f_t = ImageFont.truetype(f"{FT}/Sora-700.ttf", 64); f_s = ImageFont.truetype(f"{FT}/Montserrat-SemiBold.ttf", 36)
 f_n = ImageFont.truetype(f"{FT}/Sora-700.ttf", 52); f_l = ImageFont.truetype(f"{FT}/Montserrat-Bold.ttf", 36)
 d.text((W / 2, 120), tit, font=f_t, fill=AZUL, anchor="mm"); d.text((W / 2, 185), sub, font=f_s, fill=(110, 110, 130), anchor="mm")
-x0, x1, y = int(os.environ.get("FEA_X0", 400)), W - 150, 280
+x0, x1, y = int(os.environ.get("FEA_X0", 400)), W - int(os.environ.get("FEA_MD", 150)), 280
 vmax = max(v for _, v in dados); h = 150
 for i, (nome, v) in enumerate(dados):
     yc = y + i * (h + 30)
