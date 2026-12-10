@@ -598,3 +598,4 @@
 - 10/12 12h14 · Luca: PLX Latam links enviados (Gabi 'manda dos dois'). Pendente: links traqueados Intercorrências BR (Saar) e Latam (após PR #58 no ar) para o Luca.
 - 10/12 12h17 · 1844b (Grazi, Coordenação) versão com espaço aguardando ok Keila. Saar: Intercorrências BR só 5 links (bio, manychat, live, stories, canal).
 - 10/12 12h20 · GERAL-1857 Intercorrências Latam: copy Adri + contador (commits 312a439, 9512ae6); 29 confirmado; aguardando Gabi: primeira dobra (BR x Adri) e 2º contador. Depois: Adri confere prévia, André publica.
+- 10/12 12h17 · GERAL-1858 PR #58 aprovada Gabi; enviada ao André publicar e à Adri conferir. Após no ar: status Agendar planilha + rascunho Saar + links traqueados ao Luca (5 canais).
