@@ -661,3 +661,4 @@
 - 10/12 17h01 · Rascunho 1937 (complemento Grazi: sem agente o processo está sendo construído; pedido do Luca) aguardando ok Keila. Matheus: tirar menções à Black da captação MTB 01/27 (agente em andamento).
 - 10/12 17h05 · MTB 01/27: Matheus definiu zero oferta na captação (WPP, e-mail, API) e 01 às 11h30; agente ajustando e-mail e API.
 - 10/12 17h10 · MTB 01/27 e-mail e API sem oferta; 01 às 11h30. Perguntado ao Matheus: título e-mail 06, gancho API, emoji 🏾→🏽 em e-mail/API. 01.2 em busca (agente). GERAL-1938: login Carol não confirmado, perguntado à Keila.
+- 10/12 17h13 · MTB 01.2: sem opção de 1º dia nos MTB 2026; 3 opções de outros dias enviadas ao Matheus ou inédito. Aguardando.
