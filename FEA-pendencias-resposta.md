@@ -617,3 +617,4 @@
 - 10/12 13h45 · GERAL-1875 materiais Hotmart área de membros ebooks Latam enviados à Carol e Grazi (Sucesso do Cliente).
 - 10/12 13h47 · GERAL-1876 Carol: áreas de membros ebooks Latam prontas. Intercorrências Latam só falta compra de teste (1870).
 - 10/12 13h50 · GERAL-1877 status ebooks Latam à Gabi. 1879 rascunho Carol (artes área membros fora do aprovado) aguardando ok Keila; pedi print Olheiras (1878).
+- 10/12 13h52 · 1879 enviada à Carol ✅; aguardando prints das áreas de membros ajustadas.
