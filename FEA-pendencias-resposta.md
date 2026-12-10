@@ -621,3 +621,4 @@
 - 10/12 13h55 · GERAL-1881 revisão artes área de membros (Olheiras Latam + perpétuos de ontem): sem acesso às imagens da Hotmart; pedi prints ou Carol confere com lista; agente levantando artes aprovadas.
 - 10/12 14h00 · GERAL-1883 respostas Gabi; Saar todas UTMs Intercorrências Latam; André cobrado correções corta; vigiar vendas Hotmart 9204939 (avisar 1ª venda). GERAL-1884 artes perpétuos + sugestão task Leo (aguardando). Agente: doc automação Olheiras Latam.
 - 10/12 14h05 · André: prévia corta (branch -corta) enviada. GERAL-1885 Olheiras Latam ajustes (títulos caixa alta, imagem, depoimentos ES) - agente. GERAL-1886 onboarding ebooks Latam: docs 1D-eN5nk (Ojeras) e 1ENs0oT9 (Intercurrencias), PR #62; Adri/Matheus revisão até 11/12.
+- 10/12 14h08 · GERAL-1887 doc automação Olheiras Latam (1sCev4sr) enviado à Automação, prazo 11/12; Links úteis A43.
