@@ -609,3 +609,4 @@
 - 10/12 13h15 · Luca (Elite): playlist Spotify 'Energia Pré-Evento Presencial' para usar nos eventos: open.spotify.com/playlist/4WXnlYdDSUgSwEfrXda7j7
 - 10/12 13h20 · GERAL-1866 Gabi: capas/artes área de membros Olheiras BR e Intercorrências BR (agente buscando). Saar: avisar quando Elite Mentoring diagnóstico (PR #60 + Apps Script) estiver ok.
 - 10/12 13h28 · GERAL-1867 artes área de membros Olheiras/Intercorrências BR enviadas à Gabi (falta capa quadrada, thumbs, trilha Intercorrências). GERAL-1868 alerta client_secret json na pasta Ebook - Intercorrências.
+- 10/12 13h22 · GERAL-1870 compra real teste Intercorrências Latam: quem faz? (Gabi). Vivi: pedi print do teste por tag.
