@@ -668,3 +668,4 @@
 - 10/12 17h19 · GERAL-1942 · Grazi expôs senha do Gmail suporte@ no grupo Claude CS; alertado à Keila (apagar, trocar, 2FA). Senha NÃO registrada. Grazi vai criar acesso DigiSac para a Íris: aguardando.
 - 10/12 17h22 · MTB 01/27 WPP reorganizado (01-16). 5 pontos de auditoria enviados ao Matheus aguardando ok (11x12, 08x09, 13x14, 13x16, espaço duplo). Depois: revisar e-mail igual.
 - 10/12 17h24 · MTB WPP: Matheus ok 1 (12↔08), 3 (reescrever 14 com antigo embaixo), 5 (espaços); não 2 e 4. Agente aplicando + parecer do e-mail. Depois revisão final com ele.
+- 10/12 17h30 · MTB WPP ajustes aplicados; parecer do e-mail (9 pontos) enviado ao Matheus; aguardando ok para aplicar.
