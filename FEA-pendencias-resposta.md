@@ -624,3 +624,4 @@
 - 10/12 14h08 · GERAL-1887 doc automação Olheiras Latam (1sCev4sr) enviado à Automação, prazo 11/12; Links úteis A43.
 - 10/12 14h12 · Gabi aprovou onboarding (1886); Olheiras sem grupo até Automação. Automação: esclarecido doc = mesmo pedido.
 - 10/12 14h15 · Intercorrências Latam 12 links Saar: Luca recebeu 5, Links úteis A26:B38. André: ajuste de design com controle visual = Claude Design (não por mim). GERAL-1889 planilha tráfego: 4 pontos, aguardando ok Gabi (incluir Intercorrências BR; Olheiras Latam Em produção).
+- 10/12 14h18 · GERAL-1890 planilha: Intercorrências BR incluída (BRASIL A33:H35), Olheiras Latam Em produção. Keila cobrou Automação: perpétuo Olheiras Latam hoje.
