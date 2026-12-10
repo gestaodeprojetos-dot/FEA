@@ -639,5 +639,6 @@
 - 10/12 15h18 · GERAL-1903 Olheiras Latam primeira dobra só capa (c55b52c) prévia à Gabi; aprovada -> André.
 - 10/12 15h25 · André: hero Intercorrências Latam = decisão Gabi (respondido). GERAL-1904 Olheiras status Keila. GERAL-1905 v3 Respondi Elite resumo; quem edita Respondi? aguardando Keila.
 - 10/12 17h3x · André (privado) apontou que a 1ª dobra do Ebook Intercorrências Latam não segue o visual do Brasil (foto do Dr. João com tablet, fonte, botão). Perguntei se ele ajusta fonte/botão e se peço ao Leo a foto com capa ES. Aguardando André.
-- 10/12 14h36 · GERAL-1907 · Keila pediu publicar Olheiras Latam (PR #59) pelo WhatsApp; respondi que precisa do ok no app ou Gabi/André clicarem Merge; aguardando.
+- 10/12 14h42 · GERAL-1907 · Gabi: NÃO publicar Olheiras Latam (PR #59) até a Automação enviar o que falta; André avisado.
 - 10/12 14h40 · GERAL-1909 · Gabi decide 1ª dobra Intercorrências Latam (no ar x copy Adri); André espera no Web.
+- 10/12 14h50 · PR #63 (PR-INTERCORRENCIAS-LATAM-2, 1ª dobra copy Adri + título menor) aguardando build da prévia; depois enviar ao André (Web) com prévia + PR.
