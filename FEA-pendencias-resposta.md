@@ -680,4 +680,4 @@
 - 10/12 19h31 · Adri: correções ES vendas Olheiras Latam (doc 1Ib8DnMS...) → agente aplicando na PR #59; André avisado.
 - 10/12 19h35 · Olheiras Latam vendas em 'tú' (70b815b, PR #59); André avisado. Perguntado à Adri se gracias também vai para 'tú'.
 - 10/12 19h44 · Olheiras Latam gracias+pesquisa em tú (92e78ed); André avisado. PR #59 aguarda grupo de alunos (Automação) + revisão/publicação do André.
-- 10/12 19h45 · Adri: tasks de copy sempre com pasta + briefing; prometido conferir tasks abertas de copy e completar (fazer amanhã cedo se não der hoje).
+- 10/12 19h50 · Tasks de copy: 25 de 27 completadas com pasta+briefing. Perguntado à Adri pasta certa do CPX. Sem briefing: PLX BR/Latam, Ebook Intercorrências BR, Ebook Olheiras BR.
