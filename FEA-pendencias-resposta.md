@@ -607,3 +607,4 @@
 - 10/12 12h32 · GERAL-1861 PR #58 sem corta (a13ffaf; corta em branch claude/ebook-intercorrencias-latam-corta), ready for review, clean; merge bloqueado pela trava → André clicar Merge. Depois: conferir no ar, Agendar, Saar UTMs, links Luca.
 - 10/12 13h05 · GERAL-1865 Intercorrências Latam NO AR (vendas+gracias); planilha Agendar; Links úteis A23:A24; Saar acionado (criativos + 5 links Luca); Vivi: teste pesquisa + compra de teste. Pendentes: links traqueados ao Luca, área de membros, corta (André).
 - 10/12 13h15 · Luca (Elite): playlist Spotify 'Energia Pré-Evento Presencial' para usar nos eventos: open.spotify.com/playlist/4WXnlYdDSUgSwEfrXda7j7
+- 10/12 13h20 · GERAL-1866 Gabi: capas/artes área de membros Olheiras BR e Intercorrências BR (agente buscando). Saar: avisar quando Elite Mentoring diagnóstico (PR #60 + Apps Script) estiver ok.
