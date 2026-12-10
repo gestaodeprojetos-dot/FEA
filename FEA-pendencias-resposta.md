@@ -586,3 +586,4 @@
 - 10/12 11h15 · Olheiras Latam: checkout nos listboss e PR #59 (d779077). GERAL-1830: pago único x 2x US$9,98 (Gabi). Pendentes: grupo alunos + gracias nos listboss; Automação do Olheiras Latam.
 - 10/12 11h20 · Elite Experience 18-20/02/27 no Planejamento 2027 (fevereiro, CONGRESSO) + agenda Keila. Feito.
 - 10/12 11h15 · GERAL-1835 Keila: ebooks Latam 100% hoje. Aguardando 3 decisões (29/30+contador; pago único x 2x; liberar criativos prontos). Acionar André, Copy, Automação, Carol, Saar.
+- 10/12 11h25 · GERAL-1839 criativos Intercorrências Latam conferidos (50+20+7); decisões Gabi: fotos 005/008/067, frase 050, 041/045 sem preço, 001 story layout. Falta: PR #58 no ar, UTMs Saar, status Agendar.
