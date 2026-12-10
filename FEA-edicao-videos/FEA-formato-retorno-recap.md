@@ -181,3 +181,17 @@ Pedido da Keila: o vídeo precisava de efeito sonoro e música, algo mais impact
 A trilha e os efeitos são sintetizados por código (`fea_trilha.py`), sem música de terceiros: não há risco de bloqueio por direito autoral no Instagram, anúncio ou YouTube. Se preferirem um áudio em alta do Instagram, dá para gerar sem trilha (`"trilha": false`) e adicionar a música no app na hora de postar.
 
 Nada altera cor, luz ou nitidez da paciente (só zoom e tremor), para respeitar o art. 14, II, f da CFM 2.336/2023. O quadro comparativo usa quadros sem tratamento.
+
+### 12.2 Versão 3: antes e retorno juntos desde o 1º segundo (10/12/2026)
+
+Retorno do Dr. João sobre a v2: queria algo que já mostrasse o antes e o depois juntos, porque o resultado demorava para aparecer (na v2 o retorno só surgia depois de cerca de 4 s de comentários). Na v3, que virou o padrão do script (`"abertura": "lado_a_lado"`):
+
+| Momento | Imagem | Som |
+|---|---|---|
+| 0 s | tela dividida: antes em cima, retorno embaixo, mesma expressão, com rótulos | tensão e batida de coração |
+| 0,2 s a ~3,9 s | comentários entram um por vez (0,5 s cada) numa faixa roxa no alto, sem cobrir o rosto | um "pop" por comentário |
+| Virada | clarão branco, zoom rápido e tremor | silêncio curto e impacto grave |
+| Retorno | vídeo do Dr. avaliando a paciente, com a voz original | trilha emocional abaixando sob a voz |
+| Final | comparativo de novo, fechando o loop | fade da trilha |
+
+A cartela "O retorno" saiu do padrão, porque o resultado já aparece no 1º quadro. A abertura antiga continua disponível com `"abertura": "cascata"`.
