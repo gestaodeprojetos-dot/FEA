@@ -646,3 +646,4 @@
 - 10/12 15h01 · 1911 enviada à Adri (Copy), resolvido.
 - 10/12 15h00 · GERAL-1912 · Keila: quem atualiza o Respondi (André ou Automação)?
 - 10/12 15h14 · Olheiras Latam: grupo + webhook ainda não entregues pela Automação; NÃO pedir de novo (já pedido 4x hoje), só acompanhar e aplicar na página quando chegar.
+- 10/12 15h29 · erro: escrevi um @número inventado para a Sabrina no Claude comercial (de novo, como em 08/12); apaguei na hora e reenviei só com o nome. Sabrina continua sem número confirmado: nunca escrever @número para ela.

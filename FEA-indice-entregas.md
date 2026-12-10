@@ -12,3 +12,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 07/12 | Aplicações Elite Experience 12/26 | (Web, à Adri) | https://docs.google.com/spreadsheets/d/121Ev2d1eN-0cAJmyajbKkxRZQ62mMs-1ff1fLA6sHdE/edit |
 | 07/12 | Inventário de páginas (ronda semanal) | GERAL-1526 | https://docs.google.com/spreadsheets/d/1Zel6JTdwHAoYunkiA-p_Iq38zCTIV3q4-QfUhyzbb3k/edit |
 | 09/12 | Curadoria de desempenho e desenvolvimento da Íris (PDF, 16 slides) | pedido da Keila, áudio 09/12 | https://drive.google.com/file/d/150OkGUA9ACoY-dYBhvAgZKjqrwdj7DER/view |
+| 10/12/2026 | Dossiê de cobrança v2 (cópia no Drive compartilhado, 4. Comercial) | Claude comercial | https://docs.google.com/document/d/1_9nPgtH_xY-b5tVI0zAjTB0JPKNzhET-krl4Hv2CrQQ/edit |
