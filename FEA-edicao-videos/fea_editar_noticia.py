@@ -73,7 +73,7 @@ NAT_BASE = 985          # y da base do título nativo (fim do esfumaçado; o Dr.
 # imagens"): o quadro do Dr. encolhe para DR_ESCALA, centrado, com o topo da cabeça em DR_CABECA_Y; as
 # laterais ficam com o próprio Dr. desfocado e escurecido. DR_TOPO = y do topo do cabelo no bruto 1080x1920.
 DR_ESCALA, DR_TOPO, DR_CABECA_Y = 0.72, 260, 1085
-VELOCIDADE = 1.1         # Gabi, 09/12/2026: "aumentar para 1.1 a velocidade do doutor falando", em todos
+VELOCIDADE = 1.2         # Keila, 10/12/2026: 1.1 ainda lento, subir para 1.2
 EMPURRAR = 0.07          # zoom lento em toda imagem do painel (Gabi: "tá muito parado numa mesma imagem")
 ROXO = (91, 69, 153)     # #5B4599, identidade FEA
 LAVANDA = (208, 209, 233)
