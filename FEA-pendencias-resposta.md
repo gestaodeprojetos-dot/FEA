@@ -635,3 +635,4 @@
 - 10/12 14h50 · Vivi (Automações): pesquisa Intercorrências Latam já cai na planilha e banco; falta cair na Clint. Keila: perpétuos também na VK.
 - 10/12 14h55 · GERAL-1900 VK perpétuos: Vivi confirmada, IDs passados, acompanhar. André: docs copy vendas longa/curta Intercorrências Latam enviados.
 - 10/12 15h00 · GERAL-1901 ClickUp perpétuos Latam organizado (64 datadas, 18 criadas, 33 arquivadas). Pendente Gabi: responsável parcelamento/legendas Olheiras, ebook final ES vencida, capas quadradas aprovação.
+- 10/12 15h15 · GERAL-1902 planilha: validações restauradas; Olheiras Latam status inválido (Em produção) aguardando Gabi; chips não criáveis via API (permissão). Regras Keila registradas. Próximo: VK no guia de operação + ClickUp de todos perpétuos/lançamentos.
