@@ -588,3 +588,4 @@
 - 10/12 11h15 · GERAL-1835 Keila: ebooks Latam 100% hoje. Aguardando 3 decisões (29/30+contador; pago único x 2x; liberar criativos prontos). Acionar André, Copy, Automação, Carol, Saar.
 - 10/12 11h25 · GERAL-1839 criativos Intercorrências Latam conferidos (50+20+7); decisões Gabi: fotos 005/008/067, frase 050, 041/045 sem preço, 001 story layout. Falta: PR #58 no ar, UTMs Saar, status Agendar.
 - 10/12 11h17 · Gabi: criativos Intercorrências Latam ficam como estão. Próximo: quando PR #58 publicada → status Agendar + rascunho ao Saar (pastas + UTMs).
+- 10/12 11h25 · Olheiras Latam gracias: falta grupo + webhook pesquisa (pedido à Automação 11h25); André perguntou. Intercorrências: GERAL-1841 aguardando ok 29/sem contador.
