@@ -667,3 +667,4 @@
 - 10/12 17h12 · Matheus: 01.2→02 renumerar até 16; trocar 11 de lugar (longe do 13); 10 repetida vira inédita (perguntei se uso opção 1 ou 2). Agente reorganizando. 1940 enviada (17h14): login à Keila, e-mail do Suporte criado por elas, acesso completo; aguardando Grazi e Carol.
 - 10/12 17h19 · GERAL-1942 · Grazi expôs senha do Gmail suporte@ no grupo Claude CS; alertado à Keila (apagar, trocar, 2FA). Senha NÃO registrada. Grazi vai criar acesso DigiSac para a Íris: aguardando.
 - 10/12 17h22 · MTB 01/27 WPP reorganizado (01-16). 5 pontos de auditoria enviados ao Matheus aguardando ok (11x12, 08x09, 13x14, 13x16, espaço duplo). Depois: revisar e-mail igual.
+- 10/12 17h24 · MTB WPP: Matheus ok 1 (12↔08), 3 (reescrever 14 com antigo embaixo), 5 (espaços); não 2 e 4. Agente aplicando + parecer do e-mail. Depois revisão final com ele.
