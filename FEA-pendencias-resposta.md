@@ -684,3 +684,4 @@
 - 10/12 20h10 · GERAL-1947/1948/1949/1950 · Ronda pedida pela Keila (Gestão FEA 20h04): 3 blocos enviados. 5 tasks Intercorrências Latam passadas para aprovado com comentário. Aguardando Keila nos 7 itens da 1948. Amanhã cedo: dossiê Prospecção + briefing das tasks de copy sem briefing.
 - 10/12 20h12 · GERAL-1951 · Adri: pasta certa do CPX é com a gestão; perguntado à Gabi (criar pasta padrão perpétuo ou usar existente).
 - 10/12 20h13 · Carol: banner Intercorrências trocado, capa ok, banner Olheiras igual (responde 1879/1881). Agradecido; comentado ClickUp. Falta print para conferir.
+- 10/12 20h35 · GERAL-1952 · Adri entregou copy 20 criativos Olheiras BR (doc 1eYJTmq...); agradecida; comentado task Leo 86akb8nr7. Aguardando Gabi: recorrência semanal (tela) e prazo do Leo.
