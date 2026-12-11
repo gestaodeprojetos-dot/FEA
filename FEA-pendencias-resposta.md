@@ -728,3 +728,4 @@
 - 11/12 11h10 · Luca (Copy) pediu à Adri copy de upsell do CPX (de R$297) na mensagem de onboarding dos low tickets. Task 17th71zda6v (Adri+Matheus, 17/12). GERAL-1984. Em aberto: checkout/preço final do upsell.
 - 11/12 11h18 · André (Web) perguntou ao Luca e ao Saar se as páginas antigas do Ebook Olheiras BR ainda rodam ou se redireciona para lp/ebook-olheiras (ponto da auditoria). Acompanhar resposta; depois Saar trocar ebook-bio/manychat BR.
 - 11/12 11h21 · André (privado): o que falta nas tasks Links úteis MTB/MPL 01/27 → respondido (MTB: Zoom, vendas, onboarding; MPL: só o que existir; Zoom MPL registrado é o antigo pl.).
+- 11/12 11h27 · Vivi: grupo único alunos low tickets sndflw.com/i/alunos-dr-joao-pithon (pedido Grazi), para todas as páginas low ticket → André. GERAL-1985 perguntado escopo (BR/Latam) e se substitui grupos atuais. Matheus (privado): onboarding low ticket = só listboss; ofereci docs.
