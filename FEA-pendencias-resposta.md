@@ -689,3 +689,4 @@
 - 10/12 21h00 · MTB 01/27 WPP: revisão ok enviada ao Matheus (privado); perguntado se limpo aviso EM REVISÃO, marca-texto vazio e espaço duplo nos títulos 03-07. Link mtb-wpp não testável por terminal (406): conferir no navegador antes de agendar.
 - 11/12 21h05 BRT(10/12) · MTB 01/27 e-mails: revisão ok enviada ao Matheus; perguntado se aplico 05 orofacial e 04 regência. Amanhã 8h+: confirmar com André/Saar se mtb-email/mtb-wpp precisam UTM própria (hoje utm_campaign=MTB_26).
 - 10/12 21h10 · Matheus: não aplicar ajustes 04/05; UTMs: confirmar amanhã com André/Saar e avisar o Matheus no privado.
+- 10/12 21h15 · Matheus: rascunho de msg à Automação (nova planilha de disparos + captação MTB 01/27 liberada) enviado; aguardando link da planilha nova.
