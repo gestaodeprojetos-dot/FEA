@@ -789,3 +789,4 @@
 - 11/12 21:52Z: Luca (Web | FEA, marcou Keila) pediu ao André página com os low tickets + prazo; referência artefato G5j6UPssyqCENosAnFkRoC. Alerta GERAL-2035 no Gestão FEA. Ofereci montar prévia. Próximo código: 2036.
 - 11/12 21:56Z: Luca mandou também a referência Latam (artefato 4CP4xMjH3sepbaQ5Z6YKeG) para a página de low tickets do perfil Latam, marcando a Keila. Adri ofereceu ao André trabalhar junto na implementação.
 - 11/12 22:08Z: Keila repassou pedido do Luca (links de obrigado para a Hotmart). GERAL-2036 com 7 links testados (PLX BR/Latam, Intercorrências BR/Latam, Olheiras Latam, CTX Latam, CPX BR). Próximo código: 2037.
+- 11/12 22:09Z: Luca (privado) pediu página de vendas do CPX; enviada joaopithon.com.br/cpx/ (alerta GERAL-2037). Próximo código: 2038.
