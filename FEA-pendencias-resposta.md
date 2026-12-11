@@ -714,3 +714,4 @@
 - 11/12 10h28 · André viaja 27/12 a 03/01 (privado). Respondido; GERAL-1973 à Gabi: páginas MTB 01/27 até 23/12, ajustar prazos ClickUp?
 - 11/12 10h29 · Adri (GERAL) pediu ao Luca revisão/orientação da estratégia do Desafio FF 02/27 (briefing). Luca (Web) pediu ao André o redirect da página antiga do Intercorrências agora (postou stories). Acompanhar ambos.
 - 11/12 10h34 · Web: links traqueados do Ebook Intercorrências Brasil (Saar) apontam para a página antiga eb.joaopithon.com.br/intercorrencias/; André fez redirect para lp.../ebook-intercorrencias/. Quando o Saar atualizar as UTMs, atualizar Links úteis Perpétuo e reenviar ao Luca. Keila respondeu à Adri no GERAL: Luca está com o briefing do Desafio.
+- 11/12 10h40 · GERAL-1974 (Keila: bio Latam do Luca; falta CTX Glabela Latam; pedir link ao Saar?) e GERAL-1975 (Gabi: demandas André até 23/12).
