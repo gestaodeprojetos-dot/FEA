@@ -712,3 +712,4 @@
 - 11/12 10h22 · Adri (GERAL | FEA) pediu briefing do Desafio Full Face Na Prática 02/27 o quanto antes. Recebido enviado. Agente preenchendo briefing 1BMxEcrS... com planejamento 2027 + evento anterior. Depois: enviar à Adri + avisar Gestão FEA.
 - 11/12 10h35 · Briefing Desafio FF 02/27 preenchido e enviado à Adri (GERAL). GERAL-1972 à Gabi: formato presencial x online, itens do Luca, bônus Elite Injectors, datas previsão.
 - 11/12 10h28 · André viaja 27/12 a 03/01 (privado). Respondido; GERAL-1973 à Gabi: páginas MTB 01/27 até 23/12, ajustar prazos ClickUp?
+- 11/12 10h29 · Adri (GERAL) pediu ao Luca revisão/orientação da estratégia do Desafio FF 02/27 (briefing). Luca (Web) pediu ao André o redirect da página antiga do Intercorrências agora (postou stories). Acompanhar ambos.
