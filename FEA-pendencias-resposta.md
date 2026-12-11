@@ -719,3 +719,4 @@
 - 11/12 10h47 · Lista organizada enviada ao André no Web (Gabi 1975). Keila: levantamento Latam inclui Olheiras e todos os Latam. GERAL-1977.
 - 11/12 10h55 · GERAL-1978 levantamento Latam (10 produtos) + msg pronta ao Luca enviados à Keila. Aguardando: CPX entra?; Saar links CTX Latam; auditoria páginas/UTMs (agente).
 - 11/12 10h50 · 1980 enviada ao André (Web) ✅. Saar entregou links Olheiras Latam (12) e CTX Latam (5): registrados (Olheiras B28:B39, CTX B28:B32), testados ok. 1978b enviada à Keila. Aguardando André validar auditoria; depois Saar trocar ebint-* BR e ebook-bio/manychat BR.
+- 11/12 10h51 · Luca (Elite Experience) mandou playlist Spotify 'AREB POWER 2': open.spotify.com/playlist/1sdbmkAZOxt4MWClmUfB4T (para eventos).
