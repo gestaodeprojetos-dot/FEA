@@ -81,7 +81,7 @@ Leitura: a faixa mais velha dos 90 dias é a mais pesada, e há mais R$ 1,19 mil
 
 | Produto (ID Hotmart) | Parcelas | Valor | Ticket médio da parcela | Participação |
 |---|---|---|---|---|
-| FEP (3977383) | 835 | R$ 296.855,43 | R$ 355,51 | 20,9% |
+| FEP (3977383) | 835 | R$ 296.855,43 | R$ 355,52 | 20,9% |
 | Combo Vitalício (4636748) | 472 | R$ 215.094,74 | R$ 455,71 | 15,2% |
 | FEP (7357913) | 509 | R$ 193.667,38 | R$ 380,49 | 13,7% |
 | Pós-Graduação em Técnicas Injetáveis (4981790) | 97 | R$ 169.788,80 | R$ 1.750,40 | 12,0% |
