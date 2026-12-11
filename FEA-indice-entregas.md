@@ -23,3 +23,11 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 11/12 | Dash comercial para o Luca (PDF, identidade FEP) | GERAL-2005 | https://drive.google.com/file/d/1CgVH7TPHZXmR-HqmLNQojMTdoKB2kzA8/view (v3, GERAL-2010) |
 | 11/12/2026 | FBI do CS da Pós-Graduação: análise do material da Grazi (funções e responsabilidades), scorecard internacional (nota 24/100, potencial 80 a 85), perguntas à Grazi e à Carol e fases do agente, pasta 1. Gestão | GERAL-2012 | https://docs.google.com/document/d/1PHc639XUH1C2u7Se8LIm89vaZgV5OcMzGi7ZphGyreA/edit |
 | 11/12 | Links úteis CPX Latam (planilha nova, ok da Keila) | app | https://docs.google.com/spreadsheets/d/195tHansvAciyvA9dGpPn3Uv8wIbcekm39M7FKe3lINc |
+| 11/12 | CPX Brasil · Página de vendas 14 blocos (rascunho da Íris para a Copy, pasta 3. Páginas) | app | https://docs.google.com/document/d/1JyPcIXf2ZInWk3phV72sAA4HYeKKp-OPpzLjdJ3ODqo/edit |
+| 11/12 | CPX Brasil · Criativos de vendas + legendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1zx1MJ_ARlKU87jmbOjt_9kTdTvc3mEQMTbQXbm3PWfo/edit |
+| 11/12 | CPX Brasil · Criativos de remarketing + legendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1-lO-W0b8qMrgGOj70GCmq0Drv_LqvGb2InEbfHlS4nk/edit |
+| 11/12 | CPX Latam · Página de ventas (rascunho da Íris para a Copy, 1. COPY) | app | https://docs.google.com/document/d/1jOoRl0rySW_RW0J8DFcnUmjPoCubKKRUhPac0-KVpS8/edit |
+| 11/12 | CPX Latam · Checkout personalizado (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1fj6G6gfDLOCcuprNl6WzOLnIQwmGBShvjKqLYD1J5gg/edit |
+| 11/12 | CPX Latam · Página de gracias y encuesta (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1Ynqlcw4pQEUuUl4ykDolHJx4T9zchdxoGtt736A-A_U/edit |
+| 11/12 | CPX Latam · Creativos de ventas + leyendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1pjC_hJ8pbTTFRi5HD0B7bEfWCDSZ3nSLzeHG4ZmJCFw/edit |
+| 11/12 | CPX Latam · Creativos de remarketing + leyendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1DkdyiCVsAyDHDhlJ52uvPiDn2w_lkN8Z9-mRP5dQrxQ/edit |
