@@ -708,3 +708,4 @@
 - 11/12 9h10 · Gabi: bom dia ao Luca (1969b) em stand by. GERAL-1970 respondido: pendências perpétuos (Automação Olheiras/Intercorrências, Carol, Leo capas, André, Saar).
 - 11/12 10h15 · Luca (Web) pediu ao CS (LID 10604576264356, provavelmente Grazi) acesso vitalício também na área de membros dos low tickets. Acompanhar resposta; se ninguém responder em 30 min, levar ao Gestão FEA.
 - 11/12 10h18 · Luca (Web) perguntou ao André por que as páginas Brasil e Latam estão diferentes (vídeo); acha a Latam melhor e diz que a copy mais atual dele é igual à Latam. Acompanhar André (30 min).
+- 11/12 10h20 · Web: André explicou ao Luca que o vídeo era a página antiga do Ebook Intercorrências Brasil; nova = lp.joaopithon.com.br/ebook-intercorrencias/. Luca pediu ao Saar atualizar UTMs; Saar perguntou o link antigo (André responde). Depois: conferir UTMs Intercorrências BR nos Links úteis Perpétuo e avisar Luca dos 5 links se mudarem.
