@@ -123,3 +123,4 @@ Antes de marcar alguém fora da lista do CLAUDE.md: info_grupo para ver os membr
 Dr. João (5511999694158), Luca (5511960759355), Carol (5521976351409) e Grazi (557598047971) no privado: alerta imediato no Gestão FEA. Luca e Dr. João respondidos direto; Grazi e Carol só recebido, resposta só após validação.
 - **Grupo GERAL | FEA marca todos (Keila, 10/12 22h09):** toda mensagem no GERAL | FEA (120363420585873187@g.us) sai com mencionar_todos=true.
 - **O que vem no privado não vai para o grupo (Gabi, 11/12, erro):** viagem, ausência ou motivo pessoal contado no privado nunca aparece em grupo do time; só no Gestão FEA.
+- **Número sem seta em mensagem (Keila, 11/12, GERAL-2000):** nota 'hoje → 90 dias' com seta lida como 2964; escrever 'Nota hoje: 29 de 100' e 'Nota em 90 dias: 64 de 100', cada número em frase explicando o que significa; abrir com breve introdução dos critérios usados.
