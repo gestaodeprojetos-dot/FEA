@@ -696,3 +696,4 @@
 - 10/12 21h41 · GERAL-1953b ok Keila; GERAL-1954 perguntado em qual grupo. Enviar 11/12 8h BRT e reagir ✅ no rascunho.
 - 10/12 21h55 · GERAL-1955 · Adri entregou copy criativos CTX Glabela Latam (+2 semanas, doc 1De44hEs...); agradecida; comentado task Leo 86ak3pdrc; aguardando Gabi prazo do Leo (com 1952).
 - 10/12 22h10 · 1953b: grupo GERAL | FEA, marcar todos (regra nova registrada); agendamento das 8h atualizado.
+- 10/12 22h40 · Olheiras Latam NO AR (vendas+gracias, conferido 200, checkout, webhook). ClickUp 3 tasks aprovado. Amanhã 8h: avisar Gestão FEA (Gabi) + Links úteis (URLs das páginas) + status Agendar planilha tráfego + Saar UTMs + links ao Luca (5 canais) + grupo de alunos (Automação) na gracias.
