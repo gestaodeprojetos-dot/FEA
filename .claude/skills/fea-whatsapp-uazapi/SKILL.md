@@ -124,3 +124,4 @@ Dr. João (5511999694158), Luca (5511960759355), Carol (5521976351409) e Grazi (
 - **Grupo GERAL | FEA marca todos (Keila, 10/12 22h09):** toda mensagem no GERAL | FEA (120363420585873187@g.us) sai com mencionar_todos=true.
 - **O que vem no privado não vai para o grupo (Gabi, 11/12, erro):** viagem, ausência ou motivo pessoal contado no privado nunca aparece em grupo do time; só no Gestão FEA.
 - **Número sem seta em mensagem (Keila, 11/12, GERAL-2000):** nota 'hoje → 90 dias' com seta lida como 2964; escrever 'Nota hoje: 29 de 100' e 'Nota em 90 dias: 64 de 100', cada número em frase explicando o que significa; abrir com breve introdução dos critérios usados.
+- **Tom com o time nas férias (gestão, 11/12, erro):** pedido de fechamento de demandas antes de férias sempre no tom 'queremos que todo mundo descanse, você também', oferecendo ajuda; nunca 'a gestão vai sair, resolve tudo'. Erro de 11/12: mensagem ao André editada.
