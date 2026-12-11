@@ -751,3 +751,4 @@
 - 11/12 16:24Z: GERAL-2016 rascunho perguntas Pós para Grazi/Carol (Claude CS) aguardando ok da Keila. Keila: 'aguardo análise dos outros setores' do suporte (perguntar quais).
 - 11/12 16:26Z: Planilha Central CS: aba nova 'Pós-graduação' (gid 60, 16 perguntas em 4 blocos) e aba 'Cargo, função e responsabilidade' preenchida com o doc da Grazi de 10/12 (+5 pessoas). Pendentes: e-mails, ferramentas, Fernanda Marconi e Erika fora do doc, divergências Grazi (cargo/área) e Carol (área).
 - 11/12 16:28Z: GERAL-2019/2020 aba Pós (gid 60) e cargos atualizados; aguardando ok da Keila para avisar Grazi/Carol no Claude CS.
+- 11/12 16:35Z: GERAL-2022 rascunho curto para Grazi/Carol (aba Pós) aguarda ok. André (privado) perguntou páginas Zoom MTB/MPL: respondido (feb/live-zoom e preenchimento-labial/live-zoom no ar).
