@@ -740,3 +740,4 @@
 - 11/12 15:18Z: GERAL-1994 Keila: comparativo produtos BR x Latam + todos upsells BR. Agente em 2º plano; doc no Drive 1. Gestão.
 - 11/12 15:30Z: GERAL-1999 Keila: resumo comercial para o Luca (nota hoje x projetada). Agente em 2º plano. PR #64 grupo único: prévia Cloudflare ainda em build; avisar André no Web quando sair.
 - 11/12 15:31Z: PR #64 (grupo único low ticket) prévia conferida e enviada ao André no Web; aguardando publicação dele + WordPress (Olheiras BR, CTX, CPX). Vivi trocando listboss.
+- 11/12 15:41Z: GERAL-2004 aguardando ok da Keila (trocar sessão + vigia 5 min para economizar tokens).
