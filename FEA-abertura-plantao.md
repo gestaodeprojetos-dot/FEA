@@ -34,6 +34,18 @@ Situação em 07/12 (16h BRT, segunda):
 - Tokens: seven_day em alerta, renova 09/12 11h BRT. Economizar.
 - Próximo código no Gestão FEA: 1564.
 
+Pendências abertas em 11/12 (14h35 BRT, sexta, véspera das férias da gestão):
+- FÉRIAS: Keila e Gabi de férias a partir de hoje; a Íris fica de plantão servindo o time. A gestão conversa pelo app da sessão (não levar ao Gestão FEA o que for falado no app). Demandas da Keila: assumir, com rascunho no Gestão FEA quando a regra pedir. Tokens desta conta no limite semanal até 16/12 11h BRT: só o essencial.
+- CPX LATAM (pedido da gestão, 11/12): organizar o CPX igual aos outros perpétuos (modelo Ebook Olheiras Latam / CTX Latam). Já criados: Drive FEA-CPX Latam 1Xa1CTm66D906wp_zKeIP0vmMpjYPfBmU; ClickUp pasta Perpétuo · CPX Latam 1400270000007555, lista Execução 1400270000009562 (50 tasks, 14 a 23/12). Detalhes e auditoria do CPX Brasil: FEA-cpx-latam-setup-2026-12-11.md. Pendente de decisão: preço/checkout US$ (4 tasks de copy pausadas), planilha Links úteis do CPX Latam, rota da página (/cpx/latam/?), responsáveis de configuração. Rascunho para Sucesso do Cliente (Grazi e Carol, aulas e área de membros, task 17th71zdb3d) AGUARDA OK da gestão antes de enviar.
+- Grupo único low ticket: links joaopithon.com.br/grupo-alunos-lt (BR) e -lt-latam. PR #64 no ar; PR #62 (onboarding ebooks Latam, já com link novo) aguarda André publicar; WordPress (Olheiras BR, CTX, CPX) com o André. Listboss CTX Brasil e CPX estão em .docx (pedir conversão).
+- André (privado): aguardando resposta sobre selo ACESSO VITALÍCIO, código VK, PRs #62 e #60, redirect páginas antigas Ebook Olheiras BR; apagar branch grupo-unico-low-ticket.
+- Elite Mentoring Respondi: gestão vai aplicar a v3 do Luca pela extensão do Chrome (comando já entregue no app).
+- Raio-X de Marketing (Luca): task 17th71zdazn (claude-design, vence 29/01).
+- Grazi e Carol: preencher aba Pós-graduação da Central de Processos CS (gid 60). Sabrina: prazos da cobrança (COMERCIAL-2012).
+- Quarta 16/12 11h30: lembrete agendado para a análise do CS Suporte pela Digisac (GERAL-2025), entrega à Keila quinta 17/12.
+- Ebook Olheiras Latam: tráfego só depois de Automação (grupo/listboss) e Leo (mockup capa ES, banner checkout) prontos.
+- Desafio Full Face 02/27 e MPL 01/27: dependem do Luca (briefing com pendências; não chamar de "preenchido").
+
 Pendências abertas em 06/12 (14h38 BRT, domingo):
 - PLX Latam checkout novo X108571796G?off=8i188enk (Gabi liberou no Gestão FEA 14h24: eu ajusto as copys e passo à Automação; ver as páginas). Em andamento na sessão anterior: troca do link nos 3 docs (Listboss Email 1Z58opj3FcA_9kaABeDN0FYlc6TyjH7MIGDOeogw4sqA, Listboss API 1djZaaVJPCYS7aOsX6sLjKpQE4HNJhWFV2ovK3EggzIw, Página de ventas 1CJV_2I8MuaK99B1UguD4dqv5lBmXdhnakU4t7CZh5h8) e PR draft oandrevivas/lp-joaopithon#45 (PR-PLX-LATAM-VENDAS, CHECKOUT_LATAM). A sessão anterior repassa o resultado por send_message. Próximo: conferir docs (sem P107410854L, formatação igual), conferir prévia da #45, levar à Gabi o feito e o rascunho à Automação (Vivi/Dani: atualizar listboss A01, A02, A04) e avisar o André da PR (privado liberado; segunda em horário comercial). Gabi ainda não confirmou o valor do checkout novo (US$ 14?).
 - ELITE-1473/1474/1479: Luca marcou a Keila no Web | FEA (aplicação do Elite não filtrou; proposta aplicação v3; 'como podemos melhorar isso?'). Resposta é da gestão; Luca perguntou a alguém do Web se faz no próprio site. Só acompanhar.
