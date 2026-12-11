@@ -697,3 +697,4 @@
 - 10/12 21h55 · GERAL-1955 · Adri entregou copy criativos CTX Glabela Latam (+2 semanas, doc 1De44hEs...); agradecida; comentado task Leo 86ak3pdrc; aguardando Gabi prazo do Leo (com 1952).
 - 10/12 22h10 · 1953b: grupo GERAL | FEA, marcar todos (regra nova registrada); agendamento das 8h atualizado.
 - 10/12 22h40 · Olheiras Latam NO AR (vendas+gracias, conferido 200, checkout, webhook). ClickUp 3 tasks aprovado. Amanhã 8h: avisar Gestão FEA (Gabi) + Links úteis (URLs das páginas) + status Agendar planilha tráfego + Saar UTMs + links ao Luca (5 canais) + grupo de alunos (Automação) na gracias.
+- 10/12 23h40 · Luca (Web, para o André): selo ACESSO VITALÍCIO nas páginas PLX e Ebook Intercorrências (Brasil/Latam não dito). Task André 17th71zd8y4 criada (vence 11/12). Resumo 8h: levar ao Gestão FEA (pedido do Luca no Web) e acompanhar resposta do André; perguntar Brasil/Latam se André não souber.
