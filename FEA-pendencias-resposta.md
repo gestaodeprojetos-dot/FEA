@@ -716,3 +716,4 @@
 - 11/12 10h34 · Web: links traqueados do Ebook Intercorrências Brasil (Saar) apontam para a página antiga eb.joaopithon.com.br/intercorrencias/; André fez redirect para lp.../ebook-intercorrencias/. Quando o Saar atualizar as UTMs, atualizar Links úteis Perpétuo e reenviar ao Luca. Keila respondeu à Adri no GERAL: Luca está com o briefing do Desafio.
 - 11/12 10h40 · GERAL-1974 (Keila: bio Latam do Luca; falta CTX Glabela Latam; pedir link ao Saar?) e GERAL-1975 (Gabi: demandas André até 23/12).
 - 11/12 10h45 · GERAL-1976 Keila (áudios): (1) levantamento produtos Latam para Luca urgente [agente], (2) msg bullets para ela enviar ao Luca, (3) Saar link traqueado CTX Latam [pedido no Tracker + bloco na planilha CTX Latam Links úteis A27:B32], (4) auditoria páginas ativas + UTMs para validar com André [agente].
+- 11/12 10h47 · Lista organizada enviada ao André no Web (Gabi 1975). Keila: levantamento Latam inclui Olheiras e todos os Latam. GERAL-1977.
