@@ -781,3 +781,4 @@
 - 11/12 19:54Z: Keila deu ok 2031 com ajuste (não perguntar se ela consegue, só se colocar à disposição). Versão final GERAL-2032 levada para validação (regra: texto mudou depois do ok). Próximo código: 2033.
 - 11/12 19:57Z: ok 2032 da Keila; enviada à Grazi no Sucesso do Cliente, ✅ no rascunho, confirmação GERAL-2033. Acompanhar retorno da Grazi. Pendente: ok 2029. Próximo código: 2034.
 - 11/12 20:22Z: Thumbs YouTube 14-18/12: Leo entregou 2 de 3; enviadas à Jaqueline (privado), perguntado ao Leo sobre a 3ª; avisar Jaqueline quando entrar. Task 17th71zcq89 em revisão.
+- 11/12 20:48Z: André (privado) pediu conferência do código VK nas páginas. Respondido com a lista (FEA-conferencia-vk-2026-12-11.txt): ok PLX BR/Latam, Elite Mentoring, Ebook Intercorrências BR, Webinário FEB Latam; faltam Olheiras BR obrigado, CTX BR obrigado, CTX Latam (2), live-zoom MTB e MPL 01/27; CPX sem VK (PR #65); Desafio Full Face sem página (remarcar).
