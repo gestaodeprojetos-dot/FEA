@@ -734,3 +734,4 @@
 - 11/12 11h34 · GERAL-1988 Keila: por que CPX Latam sem página → só usado como upsell; perpétuo CPX BR/Latam aguardando data (GERAL-1929). Msg dela ao Luca ok; linha 'Tô pegando utm com Saar' parece anotação.
 - 11/12 14:38Z: Matheus (privado) pediu os listboss dos low tickets; enviados 14 docs (Intercorrências BR/LA, Olheiras BR/LA, PLX BR/LA, CTX LA). CTX Brasil não localizado: aguardar retorno dele.
 - 11/12 14:44Z: COMERCIAL-1989 (análise dos 4 agentes da Sabrina). Copy: links do upsell CPX em espanhol enviados à Keila (doc 1xSxWtG7... e pasta HTML antiga), para as mensagens de upsell Latam (task 17th71zda6v).
+- 11/12 14:49Z: Tracker: Adri propôs subir página de upsell do CPX (Saar: sim). Informei que só existe /cac/upsell/; CPX upsell não existe. Aguardar decisão do Luca para abrir task ao André (BR e Latam).
