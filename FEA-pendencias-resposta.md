@@ -737,3 +737,4 @@
 - 11/12 14:49Z: Tracker: Adri propôs subir página de upsell do CPX (Saar: sim). Informei que só existe /cac/upsell/; CPX upsell não existe. Aguardar decisão do Luca para abrir task ao André (BR e Latam).
 - 11/12 15:02Z: GERAL-1990/1991 Keila (áudio 11h58): grupo único low ticket, Brasil ou Latam? Link Vivi sndflw alunos-dr-joao-pithon -> chat wGzlRgMHYbubwuv0dyn1lH (título PT). Planilha Grazi tem geral PT BnVTgNbntGF3M59dUayI6G e geral ES CO2lVx3KEH3ABVYwZxHHAc. Aguardando Grazi; depois atualizar páginas low ticket. Matheus: enviadas descrições do grupo low tickets BR/ES.
 - 11/12 15:14Z: GERAL-1992 Keila (áudio 12h11): FBI cobrança (Clint+Hotmart) e Social Seller (Instagram/MUSE + briefing), com pontuação. 2 agentes em 2º plano; entregar dossiês no Drive 4. Comercial e trazer links ao Gestão FEA.
+- 11/12 15:18Z: GERAL-1994 Keila: comparativo produtos BR x Latam + todos upsells BR. Agente em 2º plano; doc no Drive 1. Gestão.
