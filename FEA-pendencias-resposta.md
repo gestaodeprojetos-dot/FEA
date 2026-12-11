@@ -778,3 +778,4 @@
 - 11/12 19:28Z: rascunhos no Gestão FEA a pedido da Gabi: GERAL-2028 (Grazi, pasta Eventos/Erika) e GERAL-2029 (Carol e Grazi, artes Hotclub Latam Combo Total). Aguardando ok. Próximo código: 2030.
 - 11/12 19:35Z: Keila ajustou o rascunho da Grazi: GERAL-2030 substitui a 2028 (link do Backlog do Elite Experience 12/26, Erika no ClickUp desde fev/26 e acesso atualizado para visão completa; Erika agora é membro). Aguardando ok 2030. Próximo código: 2031.
 - 11/12 19:47Z: GERAL-2031 substitui a 2030 (Grazi: backlog Elite, criar backlog, Erika no ClickUp, espaços CS/Pós desatualizados, 3 tasks atrasadas do CS Cursos). Aguardando ok 2031. Próximo código: 2032.
+- 11/12 19:54Z: Keila deu ok 2031 com ajuste (não perguntar se ela consegue, só se colocar à disposição). Versão final GERAL-2032 levada para validação (regra: texto mudou depois do ok). Próximo código: 2033.
