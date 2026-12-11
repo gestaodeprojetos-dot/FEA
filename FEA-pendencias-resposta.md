@@ -694,3 +694,4 @@
 - 10/12 21h29 · GERAL-1953 · rascunho aviso ao time Planejamento 2027 (Elite mensal 2-11, Curso Presencial FF sexta, Desafio >10ml 13-15/09) aguardando ok Keila + qual grupo; envio 8h. Pontos da Keila (sem Elite jan/abr, numeração começa no 2, conflitos set/mai) ficaram fora do aviso ao time.
 - 10/12 21h38 · GERAL-1953b · Keila: só quantidades, sem listar datas; nova versão enviada, aguardando ok + grupo. Vigia recriada (sessão reiniciou 00:30Z).
 - 10/12 21h41 · GERAL-1953b ok Keila; GERAL-1954 perguntado em qual grupo. Enviar 11/12 8h BRT e reagir ✅ no rascunho.
+- 10/12 21h55 · GERAL-1955 · Adri entregou copy criativos CTX Glabela Latam (+2 semanas, doc 1De44hEs...); agradecida; comentado task Leo 86ak3pdrc; aguardando Gabi prazo do Leo (com 1952).
