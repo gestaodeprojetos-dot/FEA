@@ -721,3 +721,4 @@
 - 11/12 10h50 · 1980 enviada ao André (Web) ✅. Saar entregou links Olheiras Latam (12) e CTX Latam (5): registrados (Olheiras B28:B39, CTX B28:B32), testados ok. 1978b enviada à Keila. Aguardando André validar auditoria; depois Saar trocar ebint-* BR e ebook-bio/manychat BR.
 - 11/12 10h51 · Luca (Elite Experience) mandou playlist Spotify 'AREB POWER 2': open.spotify.com/playlist/1sdbmkAZOxt4MWClmUfB4T (para eventos).
 - 11/12 10h56 · ebint-* BR (5) agora levam à página nova lp/ebook-intercorrencias (testado). GERAL-1981. Pendente: atualizar planilhas (Criativos Tráfego Perpétuo BRASIL e Links úteis Perpétuo aba Intercorrências) que registram página antiga; Olheiras BR, CTX BR, páginas antigas (André).
+- 11/12 11h02 · André (privado) perguntou o que é 'Página da bio' MTB/MPL 01/27; respondido (possivelmente link curto bio que redireciona à fase, como bio.joaopithon.com.br/bio da Master Bio); GERAL-1982 à Gabi. Retornar ao André.
