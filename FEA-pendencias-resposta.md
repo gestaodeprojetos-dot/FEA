@@ -742,3 +742,4 @@
 - 11/12 15:31Z: PR #64 (grupo único low ticket) prévia conferida e enviada ao André no Web; aguardando publicação dele + WordPress (Olheiras BR, CTX, CPX). Vivi trocando listboss.
 - 11/12 15:41Z: GERAL-2004 aguardando ok da Keila (trocar sessão + vigia 5 min para economizar tokens).
 - 11/12 15:45Z: André pediu links encurtados joaopithon.com.br/grupo-alunos-lt e -latam; PR #64 atualizada, Vivi e Matheus avisados, docs onboarding atualizados. Aguardando André publicar.
+- 11/12 15:51Z: GERAL-2007 perguntado à Gabi se pode retomar troca de sessão (Keila quer; vigia segue 2 min).
