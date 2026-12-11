@@ -705,3 +705,4 @@
 - 11/12 8h35 · André (privado) pediu lista de demandas por prioridade: enviada (Luca selo/NPS/Raio-X, MTB/MPL 01/27, VK, PRs #60 #62 #53, próximos). Raio-X sem task: depende GERAL-1946.
 - 11/12 8h55 · GERAL-1969 rascunho bom dia ao Luca (atrasado: era às 8h) aguardando ok Keila. Lembrete: bom dia ao Luca 8h todo dia.
 - 11/12 8h58 · Sabrina (Claude comercial): agente de cobrança só na Clint; Instagram só social seller.
+- 11/12 9h10 · Gabi: bom dia ao Luca (1969b) em stand by. GERAL-1970 respondido: pendências perpétuos (Automação Olheiras/Intercorrências, Carol, Leo capas, André, Saar).
