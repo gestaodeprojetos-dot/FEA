@@ -790,3 +790,4 @@
 - 11/12 21:56Z: Luca mandou também a referência Latam (artefato 4CP4xMjH3sepbaQ5Z6YKeG) para a página de low tickets do perfil Latam, marcando a Keila. Adri ofereceu ao André trabalhar junto na implementação.
 - 11/12 22:08Z: Keila repassou pedido do Luca (links de obrigado para a Hotmart). GERAL-2036 com 7 links testados (PLX BR/Latam, Intercorrências BR/Latam, Olheiras Latam, CTX Latam, CPX BR). Próximo código: 2037.
 - 11/12 22:09Z: Luca (privado) pediu página de vendas do CPX; enviada joaopithon.com.br/cpx/ (alerta GERAL-2037). Próximo código: 2038.
+- 11/12 22:20Z: conferência: André ainda não respondeu ao Luca no Web | FEA (selos 18h48, página low tickets BR 18h52 e Latam 18h56). Sexta 19h20, fora do horário comercial: sem lembrete agora; se não responder, lembrete ao André segunda (14/12) cedo. Stand by do CPX: Adri não confirmou; Gabi ficou de reunir os materiais e esperar o Luca responder. Tasks do CPX NÃO pausadas.
