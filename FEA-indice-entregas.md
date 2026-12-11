@@ -15,3 +15,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 10/12/2026 | Dossiê de cobrança v2 (cópia no Drive compartilhado, 4. Comercial) | Claude comercial | https://docs.google.com/document/d/1_9nPgtH_xY-b5tVI0zAjTB0JPKNzhET-krl4Hv2CrQQ/edit |
 | 10/12/2026 | Links centrais CS e Suporte (planilha com material da Grazi e da Carol + lacunas para os agentes de IA), pasta 5. Suporte + CS | GERAL-1916 | https://docs.google.com/spreadsheets/d/1sWzsVKCoUkmttUxccVwZXBhzD3GyJsQhRngLiVg1vT4/edit |
 | 11/12/2026 | Auditoria de páginas ativas e UTMs (pedido Keila, GERAL-1976) | GERAL-1980 | https://docs.google.com/document/d/1OcukMjPEttN9xLNl-j_0ddHQwbNdlh3WKzoer5Shh6Q/edit |
+| 11/12/2026 | Análise FBI do Social Seller (Instagram, MUSE e briefing), nota geral 30/100 e briefing 48/100, pasta 4. Comercial | GERAL-1992 | https://docs.google.com/document/d/19RuMAXuCjzYvSPgONqFmwRN9ntM_ksasf1gzqkcI08U/edit |
