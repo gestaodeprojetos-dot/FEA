@@ -755,3 +755,4 @@
 - 11/12 16:40Z: GERAL-2023 enviada no Claude CS (Grazi e Carol, aba Pós gid 60); aguardar aviso de preenchimento. André (privado): produto MPL 01/27 = ingresso Desafio Full Face (planejamento 2027).
 - 11/12 16:43Z: ORIENTAÇÃO (app): Keila está fora. Assumir as demandas dela (acompanhar o que pedirem a ela), mas tudo vai antes como rascunho no Gestão FEA para validação (Gabi).
 - 11/12 16:46Z: GERAL-2025 Keila: analisar CS Suporte pela Digisac (acesso liberado pela Grazi; Keila autorizou o uso). Fluxos, respostas-padrão, prazos por cluster/produto, histórico; escalonamento só perguntar o que não achar. Amostra controlada por tokens.
+- 11/12 16:48Z: GERAL-2026 Keila: análise Digisac fica para quarta 16/12, entrega quinta 17/12 (lembrete agendado 16/12 11h30).
