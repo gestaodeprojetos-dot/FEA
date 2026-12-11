@@ -701,3 +701,4 @@
 - 11/12 8h · 1953b enviada GERAL|FEA (GERAL-1958). Dr. João: 81 vendas Combo R$86.415 (GERAL-1960). Gabi pediu pendências: GERAL-1961 (perpétuos) e 1962 (outros). A fazer hoje: Olheiras Latam Links úteis/planilha tráfego Agendar/Saar UTMs/Luca links; UTMs MTB_26 com André/Saar.
 - 11/12 8h15 · Olheiras Latam: Links úteis B22/B42 com URLs do ar, Criativos Tráfego A12 Agendar + G12:G14; Saar acionado no The Tracker (UTMs 86akbf6cr + campanhas 17th71zd6n5). Depois das UTMs: 5 links ao Luca.
 - 11/12 8h16 · ERRO apontado pela Gabi: avisei Saar que Olheiras Latam estava liberado para tráfego sem grupo/listboss. Mensagem editada (só UTMs). Regra registrada (CLAUDE.md + skills).
+- 11/12 8h25 · Olheiras Latam: bloco de UTMs criado nos Links úteis (A27:B39, 12 canais pendente: Saar). GERAL-1967 à Gabi. Aguardando Saar; depois 5 links ao Luca.
