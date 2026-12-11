@@ -73,3 +73,4 @@ Toda regra nova, erro apontado ou direção do André e do Luca sobre páginas e
 - **Link da prévia junto do Git (André, 26/11):** mensagem sobre página em PR leva sempre o link da prévia (https://<branch-com-hífens>-lp-joaopithon.suporte-ca6.workers.dev/<rota>/) junto do link do PR.
 
 - **Código da VK Metrics (Keila, 10/12, REGRA MÁXIMA):** todo perpétuo e todo lançamento tem, no ClickUp, uma subtarefa do Webdesigner (pixel da VK em todas as páginas: captura, vendas, obrigado, onboarding, Zoom) e uma da Automação (produto configurado na VK). Item também no guia "FEA · Padrões de operação de lançamentos", seção 2. Ao abrir projeto novo, criar as duas desde o início.
+- **Página existe? Conferir todos os domínios (11/12):** repo, joaopithon.com.br, subdomínios e Links úteis antes de dizer que não existe.
