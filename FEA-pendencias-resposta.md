@@ -743,3 +743,4 @@
 - 11/12 15:41Z: GERAL-2004 aguardando ok da Keila (trocar sessão + vigia 5 min para economizar tokens).
 - 11/12 15:45Z: André pediu links encurtados joaopithon.com.br/grupo-alunos-lt e -latam; PR #64 atualizada, Vivi e Matheus avisados, docs onboarding atualizados. Aguardando André publicar.
 - 11/12 15:51Z: GERAL-2007 perguntado à Gabi se pode retomar troca de sessão (Keila quer; vigia segue 2 min).
+- 11/12 16:08Z: COMERCIAL-2011 (análise) e 2012 (pendências para começar) enviados à Sabrina; aguardando prazos dela (itens 1,2,4,5) e acessos do Social Seller.
