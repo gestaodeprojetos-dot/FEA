@@ -702,3 +702,4 @@
 - 11/12 8h15 · Olheiras Latam: Links úteis B22/B42 com URLs do ar, Criativos Tráfego A12 Agendar + G12:G14; Saar acionado no The Tracker (UTMs 86akbf6cr + campanhas 17th71zd6n5). Depois das UTMs: 5 links ao Luca.
 - 11/12 8h16 · ERRO apontado pela Gabi: avisei Saar que Olheiras Latam estava liberado para tráfego sem grupo/listboss. Mensagem editada (só UTMs). Regra registrada (CLAUDE.md + skills).
 - 11/12 8h25 · Olheiras Latam: bloco de UTMs criado nos Links úteis (A27:B39, 12 canais pendente: Saar). GERAL-1967 à Gabi. Aguardando Saar; depois 5 links ao Luca.
+- 11/12 8h35 · André (privado) pediu lista de demandas por prioridade: enviada (Luca selo/NPS/Raio-X, MTB/MPL 01/27, VK, PRs #60 #62 #53, próximos). Raio-X sem task: depende GERAL-1946.
