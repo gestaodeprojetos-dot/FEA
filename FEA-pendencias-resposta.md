@@ -706,3 +706,4 @@
 - 11/12 8h55 · GERAL-1969 rascunho bom dia ao Luca (atrasado: era às 8h) aguardando ok Keila. Lembrete: bom dia ao Luca 8h todo dia.
 - 11/12 8h58 · Sabrina (Claude comercial): agente de cobrança só na Clint; Instagram só social seller.
 - 11/12 9h10 · Gabi: bom dia ao Luca (1969b) em stand by. GERAL-1970 respondido: pendências perpétuos (Automação Olheiras/Intercorrências, Carol, Leo capas, André, Saar).
+- 11/12 10h15 · Luca (Web) pediu ao CS (LID 10604576264356, provavelmente Grazi) acesso vitalício também na área de membros dos low tickets. Acompanhar resposta; se ninguém responder em 30 min, levar ao Gestão FEA.
