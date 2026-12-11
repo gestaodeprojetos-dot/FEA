@@ -756,3 +756,4 @@
 - 11/12 16:43Z: ORIENTAÇÃO (app): Keila está fora. Assumir as demandas dela (acompanhar o que pedirem a ela), mas tudo vai antes como rascunho no Gestão FEA para validação (Gabi).
 - 11/12 16:46Z: GERAL-2025 Keila: analisar CS Suporte pela Digisac (acesso liberado pela Grazi; Keila autorizou o uso). Fluxos, respostas-padrão, prazos por cluster/produto, histórico; escalonamento só perguntar o que não achar. Amostra controlada por tokens.
 - 11/12 16:48Z: GERAL-2026 Keila: análise Digisac fica para quarta 16/12, entrega quinta 17/12 (lembrete agendado 16/12 11h30).
+- 11/12 17:05Z: (app) Olheiras Latam checkout+links personalizados: 4 tasks marcadas feito por orientação. PR #62 link grupo único latam. André cobrado no privado (WordPress, selo, VK, PR 62/60, redirect Olheiras BR). Raio-X task criada (claude-design, vence 29/01). Pendente quarta: backlog CPX (data a definir), listboss/Links úteis com grupo único, Respondi Elite (extensão).
