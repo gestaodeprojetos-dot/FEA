@@ -747,3 +747,4 @@
 - 11/12 16:15Z: GERAL-2011 CPX Latam página do Luca: aguardando data alvo da Keila para abrir tasks. GERAL-2012 análise CS Pós-graduação (agente em 2º plano).
 - 11/12 16:17Z: GERAL-2013 página Raio-X de Marketing (Luca, briefing+protótipo 10/12 18h08) sem task; aguardando data da próxima aula Elite para abrir task (Claude Design).
 - 11/12 16:19Z: GERAL-2014 análise CS Pós (24/100, potencial 80-85) entregue; 17 perguntas para Grazi/Carol aguardam ok da Keila para enviar no Sucesso do Cliente.
+- 11/12 16:22Z: COMERCIAL-2015 perguntado à Sabrina se Raio-X de Marketing é para Elite Experience 2 (18-20/02) ou antes; depois abrir task Claude Design.
