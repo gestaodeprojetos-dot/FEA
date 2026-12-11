@@ -738,3 +738,4 @@
 - 11/12 15:02Z: GERAL-1990/1991 Keila (áudio 11h58): grupo único low ticket, Brasil ou Latam? Link Vivi sndflw alunos-dr-joao-pithon -> chat wGzlRgMHYbubwuv0dyn1lH (título PT). Planilha Grazi tem geral PT BnVTgNbntGF3M59dUayI6G e geral ES CO2lVx3KEH3ABVYwZxHHAc. Aguardando Grazi; depois atualizar páginas low ticket. Matheus: enviadas descrições do grupo low tickets BR/ES.
 - 11/12 15:14Z: GERAL-1992 Keila (áudio 12h11): FBI cobrança (Clint+Hotmart) e Social Seller (Instagram/MUSE + briefing), com pontuação. 2 agentes em 2º plano; entregar dossiês no Drive 4. Comercial e trazer links ao Gestão FEA.
 - 11/12 15:18Z: GERAL-1994 Keila: comparativo produtos BR x Latam + todos upsells BR. Agente em 2º plano; doc no Drive 1. Gestão.
+- 11/12 15:30Z: GERAL-1999 Keila: resumo comercial para o Luca (nota hoje x projetada). Agente em 2º plano. PR #64 grupo único: prévia Cloudflare ainda em build; avisar André no Web quando sair.
