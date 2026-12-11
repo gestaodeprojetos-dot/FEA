@@ -687,3 +687,4 @@
 - 10/12 20h35 · GERAL-1952 · Adri entregou copy 20 criativos Olheiras BR (doc 1eYJTmq...); agradecida; comentado task Leo 86akb8nr7. Aguardando Gabi: recorrência semanal (tela) e prazo do Leo.
 - 10/12 20h52 · Matheus (privado): aprovou as 16 WPP captação MTB 01/27, pediu revisão. Recebido enviado; agente revisando; retornar a ele.
 - 10/12 21h00 · MTB 01/27 WPP: revisão ok enviada ao Matheus (privado); perguntado se limpo aviso EM REVISÃO, marca-texto vazio e espaço duplo nos títulos 03-07. Link mtb-wpp não testável por terminal (406): conferir no navegador antes de agendar.
+- 11/12 21h05 BRT(10/12) · MTB 01/27 e-mails: revisão ok enviada ao Matheus; perguntado se aplico 05 orofacial e 04 regência. Amanhã 8h+: confirmar com André/Saar se mtb-email/mtb-wpp precisam UTM própria (hoje utm_campaign=MTB_26).
