@@ -717,3 +717,4 @@
 - 11/12 10h40 · GERAL-1974 (Keila: bio Latam do Luca; falta CTX Glabela Latam; pedir link ao Saar?) e GERAL-1975 (Gabi: demandas André até 23/12).
 - 11/12 10h45 · GERAL-1976 Keila (áudios): (1) levantamento produtos Latam para Luca urgente [agente], (2) msg bullets para ela enviar ao Luca, (3) Saar link traqueado CTX Latam [pedido no Tracker + bloco na planilha CTX Latam Links úteis A27:B32], (4) auditoria páginas ativas + UTMs para validar com André [agente].
 - 11/12 10h47 · Lista organizada enviada ao André no Web (Gabi 1975). Keila: levantamento Latam inclui Olheiras e todos os Latam. GERAL-1977.
+- 11/12 10h55 · GERAL-1978 levantamento Latam (10 produtos) + msg pronta ao Luca enviados à Keila. Aguardando: CPX entra?; Saar links CTX Latam; auditoria páginas/UTMs (agente).
