@@ -722,3 +722,4 @@
 - 11/12 10h51 · Luca (Elite Experience) mandou playlist Spotify 'AREB POWER 2': open.spotify.com/playlist/1sdbmkAZOxt4MWClmUfB4T (para eventos).
 - 11/12 10h56 · ebint-* BR (5) agora levam à página nova lp/ebook-intercorrencias (testado). GERAL-1981. Pendente: atualizar planilhas (Criativos Tráfego Perpétuo BRASIL e Links úteis Perpétuo aba Intercorrências) que registram página antiga; Olheiras BR, CTX BR, páginas antigas (André).
 - 11/12 11h02 · André (privado) perguntou o que é 'Página da bio' MTB/MPL 01/27; respondido (possivelmente link curto bio que redireciona à fase, como bio.joaopithon.com.br/bio da Master Bio); GERAL-1982 à Gabi. Retornar ao André.
+- 11/12 11h03 · Jaqueline: vídeos YouTube da semana atrasaram; preenchimento 5ml vai segunda 14/12 (GERAL-1983). Saar começou reports dos perpétuos low ticket no Tracker (PLX Latam 10-11/12: 2 vendas, ROAS 1,33).
