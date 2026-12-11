@@ -691,3 +691,4 @@
 - 10/12 21h10 · Matheus: não aplicar ajustes 04/05; UTMs: confirmar amanhã com André/Saar e avisar o Matheus no privado.
 - 10/12 21h15 · Matheus: rascunho de msg à Automação (nova planilha de disparos + captação MTB 01/27 liberada) enviado; aguardando link da planilha nova.
 - 10/12 21h17 · ERRO: não reconheci que o link da planilha nova (Disparos 2027 1Xdqp1HW...) eu mesma enviei ao Matheus em 09/12; e o 'pode limpar' dele (20h57) passou sem ação na vigia. Corrigido: msg completa enviada; agente limpando doc WPP MTB. Aprendizado: reler o histórico do privado antes de pedir link.
+- 10/12 21h29 · GERAL-1953 · rascunho aviso ao time Planejamento 2027 (Elite mensal 2-11, Curso Presencial FF sexta, Desafio >10ml 13-15/09) aguardando ok Keila + qual grupo; envio 8h. Pontos da Keila (sem Elite jan/abr, numeração começa no 2, conflitos set/mai) ficaram fora do aviso ao time.
