@@ -36,6 +36,16 @@ Situação em 07/12 (16h BRT, segunda):
 
 [11/12 15h45: Respondi v3 (ogx17YZf) enviado ao Luca no Web | FEA por outra Íris; aguardando ok dele para teste e página.] Plantão assumido 11/12 15h40 BRT pela sessão session_0117TgWW73qYgZnuErpiujNp (branch claude/busy-feynman-g75iem). Vigia CronCreate 542db0e4, 488104ea, 3a74850b, 9bbb050d. Plano B desta sessão: :37 trig_014j8vga9CiykbuXNiEiUK2o (troca acima de 600.000), :07 trig_01ToLzGTrdsKPs2P77FvsqaE, :22 trig_01EdV3HCQH2GM4FcZaJn9qAK, :52 trig_01DgdPkhZMnF4G4GCsXHR5w8 (os 4 da session_0117TgWVxhJWVkPeKWm4Kgu2 desativados). PR oandrevivas/lp-joaopithon#65 assinado aqui. Briefing do Elite Experience 2 (18-20/02/2027) ainda não existe no Drive: nota fiscal no CNPJ entra quando ele for criado (não criar doc novo).
 
+Pendências abertas em 12/12 (8h40 BRT, sábado; plantão passa da session_0117TgWW73qYgZnuErpiujNp para a nova):
+- Gestão de férias, conversa pelo app. A session_0117TgWVxhJWVkPeKWm4Kgu2 (aberta pela gestão) segue ativa e conduz: investigação PIX da Pós e item FEP Experience 2026 (pedir planilha à Sabrina). NÃO duplicar esses itens.
+- Investigação Digisac PIX Pós (extensão da Gabi): doc 1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q. Turma 4 já enviada (GERAL-2051). ESTA sessão envia as turmas 1 a 3 quando o marcador [TURMAS-1-2-3] for preenchido (conferir antes no Gestão FEA se já saiu).
+- Keila 12/12: (a) capa do forms Elite 2 com copy nova: comando ao Claude do navegador enviado (GERAL-2047); aguardando resposta sobre 3 arquivos do Drive; (b) análise CS e Suporte de todos os atendimentos da Digisac, mesmos critérios: não iniciada (tokens; combinado quarta 16/12 salvo urgência); (c) GERAL-2049: ofereci lista atualizada de pagamentos da Pós no Drive (Keila respondeu "quero no drive da gestão, traga o link" às 8h30, provavelmente sobre a FEP; confirmar).
+- GERAL-2044: resumo CS Pós para o Luca (versão final em tópicos) aguardando a Keila encaminhar.
+- André: página low tickets BR e Latam (referências do Luca) prometida para segunda; selos na frente do nome do livro; VK em 8 páginas faltando (FEA-conferencia-vk-2026-12-11.txt), decisão de quem coloca pendente.
+- Adri/Luca: CPX em stand by até o Luca dizer o que muda; copy de upsell do CPX BR/ES já existe (Adri).
+- Reinícios frequentes da máquina apagam os crons: o Plano B (:07/:22/:37/:52) recria. De madrugada houve 7h30 sem vigia (00:35-08:10 BRT).
+- Próximo código Gestão FEA: 2052.
+
 Pendências abertas em 11/12 (15h45 BRT, sexta; plantão passa da session_0117TgWVxhJWVkPeKWm4Kgu2 para a nova):
 - Gestão de férias, conversa pelo app desta sessão. Regra nova: páginas (troca de link, redirecionamento, ajuste) eu mesma faço (CLAUDE.md).
 - CPX Brasil: estrutura montada (ClickUp pasta Perpétuo · CPX Brasil 1400270000007571, lista 1400270000009583, 37 tasks; detalhes FEA-cpx-brasil-setup-2026-12-11.md). Copys escritas pela Íris (8 docs, links em FEA-indice-entregas.md), tasks viraram "Revisar copy" (Adri+Matheus, 15 e 16/12), aviso enviado no Copy | FEA. Decisão pendente da Keila: PREÇO CPX BR (R$ 497 x R$ 297 à vista x 12x R$ 30,72) e 5.000 x 7.000 ml (página usa números oficiais 52.754/44 países). Status da lista nova não são os da FEA (Keila/Gabi aplicam pela tela).
