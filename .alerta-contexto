@@ -1,0 +1,44 @@
+troca feita por session_0117TgWWiSpRrPvkqbgRJLDK -> session_0117TgWU8cnwrFYAybQcjqor em 2026-12-05T15:38Z (used_tokens 320499)
+conferido 15:45Z: sessão nova session_0117TgWU8cnwrFYAybQcjqor subiu, criou Plano B trig_01J26gyGTcdQRepG1PSeYJAr e os 4 agendamentos; antigos desativados
+troca feita por session_0117TgWU8cnwrFYAybQcjqor -> session_0117TgWVzvVWcuvN7J3mNdh3 em 2026-12-05T18:38Z (used_tokens 313801)
+troca feita por session_0117TgWVzvVWcuvN7J3mNdh3 -> session_0117TgWWuTrYV3p5d8C56ygc em 2026-12-06T00:38Z (used_tokens 304022)
+conferido 00:46Z: sessão nova session_0117TgWWuTrYV3p5d8C56ygc subiu, criou Plano B trig_01QtBc39Kuck6stdERqKpNSb e os 4 agendamentos; antigos desativados
+troca feita por session_0117TgWWuTrYV3p5d8C56ygc -> session_0117TgWUBTwm1Qqk99dXMfNu em 2026-12-06T17:38Z (used_tokens 357578)
+conferido 17:45Z: sessão nova session_0117TgWUBTwm1Qqk99dXMfNu subiu e roda a vigia (CronCreate); depth 8/8 não cria agendamentos de servidor, então Plano B e os 4 agendamentos seguem nesta sessão (sem vigia aqui). Resultado do checkout PLX Latam enviado a ela.
+07/12 21:5xZ: Luca esperou 10 min sem recebido (nenhuma sessão com vigia). Vigia religada nesta sessão (session_0117TgWWuTrYV3p5d8C56ygc) a pedido da Gabi.
+07/12 21:50Z: plantão assumido por session_0117TgWTuvJHgLJP5JpxcxbQ (aberta pela Keila no app). Vigia CronCreate 575a60f9 e 8ac5b4f0. Novos: Plano B trig_01QZsbcuAkpCiu7euEh5uk5c, Hotwebinar trig_01QHYpYqbecMJceVnBYfoKSB, Aprendizado Copy trig_01Tg9WTcSziwW3k8zCpEjBoH, ronda de páginas trig_01NJmofjpXkX52S2cFnK1fiV. Antigos da session_0117TgWWuTrYV3p5d8C56ygc desativados. Próximo código Gestão FEA: 1575.
+troca feita por session_0117TgWTuvJHgLJP5JpxcxbQ -> session_0117TgWTyGiAR9V4SivDdDXp em 2026-12-07T22:38Z (used_tokens 331115)
+08/12 00:38Z: outra Íris (provável conta reserva) respondeu Matheus 1578 e mandou BIO-1584/1585 enquanto esta sessão estava sem vigia (worker reiniciou). Não duplicar.
+08/12 11:38Z: outra Íris seguiu operando às 8h (1589-1591, briefing Master Bio corrigido, Leo agradecido). Esta sessão só observa para não duplicar.
+08/12 13:37Z: used_tokens 325459 > 300k, troca NÃO feita de propósito: outra Íris já cobre o plantão inteiro; abrir sessão nova criaria uma terceira e gastaria tokens (seven_day em alerta). Aguardando Keila/Gabi decidir desligar esta.
+08/12 14:41Z: outra Íris parou de responder às 14:27Z (Keila esperou 5 min). Esta sessão voltou a atender: GERAL-1617/1618/1619, BIO-1620, Leo agradecido. Erro: GERAL-1617 saiu com @ duplicado (escrevi @LID no texto e passei número em mencionar); usar só @número.
+08/12 14:47Z PROMESSA GERAL-1621: retorno à Keila item a item (revisão André, redirects MTB, páginas MPL, perpétuos/Desafio sem data) até 12h30 BRT (15:30Z). Agente em segundo plano levantando.
+08/12 15:05Z: GERAL-1622 entregue à Keila; rascunho 1623 (André, Web) aguardando ok; Automação perguntada sobre grupos MTB/MPL 01/27. PROMESSAS: (a) obrigado com pesquisa + Zoom MTB 01/27 e MPL 01/27 "faço hoje" (tasks 17th71zcjp7, 17th71z9ebh, 17th71zcjpg, 17th71z9edk, etiqueta claude-design) e levar ao André; (b) encerrar 86adnqbp3 (upsell Intercorrências no ar); (c) depois da aula de hoje, aula-zoom -> sala 84324134358 (André troca); (d) erro barra Black na captura MPL 01/27 -> PR. BIO-1620 Hotclub aguardando Gabi.
+08/12 15:05Z: 1623a enviada ao André (Web). GERAL-1626 à Gabi (Olheiras Latam checkout + 3 tarefas sem descrição). Agentes: copys Adri (16 tarefas) e páginas obrigado/Zoom MTB+MPL 01/27 (PR draft).
+08/12 15:10Z: 8 copys CTX/Olheiras encerradas (aprovado); 3 dúvidas à Adri/Matheus no Copy. Listboss CTX são .docx (Gabi converte).
+08/12 15:12Z: descrição da 17th71zbkah refeita (GERAL-1629). Pendente: resposta à Adri no Artes sobre orientar tráfego se carrinho for 24h (aguarda decisão do Luca).
+08/12 15:40Z: revisão 27 páginas cancelada (André: migrações ficam como mapa). Pendências: Saar melhores criativos Olheiras (pedido 12h37); Gabi CTX grupo único (1632.4) e 1626; André barra Black MPL; agente das 4 páginas MTB/MPL (PRs 46-49) sem relatório.
+08/12 15:50Z: Dr. João respondido (vendas Elite Mentoring, GERAL-1635). TikTok sem posts (Coordenação 12h40) levado à gestão em 1634.
+08/12 15:55Z: sugestões da Adri (Gestão Keila) aguardando validação da Keila: (1) conferir entregas do Luca x briefing; (2) ronda de redes sociais para atraso de posts.
+08/12 16:00Z: PRs 46-49 (MTB/MPL 01/27 pesquisa e Zoom) enviadas ao André no Web (prazo 10/12); Automação perguntada sobre JSON dos webhooks mtb-0127-pesquisa/mpl-0127-pesquisa. Planilhas Links úteis: atualizar Zoom MTB (vazio) e Zoom MPL (WordPress) quando publicar.
+08/12 16:37Z: André revisou PRs 46-49: 46 parada; 47 sem merge, recriar no Claude Design (task 17th71zcxgj, claude-design, prazo 09/12, enviar link ao André); 48/49 ajustes em andamento (agente), mandar prints 390/1440 ao André.
+08/12 17:02Z: diagramação ClickUp: MTB/MPL 01/27 (agente), depois perpétuos só a fazer/fazendo; Master Bio fora. Matheus: rascunho aviso Automação aguardando ok dele.
+08/12 17:05Z: PR 50 (MTB vendas borrada) e 51 (MTB onboarding) enviadas ao André; GERAL-1645 Gabi: tarefas vendas/onboarding MPL 01/27 inexistentes. Pendente: CS confirmar Canal dos Alunos FEB para compradores MTB 01/27.
+08/12 17:20Z: diagramação MTB/MPL 01/27 feita (119 tarefas, GERAL-1647); perpétuos aguardam ok da Keila no modelo. MPL 01/27 sem Guia do lançamento.
+08/12 17:18Z: Sabrina precisa de oferta recorrência Combo R$ 2.697 (com taxa); pedido ao Luca no Comercial. Quando vier: links por vendedora (paola, aline, mayara, franciele, carol, sabrina).
+08/12 17:21Z: CORREÇÃO: link recorrência é do Combo Vitalício (aluna pagou 2k Pix, 2.697 boleto recorrente), Sabrina pediu ao Luca no privado; não é demanda nossa.
+08/12 18:20Z: Dani entregou convites SendFlow MTB/MPL 01/27; André avisado (redirects masterclass-grupo e -2); Links úteis MTB (GERAL A10) e MPL (GERAL A11) atualizados.
+08/12 20:05Z ronda 17h feita (GERAL-1654). André avisado: masterclass-grupo só troca depois de 09/12 23h59 (é o grupo da Master Bio). Amanhã cedo: cobrar Automação (JSON pesquisas), Saar (criativos Olheiras), André (CTX no ar), Gabi (1626/1632/1645).
+08/12 21:00Z: Luca decidiu carrinho Master Bio: comunicação 24h (09/12 23h59), checkout aberto até o recesso. Copy avisada, briefing atualizado (BIO-1656). Caso clínico Aline no Suporte Médico 17h48: acompanhar resposta dos médicos até ~18h20.
+08/12 23:38Z: sessão reiniciou (crons recriados 7c3d8a67/d22d140d). Outra Íris (branch claude/brave-maxwell-hkkfbf) está ativa e respondeu a Keila (GERAL-1664/1665) e a Sabrina (Claude comercial) às 23:31-23:32Z. Esta sessão em MODO OBSERVAÇÃO: não responde o que a outra já está conduzindo (áudio da Keila sobre 1665A/B/C fica com ela).
+09/12 00:38Z: Plano B: crons sumiram de novo; NÃO recriei porque a outra Íris (brave-maxwell) segue respondendo (Gestão FEA 1666-1671, Matheus e Sabrina no privado até 00:28Z). Contexto 382k > 300k, mas troca NÃO feita (já existe outra sessão no plantão; criar mais uma duplicaria). Tokens sem mudança. Esta sessão fica parada até a Keila decidir.
+09/12 18:10Z: Keila (aqui no chat) pediu o plantão de volta nesta sessão. Vigias recriadas (cbae506b, ca88ab65). Pendências copiadas da branch brave-maxwell. Pedido à Keila para parar a Íris da conta reserva.
+09/12 20:40Z: worker reiniciou; vigias recriadas (d9e6fae3, d82fd6a6).
+10/12 00:40Z: sessão reiniciou de novo; vigias recriadas (cd4492ca, 3acaa61d).
+10/12 01:38Z: crons sumiram de novo (reinício); recriadas a3d42ab0 e 98de7356. Íris da conta reserva segue ativa no privado do Luca (GERAL-1791/1792); deixo o fio do Luca com ela para não duplicar.
+10/12 02:38Z: crons sumiram de novo (reinício a cada ~1h); recriadas c64ca33b e 8d46e308. Levar à Keila às 8h: vigia desta sessão cai a cada reinício; só o plano B horário recria.
+10/12 11:40Z: crons recriadas c76d9243/7c967178. GERAL-1795: perguntei à Keila qual sessão conduz; até a resposta, a conta reserva conduz e esta só apoia (sem responder o time em dobro).
+10/12 12:38Z: crons recriadas fdbb8658/8f969f3a (reinício). Aguardando Keila: troca para conta principal + plano B a cada 15 min.
+10/12 12:40Z: Keila (chat) 'pode voltar': conta principal conduz de novo. Plano B: trig_01FMjjCPd3zGKg3FkGMjKjVF (:37) + trig_01QUKwZBPwmQJDMGuEsFeEeP (:22). Triggers :07 e :52 bloqueados pelo classificador (precisa permissão no app). Swap de sessão segue suspenso.
+10/12 12:42Z: Keila aprovou; criados trig_01BHuekukoxGnavhnnrbzZre (:52) e trig_01LEUFtiTkeQVtCTS8nSFq8K (:07). Plano B agora :07/:22/:37/:52 (máx. 15 min parado).
+troca feita por session_0117TgWTyGiAR9V4SivDdDXp -> session_0117TgWVxhJWVkPeKWm4Kgu2 em 2026-12-11T17:33Z (used_tokens ~650000, pedido da gestão pelo app)

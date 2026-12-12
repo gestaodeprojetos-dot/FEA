@@ -1,0 +1,34 @@
+# FEA · Índice de entregas (listas, relatórios, dossiês)
+
+Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão nova: procurar aqui antes de dizer que não tem acesso.
+
+| Data | Assunto | Código | Onde está |
+|---|---|---|---|
+| 06/12 | Pagamentos fora da Hotmart · lista nominal (aba IMPORTADOS MANUAL) | GERAL-1501 | https://docs.google.com/spreadsheets/d/1OWT9P8sICDF_tRIdlIhOCeg-Itvf3zt5tGH1kjz0wiM/edit |
+| 06/12 | 25 alunos "PIX na conta" (Pós), aluno a aluno | GERAL-1512/1513 | texto no Gestão FEA; fonte: planilha [PÓS] Controle Comercial (13aExRMUPpWqNC2dYvOoo9vmBqhJNMmZw, .xlsx) |
+| 06/12 | 15 alunos da Pós sem lastro, com valores (R$ 186 mil) | GERAL-1514/1516, reenviada GERAL-1559 | texto no Gestão FEA; arquivo no Drive pendente (Keila define a pasta, dado sensível) |
+| 06/12 | Curadoria de alunos (35.061, últimos 12 meses) | GERAL-1550 | https://docs.google.com/spreadsheets/d/1-fN4JgbSqjrjvLejfz_NOrTQKcCdbeVSxfFesk38pdw/edit |
+| 07/12 | Listas de leads dos eventos do último ano (índice) | GERAL-1553 | texto no Gestão FEA; cópia para a pasta da gestão pedida (GERAL-1554), pendente |
+| 07/12 | Aplicações Elite Experience 12/26 | (Web, à Adri) | https://docs.google.com/spreadsheets/d/121Ev2d1eN-0cAJmyajbKkxRZQ62mMs-1ff1fLA6sHdE/edit |
+| 07/12 | Inventário de páginas (ronda semanal) | GERAL-1526 | https://docs.google.com/spreadsheets/d/1Zel6JTdwHAoYunkiA-p_Iq38zCTIV3q4-QfUhyzbb3k/edit |
+| 09/12 | Curadoria de desempenho e desenvolvimento da Íris (PDF, 16 slides) | pedido da Keila, áudio 09/12 | https://drive.google.com/file/d/150OkGUA9ACoY-dYBhvAgZKjqrwdj7DER/view |
+| 10/12/2026 | Dossiê de cobrança v2 (cópia no Drive compartilhado, 4. Comercial) | Claude comercial | https://docs.google.com/document/d/1_9nPgtH_xY-b5tVI0zAjTB0JPKNzhET-krl4Hv2CrQQ/edit |
+| 10/12/2026 | Links centrais CS e Suporte (planilha com material da Grazi e da Carol + lacunas para os agentes de IA), pasta 5. Suporte + CS | GERAL-1916 | https://docs.google.com/spreadsheets/d/1sWzsVKCoUkmttUxccVwZXBhzD3GyJsQhRngLiVg1vT4/edit |
+| 11/12/2026 | Auditoria de páginas ativas e UTMs (pedido Keila, GERAL-1976) | GERAL-1980 | https://docs.google.com/document/d/1OcukMjPEttN9xLNl-j_0ddHQwbNdlh3WKzoer5Shh6Q/edit |
+| 11/12/2026 | Análise FBI do Social Seller (Instagram, MUSE e briefing), nota geral 30/100 e briefing 48/100, pasta 4. Comercial | GERAL-1992 | https://docs.google.com/document/d/19RuMAXuCjzYvSPgONqFmwRN9ntM_ksasf1gzqkcI08U/edit |
+| 11/12/2026 | FBI da cobrança: curadoria do canal de cobrança na Clint, inadimplência Hotmart e desenho do agente (nota 29/100), pasta 4. Comercial | GERAL-1992 | https://docs.google.com/document/d/1kdJi70phCblMcR0aRIAwZKEmF2UcU3EqJkWaFuWtnGo/edit |
+| 11/12/2026 | Comparativo de produtos Brasil x Latam (29 BR, 10 Latam, 15 linhas só BR) e todos os upsells do Brasil, com lacunas priorizadas para o Latam, pasta 1. Gestão | GERAL-1994 | https://docs.google.com/document/d/1BV1QWG2i-3cvfAOXZ5Zt_Jw5MYNWM6r9GL4uyGQxeRA/edit |
+| 11/12 | Onboarding WhatsApp com upsell · Low tickets BR e Latam (Matheus) | privado Matheus | https://docs.google.com/document/d/1kIrPwfJv9f-3ACnJv9XR_MOOZci_DINTF-eNakrc65U/edit · https://docs.google.com/document/d/16GKv0BoctmHwhGtPHX7RRp4OCrFVCk0pEnwQhtZT-CI/edit |
+| 11/12/2026 | Comercial em números para o Luca: cobrança 29 para 64 e Social Seller 30 para 68 em 90 dias, com impacto calculado, pasta 4. Comercial | GERAL-1999 | https://docs.google.com/document/d/14Y3qwPF4aMB0xeGUm0IRiPmGcqxg3CRjL2gKJ1AFiO8/edit |
+| 11/12 | Dash comercial para o Luca (PDF, identidade FEP) | GERAL-2005 | https://drive.google.com/file/d/1CgVH7TPHZXmR-HqmLNQojMTdoKB2kzA8/view (v3, GERAL-2010) |
+| 11/12/2026 | FBI do CS da Pós-Graduação: análise do material da Grazi (funções e responsabilidades), scorecard internacional (nota 24/100, potencial 80 a 85), perguntas à Grazi e à Carol e fases do agente, pasta 1. Gestão | GERAL-2012 | https://docs.google.com/document/d/1PHc639XUH1C2u7Se8LIm89vaZgV5OcMzGi7ZphGyreA/edit |
+| 11/12 | Links úteis CPX Latam (planilha nova, ok da Keila) | app | https://docs.google.com/spreadsheets/d/195tHansvAciyvA9dGpPn3Uv8wIbcekm39M7FKe3lINc |
+| 11/12 | CPX Brasil · Página de vendas 14 blocos (rascunho da Íris para a Copy, pasta 3. Páginas) | app | https://docs.google.com/document/d/1JyPcIXf2ZInWk3phV72sAA4HYeKKp-OPpzLjdJ3ODqo/edit |
+| 11/12 | CPX Brasil · Criativos de vendas + legendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1zx1MJ_ARlKU87jmbOjt_9kTdTvc3mEQMTbQXbm3PWfo/edit |
+| 11/12 | CPX Brasil · Criativos de remarketing + legendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1-lO-W0b8qMrgGOj70GCmq0Drv_LqvGb2InEbfHlS4nk/edit |
+| 11/12 | CPX Latam · Página de ventas (rascunho da Íris para a Copy, 1. COPY) | app | https://docs.google.com/document/d/1jOoRl0rySW_RW0J8DFcnUmjPoCubKKRUhPac0-KVpS8/edit |
+| 11/12 | CPX Latam · Checkout personalizado (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1fj6G6gfDLOCcuprNl6WzOLnIQwmGBShvjKqLYD1J5gg/edit |
+| 11/12 | CPX Latam · Página de gracias y encuesta (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1Ynqlcw4pQEUuUl4ykDolHJx4T9zchdxoGtt736A-A_U/edit |
+| 11/12 | CPX Latam · Creativos de ventas + leyendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1pjC_hJ8pbTTFRi5HD0B7bEfWCDSZ3nSLzeHG4ZmJCFw/edit |
+| 11/12 | CPX Latam · Creativos de remarketing + leyendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1DkdyiCVsAyDHDhlJ52uvPiDn2w_lkN8Z9-mRP5dQrxQ/edit |
+| 12/12 | Investigação Digisac PIX Pós (turma 4 pronta; turmas 1-3 em andamento) | GERAL-2051 | https://docs.google.com/document/d/1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q/edit |
