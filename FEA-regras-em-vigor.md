@@ -242,3 +242,6 @@ A sessão principal reinicia mais ou menos de hora em hora e perde os agendament
 - Conferir os 16 juntos: nada de ideia ou lista repetida em mensagens próximas.
 - 🏽 em WPP, e-mail e API da Copy.
 - Estilo do Matheus (contraste curto, autoridade) não é apontado; só regra (oferta, linha vermelha, repetição).
+
+## Aprendizado com a Copy · 11/12
+- Onboarding WhatsApp com upsell · Low tickets (Brasil, doc 1kIrPwfJv9f-3ACnJv9XR_MOOZci_DINTF-eNakrc65U): o Matheus formatou o doc que eu criei (11/12 12h45): Montserrat, campos dinâmicos com marca-texto amarelo, destaques em negrito. Doc novo de copy meu já nasce nesse formato; a versão Latam foi espelhada nele no mesmo dia.
