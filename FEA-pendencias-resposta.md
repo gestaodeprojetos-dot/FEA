@@ -797,3 +797,4 @@
 - 12/12 01:12Z: Keila pediu diagramação melhor (padrão da msg da Sabrina): GERAL-2041 substitui a 2040. Próximo código: 2042.
 - 12/12 01:17Z: GERAL-2042 substitui a 2041 (sem lista do que implementar; notas explicitadas). Próximo código: 2043.
 - 12/12 01:21Z: GERAL-2043 (tópicos, sem referências/base) substitui a 2042. Próximo código: 2044.
+- 12/12 01:24Z: GERAL-2044 (item negrito + subitens em tópico) substitui a 2043. Próximo código: 2045.
