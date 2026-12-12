@@ -44,6 +44,7 @@ Pendências abertas em 12/12 (8h40 BRT, sábado; plantão passa da session_0117T
 - André: página low tickets BR e Latam (referências do Luca) prometida para segunda; selos na frente do nome do livro; VK em 8 páginas faltando (FEA-conferencia-vk-2026-12-11.txt), decisão de quem coloca pendente.
 - Adri/Luca: CPX em stand by até o Luca dizer o que muda; copy de upsell do CPX BR/ES já existe (Adri).
 - Reinícios frequentes da máquina apagam os crons: o Plano B (:07/:22/:37/:52) recria. De madrugada houve 7h30 sem vigia (00:35-08:10 BRT).
+- PR oandrevivas/lp-joaopithon#65 (páginas CPX): sessão anterior desassinou; nesta sessão o repo não está anexado e o add_repo foi bloqueado. Comentários do André nessa PR não chegam aqui até a Keila liberar o repo nesta sessão.
 - Próximo código Gestão FEA: 2054 (2052 recebido e 2053 acesso ao doc PIX, Keila disse que pedia senha; respondido que as contas dela são organizadoras do Drive compartilhado). Plantão assumido pela session_0117TgWWUHnCeZf5PkZ4KSe2 às 8h39 BRT: Plano B novo trig_01QTkxjd6qW7sr2XemzSkuur (:37), trig_01DRKV2Cyj9zu1xBpw7jZGEc (:07), trig_018EupVMmEpHPTqxe1P8i71y (:22), trig_01Rzj9mmCamUNjZprDDRXBKD (:52); antigos desativados.
 
 Pendências abertas em 11/12 (15h45 BRT, sexta; plantão passa da session_0117TgWVxhJWVkPeKWm4Kgu2 para a nova):
