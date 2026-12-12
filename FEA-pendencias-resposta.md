@@ -794,3 +794,4 @@
 - 11/12 22:33Z: Luca à Adri (Copy | FEA): já passou ao Dr. João o roteiro do vídeo de upsell; pergunta se a página (upsell CPX) já está escrita para o André fazer, e o forms. Pedido à Adri; acompanhar resposta (30 min).
 - 11/12 22:40Z: GERAL-2038 à Keila: links de obrigado com código Hotmart (PLX BR 8429688, PLX Latam 9017936, Interc. BR 9027126, Interc. Latam 9204939, Olheiras BR 5021699, Olheiras Latam 9205014, CTX BR 7700738, CTX Latam 8337333 (pelo checkout E107212688I), CPX BR 3678035). Próximo código: 2039.
 - 12/12 00:56Z: Keila pediu dados da análise do CS/Suporte para o Luca; enviado GERAL-2040 (nota 24, potencial 80-85, critérios, plano). Fonte FEA-FBI-cs-pos-graduacao-2026-12-11.md. Vigia recriada nesta sessão (jobs tinham sumido às 00:52Z). Próximo código: 2041.
+- 12/12 01:12Z: Keila pediu diagramação melhor (padrão da msg da Sabrina): GERAL-2041 substitui a 2040. Próximo código: 2042.
