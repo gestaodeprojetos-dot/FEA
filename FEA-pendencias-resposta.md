@@ -796,3 +796,4 @@
 - 12/12 00:56Z: Keila pediu dados da análise do CS/Suporte para o Luca; enviado GERAL-2040 (nota 24, potencial 80-85, critérios, plano). Fonte FEA-FBI-cs-pos-graduacao-2026-12-11.md. Vigia recriada nesta sessão (jobs tinham sumido às 00:52Z). Próximo código: 2041.
 - 12/12 01:12Z: Keila pediu diagramação melhor (padrão da msg da Sabrina): GERAL-2041 substitui a 2040. Próximo código: 2042.
 - 12/12 01:17Z: GERAL-2042 substitui a 2041 (sem lista do que implementar; notas explicitadas). Próximo código: 2043.
+- 12/12 01:21Z: GERAL-2043 (tópicos, sem referências/base) substitui a 2042. Próximo código: 2044.
