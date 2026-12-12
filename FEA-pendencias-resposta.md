@@ -803,3 +803,4 @@
 - 12/12 11:20Z: GERAL-2048 enviado (datas Hotmart dos 12 da Pós; nenhum com Pós paga, só pré-matrícula; Alessandra e Sara a confirmar). Próximo código: 2049.
 - 12/12 11:21Z: Keila perguntou se há controle de pagamentos da Pós atualizado; GERAL-2049: só [PÓS] Controle_Comercial.xlsx (alt. 06/07/2026); ofereci montar lista da Hotmart + conciliação com extrato C6. Próximo código: 2050.
 - 12/12 11:26Z: Investigação Digisac PIX Pós (extensão da Gabi, doc 'FEA-Investigação Digisac PIX Pós 12-12' na 1. Gestão): agora 4 turmas; PRIORIDADE turma 4 de 2026 (Carina Schmitberger, Joyce Melão, Livia Numasawa, Luciana Arce, Solange Zargalio: nada na Hotmart nem no extrato C6 2026). Resumo à Keila começa pela turma 4. Conferência agendada até 13h BRT.
+- 12/12 11:30Z: pedido da Keila (Gestão FEA 11:29Z, planilha FEP Experience 2026 pagamentos/vendas/recebimentos) fica com a sessão session_0117TgWVxhJWVkPeKWm4Kgu2 (pedido da Gabi). NÃO responder esse item aqui.
