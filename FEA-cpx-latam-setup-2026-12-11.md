@@ -120,3 +120,7 @@ Grupo Sucesso do Cliente (`120363243845840957@g.us`), marcando Grazi (5575980479
 2. Onde registrar os Links úteis do CPX Latam (planilha existente do perpétuo Latam).
 3. Rota da página no lp-joaopithon (sugestão /cpx/latam/), a confirmar com o André.
 4. As tarefas de Configurações ficaram com Keila e Carol porque no modelo estavam sem responsável; ajustar se for outra pessoa.
+
+## 5. Atualização 11/12 14h40 BRT (sessão do plantão)
+
+Hotmart: as 7 vendas do CPX Latam saíram pela oferta **sgy77mfv**, a **US$ 47** (PEN 169, MXN 1.130,40 em 3x, COP 164.084). API de ofertas continua com erro 500; link completo do checkout a confirmar no painel. Divergência com a copy de upsell em espanhol (US$ 97). Comentado na task "Definir oferta e checkout em US$". Decisão da gestão pendente.

@@ -34,6 +34,19 @@ Situação em 07/12 (16h BRT, segunda):
 - Tokens: seven_day em alerta, renova 09/12 11h BRT. Economizar.
 - Próximo código no Gestão FEA: 1564.
 
+[11/12 15h45: Respondi v3 (ogx17YZf) enviado ao Luca no Web | FEA por outra Íris; aguardando ok dele para teste e página.] Plantão assumido 11/12 15h40 BRT pela sessão session_0117TgWW73qYgZnuErpiujNp (branch claude/busy-feynman-g75iem). Vigia CronCreate 542db0e4, 488104ea, 3a74850b, 9bbb050d. Plano B desta sessão: :37 trig_014j8vga9CiykbuXNiEiUK2o (troca acima de 600.000), :07 trig_01ToLzGTrdsKPs2P77FvsqaE, :22 trig_01EdV3HCQH2GM4FcZaJn9qAK, :52 trig_01DgdPkhZMnF4G4GCsXHR5w8 (os 4 da session_0117TgWVxhJWVkPeKWm4Kgu2 desativados). PR oandrevivas/lp-joaopithon#65 assinado aqui. Briefing do Elite Experience 2 (18-20/02/2027) ainda não existe no Drive: nota fiscal no CNPJ entra quando ele for criado (não criar doc novo).
+
+Pendências abertas em 11/12 (15h45 BRT, sexta; plantão passa da session_0117TgWVxhJWVkPeKWm4Kgu2 para a nova):
+- Gestão de férias, conversa pelo app desta sessão. Regra nova: páginas (troca de link, redirecionamento, ajuste) eu mesma faço (CLAUDE.md).
+- CPX Brasil: estrutura montada (ClickUp pasta Perpétuo · CPX Brasil 1400270000007571, lista 1400270000009583, 37 tasks; detalhes FEA-cpx-brasil-setup-2026-12-11.md). Copys escritas pela Íris (8 docs, links em FEA-indice-entregas.md), tasks viraram "Revisar copy" (Adri+Matheus, 15 e 16/12), aviso enviado no Copy | FEA. Decisão pendente da Keila: PREÇO CPX BR (R$ 497 x R$ 297 à vista x 12x R$ 30,72) e 5.000 x 7.000 ml (página usa números oficiais 52.754/44 países). Status da lista nova não são os da FEA (Keila/Gabi aplicam pela tela).
+- CPX Latam: checkout N103114746W?off=sgy77mfv (US$ 47); Links úteis novo 195tHansvAciyvA9dGpPn3Uv8wIbcekm39M7FKe3lINc; Keila diz que já existem e-mails e aulas traduzidas: pedido o link dos e-mails a ela (task listboss 17th71zdb2t comentada).
+- Páginas CPX BR e Latam: PR #65 oandrevivas/lp-joaopithon (draft, prévia claude-cpx-perpetuo-br-latam-lp-joaopithon.suporte-ca6.workers.dev /cpx/, /cpx/obrigado/, /cpx-latam/, /cpx-latam/obrigado/, /cpx-latam/onboarding/). Falta: refazer /cpx/ no modelo 14 blocos com a copy revisada; Latam espelha o BR; webhooks da pesquisa (Automação). Assinatura de atividade do PR estava nesta sessão: refazer subscribe_pr_activity.
+- 9 brutos CPX (Ads 49-57): task com Gabriela Borges (= Gabi no ClickUp, 118026144). Dublagem Latam dos melhores criativos: aguardando ok da Keila.
+- Respondi Elite (cópia ogx17YZf): Keila decidiu título "3 dias práticos em São Paulo", sem horário, recolocar convite sócio/marido da v3; Claude do navegador aplicando. Depois: Luca revisar (aguardando ok da Keila para enviar a ele), teste das 3 faixas com a integração atual do Júlio, trocar formulário na página (eu), publicar. NÃO perguntar à Sabrina nem ao Júlio (Keila).
+- WordPress: grupo único trocado em eb 691, main 15942, ctx 430 e 470 (backups FEA-backups-wp/). Redirect Olheiras BR antigas aguarda Luca.
+- Luca 11/12 (grupo Elite): nota fiscal no CNPJ para tudo (reforma 2027): incluir no briefing Elite Experience 2 (18-20/02/2027).
+- Troca automática de sessão agora acima de 600.000 tokens (Keila, 11/12).
+
 Pendências abertas em 11/12 (14h35 BRT, sexta, véspera das férias da gestão):
 - FÉRIAS: Keila e Gabi de férias a partir de hoje; a Íris fica de plantão servindo o time. A gestão conversa pelo app da sessão (não levar ao Gestão FEA o que for falado no app). Demandas da Keila: assumir, com rascunho no Gestão FEA quando a regra pedir. Tokens desta conta no limite semanal até 16/12 11h BRT: só o essencial.
 - CPX LATAM (pedido da gestão, 11/12): organizar o CPX igual aos outros perpétuos (modelo Ebook Olheiras Latam / CTX Latam). Já criados: Drive FEA-CPX Latam 1Xa1CTm66D906wp_zKeIP0vmMpjYPfBmU; ClickUp pasta Perpétuo · CPX Latam 1400270000007555, lista Execução 1400270000009562 (50 tasks, 14 a 23/12). Detalhes e auditoria do CPX Brasil: FEA-cpx-latam-setup-2026-12-11.md. Pendente de decisão: preço/checkout US$ (4 tasks de copy pausadas), planilha Links úteis do CPX Latam, rota da página (/cpx/latam/?), responsáveis de configuração. Rascunho para Sucesso do Cliente (Grazi e Carol, aulas e área de membros, task 17th71zdb3d) AGUARDA OK da gestão antes de enviar.
@@ -118,7 +131,7 @@ Pendências abertas em 04/12 (20h38 BRT), seguem valendo:
 
 ## Troca automática de sessão (Keila, 04/12)
 
-Regra do Plano B, item C: quando `external_metadata.context_usage.used_tokens` (get_session sem id) passar de 300.000, a própria sessão do plantão faz a troca, sem esperar a Keila:
+Regra do Plano B, item C: quando `external_metadata.context_usage.used_tokens` (get_session sem id) passar de 600.000 (Keila, 11/12; antes 300.000), a própria sessão do plantão faz a troca, sem esperar a Keila:
 
 1. Atualiza a lista "Pendências abertas" deste arquivo e dá commit e push.
 2. Abre a sessão nova com create_session: source_url https://github.com/gestaodeprojetos-dot/FEA, source_revision e outcome_branch `claude/brave-maxwell-hkkfbf`, permission_mode auto, título "Gestão FEA WhatsApp operação (dd/mm)", tag `fea-plantao`. Prompt: "Você é a Íris, agente de gestão de projetos da FEA, e esta sessão assume o plantão do WhatsApp agora, no lugar da sessão [id da sessão atual]. 0. Grave [UTC atual] em /home/user/FEA/.vigia-ultimo. 1. Leia o CLAUDE.md da FEA inteiro. 2. Siga os passos 2 a 6 de /home/user/FEA/FEA-abertura-plantao.md (religar o Plano B nesta sessão, com o mesmo prompt, e desativar o anterior). 3. Rode uma vigia logo depois de criar os agendamentos. 4. Siga as pendências do arquivo."
