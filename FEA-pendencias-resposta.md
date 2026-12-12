@@ -798,3 +798,4 @@
 - 12/12 01:17Z: GERAL-2042 substitui a 2041 (sem lista do que implementar; notas explicitadas). Próximo código: 2043.
 - 12/12 01:21Z: GERAL-2043 (tópicos, sem referências/base) substitui a 2042. Próximo código: 2044.
 - 12/12 01:24Z: GERAL-2044 (item negrito + subitens em tópico) substitui a 2043. Próximo código: 2045.
+- 12/12 11:15Z: plantão caiu 00:35-08:10 BRT (reinício). Keila (07:20-07:39): (1) datas de entrada na Hotmart dos 12 alunos da Pós sem lastro (agente rodando); (2) capa do forms Elite 2 com copy nova (GERAL-2047, comando para o Claude do navegador; perguntado sobre os 3 arquivos do Drive); (3) análise CS e Suporte de todos os atendimentos da Digisac, mesmos critérios (pendente). Próximo código: 2048.
