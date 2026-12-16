@@ -813,3 +813,4 @@
 - 16/12 · Leo (privado): perguntado se o Luca validou logo/ID visual do Desafio. Aguardando.
 - 16/12 · Luca (privado): Lote 3, checkout/parcelas FEP, bônus repetido, Latam. Aguardando.
 - 16/12 12h37 BRT · Luca no Automações perguntou à Adri, Matheus, Vivi e Dani quando o upsell dos low tickets via onboarding entra (hoje?). Pergunta para eles; acompanhar. Se sem resposta até 13h10, levar ao Gestão FEA.
+- 16/12 14h21 BRT · Luca no Web perguntou ao André e à Sabrina sobre a 'página de diagnóstico' (Elite Mentoring, PR #60?). Pergunta para eles; acompanhar. Sem resposta até ~14h55, levar ao Gestão FEA com o status conferido.
