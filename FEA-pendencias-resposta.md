@@ -817,3 +817,4 @@
 - 16/12 14h40 BRT · André respondeu ao Luca no Web: ainda não mexeu na página de diagnóstico; Sabrina passou o link da pesquisa e ele vai fazer. Acompanhar entrega (ClickUp).
 - 16/12 15h55 BRT · Rascunho 2083 ENVIADO 16h (cobrança Grazi e Carol, prazo 18/12). Sem retorno até 18/12: avisar gestão e finalizar processo.
 - 16/12 16h25 BRT · GERAL-2084 Gabi: investigação PIX das 7 alunas da Pós, 100% de certeza (Hotmart, Digisac, Clint, C6). Entregue 16h45 (GERAL-2085).
+- 16/12 16h40 BRT · GERAL-2086 Gabi: investigação PIX FEP Experience (32 pessoas, R$ 524.891 sem comprovação). Agente rodando; prometido até 19h30.
