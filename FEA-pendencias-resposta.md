@@ -821,3 +821,4 @@
 - 16/12 16h52 · Elite Experience 6: Luca escolheu 29 a 31/07/2027 (local ocupado 22-24/07; contrato com diária R$ 25 mil, 90 dias para alterar). Atualizar calendário/planejamento 2027 e briefing quando existir. Avisado no Gestão FEA (GERAL-2091).
 - 16/12 17h25 · Investigação PIX entregue (GERAL-2095/2096). Aguardando Gabi: nome/print do caso Santander e acesso ao WhatsApp do comercial para fechar as 10 pessoas sem lastro.
 - 16/12 18h16 · Upsell CPX: RESOLVIDO. Dani confirmou onboarding com upsell no ar nos 4 low tickets BR (GERAL-2101). Acompanhar vendas sck UPSELL-CPX no report.
+- 16/12 18h42 · Depoimentos | FEA: Luca pediu a @10604576264356 uma pasta com 5 tipos de print de depoimento (full face completo, paciente que fechou face inteira, menos produto, intercorrência conduzida, full face na faixa do hero). Pedido a outra pessoa: só acompanhar; se sem resposta em 30 min, uma linha ao Gestão FEA.
