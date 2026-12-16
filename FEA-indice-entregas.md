@@ -33,3 +33,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 11/12 | CPX Latam · Creativos de remarketing + leyendas (rascunho da Íris para a Copy) | app | https://docs.google.com/document/d/1DkdyiCVsAyDHDhlJ52uvPiDn2w_lkN8Z9-mRP5dQrxQ/edit |
 | 12/12 | Investigação Digisac PIX Pós (extensão da Gabi), turma 4 resumida; turmas 1-3 em andamento | GERAL-2051 | https://docs.google.com/document/d/1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q/edit |
 | 12/12 | Investigação Digisac PIX Pós (turma 4 pronta; turmas 1-3 em andamento) | GERAL-2051 | https://docs.google.com/document/d/1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q/edit |
+| 16/12 | Desafio Full Face Na Prática 02/27 · checklist da captação até 11/01, mudanças no ClickUp, divergências do briefing e rascunhos | app | FEA-desafio-full-face-captacao-2026-12-16.md |
