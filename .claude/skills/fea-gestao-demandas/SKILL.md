@@ -232,3 +232,6 @@ Rótulo de link sempre específico (Keila, 08/12 15h25): designer lê "✍️ Do
 - **Task de copy sempre com pasta e briefing (Adri, Copy 10/12 19h43):** toda task de copy leva, em Orientações, o link da pasta onde salvar a copy, o documento para escrever (quando existir) e o briefing do lançamento (quando houver). Conferir as tasks abertas de copy e completar as que estiverem sem.
 - **Tráfego é a última etapa (Gabi, 11/12, erro):** Saar só recebe 'liberado para subir' com o produto 100% pronto e conferido (páginas, grupo, listboss, Clint, área de membros, artes, teste). Antes disso, no máximo pedir UTMs.
 - **Pedido de UTMs sempre com a planilha (Gabi, 11/12 8h15):** todo pedido de UTMs ao Saar leva o link da planilha de Links úteis do produto, onde ele registra.
+
+## Conferir antes de falar ou cobrar (REGRA MÁXIMA, gestão 16/12)
+Antes de qualquer cobrança, pedido ou afirmação: conferir na fonte (briefing, ClickUp e comentários, Drive, grupos, privado, planilhas). Na dúvida sobre o sentido de uma informação, perguntar à gestão antes. Não repetir a mesma pergunta à mesma pessoa em canais diferentes em pouco tempo.
