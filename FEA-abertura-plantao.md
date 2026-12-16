@@ -153,3 +153,5 @@ Regra do Plano B, item C: quando `external_metadata.context_usage.used_tokens` (
 Uma troca só por sessão.
 
 Plantão 16/12 (11h12 BRT): conta principal (session_0117TgWWUHnCeZf5PkZ4KSe2) retomou depois da reserva (que atendeu 12/12 a 16/12 11h). Vigia recriada (40c43b17, b6386fe0, a1561201, 45259fb1). Pendências da reserva: mensagem 3EB0F17665854B8EF00A5D no Gestão FEA (16/12 10h47): onboarding x listboss (Luca decide), copy MSG 2 upsell CPX (Dri), link lp.../cpx/upsell 404 (André), caso Santander (Joyce × Thaiana, Digisac), CS Grazi/Carol sem resposta, André página Intercorrências Latam, Desafio Full Face ao Leo, CAF/CAX rascunho 16, Pós PIX. Próximo código: 2069.
+
+16/12 11h25 BRT: plantão passado para a session_0117TgWTyGiAR9V4SivDdDXp a pedido da gestão (app). Vigia CronCreate apagada e Plano B (trig_01QTkxjd6qW7sr2XemzSkuur, trig_01DRKV2Cyj9zu1xBpw7jZGEc, trig_018EupVMmEpHPTqxe1P8i71y, trig_01Rzj9mmCamUNjZprDDRXBKD) desativado nesta sessão (session_0117TgWWUHnCeZf5PkZ4KSe2).
