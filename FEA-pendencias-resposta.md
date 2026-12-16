@@ -812,3 +812,4 @@
 - 16/12 12h15 BRT · Automações: perguntado à Vivi/Dani o status real da automação Intercorrências e Olheiras Latam (report mostra grupos funcionando; ClickUp aberto) e previsão da VK nos 9 perpétuos. Aguardando.
 - 16/12 · Leo (privado): perguntado se o Luca validou logo/ID visual do Desafio. Aguardando.
 - 16/12 · Luca (privado): Lote 3, checkout/parcelas FEP, bônus repetido, Latam. Aguardando.
+- 16/12 12h37 BRT · Luca no Automações perguntou à Adri, Matheus, Vivi e Dani quando o upsell dos low tickets via onboarding entra (hoje?). Pergunta para eles; acompanhar. Se sem resposta até 13h10, levar ao Gestão FEA.
