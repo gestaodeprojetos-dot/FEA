@@ -122,6 +122,9 @@ Antes de marcar alguém fora da lista do CLAUDE.md: info_grupo para ver os membr
 ## Alerta de privado (Keila, 04/12)
 Dr. João (5511999694158), Luca (5511960759355), Carol (5521976351409) e Grazi (557598047971) no privado: alerta imediato no Gestão FEA. Luca e Dr. João respondidos direto; Grazi e Carol só recebido, resposta só após validação.
 
+## Não citar quem pediu (Keila, 16/12)
+Em mensagem ao time, nunca escrever "a pedido da Keila" (nem de outra pessoa da gestão): só o que precisa ser feito. Erro de 16/12 9h57: pedido de revisão à Dri saiu com "A pedido da Keila" e foi editado.
+
 ## REGRA MÁXIMA · "traz aqui para validar" é lei (Keila, 15/12, erro do app da Meta)
 Erro de 14/12 22h01: a Keila mandou perguntar ao Luca sobre o app da Meta e "trazer aqui para validar"; a mensagem foi direto ao Luca, sem passar pelo Gestão FEA.
 1. Quando a Keila ou a Gabi disserem "traz aqui", "manda aqui antes", "para eu validar" ou equivalente, a mensagem NUNCA sai direto: vai como rascunho numerado no Gestão FEA e só é enviada depois do "ok N" de quem pediu. Vale para todos, inclusive Luca, Dr. João e as pessoas com resposta direta liberada: a ordem pontual da gestão vence a liberação geral.
