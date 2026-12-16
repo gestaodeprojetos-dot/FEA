@@ -815,3 +815,4 @@
 - 16/12 12h37 BRT · Luca no Automações perguntou à Adri, Matheus, Vivi e Dani quando o upsell dos low tickets via onboarding entra (hoje?). Pergunta para eles; acompanhar. Se sem resposta até 13h10, levar ao Gestão FEA.
 - 16/12 14h21 BRT · Luca no Web perguntou ao André e à Sabrina sobre a 'página de diagnóstico' (Elite Mentoring, PR #60?). Pergunta para eles; acompanhar. Sem resposta até ~14h55, levar ao Gestão FEA com o status conferido.
 - 16/12 14h40 BRT · André respondeu ao Luca no Web: ainda não mexeu na página de diagnóstico; Sabrina passou o link da pesquisa e ele vai fazer. Acompanhar entrega (ClickUp).
+- 16/12 15h55 BRT · Rascunho 2083 (cobrança Grazi e Carol no Claude CS . Suporte, prazo 18/12) aguardando ok da Keila.
