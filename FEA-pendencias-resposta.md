@@ -823,3 +823,4 @@
 - 16/12 18h16 · Upsell CPX: RESOLVIDO. Dani confirmou onboarding com upsell no ar nos 4 low tickets BR (GERAL-2101). Acompanhar vendas sck UPSELL-CPX no report.
 - 16/12 18h42 · Depoimentos | FEA: Luca pediu pasta com 5 tipos de print de depoimento. Grazi respondeu 18h49: vê no acervo; se não tiver, solicita aos alunos amanhã. Só acompanhar.
 - 16/12 20h30 · Desafio Full Face: KV V14 + briefing da página (artifact WgUPyGt6) recebidos; ID visual feito. Keila (20h31): AMANHÃ 17/12 8h passar à Gabi decidir se a copy do briefing vai direto ao André ou passa pela Copy (GERAL-2104).
+- 16/12 20h45 · Coordenação: Dr. João avisou que gravou criativos do Curso de Avaliação Express (CAX) e do Curso de Anestesias da Face (CAF). Levar à Gabi às 8h de 17/12 para identificar onde estão os arquivos e o destino (edição/tráfego). Não perguntar ao Dr. João.
