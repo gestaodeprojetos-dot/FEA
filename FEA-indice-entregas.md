@@ -37,3 +37,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 16/12/2026 | Análise do CS e do Suporte pela Digisac (60 dias, amostra de 290 atendimentos): fluxos, respostas-padrão, prazos P50/P90 por cluster e produto, gargalos, perguntas à Grazi, pasta 1. Gestão FEA | GERAL-2025 | https://docs.google.com/document/d/1acIyv2Hb2XOAmDJiI1_H-o9PF3dJXELcvHszSoNqa3A/edit |
 | 16/12 | Mapa da página de diagnóstico do Elite Mentoring (para o André) | privado André | https://docs.google.com/document/d/1IgmlAaIknQ1UlUmNMcowfUSdGkHh2JFpZGzjOfwVV1c/edit |
 | 16/12 | Revisão dos lançamentos de janeiro (MTB e MPL 01/27) | GERAL-2082 | https://docs.google.com/document/d/1rDzvoOy2W51NlOQ1kuD_lB8701zLaCHC0mjyUqBHRRU/edit |
+| 16/12 | Investigação PIX Pós · verificação das 7 alunas (confidencial) | GERAL-2085 | https://docs.google.com/document/d/1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q/edit |
