@@ -819,3 +819,4 @@
 - 16/12 16h25 BRT · GERAL-2084 Gabi: investigação PIX das 7 alunas da Pós, 100% de certeza (Hotmart, Digisac, Clint, C6). Entregue 16h45 (GERAL-2085).
 - 16/12 16h40 BRT · GERAL-2086 Gabi: investigação PIX FEP Experience (32 pessoas, R$ 524.891 sem comprovação). Agente rodando; prometido até 19h30.
 - 16/12 16h52 · Elite Experience 6: Luca escolheu 29 a 31/07/2027 (local ocupado 22-24/07; contrato com diária R$ 25 mil, 90 dias para alterar). Atualizar calendário/planejamento 2027 e briefing quando existir. Avisado no Gestão FEA (GERAL-2091).
+- 16/12 17h25 · Investigação PIX entregue (GERAL-2095/2096). Aguardando Gabi: nome/print do caso Santander e acesso ao WhatsApp do comercial para fechar as 10 pessoas sem lastro.
