@@ -828,3 +828,4 @@
 - 17/12 8h15 · CPX BR e ES: Adri entregou copys (01h33). Links anexados às 4 tasks do Leo e demanda enviada ao Leo (Artes), entrega 21/12.
 - 17/12 9h · IAutomate recesso 24/12-04/01 (demandas até 22/12). Desafio VK e automação compradores movidas p/ 05-08/01. Aguardando Gabi (GERAL-2108): MTB/MPL Presente do ingresso + MPL formulário matrícula (vencem 04/01) puxar p/ 22/12?
 - 17/12 9h35 · Luca: planilhas e análise das pesquisas low tickets BR ENTREGUES (Doc 1nuaHOTjY8). Feito.
+- 17/12 9h43 · Perguntei ao Luca se quer a ronda diária das pesquisas low tickets (8h). trig_01LENuj5Um9v69TAuGaokmq9 DESLIGADO até ele responder; se sim, ligar e avisar a Keila (GERAL-2113).
