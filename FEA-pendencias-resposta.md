@@ -831,3 +831,4 @@
 - 17/12 9h43 · Perguntei ao Luca se quer a ronda diária das pesquisas low tickets (8h). Luca NÃO quer (trigger apagado). Luca QUER upsell CPX no report diário a partir de 18/12. Conferir amanhã que o report sai com o bloco.
 - 17/12 10h · Desafio (Gabi GERAL-2109/2117): capa grupo WhatsApp criada p/ hoje (17th71zee5c) e enviada ao Leo; ao entregar, pôr no Doc para captação · Automação. Aguardando Gabi (GERAL-2118): criativos estáticos com copy do briefing da página ou esperar copy Adri/Matheus (21-28/12)?
 - 17/12 10h30 · CPX: grupo Latam pedido à Automação (21/12). Aguardando Gabi (GERAL-2127): quem aplica capa+banner BR na Hotmart (task da Keila 17th71zdbht). Pendentes do Leo CPX: criativos BR/ES (21/12), capa 1080 Latam aguardando decisão (GERAL-2125).
+- 17/12 10h30 · CPX Latam: grupo NÃO se cria (grupo único LATAM). Task 17th71zdb3j pausada, msg à Automação apagada.
