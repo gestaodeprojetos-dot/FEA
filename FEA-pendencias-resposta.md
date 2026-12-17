@@ -829,3 +829,4 @@
 - 17/12 9h · IAutomate recesso 24/12-04/01 (demandas até 22/12). Desafio VK e automação compradores movidas p/ 05-08/01. Aguardando Gabi (GERAL-2108): MTB/MPL Presente do ingresso + MPL formulário matrícula (vencem 04/01) puxar p/ 22/12?
 - 17/12 9h35 · Luca: planilhas e análise das pesquisas low tickets BR ENTREGUES (Doc 1nuaHOTjY8). Feito.
 - 17/12 9h43 · Perguntei ao Luca se quer a ronda diária das pesquisas low tickets (8h). Luca NÃO quer (trigger apagado). Luca QUER upsell CPX no report diário a partir de 18/12. Conferir amanhã que o report sai com o bloco.
+- 17/12 10h · Desafio (Gabi GERAL-2109/2117): capa grupo WhatsApp criada p/ hoje (17th71zee5c) e enviada ao Leo; ao entregar, pôr no Doc para captação · Automação. Aguardando Gabi (GERAL-2118): criativos estáticos com copy do briefing da página ou esperar copy Adri/Matheus (21-28/12)?
