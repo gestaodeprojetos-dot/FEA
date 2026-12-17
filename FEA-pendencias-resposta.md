@@ -832,3 +832,4 @@
 - 17/12 10h · Desafio (Gabi GERAL-2109/2117): capa grupo WhatsApp criada p/ hoje (17th71zee5c) e enviada ao Leo; ao entregar, pôr no Doc para captação · Automação. Aguardando Gabi (GERAL-2118): criativos estáticos com copy do briefing da página ou esperar copy Adri/Matheus (21-28/12)?
 - 17/12 10h30 · CPX: grupo Latam pedido à Automação (21/12). Aguardando Gabi (GERAL-2127): quem aplica capa+banner BR na Hotmart (task da Keila 17th71zdbht). Pendentes do Leo CPX: criativos BR/ES (21/12), capa 1080 Latam aguardando decisão (GERAL-2125).
 - 17/12 10h30 · CPX Latam: grupo NÃO se cria (grupo único LATAM). Task 17th71zdb3j pausada, msg à Automação apagada.
+- 17/12 10h39 · Carol: 'área de membros CPX já montada'. Rascunho GERAL-2128 aguardando ok (trocar banner/capa pelas artes novas).
