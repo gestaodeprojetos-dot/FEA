@@ -86,6 +86,13 @@ Antes de entregar uma PR ao André, repetir o que o Claude Code dele confere e, 
 6. Trabalhar sempre em worktree próprio do lp-joaopithon (nunca no checkout compartilhado com agentes).
 7. Antes de dizer que uma página "mostra" algo, abrir a página renderizada (Playwright) e ler o texto visível; texto no HTML ou no código pode ser só configuração de reserva (erro de 18/12, barra da MPL 01/27).
 
+## Página nova: seguir o guia de estilo do André (André, 18/12)
+
+Ajustes pontuais e páginas pequenas estão bons; o gargalo são páginas novas (as prévias do CPX não chegaram no nível dele). Toda página nova segue `referencias/FEA-guia-estilo-andre.md`:
+- **Parte de uma página de referência dele** (Ebook Intercorrências, Ebook Olheiras, PLX ou CPX upsell), copiando sala, estrutura de arquivos, componentes e script; nunca do zero.
+- Identidade do produto (capa, logo, artes), não um tema FEA genérico: 1 escuro, 1 claro, 1 acento metálico, fontes do produto servidas pelo site.
+- Receita de seções, tokens e checklist do guia; antes de mostrar ao André, comparar screenshots de página inteira da prévia e da referência lado a lado (390 e 1440 px).
+
 ## Insumos antes da página (Keila, 18/12)
 
 Ao abrir ou receber qualquer demanda de página: listar e buscar na hora os insumos (copy aprovada, webhook e planilha da Automação, formulário, VK, GTM e eventos com o Saar, UTMs, checkout, links de redirecionamento), acionando cada responsável, e perguntar ao André "o que mais você precisa para esta página?". A página não pode esperar insumo que dava para prever.
