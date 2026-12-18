@@ -101,3 +101,7 @@ Ao abrir ou receber qualquer demanda de página: listar e buscar na hora os insu
 ## Texto da prévia conferido frase a frase com o doc de copy (erro de 18/12)
 
 As duas opções da página de vendas do CPX Brasil saíram com a copy antiga da página da VSL (maio) em vez da copy de vendas da Adri de 17/12. Antes de entregar qualquer página, extrair o texto renderizado da prévia e comparar frase a frase com o doc de copy oficial (o mais recente, conferido pela data e pelo título no Drive). Divergência bloqueia a entrega.
+
+## Aprendizados diários com o André
+
+Ler `referencias/FEA-aprendizados-andre.md` antes de abrir PR de página: trava do build (só as páginas do pedido mudam no `dist/`), entrada no CLAUDE.md do repo, clones de A/B sem cópia de CSS, roteiro de testes dele e página nova partindo do Claude Design.
