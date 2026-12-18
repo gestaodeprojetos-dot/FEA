@@ -849,3 +849,4 @@
 - 18/12 10h20 · André: 'Não publique nada, eu vou fazer isso; validar o fluxo antes'. PR #66 fica sem merge, a decisão é dele. Keila avisada no Claude comercial.
 - 18/12 10h25 · Teste do formulário do Diagnóstico OK (relatório ao André e à Keila). Pendente: VK pixel bloqueado por CORS no lead; aguardando André revisar PR #66.
 - 18/12 10h45 · VK do Diagnóstico: alarme falso (POST da VK retorna 200 sem header CORS; lead gravado). Keila e André avisados. Aguardando André revisar a PR #66 (Keila quer liberar pela manhã).
+- 18/12 10h37 · Prazo dado ao André: revisar PR #66 até 11h30 (14h30 UTC). Sem resposta, lembrar a Keila de liberar no app.
