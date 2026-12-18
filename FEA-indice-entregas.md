@@ -43,3 +43,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 18/12 | Processo de criação de páginas (esteira de produção): fluxo, acessos da Íris, gargalos e checklist | app | https://docs.google.com/document/d/1TFS8Ikmps_Rs5bXJkYF7XsT6Yj9jy4O0eaJT_VJMZyw/edit |
 | 18/12/2026 | Critérios gerais de revisão de copy (35 critérios, extraídos dos critérios da Adri, sem os específicos da FEA) | GERAL-2188 | https://docs.google.com/spreadsheets/d/16IudctwyZf33oGHCftFijudHrFwP-T11FHkhmlNk9yw/edit |
 | 18/12/2026 | Guia de estilo do André para páginas novas (versão Doc do guia da skill fea-paginas) | Web / GERAL-2191 | https://docs.google.com/document/d/17vV5O1jB2YiuDBSbtr3V53EHnnBVX49EaQgUl9Jyif8/edit |
+| 18/12/2026 | Pós: cruzamento planilha da CS x Hotmart x pagamentos (C6), categorias a a f, por turma | GERAL-2196 | https://docs.google.com/document/d/1X2-DIolI2sMD3HhDAYAwGQpDDeUhnJvfV2J4uKN2-zE/edit |
