@@ -96,3 +96,8 @@ Ajustes pontuais e páginas pequenas estão bons; o gargalo são páginas novas 
 ## Insumos antes da página (Keila, 18/12)
 
 Ao abrir ou receber qualquer demanda de página: listar e buscar na hora os insumos (copy aprovada, webhook e planilha da Automação, formulário, VK, GTM e eventos com o Saar, UTMs, checkout, links de redirecionamento), acionando cada responsável, e perguntar ao André "o que mais você precisa para esta página?". A página não pode esperar insumo que dava para prever.
+
+
+## Texto da prévia conferido frase a frase com o doc de copy (erro de 18/12)
+
+As duas opções da página de vendas do CPX Brasil saíram com a copy antiga da página da VSL (maio) em vez da copy de vendas da Adri de 17/12. Antes de entregar qualquer página, extrair o texto renderizado da prévia e comparar frase a frase com o doc de copy oficial (o mais recente, conferido pela data e pelo título no Drive). Divergência bloqueia a entrega.
