@@ -884,3 +884,4 @@
 
 - 18/12 18h48 · TRÁFEGO · Luca perguntou ao Saar no The Tracker se o Ebook Intercorrências Latam está indo mal e pediu as métricas a melhorar. Pedido ao Saar, não a mim: acompanhar; se sem resposta até ~19h20, levar uma linha ao Gestão FEA.
 - 18/12 19h10 · WEB · CPX Claude Design: PR #69 (PR-CPX-CLAUDEDESIGN-69) com as 4 prévias enviada ao André no Web. Aguardando revisão dele. Pendências antes de publicar: validar valores da seção "Quanto custaria aprender separado" (R$ 13.000 / 76h, fora da copy), VSL CPX VTurb BR e ES, prints Latam, aulas Latam espanhol/dubladas. Guia atualizado (seção 8, commit 9288396).
+- 18/12 19h21 · COMERCIAL · Iara (Meninas comercial) perguntou ao grupo se a FEF ensina lifting temporal com fio cirúrgico. Página da FEF fala só de fios de PDO; área de membros não acessível pela API. Acompanhar se alguém responde; se não, levar à Sabrina no Claude comercial.
