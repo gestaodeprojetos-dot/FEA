@@ -40,3 +40,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 16/12 | Investigação PIX Pós · verificação das 7 alunas (confidencial) | GERAL-2085 | https://docs.google.com/document/d/1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q/edit |
 | 16/12/2026 | Investigação PIX FEP Experience (32 pessoas) + 7 alunas Pós rediagramadas; nenhum pagamento fora do C6; sem lastro R$ 187.391,32 | GERAL-2095 / GERAL-2096 | https://docs.google.com/document/d/1BoiLMAcz1PqD9mm3srZcj5g00LaIMWZduBFHkWYiX5Q/edit |
 | 17/12/2026 | Análise das pesquisas dos 4 low tickets BR (CTX, PLX, Olheiras, Intercorrências) para o Luca | privado Luca / GERAL-2111 | https://docs.google.com/document/d/1nuaHOTjY8slp8zp-9Xw1ZbReOeixGrDXUyABTaNWDTQ/edit |
+| 18/12 | Processo de criação de páginas (esteira de produção): fluxo, acessos da Íris, gargalos e checklist | app | https://docs.google.com/document/d/1TFS8Ikmps_Rs5bXJkYF7XsT6Yj9jy4O0eaJT_VJMZyw/edit |
