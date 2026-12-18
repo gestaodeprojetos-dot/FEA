@@ -868,6 +868,7 @@
 - 18/12 12h29 · Diagnóstico no ar com botões no formulário novo (André). Agente testando ponta a ponta no ar → postar no Web e liberar à Keila. Keila vai mandar doc do processo de criação de página (Claude Design) para eu analisar.
 - 18/12 12h33 · CS: item 2 (Pós docs e tempos) confirmado na planilha (GERAL-2166). Abertos: número dedicado e planilha [PÓS] atualizada → cobrar até fim do dia.
 - 18/12 12h40 · Agendamento de teste bloqueado pelo Google (anti-robô). Conferir ~12h45 se o agendamento do André preencheu 'Horário agendado' na planilha 1cKaeiPV... e avisar no Web. Carol: perguntada previsão itens 1 e 3.
-- 18/12 12h36 · Rascunho 2167 (corrige msg à Carol: prazo hoje, 8 e 3 dias aguardando) aguardando ok da Keila; ao liberar, editar a msg 3EB09D1D2F171C3C5677BF no Claude CS.
+- [2167 → 2170] 18/12 12h36 · Rascunho 2167 (corrige msg à Carol: prazo hoje, 8 e 3 dias aguardando) aguardando ok da Keila; ao liberar, editar a msg 3EB09D1D2F171C3C5677BF no Claude CS.
 - [RESOLVIDO 12h40] Diagnóstico Elite Mentoring no ar e testado; liberado à Keila (2168), Saar avisado. Ponto menor: visitorapi 404 no GTM (André/Saar).
 - 18/12 12h47 · Webhook Latam cpx-latam-pesquisa testado e ligado na PR #65 (fb445bd). Cobrado na Copy o listboss CPX Latam (17th71zdb2t, venceu 16/12); quando vier, mandar à Automação.
+- 18/12 12h50 · Rascunho 2170 (Carol, planilha pedida em 11/12, 7 dias) aguardando ok; ao liberar editar msg 3EB09D1D2F171C3C5677BF.
