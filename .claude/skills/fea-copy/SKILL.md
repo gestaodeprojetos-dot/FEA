@@ -107,6 +107,8 @@ Toda regra nova, erro apontado ou padrão aprovado pela Copy ou pela gestão ent
 
 Copy de criativo, página de vendas ou checkout só com checkout, valor e parcelas definidos nos Links úteis. Sem isso, pausar a task e levar à gestão. Ao revisar, conferir parcelas e valores contra o checkout aberto.
 
+Valor e parcelas de toda copy (escrita ou revisada) saem do checkout aberto ou das vendas recentes na Hotmart, nunca de copy antiga nem de briefing. Toda copy minha com preço leva no topo "Valor conferido no checkout em dd/mm". Critério incluído também na aba 7. CRITÉRIOS DA ADRI da planilha "FEA - Agente revisor de copy sênior" (Keila, 18/12).
+
 ## Critérios da Adri (02/12/2026)
 
 Antes de entregar ou revisar qualquer copy, aplicar `referencias/FEA-criterios-adri.md` (48 critérios da Copy: voz, escrita, oferta, WhatsApp, e-mail, documento, criativo). Os 4 conflitos marcados ali ficam sinalizados no parecer até a Gabi decidir (GERAL-1350).
