@@ -874,3 +874,4 @@
 - [2170 APLICADA 12h50] 18/12 12h50 · Rascunho 2170 (Carol, planilha pedida em 11/12, 7 dias) aguardando ok; ao liberar editar msg 3EB09D1D2F171C3C5677BF.
 - [ENTREGUE 13h00, GERAL-2174] 18/12 12h55 · GERAL-2172: Keila pediu que eu crie o doc do processo de criação de páginas + diagnóstico de acessos. Agente montando (Drive 1. Gestão FEA) → mandar link à Keila.
 - 18/12 12h55 · Carol: número dedicado NÃO liberam (testando robô próprio); planilha Pós 'verificando'. Levado à Keila (GERAL-2173), aguardando como responder.
+- 18/12 13h00 · Vivi (Automações): sem acesso ao ActiveCampaign, senha mudou? Levado à Keila (GERAL-2175). Acompanhar.
