@@ -862,6 +862,7 @@
 - 18/12 11h52 · ml bio resolvido (12 mil, commit d54c003 PR #65); onboarding Latam ok (Carol). Falta webhook pesquisa-cpx-br (Automação).
 - 18/12 11h55 · Webhook pesquisa-cpx-br testado com o JSON da página nova: linha entrou, mas telefone #ERROR! e tempo_conhece/tempo_atuacao/expectativa vazios. Pedido à Vivi mapear; depois novo teste e ligar WEBHOOK_PESQUISA_BR na PR #65.
 - 18/12 12h00 · Adri/Matheus: atualizar copys CPX de 12x R$ 29,64 para 12x R$ 30,72 (Copy, pedido Keila).
-- [2162 → 2163 primeira pessoa] 18/12 12h03 · Rascunho 2162 (cobrança bem-humorada Grazi/Carol no Claude CS . Suporte: número dedicado, Pós, planilha) aguardando ok da Keila.
+- [2163 ENVIADA 12h29] [2162 → 2163 primeira pessoa] 18/12 12h03 · Rascunho 2162 (cobrança bem-humorada Grazi/Carol no Claude CS . Suporte: número dedicado, Pós, planilha) aguardando ok da Keila.
 - 18/12 12h08 · Webhook pesquisa-cpx-br ajustado e testado (ok), ligado na PR #65 (483ed02). PR #65 completa, André revisar/publicar. Perguntado à Automação webhook Latam.
 - 18/12 12h15 · Ebooks: Luca pediu à Isa preencher o briefing do logo do 'Curso Presencial Demonstrativo' (edições Preenchimento, Bioestimuladores, Toxina; igual ao IFF) para o Gerson. Só acompanhar.
+- 18/12 12h29 · Diagnóstico no ar com botões no formulário novo (André). Agente testando ponta a ponta no ar → postar no Web e liberar à Keila. Keila vai mandar doc do processo de criação de página (Claude Design) para eu analisar.
