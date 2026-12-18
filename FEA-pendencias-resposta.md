@@ -854,3 +854,4 @@
 - 18/12 10h42 · André: entrega o Diagnóstico ele mesmo agora (ajustes no agendamento), sem PR. PR #66 fechada. Quando ele sinalizar: testar no ar, avisar Saar e Keila.
 - [ENVIADO 18/12 11h15] 18/12 11h00 · Dr. João cobrou o report diário de vendas (parou após 16/12: era agendamento só de sessão). Agendamento durável criado trig_01F5wvM6icQAyG3XL4yTqFxK (7h52 BRT diário). Agente montando reports de 16 e 17/12 → enviar ao Dr. João assim que voltar.
 - 18/12 11h10 · CPX BR/Latam: revisão enviada ao André (5 pontos em aberto) e GERAL-2148 à Keila (refazer ventas Latam pela copy oficial via Claude Design?).
+- 18/12 11h05 · Rascunho 2150 (explicação simples ao Dr. João sobre o report) aguardando ok da Keila. GERAL-2151 (ventas CPX Latam: refazer pela copy oficial?) aguardando a Gabi. André: subindo o Diagnóstico pelo Claude Code dele (Web 11h04).
