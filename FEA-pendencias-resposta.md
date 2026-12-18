@@ -866,3 +866,4 @@
 - 18/12 12h08 · Webhook pesquisa-cpx-br ajustado e testado (ok), ligado na PR #65 (483ed02). PR #65 completa, André revisar/publicar. Perguntado à Automação webhook Latam.
 - 18/12 12h15 · Ebooks: Luca pediu à Isa preencher o briefing do logo do 'Curso Presencial Demonstrativo' (edições Preenchimento, Bioestimuladores, Toxina; igual ao IFF) para o Gerson. Só acompanhar.
 - 18/12 12h29 · Diagnóstico no ar com botões no formulário novo (André). Agente testando ponta a ponta no ar → postar no Web e liberar à Keila. Keila vai mandar doc do processo de criação de página (Claude Design) para eu analisar.
+- 18/12 12h33 · CS: item 2 (Pós docs e tempos) confirmado na planilha (GERAL-2166). Abertos: número dedicado e planilha [PÓS] atualizada → cobrar até fim do dia.
