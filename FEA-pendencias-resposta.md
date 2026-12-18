@@ -860,3 +860,4 @@
 - 18/12 11h45 · GERAL-2159: proposta de esteira (pacote de prompt para o Claude Code do André, teste pós-publicação no Web, liberação). Diagnóstico: André subindo botões agora → testar ponta a ponta no ar e liberar à Keila.
 - 18/12 11h52 · CPX (Keila, Web 11h46): parcela BR 12x R$ 30,72 confirmada na Hotmart (página certa). Aguardando: Adri/Matheus (ml da bio, Copy), Vivi/Dani (webhook pesquisa-cpx-br, Automações), Carol/Grazi (área de membros + grupo Latam, Sucesso do Cliente). Ventas Latam: mantém copy traduzida, logo e vídeo vêm da gestão.
 - 18/12 11h52 · ml bio resolvido (12 mil, commit d54c003 PR #65); onboarding Latam ok (Carol). Falta webhook pesquisa-cpx-br (Automação).
+- 18/12 11h55 · Webhook pesquisa-cpx-br testado com o JSON da página nova: linha entrou, mas telefone #ERROR! e tempo_conhece/tempo_atuacao/expectativa vazios. Pedido à Vivi mapear; depois novo teste e ligar WEBHOOK_PESQUISA_BR na PR #65.
