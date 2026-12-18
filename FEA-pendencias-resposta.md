@@ -851,3 +851,4 @@
 - 18/12 10h45 · VK do Diagnóstico: alarme falso (POST da VK retorna 200 sem header CORS; lead gravado). Keila e André avisados. Aguardando André revisar a PR #66 (Keila quer liberar pela manhã).
 - 18/12 10h37 · Prazo dado ao André: revisar PR #66 até 11h30 (14h30 UTC). Sem resposta, lembrar a Keila de liberar no app.
 - 18/12 10h45 · GERAL-2143/2144 (áudio Keila demandas André): PR #67 upsell c/d/e enviada ao André (Web); perguntado sobre 2 tarefas genéricas 17th71ze2e6/17th71ze29m; agente fazendo VK + revisão CPX BR/Latam na PR #65 → avisar Keila e André quando terminar.
+- 18/12 10h42 · André: entrega o Diagnóstico ele mesmo agora (ajustes no agendamento), sem PR. PR #66 fechada. Quando ele sinalizar: testar no ar, avisar Saar e Keila.
