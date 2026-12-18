@@ -74,3 +74,13 @@ Toda regra nova, erro apontado ou direção do André e do Luca sobre páginas e
 
 - **Código da VK Metrics (Keila, 10/12, REGRA MÁXIMA):** todo perpétuo e todo lançamento tem, no ClickUp, uma subtarefa do Webdesigner (pixel da VK em todas as páginas: captura, vendas, obrigado, onboarding, Zoom) e uma da Automação (produto configurado na VK). Item também no guia "FEA · Padrões de operação de lançamentos", seção 2. Ao abrir projeto novo, criar as duas desde o início.
 - **Página existe? Conferir todos os domínios (11/12):** repo, joaopithon.com.br, subdomínios e Links úteis antes de dizer que não existe.
+
+## Conferências do André antes de publicar (aprendido em 18/12, upsell c/d/e do CPX)
+
+Antes de entregar uma PR ao André, repetir o que o Claude Code dele confere:
+1. Teste do comportamento real da página (ex.: VTurb com o vídeo de verdade, antes e depois do tempo de liberação) no celular (390 px).
+2. noindex, canonical e og:url certos para o endereço novo.
+3. Build comparado com a main: o diff do dist só pode ter as páginas novas (e o que elas mudam de propósito); o resto byte a byte igual.
+4. Sem rolagem lateral em 320, 390 e 1440 px.
+5. Registrar a mudança no CLAUDE.md do repositório lp-joaopithon (com avisos de manutenção, ex.: "Mudou a B? Repita nas três").
+6. Trabalhar sempre em worktree próprio do lp-joaopithon (nunca no checkout compartilhado com agentes).
