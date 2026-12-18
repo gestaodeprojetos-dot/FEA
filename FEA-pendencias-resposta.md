@@ -847,3 +847,4 @@
 - 18/12 9h30 · Diagnóstico Elite Mentoring: webhook da Automação repassado ao André (privado). Aguardando: (1) Sabrina compartilhar agenda com equipe.iautomate@juliocouto.com.br (pedido no Claude comercial); (2) André trocar CTAs do /diagnostico/ → avisar o Saar. Task 17th71zejfe fica aberta até o horário agendado no n8n.
 - 18/12 10h15 · Keila pediu liberar o formulário do Diagnóstico pela manhã. PR #66 (botões → /aplicacao/) enviada ao André no privado. Quando publicar: testar ponta a ponta (linha na planilha 1cKaeiPV...), avisar Saar e Keila no Claude comercial.
 - 18/12 10h20 · André: 'Não publique nada, eu vou fazer isso; validar o fluxo antes'. PR #66 fica sem merge, a decisão é dele. Keila avisada no Claude comercial.
+- 18/12 10h25 · Teste do formulário do Diagnóstico OK (relatório ao André e à Keila). Pendente: VK pixel bloqueado por CORS no lead; aguardando André revisar PR #66.
