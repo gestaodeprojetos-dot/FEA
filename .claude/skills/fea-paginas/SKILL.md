@@ -77,7 +77,7 @@ Toda regra nova, erro apontado ou direção do André e do Luca sobre páginas e
 
 ## Conferências do André antes de publicar (aprendido em 18/12, upsell c/d/e do CPX)
 
-Antes de entregar uma PR ao André, repetir o que o Claude Code dele confere:
+Antes de entregar uma PR ao André, repetir o que o Claude Code dele confere e, ao liberar, mandar a ele no grupo Web o resumo completo do que foi conferido (Keila, 18/12):
 1. Teste do comportamento real da página (ex.: VTurb com o vídeo de verdade, antes e depois do tempo de liberação) no celular (390 px).
 2. noindex, canonical e og:url certos para o endereço novo.
 3. Build comparado com a main: o diff do dist só pode ter as páginas novas (e o que elas mudam de propósito); o resto byte a byte igual.
