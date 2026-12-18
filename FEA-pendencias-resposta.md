@@ -881,3 +881,5 @@
 - 18/12 16h23 · CS: planilha [PÓS] Acompanhamento Alunos atualizada pela Carol (conferida, .xlsx 1XzMuohvUN-I2MDEN55xadD-6hyg9hOo8). ✅ Item 3 da 2170 resolvido. Item 1 (número dedicado) segue negado por enquanto (robô em teste).
 
 - 18/12 18h41 · WEB · André (grupo Web) pediu: portar as 3 páginas CPX do Claude Design (artifact DPFmcp8NAYmAESxojuSNmZ) para o repo com webhooks/scripts/pixels/VK/checkout/WhatsApp/VTurb, fazer a obrigado Latam traduzida, prévia e atualizar o guia de criação com o comparativo. Recebido enviado 18h42; agente em execução. Retorno ao André: links das prévias + conferências.
+
+- 18/12 18h48 · TRÁFEGO · Luca perguntou ao Saar no The Tracker se o Ebook Intercorrências Latam está indo mal e pediu as métricas a melhorar. Pedido ao Saar, não a mim: acompanhar; se sem resposta até ~19h20, levar uma linha ao Gestão FEA.
