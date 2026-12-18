@@ -105,3 +105,12 @@ As duas opções da página de vendas do CPX Brasil saíram com a copy antiga da
 ## Aprendizados diários com o André
 
 Ler `referencias/FEA-aprendizados-andre.md` antes de abrir PR de página: trava do build (só as páginas do pedido mudam no `dist/`), entrada no CLAUDE.md do repo, clones de A/B sem cópia de CSS, roteiro de testes dele e página nova partindo do Claude Design.
+
+## Página nova: o nível do André (comparativo CPX, 18/12)
+
+O André refez o CPX (vendas BR e LatAm, obrigado) no Claude Design; as nossas prévias tinham a mesma copy e as mesmas seções, mas ficaram abaixo dele. O que separa (detalhe na seção 8 de `referencias/FEA-guia-estilo-andre.md`):
+- respiro: seções com 88 a 136 px de margem e cabeçalho com régua, título em duas cores e subtítulo estreito;
+- uma metáfora visual por seção (letras do A.R.T.I. que se acendem com a rolagem, linha do tempo de custos, caminho em zigue-zague x linha reta, selo de garantia), nunca só lista em card;
+- ritmo de fundos costurado (hero preso com a página subindo por cima, blocos índigo juntando dobras, fio de 3 px no gradiente da marca em cada troca);
+- oferta em componente pequeno e repetido, com selo Hotmart e garantia embaixo de todo botão.
+Quando o André entrega um design, a página é portada fiel (marcação e estilos inline do `.dc.html`), e o que entra por cima é só configuração: checkout, eventos, rastreamento, webhooks, vídeo, imagens do projeto.
