@@ -843,3 +843,4 @@
 - 17/12 21h · Leo: pedido ajuste capa grupo Desafio com Dr. João (Gabi 2136); task 17th71zee5c em ajuste. Responder ✅ na 2136 depois.
 - 17-18/12 noite · sessão reiniciou 3x e os crons sumiram; plano B recriou. Lembrete one-shot do André (8h07) precisa ser recriado a cada reinício; se sumir, cumprir na primeira vigia das 8h.
 - 18/12 8h20 · Saar pediu Drive/Links úteis Elite Mentoring (enviados) e caminho; CTAs de /elite-mentoring/diagnostico/ ainda apontam para Apps Script antigo. André: intencional até automação pronta; guias liberados; mapa enviado a Saar e Automação (8h21). Quando trocar CTAs, avisar Saar.
+- 18/12 9h06 · Ebooks | FEA: Luca pediu ao Gerson mais um logo e o briefing (pedido entre os dois, só acompanhar). Se o Gerson não responder até ~9h40, levar uma linha ao Gestão FEA.
