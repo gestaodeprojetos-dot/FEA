@@ -85,3 +85,7 @@ Antes de entregar uma PR ao André, repetir o que o Claude Code dele confere e, 
 5. Registrar a mudança no CLAUDE.md do repositório lp-joaopithon (com avisos de manutenção, ex.: "Mudou a B? Repita nas três").
 6. Trabalhar sempre em worktree próprio do lp-joaopithon (nunca no checkout compartilhado com agentes).
 7. Antes de dizer que uma página "mostra" algo, abrir a página renderizada (Playwright) e ler o texto visível; texto no HTML ou no código pode ser só configuração de reserva (erro de 18/12, barra da MPL 01/27).
+
+## Insumos antes da página (Keila, 18/12)
+
+Ao abrir ou receber qualquer demanda de página: listar e buscar na hora os insumos (copy aprovada, webhook e planilha da Automação, formulário, VK, GTM e eventos com o Saar, UTMs, checkout, links de redirecionamento), acionando cada responsável, e perguntar ao André "o que mais você precisa para esta página?". A página não pode esperar insumo que dava para prever.
