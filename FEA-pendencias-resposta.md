@@ -852,3 +852,4 @@
 - 18/12 10h37 · Prazo dado ao André: revisar PR #66 até 11h30 (14h30 UTC). Sem resposta, lembrar a Keila de liberar no app.
 - 18/12 10h45 · GERAL-2143/2144 (áudio Keila demandas André): PR #67 upsell c/d/e enviada ao André (Web); perguntado sobre 2 tarefas genéricas 17th71ze2e6/17th71ze29m; agente fazendo VK + revisão CPX BR/Latam na PR #65 → avisar Keila e André quando terminar.
 - 18/12 10h42 · André: entrega o Diagnóstico ele mesmo agora (ajustes no agendamento), sem PR. PR #66 fechada. Quando ele sinalizar: testar no ar, avisar Saar e Keila.
+- 18/12 11h00 · Dr. João cobrou o report diário de vendas (parou após 16/12: era agendamento só de sessão). Agendamento durável criado trig_01F5wvM6icQAyG3XL4yTqFxK (7h52 BRT diário). Agente montando reports de 16 e 17/12 → enviar ao Dr. João assim que voltar.
