@@ -857,3 +857,4 @@
 - [2150 ENVIADA 11h07] 18/12 11h05 · Rascunho 2150 (explicação simples ao Dr. João sobre o report) aguardando ok da Keila. GERAL-2151 (ventas CPX Latam: refazer pela copy oficial?) aguardando a Gabi. André: subindo o Diagnóstico pelo Claude Code dele (Web 11h04).
 - [NO AR 11h27] 18/12 11h06 · André mandou no Web os links /cpx/upsell-b a -e; às 11h06 c/d/e ainda 404 no ar. Conferir de novo e avisar se continuar fora.
 - [RESOLVIDO 11h25: barra já mostra MPL no ar; texto Black só no código de reserva] 18/12 11h18 · André perguntou decisão MPL parada: barra de contagem da captura MPL 01/27 (texto Black Vitalícia). GERAL-2155 à Gabi: fica (texto MPL) ou sai? Responder ao André.
+- 18/12 11h45 · GERAL-2159: proposta de esteira (pacote de prompt para o Claude Code do André, teste pós-publicação no Web, liberação). Diagnóstico: André subindo botões agora → testar ponta a ponta no ar e liberar à Keila.
