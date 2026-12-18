@@ -84,3 +84,4 @@ Antes de entregar uma PR ao André, repetir o que o Claude Code dele confere e, 
 4. Sem rolagem lateral em 320, 390 e 1440 px.
 5. Registrar a mudança no CLAUDE.md do repositório lp-joaopithon (com avisos de manutenção, ex.: "Mudou a B? Repita nas três").
 6. Trabalhar sempre em worktree próprio do lp-joaopithon (nunca no checkout compartilhado com agentes).
+7. Antes de dizer que uma página "mostra" algo, abrir a página renderizada (Playwright) e ler o texto visível; texto no HTML ou no código pode ser só configuração de reserva (erro de 18/12, barra da MPL 01/27).
