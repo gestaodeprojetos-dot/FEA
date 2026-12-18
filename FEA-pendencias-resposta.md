@@ -864,3 +864,4 @@
 - 18/12 12h00 · Adri/Matheus: atualizar copys CPX de 12x R$ 29,64 para 12x R$ 30,72 (Copy, pedido Keila).
 - [2162 → 2163 primeira pessoa] 18/12 12h03 · Rascunho 2162 (cobrança bem-humorada Grazi/Carol no Claude CS . Suporte: número dedicado, Pós, planilha) aguardando ok da Keila.
 - 18/12 12h08 · Webhook pesquisa-cpx-br ajustado e testado (ok), ligado na PR #65 (483ed02). PR #65 completa, André revisar/publicar. Perguntado à Automação webhook Latam.
+- 18/12 12h15 · Ebooks: Luca pediu à Isa preencher o briefing do logo do 'Curso Presencial Demonstrativo' (edições Preenchimento, Bioestimuladores, Toxina; igual ao IFF) para o Gerson. Só acompanhar.
