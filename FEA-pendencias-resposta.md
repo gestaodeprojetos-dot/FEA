@@ -843,7 +843,7 @@
 - 17/12 21h · Leo: pedido ajuste capa grupo Desafio com Dr. João (Gabi 2136); task 17th71zee5c em ajuste. Responder ✅ na 2136 depois.
 - 17-18/12 noite · sessão reiniciou 3x e os crons sumiram; plano B recriou. Lembrete one-shot do André (8h07) precisa ser recriado a cada reinício; se sumir, cumprir na primeira vigia das 8h.
 - 18/12 8h20 · Saar pediu Drive/Links úteis Elite Mentoring (enviados) e caminho; CTAs de /elite-mentoring/diagnostico/ ainda apontam para Apps Script antigo. André: intencional até automação pronta; guias liberados; mapa enviado a Saar e Automação (8h21). Quando trocar CTAs, avisar Saar.
-- 18/12 9h06 · Ebooks | FEA: Luca pediu ao Gerson mais um logo e o briefing (pedido entre os dois, só acompanhar). Se o Gerson não responder até ~9h40, levar uma linha ao Gestão FEA.
+- [RESOLVIDO 11h58: Gerson respondeu com 2 forms] 18/12 9h06 · Ebooks | FEA: Luca pediu ao Gerson mais um logo e o briefing (pedido entre os dois, só acompanhar). Se o Gerson não responder até ~9h40, levar uma linha ao Gestão FEA.
 - 18/12 9h30 · Diagnóstico Elite Mentoring: webhook da Automação repassado ao André (privado). Aguardando: (1) Sabrina compartilhar agenda com equipe.iautomate@juliocouto.com.br (pedido no Claude comercial); (2) André trocar CTAs do /diagnostico/ → avisar o Saar. Task 17th71zejfe fica aberta até o horário agendado no n8n.
 - 18/12 10h15 · Keila pediu liberar o formulário do Diagnóstico pela manhã. PR #66 (botões → /aplicacao/) enviada ao André no privado. Quando publicar: testar ponta a ponta (linha na planilha 1cKaeiPV...), avisar Saar e Keila no Claude comercial.
 - 18/12 10h20 · André: 'Não publique nada, eu vou fazer isso; validar o fluxo antes'. PR #66 fica sem merge, a decisão é dele. Keila avisada no Claude comercial.
@@ -861,3 +861,4 @@
 - 18/12 11h52 · CPX (Keila, Web 11h46): parcela BR 12x R$ 30,72 confirmada na Hotmart (página certa). Aguardando: Adri/Matheus (ml da bio, Copy), Vivi/Dani (webhook pesquisa-cpx-br, Automações), Carol/Grazi (área de membros + grupo Latam, Sucesso do Cliente). Ventas Latam: mantém copy traduzida, logo e vídeo vêm da gestão.
 - 18/12 11h52 · ml bio resolvido (12 mil, commit d54c003 PR #65); onboarding Latam ok (Carol). Falta webhook pesquisa-cpx-br (Automação).
 - 18/12 11h55 · Webhook pesquisa-cpx-br testado com o JSON da página nova: linha entrou, mas telefone #ERROR! e tempo_conhece/tempo_atuacao/expectativa vazios. Pedido à Vivi mapear; depois novo teste e ligar WEBHOOK_PESQUISA_BR na PR #65.
+- 18/12 12h00 · Adri/Matheus: atualizar copys CPX de 12x R$ 29,64 para 12x R$ 30,72 (Copy, pedido Keila).
