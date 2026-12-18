@@ -859,3 +859,4 @@
 - [RESOLVIDO 11h25: barra já mostra MPL no ar; texto Black só no código de reserva] 18/12 11h18 · André perguntou decisão MPL parada: barra de contagem da captura MPL 01/27 (texto Black Vitalícia). GERAL-2155 à Gabi: fica (texto MPL) ou sai? Responder ao André.
 - 18/12 11h45 · GERAL-2159: proposta de esteira (pacote de prompt para o Claude Code do André, teste pós-publicação no Web, liberação). Diagnóstico: André subindo botões agora → testar ponta a ponta no ar e liberar à Keila.
 - 18/12 11h52 · CPX (Keila, Web 11h46): parcela BR 12x R$ 30,72 confirmada na Hotmart (página certa). Aguardando: Adri/Matheus (ml da bio, Copy), Vivi/Dani (webhook pesquisa-cpx-br, Automações), Carol/Grazi (área de membros + grupo Latam, Sucesso do Cliente). Ventas Latam: mantém copy traduzida, logo e vídeo vêm da gestão.
+- 18/12 11h52 · ml bio resolvido (12 mil, commit d54c003 PR #65); onboarding Latam ok (Carol). Falta webhook pesquisa-cpx-br (Automação).
