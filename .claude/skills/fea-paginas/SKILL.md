@@ -64,7 +64,8 @@ Toda página da FEA é feita e corrigida no código, testada na prévia, revisad
 ### Execução pelo Claude Design (Keila, 26/11 15h40)
 - Toda página que eu executaria vai para o Claude da outra conta: task no ClickUp com descrição completa, links de referência, datas de início e fim, repositório lp-joaopithon, rota, branch nova e "PR draft, sem publicar", etiqueta `claude-design` e status "a fazer".
 - A vigia dele pega em até 2 minutos, entrega e passa para "em revisão". Eu confiro a entrega (prévia testada e fea-revisor-paginas) antes de levar à gestão.
-- Tarefas do Leo e do André continuam com eles.
+- Tarefas do Leo continuam com ele.
+- **Desde 19/12 (Gabi): toda demanda de página vai para o Claude Design na hora, sem esperar o André** (página nova, ajuste de layout, versão Latam). O André fica só com a revisão e a publicação. Antes de abrir a task, juntar copy oficial (Latam: copy FEA-ES da Copy), checkout, webhook, VK, GTM, UTMs e referências, para o Claude Design executar sem perguntar.
 
 ## Atualização
 
