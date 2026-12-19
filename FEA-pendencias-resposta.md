@@ -890,3 +890,4 @@
 - 18/12 22h42 · EBOOKS · Gerson pediu no grupo Ebooks (para quem falou com ele antes, 'man') imagens do Dr. João na temática e o link. Conferir às 8h com quem era a conversa e se cabe a nós separar as fotos (pasta de fotos do Dr. João).
 - 19/12 8h · enviar no Gestão FEA (GERAL-n, marcando Keila) o aprendizado da Copy de 18/12 (listboss CPX Latam: Matheus manteve 'oferta especial por tiempo limitado' e a frase de intercurrencias no A05; registrado em FEA-regras-em-vigor.md). Não enviado de madrugada (regra 22h-8h).
 - 18/12 23h03 · Luca cobrou no privado o report dos low tickets (parado desde 17/12). Desculpas enviadas; agente montando o report de 18/12; trigger fixo criado (trig_01FHW4z1AAuELUxnBpmqWdZC). Ao receber o report: revisar e enviar ao Luca + linha no Gestão FEA.
+- [ENVIADO 18/12 23h20] Report low ticket 18/12 ao Luca + GERAL-2210. Pendente: fonte de investimento de PLX, Intercorrências BR/Latam e Olheiras Latam (acesso do Luca, GERAL-2206).
