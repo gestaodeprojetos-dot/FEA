@@ -46,3 +46,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 18/12/2026 | Pós: cruzamento planilha da CS x Hotmart x pagamentos (C6), categorias a a f, por turma | GERAL-2196 | https://docs.google.com/document/d/1X2-DIolI2sMD3HhDAYAwGQpDDeUhnJvfV2J4uKN2-zE/edit |
 | 18/12/2026 | CS e Suporte · Robô do Digisac + agentes: proposta de encaixe | GERAL-2198 | https://docs.google.com/document/d/17uGFWlCQdsnAsS66dGznVFwtMH9QSzOsQfzuibl22NY/edit |
 | 18/12/2026 | CS e Suporte · avaliação do robô do Digisac (nota 39/100, ~58 com melhorias, 80 a 85 com agente) | GERAL-2199 | https://docs.google.com/document/d/1oOmUKUUC4b7Qfan30VFXZY5LGBozZegQ4iCqZIsIP_Y/edit |
+| 19/12 | Checklist Anti-Furo adaptado à FEA (proposta) | app Gabi | FEA-anti-furo-adaptacao.md |
