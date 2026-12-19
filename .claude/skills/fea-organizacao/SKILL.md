@@ -78,3 +78,11 @@ Prazos ideais em dias úteis (urgência ainda é atendida, mas é exceção):
 
 - **Código da VK Metrics (Keila, 10/12, REGRA MÁXIMA):** todo perpétuo e todo lançamento tem, no ClickUp, uma subtarefa do Webdesigner (pixel da VK em todas as páginas: captura, vendas, obrigado, onboarding, Zoom) e uma da Automação (produto configurado na VK). Item também no guia "FEA · Padrões de operação de lançamentos", seção 2. Ao abrir projeto novo, criar as duas desde o início.
 - **Tráfego é a última etapa (Gabi, 11/12, erro):** Saar só recebe 'liberado para subir' com o produto 100% pronto e conferido (páginas, grupo, listboss, Clint, área de membros, artes, teste). Antes disso, no máximo pedir UTMs.
+
+## Checklist do básico de todo produto (Gabi, 19/12, REGRA MÁXIMA)
+
+Antes de dizer que um produto (perpétuo, lançamento, masterclass, VSL, upsell) está organizado, conferir:
+1. Links úteis no padrão (oficial do produto; perpétuo BR = aba em "Links úteis | Perpétuo"; Latam no padrão do PLX Latam), com páginas, checkouts, upsells, criativos, UTMs, docs de copy, VSL, grupo e planilhas de pesquisa/dados. Nunca planilha só de UTM.
+2. Drive na estrutura dos outros produtos, Brasil e Latam separados, nenhum arquivo solto; fluxo ManyChat e toda copy na pasta de copy; pesquisa e depoimentos separados por mercado.
+3. ClickUp com pasta e backlog (Brasil e Latam).
+Conferir os três abrindo cada item, não de memória.
