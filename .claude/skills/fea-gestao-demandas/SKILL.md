@@ -235,3 +235,6 @@ Rótulo de link sempre específico (Keila, 08/12 15h25): designer lê "✍️ Do
 
 ## Conferir antes de falar ou cobrar (REGRA MÁXIMA, gestão 16/12)
 Antes de qualquer cobrança, pedido ou afirmação: conferir na fonte (briefing, ClickUp e comentários, Drive, grupos, privado, planilhas). Na dúvida sobre o sentido de uma informação, perguntar à gestão antes. Não repetir a mesma pergunta à mesma pessoa em canais diferentes em pouco tempo.
+
+## Link do comercial (19/12)
+- Padrão: `pay.hotmart.com/<checkout>?checkoutMode=10&off=<oferta>&sck=comercial-<nome>`. Oferta e cupom novos só pelo painel da Hotmart; conferir o valor real da oferta nas vendas recentes antes de mandar o link.
