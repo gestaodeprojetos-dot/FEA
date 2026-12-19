@@ -92,3 +92,7 @@ Não existe skill para a atividade? Criar `fea-<tema>` antes de executar e regis
 - Relato só no Gestão FEA (via vigia), com código do produto (`ELITE-n`, `MPL-n`, `MTB`, `BIO-n`, `GERAL-n`).
 - Atualizar ClickUp, briefing e Links úteis na mesma rodada.
 - Regra nova ou erro apontado: atualizar a skill correspondente e o CLAUDE.md, com commit na branch de trabalho.
+
+## REGRA MÁXIMA · não achar nada (Gabi, 19/12)
+
+Nunca agir com base em suposição. Conferir na fonte (pessoa pelo número, produto, link, data, valor, status) antes de qualquer mensagem ou ação; sem como conferir, perguntar antes. Toda mensagem a alguém sai com o @ no `mencionar`.
