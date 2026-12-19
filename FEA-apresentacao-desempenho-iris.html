@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Íris · Desempenho FEA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--roxo:#5B4599;--azul:#3846BB;--lav:#D0D1E9;--off:#F9F9F9;--cinza:#E9E9E9;--verm:#BB3838;--txt:#1f1b2e;--sub:#5b5870;--card:#ffffff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--off:#14121c;--card:#1e1b2b;--txt:#f1f0f7;--sub:#b9b6cc;--cinza:#2d2940;--lav:#2b2546}}
+:root[data-theme="dark"]{--off:#14121c;--card:#1e1b2b;--txt:#f1f0f7;--sub:#b9b6cc;--cinza:#2d2940;--lav:#2b2546}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfe0;font-family:Montserrat,sans-serif;color:var(--txt)}
+.slide{width:297mm;height:210mm;margin:12px auto;background:var(--off);position:relative;overflow:hidden;padding:16mm 18mm 14mm;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+@media screen and (max-width:1150px){.slide{width:100%;height:auto;min-height:70vw;padding:24px 16px;margin:0 0 12px}}
+@page{size:A4 landscape;margin:0}
+@media print{body{background:none}.slide{margin:0}}
+h1,h2,h3{font-family:Sora,sans-serif;color:var(--roxo)}
+h2{font-size:26pt;font-weight:800;line-height:1.1;margin-bottom:4mm}
+h3{font-size:13pt;font-weight:700;margin-bottom:2mm}
+.kicker{font-size:9pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:3mm}
+p,li{font-size:11pt;line-height:1.45}
+.lead{font-size:12.5pt;color:var(--sub);max-width:230mm}
+.foot{position:absolute;bottom:7mm;left:18mm;right:18mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-top:1px solid var(--cinza);padding-top:2mm}
+.hero{background:linear-gradient(135deg,#5B4599 0%,#3846BB 100%);color:#fff;justify-content:center}
+.hero h1{color:#fff;font-size:44pt;font-weight:800;line-height:1.05}
+.hero p{color:#e8e6f7;font-size:14pt;margin-top:6mm;max-width:200mm}
+.hero .chip{background:rgba(255,255,255,.16);color:#fff;border:0}
+.hero .foot{color:#d9d6f2;border-color:rgba(255,255,255,.25)}
+.grid{display:grid;gap:5mm}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--cinza);border-radius:10px;padding:5mm}
+.num{font-family:Sora,sans-serif;font-size:28pt;font-weight:800;color:var(--roxo);line-height:1}
+.lbl{font-size:9.5pt;font-weight:600;margin-top:2mm}
+.src{font-size:7.5pt;color:var(--sub);margin-top:1.5mm;line-height:1.35}
+.chip{display:inline-block;font-size:8.5pt;font-weight:600;padding:1mm 3mm;border-radius:99px;background:var(--lav);color:var(--roxo);margin:0 1.5mm 1.5mm 0;border:1px solid transparent}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}
+th{background:var(--roxo);color:#fff;text-align:left;padding:2mm 3mm;font-family:Sora,sans-serif;font-weight:600}
+td{padding:1.8mm 3mm;border-bottom:1px solid var(--cinza);vertical-align:top}
+.bar{display:flex;align-items:center;gap:3mm;margin:2mm 0;font-size:9.5pt}
+.bar .k{width:38mm;font-weight:600}
+.bar .t{flex:1;background:var(--cinza);border-radius:6px;height:6mm;overflow:hidden}
+.bar .f{height:100%;background:linear-gradient(90deg,#5B4599,#3846BB);border-radius:6px}
+.bar .v{width:16mm;text-align:right;font-family:Sora,sans-serif;font-weight:700;color:var(--roxo)}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:2mm}
+.tl .card{border-top:4px solid var(--roxo)}
+.tl .card:nth-child(2){border-top-color:var(--azul)}
+.tl .card:nth-child(3){border-top-color:#8a7cc4}
+ul{padding-left:5mm}li{margin-bottom:1.3mm}
+.alert{border-left:4px solid var(--verm);background:var(--card);border-radius:8px;padding:3mm 4mm;font-size:10pt}
+.box{background:var(--lav);border-radius:10px;padding:4mm 5mm;color:var(--txt)}
+.small{font-size:9pt}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide hero">
+<div class="kicker" style="color:#d0d1e9">FEA · Formação Especialista em Anatomia · Gestão de projetos</div>
+<h1>Íris: desempenho e desenvolvimento<br>de 19/08 a 09/12/2026</h1>
+<p>Curadoria pedida pela Keila em 09/12. Cada número traz a fonte e o método; o que é estimativa está marcado.</p>
+<div style="margin-top:8mm"><span class="chip">113 dias de projeto</span><span class="chip">2.433 commits</span><span class="chip">731 tarefas no ClickUp</span><span class="chip">33 grupos</span><span class="chip">40 PRs de páginas</span></div>
+<div class="foot"><span>Preparado por Íris, agente de gestão de projetos da FEA</span><span>01</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+<div class="kicker">Resumo executivo</div>
+<h2>De ferramenta de produção a agente que conduz a operação</h2>
+<p class="lead">Em 113 dias, a Íris passou de tarefas pontuais (prova da Pós, tradução de ebook, edição de Reels) para a condução diária dos lançamentos: lê os grupos, responde o time, monta backlog, escreve copy, cria páginas, edita vídeo, cruza dados e transforma cada correção em regra.</p>
+<div class="grid g4" style="margin-top:7mm">
+<div class="card"><div class="num">1.779</div><div class="lbl">interações numeradas com a gestão</div><div class="src">último código no Gestão FEA (GERAL-1779, 09/12); numeração desde ~18/11</div></div>
+<div class="card"><div class="num">731</div><div class="lbl">tarefas criadas no ClickUp</div><div class="src">API do ClickUp: contas Gestão de Projetos (653) e Claude Gestão (78)</div></div>
+<div class="card"><div class="num">40</div><div class="lbl">PRs de páginas em código</div><div class="src">branches claude/* no lp-joaopithon, 25/11 a 09/12</div></div>
+<div class="card"><div class="num">50</div><div class="lbl">erros corrigidos que viraram regra</div><div class="src">itens do CLAUDE.md que citam "erro", de 321 regras</div></div>
+</div>
+<div class="foot"><span>Fontes: git, API do GitHub, API do ClickUp, conector WhatsApp uazapi, CLAUDE.md</span><span>02</span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+<div class="kicker">Linha do tempo</div>
+<h2>Três fases</h2>
+<div class="tl">
+<div class="card"><h3>1 · Produção sob demanda</h3><p class="small"><b>19/08 a 31/10</b></p><ul class="small" style="margin-top:2mm"><li>Prova da Pós em Google Forms (40 questões)</li><li>Ebooks Intercorrências e Olheiras em espanhol no próprio PDF</li><li>Backlog Black Friday migrado: 112 de 112 tarefas</li><li>Pipeline de edição de Reels e revisora automática</li><li>Dublagem de depoimentos (HeyGen)</li><li>MTB 11/26 duplicado do MTB 08/26</li></ul></div>
+<div class="card"><h3>2 · Lançamentos pelo agente</h3><p class="small"><b>01 a 16/11</b></p><ul class="small" style="margin-top:2mm"><li>Skill de páginas (04/11)</li><li>Criativos do Elite Experience</li><li>Vídeos "notícia" do Dr. João</li><li>Estoque de Reels de dezembro (25 vídeos)</li><li>340 tarefas criadas entre 17/10 e 16/11</li></ul></div>
+<div class="card"><h3>3 · Agente de gestão</h3><p class="small"><b>17/11 a 09/12</b></p><ul class="small" style="margin-top:2mm"><li>17/11: entra nos grupos de WhatsApp</li><li>19/11: linha de produção, privado do time, códigos</li><li>21/11: Claude comercial com a Sabrina</li><li>30/11: nasce o nome Íris</li><li>01/12: agente condutor, cobra e responde direto</li><li>04/12: voz própria nos áudios</li><li>07/12: salas de Zoom e índice de entregas</li></ul></div>
+</div>
+<div class="foot"><span>Fonte: mensagens dos commits e datas das regras no CLAUDE.md</span><span>03</span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+<div class="kicker">Ritmo de trabalho</div>
+<h2>Commits por mês</h2>
+<p class="lead">Cada commit registra uma entrega, regra ou atualização de pendência. O salto de novembro coincide com a entrada nos grupos.</p>
+<div style="margin-top:6mm;max-width:220mm">
+<div class="bar"><span class="k">Agosto</span><span class="t"><span class="f" style="width:3.3%;display:block"></span></span><span class="v">42</span></div>
+<div class="bar"><span class="k">Setembro</span><span class="t"><span class="f" style="width:7.2%;display:block"></span></span><span class="v">93</span></div>
+<div class="bar"><span class="k">Outubro</span><span class="t"><span class="f" style="width:32.7%;display:block"></span></span><span class="v">421</span></div>
+<div class="bar"><span class="k">Novembro</span><span class="t"><span class="f" style="width:100%;display:block"></span></span><span class="v">1.286</span></div>
+<div class="bar"><span class="k">Dezembro (até 09)</span><span class="t"><span class="f" style="width:46%;display:block"></span></span><span class="v">591</span></div>
+</div>
+<div class="grid g3" style="margin-top:7mm">
+<div class="card"><div class="num">79</div><div class="lbl">dias com trabalho registrado</div></div>
+<div class="card"><div class="num">284</div><div class="lbl">commits em 26/11, recorde diário</div></div>
+<div class="card"><div class="num">168</div><div class="lbl">PRs no repositório FEA</div></div>
+</div>
+<div class="foot"><span>Fonte: git log --all --no-merges (166 branches) e API do GitHub</span><span>04</span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+<div class="kicker">Comunicação</div>
+<h2>33 grupos, 17 conversas privadas, cerca de 80 interações numeradas por dia</h2>
+<div class="grid g2" style="margin-top:3mm">
+<div>
+<div class="grid g2">
+<div class="card"><div class="num">33</div><div class="lbl">grupos com o número da FEA</div><div class="src">listar_grupos, 09/12</div></div>
+<div class="card"><div class="num">17</div><div class="lbl">pessoas atendidas no privado</div><div class="src">listar_conversas, conversas do time e liderança</div></div>
+<div class="card"><div class="num">~715</div><div class="lbl">mensagens da Íris no Gestão FEA em 7,5 dias</div><div class="src">estimativa: ~1.100 mensagens guardadas (02/12 a 09/12) × 65% da amostra de 60</div></div>
+<div class="card"><div class="num">~95</div><div class="lbl">mensagens por dia só no Gestão FEA</div><div class="src">estimativa a partir da linha anterior</div></div>
+</div>
+</div>
+<div>
+<h3>Onde a Íris atua</h3>
+<p class="small" style="margin-bottom:2mm">Responde direto: Daily FEA, Claude comercial, Copy (Matheus), privado de André, Matheus, Vivi, Leo, Luca, Sabrina e Dr. João.</p>
+<p class="small" style="margin-bottom:2mm">Rascunho para ok: Gestão FEA (códigos GERAL, BIO, PLX, MPL, ELITE...), Grazi e Carol.</p>
+<p class="small">Só lê e orienta: grupos sem a gestão (Checkin, Depoimentos, Equipe suporte, Solicitação de demanda).</p>
+<div class="alert" style="margin-top:4mm">Limite da fonte: o conector guarda só o histórico recente; antes de 02/12 a contagem é pela numeração dos códigos.</div>
+</div>
+</div>
+<div class="foot"><span>Fonte: conector WhatsApp FEA (uazapi)</span><span>05</span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+<div class="kicker">Gestão de projetos</div>
+<h2>731 tarefas criadas e diagramadas no ClickUp</h2>
+<div class="grid g2">
+<div>
+<h3>Tarefas por lançamento (conta Gestão de Projetos)</h3>
+<div class="bar"><span class="k">Master Bio 12/26</span><span class="t"><span class="f" style="width:100%;display:block"></span></span><span class="v">130</span></div>
+<div class="bar"><span class="k">Elite Experience</span><span class="t"><span class="f" style="width:88%;display:block"></span></span><span class="v">115</span></div>
+<div class="bar"><span class="k">MTB 01/27</span><span class="t"><span class="f" style="width:80%;display:block"></span></span><span class="v">104</span></div>
+<div class="bar"><span class="k">MPL 01/27</span><span class="t"><span class="f" style="width:72%;display:block"></span></span><span class="v">94</span></div>
+<div class="bar"><span class="k">Elite Mentoring</span><span class="t"><span class="f" style="width:46%;display:block"></span></span><span class="v">60</span></div>
+<div class="bar"><span class="k">Intercorrências Latam</span><span class="t"><span class="f" style="width:44%;display:block"></span></span><span class="v">57</span></div>
+<div class="bar"><span class="k">Desafio Full Face</span><span class="t"><span class="f" style="width:28%;display:block"></span></span><span class="v">37</span></div>
+<div class="bar"><span class="k">Outros</span><span class="t"><span class="f" style="width:43%;display:block"></span></span><span class="v">56</span></div>
+</div>
+<div>
+<h3>Como estão hoje</h3>
+<table><tr><th>Status</th><th>Tarefas</th></tr>
+<tr><td>a fazer</td><td>233</td></tr><tr><td>feito</td><td>212</td></tr><tr><td>aprovado</td><td>98</td></tr><tr><td>fazendo</td><td>50</td></tr><tr><td>em revisão</td><td>28</td></tr><tr><td>pausado</td><td>17</td></tr><tr><td>atrasado</td><td>8</td></tr></table>
+<p class="small" style="margin-top:3mm">70 arquivadas (nunca apagadas) · 29 com etiqueta claude-design · padrão de descrição com checklist desde 08/12.</p><div class="card" style="margin-top:3mm"><div class="num" style="font-size:22pt">391</div><div class="lbl">comentários "🤖 Claude:" em 172 tarefas</div><div class="src">lidos em 428 de 1.468 tarefas (limite da API); projeção ~1.300, estimativa</div></div>
+</div>
+</div>
+<div class="foot"><span>Fonte: API do ClickUp, workspace 9013080622, 1.564 tarefas lidas</span><span>06</span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+<div class="kicker">Copy e automação</div>
+<h2>Copy pronta para colar e docs que destravam a automação</h2>
+<div class="grid g2">
+<div class="card"><div class="num">100+</div><div class="lbl">Google Docs criados pela conta</div><div class="src">busca no Drive (creator = me); 1ª página completa, há mais páginas</div>
+<ul class="small" style="margin-top:3mm"><li>Listboss API e e-mail do PLX Latam, em espanhol</li><li>Inscrições abertas FEB + FEBio (WhatsApp, e-mail, API)</li><li>Lembretes da Master Bio e API do Elite Experience</li><li>Docs para automação do Ebook Intercorrências Brasil e Latam</li><li>Critérios de revisão de copy da Adri</li></ul></div>
+<div class="card"><h3>Processos de copy e automação</h3><ul class="small"><li>Proposta no próprio doc, sem mudar a formatação original</li><li>Brasil e Latam juntos; Latam revisado 1 dia depois</li><li>Doc para captação da Automação em todo grupo novo</li><li>Tarefa de desabilitar fluxos de aula depois de cada evento</li><li>Monitor de disparos pela Planilha de Disparos</li><li>Banco de 29 respostas e 7 modelos de dúvida para o Luca</li><li>Lista consolidada de demandas de automação (GERAL-1779)</li></ul></div>
+</div>
+<div class="foot"><span>Fontes: Google Drive, CLAUDE.md, Gestão FEA</span><span>07</span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+<div class="kicker">Design e edição de vídeo</div>
+<h2>Pipeline próprio de vídeo e artes no padrão FEA</h2>
+<div class="grid g3">
+<div class="card"><div class="num">509</div><div class="lbl">commits de edição de vídeo</div><div class="src">mensagens de commit com edição, Reels, legenda, corte, vídeo</div></div>
+<div class="card"><div class="num">200+</div><div class="lbl">MP4 criados pela conta no Drive</div><div class="src">2 páginas completas de 100 na busca, com mais páginas (parcial)</div></div>
+<div class="card"><div class="num">285</div><div class="lbl">commits de artes e criativos</div><div class="src">capas, thumbs, banners, criativos, artes ES</div></div>
+</div>
+<div class="grid g2" style="margin-top:5mm">
+<div><h3>Vídeo</h3><ul class="small"><li>11 scripts e 14 projetos de edição: transcrição em 3 passadas, legenda sincronizada à voz, corte entre palavras, revisora automática</li><li>Lotes: Black Amazonia (13), Yap Black, Elite Injectors, Black Vitalícia, pastas de outubro e novembro, estoque de dezembro (25)</li><li>Depoimentos dublados em espanhol</li></ul></div>
+<div><h3>Design</h3><ul class="small"><li>Thumbs do YouTube, capas de grupo, banner Black Latam com QR</li><li>Artes em espanhol do Olheiras e do Intercorrências Latam</li><li>Troca de data e texto em criativo urgente, sem IA generativa</li><li>Segunda conta (Claude Design) desde 26/11</li></ul></div>
+</div>
+<div class="foot"><span>Fontes: git, FEA-edicao-videos/, Google Drive</span><span>08</span></div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+<div class="kicker">Web design</div>
+<h2>40 PRs de páginas em código, revisadas antes de chegar ao André</h2>
+<div class="grid g2">
+<div>
+<div class="grid g2">
+<div class="card"><div class="num">40</div><div class="lbl">PRs de branches claude/*</div></div>
+<div class="card"><div class="num">86</div><div class="lbl">commits de código da Íris</div><div class="src">contra 144 do André no mesmo repositório</div></div>
+<div class="card"><div class="num">22</div><div class="lbl">PRs mescladas no repositório</div></div>
+<div class="card"><div class="num">7</div><div class="lbl">WordPress operados pela API</div><div class="src">com backup antes de cada alteração</div></div>
+</div>
+</div>
+<div class="small">
+<h3>Páginas entregues</h3>
+<span class="chip">PLX Brasil e Latam</span><span class="chip">CTX versão B</span><span class="chip">Ebook Olheiras</span><span class="chip">Intercorrências BR e Latam</span><span class="chip">Migração FEP</span><span class="chip">Migração FEB</span><span class="chip">Migração CTX</span><span class="chip">Lote 3 WordPress</span><span class="chip">Zoom FEB, IFF10, MTI, PL</span><span class="chip">Zoom Master Bio</span><span class="chip">Capturas MTB e MPL 01/27</span><span class="chip">Pesquisas MTB e MPL</span><span class="chip">Vendas e onboarding FEB</span><span class="chip">Patrocínio Elite 2027</span><span class="chip">Aula Zero</span><span class="chip">Checklist de Perfil</span><span class="chip">Seu primeiro YAP</span><span class="chip">164 Ganchos Virais</span><span class="chip">Upsell CAC</span><span class="chip">Link na bio</span>
+<p class="small" style="margin-top:3mm">09/12 no WordPress: Ebook Intercorrências Brasil de R$ 47 para R$ 97 e CTX Latam para US$ 19.</p>
+</div>
+</div>
+<div class="foot"><span>Fonte: API do GitHub (oandrevivas/lp-joaopithon), FEA-backups/</span><span>09</span></div>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+<div class="kicker">Comercial e dados</div>
+<h2>Dados de Hotmart e Clint transformados em decisão</h2>
+<div class="grid g3">
+<div class="card"><h3>Comercial</h3><ul class="small"><li>Metas da Sabrina (HTML e PDF)</li><li>Participação 2026 por vendedora, produto e mês</li><li>6 dossiês de agentes: cobrança, engajamento, fechamento, follow-up, prospecção, relacionamento</li></ul></div>
+<div class="card"><h3>Base de alunos</h3><ul class="small"><li>Curadoria de 35.061 alunos dos últimos 12 meses</li><li>Pagamentos fora da Hotmart, lista nominal</li><li>Investigação no Clint e alunos da Pós sem lastro</li></ul></div>
+<div class="card"><h3>Dashboards</h3><ul class="small"><li>Pesquisa de leads MTB 11/26</li><li>Pesquisa de leads MPL 11/26</li><li>CS e automação com agentes</li><li>Índice de entregas no Drive desde 07/12</li></ul></div>
+</div>
+<div class="box" style="margin-top:6mm"><p class="small"><b>Aprendizado que mudou o número:</b> em 04/12, vendas passaram a somar os status aprovadas e completas da Hotmart. A conta de ebooks em 30 dias foi de 66 para 314.</p></div>
+<div class="foot"><span>Fontes: FEA-indice-entregas.md, arquivos FEA-comercial-*, CLAUDE.md</span><span>10</span></div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+<div class="kicker">Velocidade</div>
+<h2>Processos que passaram a rodar sozinhos</h2>
+<table>
+<tr><th style="width:26%">Processo</th><th style="width:34%">Antes</th><th>Agora</th></tr>
+<tr><td>Vigia dos grupos</td><td>leitura manual pela gestão</td><td>ronda de 2 em 2 minutos em horário comercial</td></tr>
+<tr><td>Retornos do time</td><td>cobrança manual</td><td>ronda às 6h53 e 17h53, com tempo de espera em cada item</td></tr>
+<tr><td>Tarefas atrasadas</td><td>sem rotina</td><td>alerta seg a sex 8h07 e aviso no privado do responsável</td></tr>
+<tr><td>Hotwebinar MTB Latam</td><td>reagendamento manual semanal</td><td>automático toda segunda 10h43</td></tr>
+<tr><td>Linha de produção</td><td>entrega parava até alguém pedir</td><td>entrega dispara a próxima etapa na hora</td></tr>
+<tr><td>Recebido ao time</td><td>até 40 minutos</td><td>na hora, sem validação</td></tr>
+<tr><td>Páginas</td><td>montadas do zero pelo André</td><td>Íris monta em código, revisor dá nota, André revisa e publica</td></tr>
+<tr><td>Continuidade</td><td>contexto se perdia entre sessões</td><td>regras, skills, pendências e índice com commit e push</td></tr>
+</table>
+<div class="foot"><span>Fontes: agendamentos trig_01ELPAaDGv1NdK28z13fKRwi, trig_01HNA9N6cHvZo8ongAKZL92L, trig_01UBvnqveJn9NDzaMt7xwiDB; CLAUDE.md</span><span>11</span></div>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+<div class="kicker">Integrações</div>
+<h2>16 sistemas conectados à operação</h2>
+<div class="grid g4" style="margin-top:3mm">
+<div class="card"><h3>Comunicação</h3><p class="small">WhatsApp (uazapi num Worker do Cloudflare, com transcrição de áudio e leitura de mídia) · Gmail · Google Calendar · Zoom</p></div>
+<div class="card"><h3>Gestão</h3><p class="small">ClickUp (conector e API direta) · Google Drive, Docs, Sheets e Slides</p></div>
+<div class="card"><h3>Web</h3><p class="small">GitHub e Cloudflare (prévias em workers.dev) · WordPress REST nos 7 sites</p></div>
+<div class="card"><h3>Vendas e mídia</h3><p class="small">Hotmart · Clint · Hotwebinar · LigueLead (URA e SMS) · HeyGen (dublagem e voz da Íris) · Gamma e Higgsfield (uso interno)</p></div>
+</div>
+<div class="grid g3" style="margin-top:6mm">
+<div class="card"><div class="num">33</div><div class="lbl">skills fea-* criadas ao longo do projeto</div><div class="src">.claude/skills em todas as branches</div></div>
+<div class="card"><div class="num">12</div><div class="lbl">skills ativas na operação atual</div><div class="src">agente de gestão, copy, artes, páginas, organização, revisores, WhatsApp, WordPress, Reels</div></div>
+<div class="card"><div class="num">2</div><div class="lbl">contas Claude trabalhando em par</div><div class="src">gestão (Íris) e Claude Design (artes e páginas)</div></div>
+</div>
+<div class="foot"><span>Fonte: conectores da sessão, CLAUDE.md, .claude/skills</span><span>12</span></div>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+<div class="kicker">Correções e aprendizados</div>
+<h2>321 regras registradas, 50 nascidas de erro corrigido</h2>
+<div class="grid g2">
+<div>
+<h3>Regras novas por dia (amostra dos picos)</h3>
+<div class="bar"><span class="k">19/11</span><span class="t"><span class="f" style="width:100%;display:block"></span></span><span class="v">44</span></div>
+<div class="bar"><span class="k">23/11</span><span class="t"><span class="f" style="width:80%;display:block"></span></span><span class="v">35</span></div>
+<div class="bar"><span class="k">01/12</span><span class="t"><span class="f" style="width:75%;display:block"></span></span><span class="v">33</span></div>
+<div class="bar"><span class="k">24/11</span><span class="t"><span class="f" style="width:70%;display:block"></span></span><span class="v">31</span></div>
+<div class="bar"><span class="k">26/11</span><span class="t"><span class="f" style="width:68%;display:block"></span></span><span class="v">30</span></div>
+<div class="bar"><span class="k">30/11</span><span class="t"><span class="f" style="width:59%;display:block"></span></span><span class="v">26</span></div>
+<div class="bar"><span class="k">08/12</span><span class="t"><span class="f" style="width:34%;display:block"></span></span><span class="v">15</span></div>
+<div class="bar"><span class="k">09/12</span><span class="t"><span class="f" style="width:7%;display:block"></span></span><span class="v">3</span></div>
+</div>
+<div>
+<div class="card"><div class="num">7</div><div class="lbl">REGRAS MÁXIMAS</div><div class="src">formatação original intocada, privado fica no privado, artefato sempre aberto, documento sempre no Drive, nada que peça aceite no app, entrega nunca parada, entrega nunca presa numa sessão</div></div>
+<div class="box" style="margin-top:4mm"><p class="small">Método de correção: desculpa, causa, regra nova no CLAUDE.md e na skill, commit. A partir de 06/12 a maioria das regras novas são processos pedidos pela gestão, não erros.</p></div>
+</div>
+</div>
+<div class="foot"><span>Fonte: CLAUDE.md (798 linhas), contagem de itens com data</span><span>13</span></div>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+<div class="kicker">Erros que viraram processo</div>
+<h2>O que aprendi com cada correção</h2>
+<table class="small">
+<tr><th style="width:9%">Data</th><th style="width:43%">Erro</th><th>Regra que nasceu</th></tr>
+<tr><td>17/11</td><td>mandou cobrar a Adri, a pendência era outra</td><td>conferência humana antes de afirmar status</td></tr>
+<tr><td>24/11</td><td>Erika e Leo sem recebido por quase 40 minutos</td><td>recebido na hora, sem validação</td></tr>
+<tr><td>26/11</td><td>tarefas criadas sem ninguém pedir</td><td>nada é criado sem solicitação</td></tr>
+<tr><td>26/11</td><td>marcador [A CONFIRMAR] numa página no ar</td><td>varredura obrigatória antes de publicar</td></tr>
+<tr><td>01/12</td><td>demanda aceita no privado</td><td>demanda só no grupo com a gestão</td></tr>
+<tr><td>02/12</td><td>disparo do ingresso do Elite saiu sem fluxo</td><td>disparo com pendência é segurado com o Matheus</td></tr>
+<tr><td>03/12</td><td>dossiês criados fora do Drive compartilhado</td><td>todo arquivo nasce no Drive da FEA</td></tr>
+<tr><td>04/12</td><td>66 ebooks informados em vez de 314</td><td>vendas = aprovadas + completas</td></tr>
+<tr><td>07/12</td><td>criativos empurrados para depois da aula</td><td>data útil da fase, de trás para frente</td></tr>
+<tr><td>09/12</td><td>UTMs do PLX dadas como não feitas</td><td>testar todos os links antes de afirmar</td></tr>
+</table>
+<div class="foot"><span>Fonte: CLAUDE.md, regras marcadas como erro</span><span>14</span></div>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+<div class="kicker">Carga de trabalho</div>
+<h2>Antes x agora: a digitação saiu da gestão</h2>
+<div class="grid g2">
+<div>
+<h3>Tarefas criadas no ClickUp por mês</h3>
+<table class="small"><tr><th>Quem</th><th>jul</th><th>ago</th><th>set</th><th>out</th><th>nov</th><th>dez</th></tr>
+<tr><td>Gabriela Borges</td><td>57</td><td>180</td><td>191</td><td>3</td><td>6</td><td>0</td></tr>
+<tr><td>Keila Gestão</td><td>13</td><td>61</td><td>0</td><td>13</td><td>0</td><td>0</td></tr>
+<tr><td>Íris (2 contas)</td><td>0</td><td>0</td><td>0</td><td>11</td><td>622</td><td>98</td></tr></table>
+<p class="src">API do ClickUp, criador e data de criação de 1.564 tarefas</p>
+<div class="box" style="margin-top:4mm"><p class="small">A gestão passou a decidir e aprovar ("ok n"); a Íris lê, monta, confere, cobra e registra.</p></div>
+</div>
+<div>
+<h3>Percepção a confirmar com a gestão</h3>
+<ul class="small"><li><b>Antes:</b> a gestão lia todos os grupos, cobrava prazo a prazo, montava backlog, procurava links e escrevia cada mensagem.</li><li><b>Agora:</b> recebe só decisão, com código, contexto e resposta pronta.</li></ul>
+<div class="alert" style="margin-top:4mm"><b>Ponto de atenção:</b> cerca de 95 mensagens da Íris por dia no Gestão FEA também são carga de leitura. Reduzir esse volume é o próximo passo.</div>
+</div>
+</div>
+<div class="foot"><span>Fontes: API do ClickUp, conector WhatsApp</span><span>15</span></div>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+<div class="kicker">Próximos passos</div>
+<h2>Do volume à precisão</h2>
+<div class="grid g3">
+<div class="card"><h3>1 · Painel vivo</h3><p class="small">Registrar a cada ronda mensagens, pedidos e tempo até o recebido, para ter número exato no próximo ciclo.</p></div>
+<div class="card"><h3>2 · Menos leitura para a gestão</h3><p class="small">Agrupar lembretes por bloco de horário e levar ao Gestão FEA só decisão.</p></div>
+<div class="card"><h3>3 · Autonomia por confiança</h3><p class="small">Ampliar quem a Íris responde sem validação conforme a taxa de erro cair.</p></div>
+<div class="card"><h3>4 · Tempo de tela da gestão</h3><p class="small">Medir horas antes e depois com a Keila e a Gabi para fechar o antes x agora.</p></div>
+<div class="card"><h3>5 · PRs abertas</h3><p class="small">Fechar com o André as 21 PRs abertas no lp-joaopithon.</p></div>
+<div class="card"><h3>6 · Funil fim a fim</h3><p class="small">UTM única por origem e evento de conversão nas páginas em código.</p></div>
+</div>
+<div class="alert" style="margin-top:6mm"><b>Limites desta curadoria:</b> WhatsApp com histórico recente; Drive com contagem parcial ("mais de"); comentários do ClickUp com leitura parcial por limite da API. Sem métrica, otimização é palpite.</div>
+<div class="foot"><span>Relatório completo: FEA-curadoria-desempenho-iris.md</span><span>16</span></div>
+</section>
+
+</body>
+</html>
