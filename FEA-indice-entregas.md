@@ -47,3 +47,6 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 18/12/2026 | CS e Suporte · Robô do Digisac + agentes: proposta de encaixe | GERAL-2198 | https://docs.google.com/document/d/17uGFWlCQdsnAsS66dGznVFwtMH9QSzOsQfzuibl22NY/edit |
 | 18/12/2026 | CS e Suporte · avaliação do robô do Digisac (nota 39/100, ~58 com melhorias, 80 a 85 com agente) | GERAL-2199 | https://docs.google.com/document/d/1oOmUKUUC4b7Qfan30VFXZY5LGBozZegQ4iCqZIsIP_Y/edit |
 | 19/12 | Checklist Anti-Furo adaptado à FEA (proposta) | app Gabi | FEA-anti-furo-adaptacao.md |
+| 19/12 | Links úteis CPX Brasil: aba CPX da "Links úteis \| Perpétuo" completada (bloco DEZ-26: copys, VSL upsell, artes, páginas, prévias, UTMs) · pedido Gabi | GERAL-2217 | https://docs.google.com/spreadsheets/d/1Z7czDdGeZBd36vVEpCRHN2Ck83rKeL8aP7t7gLD0OYY/edit |
+| 19/12 | Links úteis CPX Latam no padrão do PLX Latam (abas GERAL, COPY, ARTES, WEB DESIGNER, TRÁFEGO; mesmo arquivo) · pedido Gabi | GERAL-2217 | https://docs.google.com/spreadsheets/d/195tHansvAciyvA9dGpPn3Uv8wIbcekm39M7FKe3lINc/edit |
+| 19/12 | Drive CPX: pasta 12. Depoimentos criada; lista de arquivos que o conector não move (para a Gabi arrastar) no relatório GERAL-2217 | GERAL-2217 | https://drive.google.com/drive/folders/1xSQ3Xa58EBFDbkCT_8Q5KNwBlG57Ygw8 |
