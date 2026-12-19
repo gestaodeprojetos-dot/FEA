@@ -50,3 +50,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 19/12 | Links úteis CPX Brasil: aba CPX da "Links úteis \| Perpétuo" completada (bloco DEZ-26: copys, VSL upsell, artes, páginas, prévias, UTMs) · pedido Gabi | GERAL-2217 | https://docs.google.com/spreadsheets/d/1Z7czDdGeZBd36vVEpCRHN2Ck83rKeL8aP7t7gLD0OYY/edit |
 | 19/12 | Links úteis CPX Latam no padrão do PLX Latam (abas GERAL, COPY, ARTES, WEB DESIGNER, TRÁFEGO; mesmo arquivo) · pedido Gabi | GERAL-2217 | https://docs.google.com/spreadsheets/d/195tHansvAciyvA9dGpPn3Uv8wIbcekm39M7FKe3lINc/edit |
 | 19/12 | Drive CPX: pasta 12. Depoimentos criada; lista de arquivos que o conector não move (para a Gabi arrastar) no relatório GERAL-2217 | GERAL-2217 | https://drive.google.com/drive/folders/1xSQ3Xa58EBFDbkCT_8Q5KNwBlG57Ygw8 |
+| 19/12 | Auditoria de organização do ClickUp (961 tarefas ativas) | app Gabi | FEA-auditoria-clickup-19-12.md |
