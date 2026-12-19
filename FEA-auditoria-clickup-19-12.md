@@ -207,3 +207,48 @@ Legenda da coluna "Quem corrige": **Íris** = seguro fazer direto (datas, descri
 - Pausadas com motivo (grupo único BR/LATAM): 86akbf6df, 86akbf6de, 86akb8tpw, 86akb8tnx, 86akb8ne3.
 - 17th71z9ea5 (caminho do lead MTB) movida para a mãe Gestão da Sprint 4.
 - Mantidas em "atrasado": 17th71zddr6, 17th71zddt2, 17th71zddth. São continuação de tarefas atrasadas na virada de sprint de 11/12; o status sinaliza o atraso de origem, não é erro.
+
+## Execução de 19/12 (agente)
+
+Feita pela API do ClickUp por volta das 10h30, com comentário "🤖 Claude: ... (auditoria de organização 19/12)" em cada tarefa alterada. Nada foi apagado; arquivar pode ser desfeito.
+
+**1. MTB 01/27 e MPL 01/27 (41 tarefas para feito).** 26 mães das Sprints 1, 2 e 3 (já encerradas) estavam em "fazendo" ou "a fazer" sem nenhuma subtarefa aberta: 14 do MTB e 12 do MPL. Mais 15 mães do Backlog, vencidas entre 08 e 11/12 e sem filhas: 7 do MTB, 8 do MPL. A mãe "Operação do dia" do Backlog MTB ficou de fora porque vence em 12/01, e as 3 tarefas em atrasado (17th71zddr6, 17th71zddt2, 17th71zddth) não foram tocadas.
+
+**2. Masterclass Bioestimuladores 12/26 (13 tarefas).**
+- [Conferir QR Code do slide](https://app.clickup.com/t/17th71zddqj) foi para pausado, com o motivo "evento encerrado".
+- [15 criativos novos de captação](https://app.clickup.com/t/17th71zddqt), [Capa do formulário de pesquisa](https://app.clickup.com/t/17th71zddqq) e [Incluir número da FEA nos grupos](https://app.clickup.com/t/17th71zddqk) já estavam em pausado e ganharam o comentário com o motivo.
+- Foram para feito as 7 mães do Backlog, a mãe Copy da Sprint 3 e a mãe Design da Sprint 5. Nesta última só restavam filhas feitas ou pausadas.
+- O pós-evento continua aberto e não precisou de ajuste, porque todas as tarefas já têm responsável e datas: desabilitar fluxos (IAutomate), retirar o número da FEA dos grupos, cobrar as planilhas e relatório de URA/SMS (Gabriela), UTMs de vendas em revisão (Saar).
+
+**3. CPX Brasil e CPX Latam (23 tarefas).**
+- **Para feito, com a evidência registrada (4):**
+  - [Conferir preço do checkout BR](https://app.clickup.com/t/17th71zdbh6): O89651368W?off=ugzaamhx, R$ 497 ou 12x de R$ 30,72, confirmado pela Keila em 11/12 (Links úteis | Perpétuo, aba CPX).
+  - [Definir oferta e checkout em US$](https://app.clickup.com/t/17th71zdb2c) e [Configurar nova oferta em dólar](https://app.clickup.com/t/17th71zdb3g): N103114746W?off=sgy77mfv, US$ 47, confirmado pela Keila em 11/12.
+  - [Registrar links do CPX Latam nos Links úteis](https://app.clickup.com/t/17th71zdb2d): planilha refeita no padrão do PLX Latam em 19/12.
+- **Ainda não feitas, passadas da Keila para Gestão de Projetos com vencimento em 22/12 às 18h (3):**
+  - [Links personalizados de checkout BR](https://app.clickup.com/t/17th71zdbh7) e [Links personalizados de checkout Latam](https://app.clickup.com/t/17th71zdb2e): só existe o checkout principal, não há link para o comercial nem para o suporte.
+  - [Aplicar capa e banner de checkout na Hotmart · CPX Brasil](https://app.clickup.com/t/17th71zdbht): não há confirmação de que foram aplicados.
+- **Repactuadas, mantendo o responsável (12):**
+  - As 4 da IAutomate do CPX BR (listboss, Clint, VK, webhook) passaram para 21/12 às 12h, antes do teste da automação do mesmo dia.
+  - Passaram para 21/12 às 18h: Conferir área de membros BR (Carol), Página de vendas nova (Gestão de Projetos), Editar 9 brutos (Gabriela), Legendas em espanhol, Conferir artes da área de membros e Organizar aulas dubladas (Carol), Traduzir criativos em vídeo e Dublar VSL (Gabriela).
+- **Mães do CPX Latam (4):** [[CPX-ES] Copy](https://app.clickup.com/t/17th71zdb23) foi para feito, com as 7 filhas feitas. As mães Configurações, Suporte/CS e Edição de vídeo tiveram o vencimento ajustado para 22/12.
+
+**4. Duplicadas arquivadas (6).** Da lista antiga "Tarefas" do CTX Glabela saíram 3 artes (capa de grupo, banner de checkout e criativo de vendas) e a mãe Designer delas; o comentário de cada uma aponta a tarefa equivalente na Execução. Também foram arquivadas a segunda cópia de "Calcular CPL por país" do CTX Latam (86ak3p8q4) e [Copies dos criativos do CPX](https://app.clickup.com/t/86a6yvmdc), de fev/2025, que aponta para as revisões de copy do CPX Brasil feitas em 16/12.
+
+**5. Modelo genérico de webinário arquivado (52 tarefas).** Todas eram tarefas sem responsável.
+- PLX Latam: Planejamento inteiro (18), mais Stripe Argentina, Oxxo, Assinar Hotwebinar e Configurar Hotwebinar da Execução.
+- CTX Glabela Latam: Planejamento inteiro (27).
+- Ebook Olheiras Latam: as 3 mães vazias.
+
+A cópia 86ak3p8gd do CPL por país também entrou, por ser do modelo, e isso ficou comentado na duplicada. O Webinário FEB Latam não foi tocado.
+
+**6. Grupo de alunos por produto (0 alterações).** As únicas tarefas abertas desse tipo fora do Webinário FEB Latam (CPX Latam 17th71zdb3j e Olheiras Latam 86akbf6df e 86akbf6de) já estavam pausadas, com o motivo do grupo único. A tarefa do grupo de participantes do Desafio Full Face é grupo de evento, não de alunos, e foi mantida.
+
+**7. Elite Experience 12/26 (3 tarefas).** A Sabrina não tem usuário no ClickUp, então [Relatório do evento e certificados](https://app.clickup.com/t/17th71z9knt), [Sessões estratégicas e no-show](https://app.clickup.com/t/17th71z9knm) e [Cobrança de saldos da pré-matrícula](https://app.clickup.com/t/17th71z9knk) ficaram com Gestão de Projetos, com comentário.
+
+**O que não foi feito e por quê:**
+- As 3 tarefas do Elite seguem vencidas desde 11/12. O pedido era só dar responsável, e a data precisa ser combinada com a Sabrina.
+- Ficaram fora do arquivamento, por terem dono, duas tarefas de webinário do PLX Latam: UTM na oferta e checkout Hotwebinar (Saar) e vídeo com motion para o início do webinário (Gabriela).
+- Também não foram arquivadas as configurações que valem para perpétuo, como parcelamento, legendas e área de membros.
+- No CTX Glabela não foram arquivadas a mãe Copy, que tem copys em feito, nem a mãe Webdesigner com a "Página de upseel". Arquivar a mãe Copy levaria junto tarefas de copy já feitas, e a página continua dependendo de decisão da gestão.
+- No CPX não há registro de entrega nas tarefas repactuadas. Se a IAutomate, a Carol ou a Gabriela já entregaram fora do ClickUp, é preciso conferir nos grupos antes de cobrar.
