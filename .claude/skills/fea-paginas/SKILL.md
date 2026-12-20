@@ -115,3 +115,13 @@ O André refez o CPX (vendas BR e LatAm, obrigado) no Claude Design; as nossas p
 - ritmo de fundos costurado (hero preso com a página subindo por cima, blocos índigo juntando dobras, fio de 3 px no gradiente da marca em cada troca);
 - oferta em componente pequeno e repetido, com selo Hotmart e garantia embaixo de todo botão.
 Quando o André entrega um design, a página é portada fiel (marcação e estilos inline do `.dc.html`), e o que entra por cima é só configuração: checkout, eventos, rastreamento, webhooks, vídeo, imagens do projeto.
+
+## Aprendizado com o André · CPX vendas e obrigado BR/Latam (20/12/2026)
+O André publicou as 4 páginas do CPX (commit 6b800cd, merge 2930fe5) e fechou a PR #69 sem merge. Do que eu entreguei, aproveitou: layout CPX.astro, config cpx.ts, checkouts, WhatsApp por /comercial e /comercial-latam, rastreamento, webhooks, grupo único low ticket e obrigados. O que ele fez a mais e deve sair pronto na próxima entrega:
+- Vendas refeitas pelo pacote mais novo do Claude Design (conferir sempre se há pacote mais recente antes de montar).
+- Celular: vídeo antes dos itens na 1ª dobra; depoimentos reais com "Ver mais"; linha "Compra segura pela Hotmart" junto dos botões.
+- Fontes variáveis do pacote com fontes de reserva medidas (size-adjust), para a troca de fonte não deslocar o texto (CLS chegou a 0,08).
+- Favicon = PNG 1×1 transparente.
+- Copyright e larguras de título iguais ao design em todas as faixas (768 a 1279 px).
+- Não deixar arquivos não usados na PR (ex.: cpx-claude-design/*, prints de depoimento).
+Fonte: comentário do André na PR #69 e seção "CPX — vendas e obrigado" do CLAUDE.md do lp-joaopithon.
