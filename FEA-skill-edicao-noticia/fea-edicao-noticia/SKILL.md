@@ -142,4 +142,7 @@ Feitos: artigo nódulos (IMG_9963, McCarthy et al. 2024, `FEA-projeto-artigo-nod
 
 - **Notícia sensível (morte ou intercorrência grave de terceiros, 10/12/2026):** sem música; checar os fatos na imprensa e pôr "causa ainda em investigação" no cartão de notícia; nunca nomear nem mostrar a vítima; cortar da fala afirmação absoluta sobre a causa e julgamento da conduta da vítima, e listar esses cortes para a Keila aprovar. Cascata fisiopatológica em cartões numerados (`fea_cartoes_morte_botox.py` é o modelo). Take de seringa com rótulo legível ou pele avermelhada fica de fora.
 
-- **Produto de uma região só = take só daquela região** (Keila, 21/12/2026, Art Filler Lips): se o produto é para lábio, todos os inserts de procedimento são de lábio, mesmo que o Dr. cite outra área no fim da fala. Nada de têmpora, malar ou outra região "para variar".
+- **Take segue a fala, região por região** (Keila, 21/12/2026, Art Filler Lips): produto de lábio leva take de lábio; quando o Dr. fala de outra região ("vou usar para a têmpora"), o take daquele trecho é da região citada. Nada de região aleatória "para variar".
+- **Abrir falando** (Keila, 21/12/2026): respiração antes da primeira frase ou logo depois do título sai do corte (o `tirar_silencios` não pega respiração, é preciso ajustar o `manter`). Primeiro take com boca bem desenhada e chamativa.
+- **Caixa do produto = foto oficial** (Keila, 21/12/2026): nunca recorte do bruto com o Dr. segurando; baixar a foto do site de distribuidor (ex.: glowhealth.eu) e montar com `A.cartao`.
+- **Não cortar o fim no meio da frase** (Keila, 21/12/2026): o vídeo termina quando a frase do Dr. termina, mesmo que seja chamada para a técnica; corte no meio dá sensação de vídeo interrompido.

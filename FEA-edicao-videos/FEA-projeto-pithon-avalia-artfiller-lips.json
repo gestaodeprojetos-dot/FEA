@@ -14,13 +14,18 @@
   "headline_fim": 4.6,
   "manter": [
    [
-    0.05,
+    0.38,
+    2.82,
+    "exato"
+   ],
+   [
+    3.45,
     80.85,
     "exato"
    ],
    [
     82.33,
-    129.05,
+    134.0,
     "exato"
    ]
   ],
@@ -117,10 +122,10 @@
   },
   "cenas": [
    {
-    "ini": 0.05,
+    "ini": 0.38,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/lips2/b/l_pjul.mp4",
-    "src": 3.5,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/lips2/b/l_barbie.mp4",
+    "src": 3.0,
     "cx": 0.5,
     "cy": 0.45,
     "zoom": 1.1
@@ -208,8 +213,8 @@
    {
     "ini": 44.9,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/lips2/b/l_barbie.mp4",
-    "src": 3.0,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/lips2/b/l_pjul.mp4",
+    "src": 3.5,
     "cx": 0.5,
     "cy": 0.45,
     "zoom": 1.1
@@ -356,7 +361,16 @@
     "tipo": "cheio"
    },
    {
-    "ini": 123.5,
+    "ini": 122.8,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/af/l_ts.mp4",
+    "src": 8,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 124.4,
     "tipo": "broll",
     "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/lips2/b/l_barbie.mp4",
     "src": 10.5,
@@ -367,8 +381,21 @@
    {
     "ini": 126.8,
     "tipo": "broll",
-    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/lips2/b/l_pset.mp4",
-    "src": 29.5,
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/af/l_ts.mp4",
+    "src": 18,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 129.1,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 131.4,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/banco/af/l_ts.mp4",
+    "src": 30,
     "cx": 0.5,
     "cy": 0.45,
     "zoom": 1.1
