@@ -54,11 +54,11 @@ Os títulos são **exatamente** os da imagem (ler com `read_file_content` do Dri
 
 ## Regra fixa: procurar o retorno antes de editar (Keila, 21/12/2026)
 
-Em **todo** caso clínico, antes de montar os cortes, procurar no Drive se existe **retorno ou foto de antes/depois do mesmo paciente**:
+Em **todo** caso clínico (e **sempre** em refinamento, retoque, reavaliação ou retorno: Keila, 21/12/2026), antes de montar os cortes, procurar no Drive se existe **retorno ou foto de antes/depois do mesmo paciente**:
 
 1. Nas pastas de BRUTOS (`1ikhzNlHAhsVaJ95LGvQ7V3FtwxMmIyO8`), buscar pastas com "Retorno", "Reavaliação" ou o mesmo procedimento em datas próximas, e fotos HEIC/JPG dentro do próprio bruto (fotos de documentação de outra data costumam ser o "antes").
 2. Confirmar que é o **mesmo paciente** comparando o rosto em quadros dos dois vídeos (nunca assumir pelo nome da pasta).
-3. Se houver retorno, o **vídeo 1 do caso abre com antes e depois**: tela dividida desde o primeiro segundo, "Antes" em cima e "Retorno"/"Depois" embaixo (`fea_tela_dividida.py` para fotos; montagem própria para vídeo x vídeo, como no caso 23 de dezembro). O take do antes mostra claramente o problema (ex.: espasmo, o paciente piscando muito) e o do depois mostra a diferença (olho aberto, sem piscar). Legenda na linha da divisão durante a tela dividida.
+3. Se houver retorno, o **vídeo 1 do caso abre com antes e depois**: tela dividida desde o primeiro segundo, "Antes" em cima e "Retorno"/"Depois" embaixo (`fea_tela_dividida.py` para fotos; montagem própria para vídeo x vídeo, como no caso 23 de dezembro). O take do antes mostra claramente o problema (ex.: espasmo, o paciente piscando muito) e o do depois mostra a diferença (olho aberto, sem piscar). Legenda na linha da divisão durante a tela dividida. Rótulos "Antes"/"Depois" em **preto** (nunca roxo). Se houver vídeo do antes, usar vídeo (`antes` = .MOV/.mp4 com `antes_ss`/`antes_vy` no `fea_tela_dividida.py`); foto só quando não houver vídeo, podendo alternar as duas.
 4. Se não houver retorno, seguir normal e registrar na planilha "sem retorno no Drive em <data>". Se o retorno aparecer depois, refazer o vídeo 1 mantendo o mesmo link (atualizar o arquivo no Drive, não criar outro).
 
 ## Fluxo

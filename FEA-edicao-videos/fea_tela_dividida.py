@@ -32,7 +32,7 @@ try:
 except ImportError:
     pass
 
-ROXO = (91, 69, 153, 235)
+ROXO = (0, 0, 0, 235)  # rótulo preto (Keila, 21/12/2026: "não quero roxo")
 PH = 954  # altura de cada painel
 
 
@@ -102,11 +102,26 @@ def main():
     k_v = 0
     for idx, j in enumerate(jan):
         en = f"between(t,{j['ini']},{j['fim']})"
-        top = os.path.join(tmp, f"cima{idx}.png")
-        painel_foto(j["antes"], j.get("antes_y", 0.15), rot_cima, fonte, "topo", top)
-        entradas += ["-loop", "1", "-i", top]
-        i_top = n_in
-        n_in += 1
+        if j["antes"].lower().endswith((".mov", ".mp4")):
+            # vídeo no painel de cima (Keila, 21/12/2026: "se tiver vídeo é melhor"); sem áudio
+            dur = j["fim"] - j["ini"]
+            entradas += ["-ss", str(j.get("antes_ss", 0)), "-t", f"{dur:.3f}", "-i", j["antes"]]
+            iv = n_in
+            n_in += 1
+            labc = os.path.join(tmp, "lab_cima.png")
+            pill(rot_cima, fonte).save(labc)
+            entradas += ["-loop", "1", "-i", labc]
+            filtros.append(f"[{iv}:v]scale=1080:1920,setsar=1,fps=30,crop=1080:{PH}:0:{j.get('antes_vy', 480)},"
+                           f"setpts=PTS-STARTPTS+{j['ini']}/TB[tv{idx}]")
+            filtros.append(f"[tv{idx}][{n_in}:v]overlay=40:40:shortest=1[tvl{idx}]")
+            n_in += 1
+            top_ref = f"[tvl{idx}]"
+        else:
+            top = os.path.join(tmp, f"cima{idx}.png")
+            painel_foto(j["antes"], j.get("antes_y", 0.15), rot_cima, fonte, "topo", top)
+            entradas += ["-loop", "1", "-i", top]
+            top_ref = f"[{n_in}:v]"
+            n_in += 1
         if j["depois"] == "video":
             filtros.append(f"[v{k_v}]crop=1080:{PH}:0:{j.get('video_y', 480)}[b{idx}]")
             filtros.append(f"[b{idx}][{i_lab}:v]overlay=40:{PH - 40 - 78}[bl{idx}]")
@@ -118,7 +133,7 @@ def main():
             entradas += ["-loop", "1", "-i", bot]
             filtros.append(f"[{atual}][{n_in}:v]overlay=0:{1920 - PH}:enable='{en}'[c{idx}a]")
             n_in += 1
-        filtros.append(f"[c{idx}a][{i_top}:v]overlay=0:0:enable='{en}'[c{idx}]")
+        filtros.append(f"[c{idx}a]{top_ref}overlay=0:0:eof_action=pass:enable='{en}'[c{idx}]")
         atual = f"c{idx}"
     tudo = "+".join(f"between(t,{j['ini']},{j['fim']})" for j in jan)
     filtros.append(f"[base][{atual}]overlay=0:0:shortest=1:enable='{tudo}',"
