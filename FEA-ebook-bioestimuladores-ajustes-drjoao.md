@@ -38,7 +38,7 @@ Fonte: grupo "Claude . Dr João" (WhatsApp), 21/12/2026, áudios e prints do Dr.
 
 ## Status
 
-- Código do ebook com a Gabi: ela pediu o material e vai fazer os ajustes (21/12 14h29). Material enviado em GERAL-2245. Quando ela mandar o link, levar ao Dr. João para validar.
+- Feito pela Gabi (21/12 14h43), link enviado por ela ao Dr. João no grupo Claude . Dr João. Íris conferiu p. 18 e 19 (GERAL-2246).
 
 ## 5. Material complementar com as microscopias (21/12, 13h21)
 
