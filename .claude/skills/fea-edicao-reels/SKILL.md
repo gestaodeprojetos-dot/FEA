@@ -52,6 +52,15 @@ Os títulos são **exatamente** os da imagem (ler com `read_file_content` do Dri
 - Vídeo que já cabe e é todo clínico fica **inteiro** (respeitando as duas regras acima).
 - Se existir edição anterior **do mesmo material**, reproduzir os cortes dela por alinhamento de quadros (ver abaixo). Sempre conferir que é o mesmo paciente antes.
 
+## Regra fixa: procurar o retorno antes de editar (Keila, 21/12/2026)
+
+Em **todo** caso clínico, antes de montar os cortes, procurar no Drive se existe **retorno ou foto de antes/depois do mesmo paciente**:
+
+1. Nas pastas de BRUTOS (`1ikhzNlHAhsVaJ95LGvQ7V3FtwxMmIyO8`), buscar pastas com "Retorno", "Reavaliação" ou o mesmo procedimento em datas próximas, e fotos HEIC/JPG dentro do próprio bruto (fotos de documentação de outra data costumam ser o "antes").
+2. Confirmar que é o **mesmo paciente** comparando o rosto em quadros dos dois vídeos (nunca assumir pelo nome da pasta).
+3. Se houver retorno, o **vídeo 1 do caso abre com antes e depois**: tela dividida desde o primeiro segundo, "Antes" em cima e "Retorno"/"Depois" embaixo (`fea_tela_dividida.py` para fotos; montagem própria para vídeo x vídeo, como no caso 23 de dezembro). O take do antes mostra claramente o problema (ex.: espasmo, o paciente piscando muito) e o do depois mostra a diferença (olho aberto, sem piscar). Legenda na linha da divisão durante a tela dividida.
+4. Se não houver retorno, seguir normal e registrar na planilha "sem retorno no Drive em <data>". Se o retorno aparecer depois, refazer o vídeo 1 mantendo o mesmo link (atualizar o arquivo no Drive, não criar outro).
+
 ## Fluxo
 
 1. **Ambiente**: `bash FEA-edicao-videos/fea_preparar_ambiente.sh <scratchpad>`. Se faltar rede, pedir à Keila para liberar os domínios listados no topo do script (menu do ambiente > Edit > Network access).
