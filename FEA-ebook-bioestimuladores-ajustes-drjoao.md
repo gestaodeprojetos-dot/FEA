@@ -39,3 +39,13 @@ Fonte: grupo "Claude . Dr João" (WhatsApp), 21/12/2026, áudios e prints do Dr.
 ## Status
 
 - Código do ebook não está na sessão da Íris (artefato 4omNM5crSVQi1XiZ6cHo8Y abre só como imagens). Pedido à Gabi em GERAL-2243.
+
+## 5. Material complementar com as microscopias (21/12, 13h21)
+
+Pasta enviada pelo Dr. João: https://drive.google.com/drive/folders/1DPO22PKBnjLdbyZjMQPPY0vYrQIJzHkB (subpasta "material complementar"). Laudos MEV-FEG com EDS, 05/11/2026, amostras enviadas pela Clínica Pithon Napoli:
+
+- CaHA: https://drive.google.com/file/d/1cR09CZI0IIeIxKQYQPTi8_2w3ghCVXD8/view
+- PCL: https://drive.google.com/file/d/1A27KuH2Sq9_bxREQeEBNydvKLy3HW_eE/view
+- PLLA: https://drive.google.com/file/d/1rr24CbNg01ZjqxwIkuHiJHA9Vw2JSuKu/view
+
+Entram no livro como material complementar, com as imagens das microscopias junto de cada bioestimulador.
