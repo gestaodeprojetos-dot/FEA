@@ -52,3 +52,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 19/12 | Drive CPX: pasta 12. Depoimentos criada; lista de arquivos que o conector não move (para a Gabi arrastar) no relatório GERAL-2217 | GERAL-2217 | https://drive.google.com/drive/folders/1xSQ3Xa58EBFDbkCT_8Q5KNwBlG57Ygw8 |
 | 19/12 | Auditoria de organização do ClickUp (961 tarefas ativas) | app Gabi | FEA-auditoria-clickup-19-12.md |
 | 19/12 | Auditoria de organização do Drive e Links úteis + script de movimentação geral | app Gabi | FEA-auditoria-drive-19-12.md · FEA-script-organizar-drive-geral.gs |
+| 21/12/2026 | Conferência Clint · FEPEXP (15 pessoas sem lastro): 3 com comprovante R$ 52 mil (1 de R$ 23 mil com indícios de inconsistência), 2 pagas por CNPJ, 12 sem comprovante | GERAL-2252 | https://docs.google.com/document/d/1x1R_x6t1XTd8Gd_5BbR4CVmlu6G-igNSmTseZG8vXOA/edit (pasta Mapeamento de gestão) |
