@@ -126,4 +126,4 @@ O André publicou as 4 páginas do CPX (commit 6b800cd, merge 2930fe5) e fechou 
 - Não deixar arquivos não usados na PR (ex.: cpx-claude-design/*, prints de depoimento).
 Fonte: comentário do André na PR #69 e seção "CPX — vendas e obrigado" do CLAUDE.md do lp-joaopithon.
 
-- **Páginas rodando não se mexe (André, Web 21/12 18h25):** nenhuma alteração em página que está no ar e rodando sem pedido dele. MTB e MPL 01/27 estão prontas, mas o ClickUp fica sem atualizar de propósito até o último check dele perto do lançamento; não mudar esses status. Raio-X do Elite Experience 2 pronto, aguardando só o endereço com o Luca.
+- **Páginas rodando não se mexe (André, Web 21/12 18h25):** nenhuma alteração em página que está no ar e rodando sem pedido dele. MTB e MPL 01/27 estão prontas, mas o ClickUp fica sem atualizar de propósito até o último check dele perto do lançamento; não mudar esses status. Raio-X do Elite Experience 2 pronto. Endereço é decisão do André (não do Luca): https://lp.joaopithon.com.br/elite-experience/raio-x/ (21/12).
