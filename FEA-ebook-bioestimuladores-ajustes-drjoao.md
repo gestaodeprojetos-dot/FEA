@@ -38,7 +38,7 @@ Fonte: grupo "Claude . Dr João" (WhatsApp), 21/12/2026, áudios e prints do Dr.
 
 ## Status
 
-- Código do ebook não está na sessão da Íris (artefato 4omNM5crSVQi1XiZ6cHo8Y abre só como imagens). Pedido à Gabi em GERAL-2243.
+- Código do ebook com a Gabi: ela pediu o material e vai fazer os ajustes (21/12 14h29). Material enviado em GERAL-2245. Quando ela mandar o link, levar ao Dr. João para validar.
 
 ## 5. Material complementar com as microscopias (21/12, 13h21)
 
