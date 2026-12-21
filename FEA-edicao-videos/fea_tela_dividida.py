@@ -33,7 +33,9 @@ except ImportError:
     pass
 
 ROXO = (0, 0, 0, 235)  # rótulo preto (Keila, 21/12/2026: "não quero roxo")
-PH = 954  # altura de cada painel
+PH = 1020  # altura de cada painel (sobrepostos 120 px, transição esfumaçada)
+FADE = 160  # degradê na base do painel de cima (Keila, 21/12/2026: sem linha branca no meio)
+Y_BAIXO = 1920 - PH
 
 
 def pill(txt, fonte):
@@ -53,10 +55,16 @@ def painel_foto(caminho, frac_y, rotulo, fonte, pos_rotulo, saida):
     im = im.resize((1080, round(im.height * esc)), Image.LANCZOS)
     y = round((im.height - PH) * frac_y) if im.height > PH else 0
     im = im.crop((0, y, 1080, y + PH))
+    if pos_rotulo == "topo":
+        a = im.getchannel("A")
+        for yy in range(PH - FADE, PH):
+            v = int(255 * (PH - yy) / FADE)
+            a.paste(v, (0, yy, 1080, yy + 1))
+        im.putalpha(a)
     if rotulo:
         p = pill(rotulo, fonte)
         im.alpha_composite(p, (40, 40) if pos_rotulo == "topo" else (40, PH - 40 - p.height))
-    im.convert("RGB").save(saida)
+    im.save(saida)
 
 
 def ts(s):
@@ -97,7 +105,12 @@ def main():
     n_in += 1
     nv = sum(1 for j in jan if j["depois"] == "video")
     filtros.append(f"[0:v]split={nv + 1}[base]" + "".join(f"[v{k}]" for k in range(nv)))
-    filtros.append("color=c=white:s=1080x1920:r=30[cv0]")
+    filtros.append("color=c=black:s=1080x1920:r=30[cv0]")
+    mask = os.path.join(tmp, "mascara.png")
+    m = Image.new("L", (1080, PH), 255)
+    for yy in range(PH - FADE, PH):
+        m.paste(int(255 * (PH - yy) / FADE), (0, yy, 1080, yy + 1))
+    m.save(mask)
     atual = "cv0"
     k_v = 0
     for idx, j in enumerate(jan):
@@ -113,7 +126,10 @@ def main():
             entradas += ["-loop", "1", "-i", labc]
             filtros.append(f"[{iv}:v]scale=1080:1920,setsar=1,fps=30,crop=1080:{PH}:0:{j.get('antes_vy', 480)},"
                            f"setpts=PTS-STARTPTS+{j['ini']}/TB[tv{idx}]")
-            filtros.append(f"[tv{idx}][{n_in}:v]overlay=40:40:shortest=1[tvl{idx}]")
+            filtros.append(f"[tv{idx}][{n_in}:v]overlay=40:40:shortest=1,format=rgba[tvo{idx}]")
+            n_in += 1
+            entradas += ["-loop", "1", "-i", mask]
+            filtros.append(f"[{n_in}:v]format=gray[mk{idx}];[tvo{idx}][mk{idx}]alphamerge=shortest=1[tvl{idx}]")
             n_in += 1
             top_ref = f"[tvl{idx}]"
         else:
@@ -125,13 +141,13 @@ def main():
         if j["depois"] == "video":
             filtros.append(f"[v{k_v}]crop=1080:{PH}:0:{j.get('video_y', 480)}[b{idx}]")
             filtros.append(f"[b{idx}][{i_lab}:v]overlay=40:{PH - 40 - 78}[bl{idx}]")
-            filtros.append(f"[{atual}][bl{idx}]overlay=0:{1920 - PH}:enable='{en}'[c{idx}a]")
+            filtros.append(f"[{atual}][bl{idx}]overlay=0:{Y_BAIXO}:enable='{en}'[c{idx}a]")
             k_v += 1
         else:
             bot = os.path.join(tmp, f"baixo{idx}.png")
             painel_foto(j["depois"], j.get("depois_y", 0.15), rot_baixo, fonte, "base", bot)
             entradas += ["-loop", "1", "-i", bot]
-            filtros.append(f"[{atual}][{n_in}:v]overlay=0:{1920 - PH}:enable='{en}'[c{idx}a]")
+            filtros.append(f"[{atual}][{n_in}:v]overlay=0:{Y_BAIXO}:enable='{en}'[c{idx}a]")
             n_in += 1
         filtros.append(f"[c{idx}a]{top_ref}overlay=0:0:eof_action=pass:enable='{en}'[c{idx}]")
         atual = f"c{idx}"
