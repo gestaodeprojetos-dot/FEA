@@ -82,10 +82,25 @@ def remapear_palavras(palavras, manter):
     """Converte tempos do bruto para a linha do tempo editada e descarta o que foi cortado."""
     saida = []
     offset = 0.0
-    for a, b in manter:
-        for p in palavras:
-            meio = (p["s"] + p["e"]) / 2
+    # palavra cujo meio caiu num corte, mas que tem fala num trecho mantido, vai para o trecho
+    # onde mais aparece ("metodologia" puxada para antes do respiro sumia; Artfiller Lips, 10/12/2026)
+    def trecho(p):
+        meio = (p["s"] + p["e"]) / 2
+        for k, (a, b) in enumerate(manter):
             if a <= meio < b:
+                return k
+        # só em respiro curto (< 0,6 s): corte de edição (gaguejo, trecho tirado) continua fora
+        for k in range(1, len(manter)):
+            b0, a1 = manter[k - 1][1], manter[k][0]
+            if b0 <= meio < a1 and a1 - b0 < 0.6:
+                antes, depois = b0 - p["s"], p["e"] - a1
+                if max(antes, depois) > 0.15:
+                    return k - 1 if antes > depois else k
+        return None
+    dono = [trecho(p) for p in palavras]
+    for k, (a, b) in enumerate(manter):
+        for p, d in zip(palavras, dono):
+            if d == k:
                 saida.append({"w": p["w"].strip(), "ini": p.get("ini", False),
                               "s": max(p["s"], a) - a + offset,
                               "e": min(p["e"], b) - a + offset})
@@ -323,6 +338,16 @@ CORRECOES = [
     # caso a caso, em "correcoes" do vídeo (Keila pediu em 02/10; conferir o contexto).
     (r"\b([Cc]omo (?:foi|ficou|está|tá) a) parestesia\b", r"\1 anestesia"),
     (r"\bdescimento\b", "desse mento"),
+    # preenchedores labiais (26/10/2026), grafia do fabricante: Restylane Refyne e Kysse (Galderma),
+    # e.p.t.q. S100 (Jetema), Belotero Intense (Merz); o Whisper ouve "Refine", "Hestlanikis", "Epetic"
+    (r"\b(Restylane) [Rr]ef[iy]ne?\b", r"\1 Refyne"),
+    (r"\b(?:[Hh]estlanikis|[Rr]estylane [Kk]i(?:ss|s)e?)\b", "Restylane Kysse"),
+    (r"\b[Ee]\.? ?[Pp]\.? ?[Tt]\.? ?[Qq]\.?(?= ?S ?\d)", "e.p.t.q."), (r"\b[Ee]petic\b", "e.p.t.q."),
+    (r"\b(e\.p\.t\.q\.) ?S ?(\d00)\b", r"\1 S\2"),
+    (r"\b[Bb]elotero [Ii]ntense\b", "Belotero Intense"),
+    # olheiras (28/10/2026): Juvéderm Voluma (Allergan), Restylane Lyft (Galderma), swelling factor
+    (r"\b[Jj]uv[eé]derm\b", "Juvéderm"), (r"\bRestylane Lift\b", "Restylane Lyft"),
+    (r"\b[Ss]olo ?[Ii]nfector\b", "swelling factor"),
 ]
 
 
@@ -386,7 +411,7 @@ def pontuar(texto):
 
 NOMES_PROPRIOS = {"Neuramis", "Revanesse", "Neauvia", "Letybo", "Vietri", "Yvoire", "Seryntox", "Rai", "Raina", "Rainá", "João", "Pithon",
                   "Nefertiti", "Botox", "Volumax", "Biogelis", "Subskin", "Perfectha", "Dysport", "Kiss", "Wi", "Dani",
-                  "Kirialys", "Restylane", "Biofils", "Volyme", "Contour", "Nike", "FEB", "FEA", "FEP", "FEF", "DAO", "PLA"}
+                  "Kirialys", "Restylane", "Biofils", "Volyme", "Contour", "Belotero", "Refyne", "Kysse", "Juvéderm", "Lyft", "Voluma", "Ammi", "Hyafilia", "Artfiller", "Universal", "Lips", "Volume", "Fine", "Swift", "Nike", "FEB", "FEA", "FEP", "FEF", "DAO", "PLA"}
 
 
 def limpar(texto):

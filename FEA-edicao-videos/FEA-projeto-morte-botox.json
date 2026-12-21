@@ -1,0 +1,237 @@
+{
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "fontsdir": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts",
+ "fonte_headline": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/fonts/Sora-700.ttf",
+ "video": {
+  "entrada": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/dl/IMG_0481.MOV",
+  "transcricao": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/tr/IMG_0481.json",
+  "saida": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/out/10- Morte após toxina botulínica: o que pode ter acontecido.mp4",
+  "titulo": "Morte após toxina botulínica: o que pode ter acontecido",
+  "headline": [
+   "Morte após",
+   "toxina botulínica:",
+   "o que pode ter",
+   "acontecido"
+  ],
+  "headline_fim": 5.5,
+  "manter": [
+   [
+    0.0,
+    94.66,
+    "exato"
+   ],
+   [
+    97.93,
+    110.03,
+    "exato"
+   ],
+   [
+    122.2,
+    130.12,
+    "exato"
+   ],
+   [
+    138.1,
+    165.5,
+    "exato"
+   ]
+  ],
+  "correcoes": [
+   [
+    "\\bpra\\b",
+    "para"
+   ],
+   [
+    "\\banaflaxia\\b",
+    "anafilaxia"
+   ],
+   [
+    "\\banafl[aá]tico\\b",
+    "anafilático"
+   ],
+   [
+    "\\bAnaflaxia\\b",
+    "Anafilaxia"
+   ],
+   [
+    "\\bhormoniza[cç][aã]o\\b",
+    "harmonização"
+   ],
+   [
+    "\\bé meus sentimentos\\b",
+    "meus sentimentos"
+   ],
+   [
+    "\\bmercado do mundo da\\b",
+    "mundo da"
+   ]
+  ],
+  "fundo_produto": {
+   "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/q_IMG_0481.png",
+   "crop": [
+    0,
+    0,
+    1080,
+    460
+   ]
+  },
+  "tirar_silencios": {
+   "minimo": 0.18,
+   "folga": 0.06,
+   "limiar_db": 50
+  },
+  "cenas": [
+   {
+    "ini": 0.0,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/noticia.png"
+   },
+   {
+    "ini": 6.3,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 16.3,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_tox.mp4",
+    "src": 3,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 19.6,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_pad.mp4",
+    "src": 12,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 22.6,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 25.7,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/ambiente.png"
+   },
+   {
+    "ini": 34.6,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 39.2,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/b/recon.mov",
+    "src": 1.0,
+    "cx": 0.5,
+    "cy": 0.4,
+    "zoom": 1.1
+   },
+   {
+    "ini": 42.0,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/produto.png"
+   },
+   {
+    "ini": 44.2,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/hipotese.png"
+   },
+   {
+    "ini": 48.5,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/b/recon.mov",
+    "src": 5.0,
+    "cx": 0.5,
+    "cy": 0.4,
+    "zoom": 1.1
+   },
+   {
+    "ini": 51.5,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 58.1,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/c1.png"
+   },
+   {
+    "ini": 61.9,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/c2.png"
+   },
+   {
+    "ini": 66.0,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/c3.png"
+   },
+   {
+    "ini": 72.5,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/c4.png"
+   },
+   {
+    "ini": 78.4,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/c5.png"
+   },
+   {
+    "ini": 83.8,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/c6.png"
+   },
+   {
+    "ini": 86.7,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 97.93,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/adrenalina.png"
+   },
+   {
+    "ini": 102.2,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 122.2,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 138.1,
+    "tipo": "broll",
+    "arquivo": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/t28/b/g_tox.mp4",
+    "src": 9.5,
+    "cx": 0.5,
+    "cy": 0.45,
+    "zoom": 1.1
+   },
+   {
+    "ini": 142.3,
+    "tipo": "cheio"
+   },
+   {
+    "ini": 148.7,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/grave.png"
+   },
+   {
+    "ini": 153.8,
+    "tipo": "produto",
+    "imagem": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/botox/p/checklist.png"
+   },
+   {
+    "ini": 160.0,
+    "tipo": "cheio"
+   }
+  ],
+  "limpar_ruido": "/tmp/claude-0/-home-user-FEA/6946a299-c3ce-59b0-b26a-a5b588b86739/scratchpad/teste_skill/models/sh.rnnn",
+  "velocidade": 1.2,
+  "dr_escala": 1.0,
+  "dr_desce": 560,
+  "tirar_estalo": true
+ }
+}
