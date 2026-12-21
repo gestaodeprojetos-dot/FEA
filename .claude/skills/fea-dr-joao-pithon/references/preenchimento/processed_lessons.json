@@ -1,0 +1,2036 @@
+{
+ "skill": "dr-joao-fep",
+ "atualizado_em": "2026-12-14",
+ "fonte": "https://hotmart.com/pt-br/club/formacaoespecialistaempreenchi/products/2567110",
+ "como_usar": "Na próxima atualização, processe apenas aulas cujo id não está nesta lista (aulas novas) e as que estão com descricao_e_materiais = \"pendente\". Se o player passar a ter legenda, reprocesse os vídeos para extrair a transcrição.",
+ "ebooks": [
+  {
+   "produto": 5021699,
+   "titulo": "A Ciência e Arte do Preenchimento Tridimensional das Olheiras",
+   "drive_id": "1W2gI1BCdKl7BT55sMsUSsRj9Zh0xFj8f",
+   "paginas": 74,
+   "status": "lido integralmente",
+   "data": "2026-12-14"
+  },
+  {
+   "produto": 9027126,
+   "titulo": "Intercorrências no Preenchimento com Ácido Hialurônico",
+   "drive_id": "1QrRnHuLOlsWfgx0-IWLnXonOI4BvK8BC",
+   "paginas": 221,
+   "status": "lido integralmente",
+   "data": "2026-12-14"
+  }
+ ],
+ "totais": {
+  "aulas": 200,
+  "lido": 31,
+  "verificada": 32,
+  "pendente": 137
+ },
+ "aulas": [
+  {
+   "id": "EOgWDQ2bO6",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Nossas diretrizes",
+   "duracao": "00:06",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7GQ2Agw4w",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Informações importantes",
+   "duracao": "00:06",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "R4jZDRMR4a",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Formulário de matrícula",
+   "duracao": "00:06",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "kOXrmMApeW",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Quem é João Pithon?",
+   "duracao": "22:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "PeAWJYp1OW",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "O que o preenchimento full face pode te proporcionar",
+   "duracao": "20:44",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "EOgkLmKGO6",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "O método 3TC",
+   "duracao": "18:33",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RO9dJYpM7P",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Precificação",
+   "duracao": "13:00",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OM0VWRn76",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Preencher com a cabeça",
+   "duracao": "25:52",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "x7W9mqAY42",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Fisiologia do envelhecimento e anatomia facial",
+   "duracao": "27:00",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwp2ZmE4m",
+   "modulo": "Módulo 0 - Comece por aqui",
+   "aula": "Como saber se fiquei entre os melhores alunos",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "Z72oJgK0ON",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 24 - Introdução ao diagnóstico e manejo de complicações com preenchedores",
+   "duracao": "09:23",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RONpmBoNeP",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 25 - Complicações agudas: não isquêmicas",
+   "duracao": "12:36",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "R4jZDRaR4a",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 26 - Complicações agudas: isquêmicas",
+   "duracao": "21:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PZmRBm7x",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 27 - Complicações tardias: não isquêmicas",
+   "duracao": "16:14",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V7yGjNXP4J",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 28 - Complicações tardias: isquêmicas",
+   "duracao": "04:54",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "LO03WpwB7G",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 29 - ETIP: etiologia e fisiopatologia",
+   "duracao": "06:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RO9daWo37P",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 30 - Hialuronidase no preenchimento",
+   "duracao": "05:34",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "x7W9dlE542",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Aula 31 - Anafilaxia: como diagnosticar e usar",
+   "duracao": "09:30",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "146WJoKbed",
+   "modulo": "Módulo 2 - Intercorrências e complicações",
+   "aula": "Desafio #2 - Intercorrências",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "y4PVr8BE7x",
+   "modulo": "MasterClass em Preenchimento",
+   "aula": "Aula 01 - Os requisitos necessários de um injetor",
+   "duracao": "01:39:56",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [
+    "masterclass-aula-1.pdf"
+   ],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V73lNkzZO3",
+   "modulo": "MasterClass em Preenchimento",
+   "aula": "Aula 02 - Como escolher o melhor produto para cada região",
+   "duracao": "01:36:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [
+    "masterclass-aula-2.pdf"
+   ],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QWZqvJ4y",
+   "modulo": "MasterClass em Preenchimento",
+   "aula": "Aula 03 - O manejo de intercorrências ao vivo",
+   "duracao": "01:42:19",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Me1ZMkr87Y",
+   "modulo": "MasterClass em Preenchimento",
+   "aula": "Aula 04 - Como fazer full face com menos de 5 ml",
+   "duracao": "01:13:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OM0mYon76",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 1 - Introdução ao preenchimento e processo de industrialização do AH",
+   "duracao": "18:12",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Me1xJ5K34Y",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 2 - Princípios físicos e viscoelástico dos preenchedores",
+   "duracao": "23:14",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "meLzmkoAOn",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 3 - Como escolher o melhor preenchedor",
+   "duracao": "25:39",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bEmPjjOR",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 4 - Descrevendo a linha de preenchedores: Restylane",
+   "duracao": "26:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4K86q9NeX",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 5 - Descrevendo a linha de preenchedores: Belotero e Yvoire",
+   "duracao": "16:21",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "37dlERpX7L",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 6 - Descrevendo a linha de preenchedores: Perfectha e Rennova",
+   "duracao": "20:09",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "64lpX92P4j",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 7 - Descrevendo a linha de preenchedores: Juvederm e Biogelis",
+   "duracao": "20:16",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PKWJBlOx",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 8 - Descrevendo a linha de preenchedores: E.P.T.Q.",
+   "duracao": "04:07",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "0Ovwym2B4j",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 9 - Estudo visual E.P.T.Q. S500",
+   "duracao": "05:50",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48jzpKA7R",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 10 - Estudo visual Yvoire Contour",
+   "duracao": "03:24",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V7y50m6d7J",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 11 - Estudo visual Biogelis Volume",
+   "duracao": "03:45",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BOnjQbEoOR",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 12 - Estudo visual Restylane Lift",
+   "duracao": "03:07",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7GQLprr4w",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 13 - Estudo visual Up Contour",
+   "duracao": "05:06",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "oODRxprweP",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 14 - Estudo visual Juvederm Ultra XC",
+   "duracao": "04:30",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7qoENbn4x",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 15 - Estudo visual Juvederm Voluma x Juverderm Volux",
+   "duracao": "03:55",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QNYr6xOy",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 16 - Estudo visual de preenchedores intermediários",
+   "duracao": "08:45",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OMrKAj146",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 17 - Estudo visual Belotero Intense x Belotero Balance",
+   "duracao": "04:20",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RONr0AXYOP",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 18 - Estudo visual Rennova Ultra Deep x Rennova Lips",
+   "duracao": "06:41",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k45EPm0r4l",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 19 - Estudo visual Restylane Kysse",
+   "duracao": "03:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RO9jApwN4P",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 20 - Estudo visual Rennova Lift",
+   "duracao": "01:44",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "gOpwq2QX7J",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 21 - Estudo visual E.P.T.Q. S300",
+   "duracao": "02:35",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QNYrPxOy",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 22 - Revisão com nota dos preenchedores e aplicação de hialuronidase",
+   "duracao": "18:47",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "E4zdnmEj7l",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula 23 - Analisando reação dos preenchedores com hialuronidase",
+   "duracao": "02:06",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Z72EbmpqeN",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Aula Extra - Como preparar a hialuronidase",
+   "duracao": "05:49",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BeZEm1Mb4w",
+   "modulo": "Módulo 1 - Reologia dos preenchedores",
+   "aula": "Desafio #1 - Reologia",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "EOgkBKvqO6",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 32 - Introdução ao módulo",
+   "duracao": "19:26",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4K8mYo5eX",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 33 - Bloqueios anestésicos - Parte 1",
+   "duracao": "07:20",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "E4zgXjPwel",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 34 - Bloqueios anestésicos - Parte 2 (demonstração)",
+   "duracao": "07:52",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QNQP9nOy",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 35 - Bloqueios anestésicos - Parte 3 (prática)",
+   "duracao": "18:40",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwp9Y824m",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 36 - Biorevitalização",
+   "duracao": "36:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "gOpp5RvVOJ",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 37 - Introdução ao Hydra Lips",
+   "duracao": "04:54",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "m7Y6yZ3KO6",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 38 - Preparo Hydra Lips + caso clínico CC - Parte 1",
+   "duracao": "05:17",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "verificada - sem descrição/materiais visíveis",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "E4zgbGK1el",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 39 - Preparo Hydra Lips + caso clínico CC - Parte 2",
+   "duracao": "14:29",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k45dKDXQOl",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 40 - Caso clínico Hydra Lips RC",
+   "duracao": "02:24",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "94J8Vlrd7g",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 41 - Caso clínico Hydra Lips VC",
+   "duracao": "19:31",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48dAVrX4R",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 42 - Caso clínico Hydra Lips AF",
+   "duracao": "06:05",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QxLkQqey",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 43 - Caso clínico Hydra Lips NC",
+   "duracao": "07:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "146WvnGmed",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 44 - O que é e de onde veio o Line Lifting",
+   "duracao": "16:31",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48dqkGv4R",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 45 - Caso clínico de Line Lifting",
+   "duracao": "19:13",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "gOpwLvDV7J",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Aula 46 - Supraorbitário e Line Lifting",
+   "duracao": "13:04",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "LO03J6K17G",
+   "modulo": "Módulo 3 - Procedimento de treinamento: AHNR",
+   "aula": "Desafio #3 - Treinamento AHNR (em breve)",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "V7yGLyQk4J",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 47 - Preparo da mesa",
+   "duracao": "04:36",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BeZE6PjW4w",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 48 - Técnicas para avaliação - Parte 1",
+   "duracao": "12:02",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "97Bj5G5P7p",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 49 - Técnicas para avaliação - Parte 2",
+   "duracao": "08:48",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "YOmjM50A4d",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 50 - Como fazer os pertuitos",
+   "duracao": "09:17",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48jryz07R",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 51 - Como manusear a cânula",
+   "duracao": "16:09",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QxAbD2ey",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 52 - Raciocínio clínico para o preenchimento de sulco nasolabial",
+   "duracao": "09:51",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Z72oY2g0ON",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 53 - Caso clínico para o preenchimento de sulco nasolabial",
+   "duracao": "10:08",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PZ0LRm7x",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 54 - Raciocínio clínico para o preenchimento de malar e olheira",
+   "duracao": "09:17",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PZ0Lwm7x",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 55 - Raciocínio clínico para o preenchimento de abertura zigomática",
+   "duracao": "07:37",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "0Ov8MnAoej",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 56 - Caso clínico para o preenchimento de arco zigomático, malar e olheira",
+   "duracao": "18:35",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48dADBX4R",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 57 - Raciocínio clínico para o preenchimento de mandíbula",
+   "duracao": "04:58",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Me1xyw0p4Y",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 58 - Raciocínio clínico para o preenchimento de mento",
+   "duracao": "10:49",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Z72o6YAJON",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 59 - Raciocínio clínico para o preenchimento de pré jowl",
+   "duracao": "01:38",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V7yGLwWD4J",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 60 - Raciocínio clínico para o preenchimento de sulco labiomentoniano",
+   "duracao": "10:16",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "LO03PWzY7G",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 61 - Caso clínico para o preenchimento de mento, pré jowl e sulco labiomentoniano",
+   "duracao": "07:33",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "z7r5VK8mej",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 62 - Raciocínio clínico para o preenchimento labial",
+   "duracao": "04:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "YOmwvP3Bed",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 63 - Exame físico para o preenchimento labial",
+   "duracao": "06:14",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "meLz5ldYOn",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 64 - Importância da anatomia no preenchimento labial",
+   "duracao": "09:53",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BeZE8zvp4w",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 65 - Tipos de lábios e a sutil arte do preenchimento",
+   "duracao": "07:24",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V73W2X9D73",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 66 - Anatomia vascular dos lábios",
+   "duracao": "12:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bEgoDPOR",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 67 - Anatomia nervosa para bloqueios anestésicos",
+   "duracao": "14:04",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BOnpQoZzeR",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 68 - 7 técnicas procedimentais com cânulas",
+   "duracao": "11:34",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "YOmwDogBed",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 69 - 8 técnicas procedimentais com agulhas",
+   "duracao": "22:11",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwp5xzA4m",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 70 - Quando indicar e contra-indicar um preenchimento labial",
+   "duracao": "13:20",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "64lpvoZE4j",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 71 - Dissertando sobre as técnicas de preenchimento labial",
+   "duracao": "14:55",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "a4RlbnEK7n",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 72 - Caso clínico para preenchimento labial NS",
+   "duracao": "10:39",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48d5KqD4R",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 73 - Caso clínico para preenchimento labial VS",
+   "duracao": "16:51",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "o4Ebv2Ymez",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 74 - Raciocínio clínico para rinomodelação",
+   "duracao": "22:04",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QxLAMqey",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 75 - Planejamento para rinomodelação",
+   "duracao": "16:15",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Me1xywLw4Y",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 76 - Caso clínico para rinomodelação NS",
+   "duracao": "04:35",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "kOXrPGNaeW",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 77 - Caso clínico para rinomodelação TB",
+   "duracao": "04:16",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4K8x668eX",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 78 - Raciocínio clínico para o preenchimento de têmporas",
+   "duracao": "05:02",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwpE99A4m",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 79 - Caso clínico para o preenchimento de têmporas",
+   "duracao": "05:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwpE9d14m",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 80 - Raciocínio clínico para o preenchimento do terço superior",
+   "duracao": "04:10",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "R4jYxPKaOa",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 81 - Intraoral NB - Parte 1",
+   "duracao": "10:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RO9joGQ34P",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 82 - Olheiras e abertura zigomática NB - Parte 2",
+   "duracao": "26:20",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "x7WkEvJ572",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 83 - Sulco nasolabial NB - Parte 3",
+   "duracao": "09:05",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V7y56MpM7J",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 84 - Labiomentoniano, pré jowl e mento NB - Parte 4",
+   "duracao": "13:45",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "37dyvbJdOL",
+   "modulo": "Módulo 4 - Técnicas e raciocínio clínico para um preenchimento full face",
+   "aula": "Aula 85 - Lábios e rinomodelação NB - Parte 5",
+   "duracao": "28:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4KPrbz0eX",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 86 - Intraoral VC - Parte 1",
+   "duracao": "09:28",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QNQDlxOy",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 87 - Têmporas VC - Parte 2",
+   "duracao": "10:24",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4KPrY0NeX",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 88 - Olheiras VC - Parte 3",
+   "duracao": "17:42",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "3ea5yEKqeg",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 89 - Lábios + botox VC - Parte 4",
+   "duracao": "15:29",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4by61zAOR",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 90 - Caso clínico full face MS com 2 ml",
+   "duracao": "22:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "R4jYxPV2Oa",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 91 - Caso clínico full face PC com 3 ml",
+   "duracao": "24:24",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "oODRr3lxeP",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 92 - Caso clínico full face RN com 3 ml + fios de pdo",
+   "duracao": "18:02",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwpEkA14m",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 93 - Caso clínico full face MH - Parte 1",
+   "duracao": "03:17",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "K4kZpGkJOY",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 94 - Caso clínico full face MH - Parte 2",
+   "duracao": "22:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "14o9DGbZ7p",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 95 - Caso clínico full face MH - Parte 3",
+   "duracao": "02:54",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwpEkm24m",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 96 - Caso clínico full face MR - Parte 1",
+   "duracao": "11:01",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "64lpBG1X4j",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 97 - Caso clínico full face MR - Parte 2",
+   "duracao": "22:54",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "meLz8rQjOn",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 98 - Caso clínico full face AC",
+   "duracao": "10:43",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RO9dnErK7P",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 99 - Caso clínico full face HC - Parte 1",
+   "duracao": "04:57",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "37dlwqQ67L",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 100 - Caso clínico full face HC - Parte 2",
+   "duracao": "19:35",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "94J8Vvqo7g",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 101 - Caso clínico full face YC - Parte 1",
+   "duracao": "05:16",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "0Ov8MLDNej",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 102 - Caso clínico full face YC - Parte 2",
+   "duracao": "01:22",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "0Ov8MNaBej",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 103 - Caso clínico full face BC",
+   "duracao": "20:28",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "oOD0BZKvOP",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 104 - Caso clínico full face FC - Parte 1",
+   "duracao": "15:58",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bE9qbdOR",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 105 - Caso clínico full face FC - Parte 2",
+   "duracao": "27:58",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "z7r5p1PEej",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 106 - Caso clínico full face IC - Parte 1",
+   "duracao": "09:45",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "3eaG3NxqOg",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 107 - Caso clínico full face IC - Parte 2",
+   "duracao": "09:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RONpDRrYeP",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 108 - Reavaliação paciente JC com depoimento",
+   "duracao": "06:31",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "oOD0xlDxOP",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 109 - Relato paciente LC - A experiência da paciente após procedimento",
+   "duracao": "13:10",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RO9dgo5N7P",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 110 - Relato paciente YM",
+   "duracao": "01:08",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BOnpGqKpeR",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 111 - Caso clínico full face MZ - Parte 1",
+   "duracao": "03:12",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "m7Y6bNaZO6",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 112 - Caso clínico full face MZ - Parte 2",
+   "duracao": "14:23",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OMDqEJ976",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico full face com 2,5 ml",
+   "duracao": "42:24",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PlG2o14x",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico full face masculino com preenchimento de lábios e têmporas",
+   "duracao": "42:48",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bln8Vk7R",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Preenchimento labial VL",
+   "duracao": "10:28",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "ROxp0dKpOD",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico de hialuronidase nas olheiras",
+   "duracao": "17:04",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "14oKkAv94p",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Retorno após hialuronidase + preenchedores",
+   "duracao": "56:11",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4Kv3Kw8OX",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico de manutenção do full face",
+   "duracao": "11:22",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "3eaMadkqeg",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico do ⅓ médio em paciente masculino",
+   "duracao": "17:29",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7GaDVLV4w",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico full face com 7 ml",
+   "duracao": "30:22",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "m7Yvyg6WO6",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico full face com 4 ml em mulher madura",
+   "duracao": "34:19",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "37dGwPxZeL",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico full face em homem maduro",
+   "duracao": "19:38",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bl9LmP7R",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico full face com 3 ml em mulher madura",
+   "duracao": "14:10",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "oODXD5D6OP",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico de manutenção e refinamento dos preenchedores",
+   "duracao": "38:41",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48v9ldX7R",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula Extra - Caso clínico de preenchimento labial e rinomodelação em paciente feminino",
+   "duracao": "25:53",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "ROxddGYxOD",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 176 - Preenchimento labial - paciente com PMMA",
+   "duracao": "06:02",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48llqn34R",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 177 - Yvoire Contours: Preenchimento para Realçar o Olhar",
+   "duracao": "04:42",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7qYYADm7x",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 178 - Neauvia Stimulate: Preenchimento e Bioestimulação do Labiomentoniano",
+   "duracao": "04:10",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OMkk9Eye6",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 179 - Neauvia Intense: Técnica Tridimensional para Definição do Ângulo Mandibular",
+   "duracao": "03:35",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "o4EWW6QY7z",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 180 - Finahfil Infuse: Preenchimento Labial em Paciente com Histórico de PMMA",
+   "duracao": "05:02",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "97BWWXGLOp",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 181 - Planejamento de Preenchimento Full Face com Rinomodelação utilizando SingDerm: Estratégia e Conduta",
+   "duracao": "10:30",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "0OvPPYJ5ej",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 182 - Técnica Mista de Preenchimento de Mento e Como Realizar o Pertuito do Lábio Inferior",
+   "duracao": "02:13",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "a4RKK3X3en",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 183 - Yvoire Contours nas Olheiras e Preenchimento do Arco Zigomático com Técnica Tridimensional",
+   "duracao": "04:04",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "oOD55yLb4P",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 184 - Reavaliação Pós-Procedimentos: Análise dos Resultados",
+   "duracao": "04:02",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "3ea221wn7g",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 185 - Técnica de Preenchimento de Têmporas com Mais Conforto e Segurança: Uso da Hidrosecção",
+   "duracao": "10:51",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QyydbJ7y",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 186 - Preenchimento Full Face: Aplicação com Neuramis Deep, Yvoire Contour, Neauvia Stimulate e Neauvia Intense",
+   "duracao": "02:07",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V4VyyvNEO2",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 187 - Planejamento do Preenchimento de Olheiras: Técnica Tridimensional de Alto Nível + Execução",
+   "duracao": "01:37",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "ROxddGYKOD",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 188 - Preenchimento de Sulco Nasolabial e Sulco Labiomentoniano: Técnica de Aplicação e Estruturação Labiomentoniano com Preenchedor SingDerm",
+   "duracao": "01:27",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48llqdw4R",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 189 - Avaliação e Aplicação de Preenchimento em paciente masculino: Técnica de Aplicação com Yvoire Contours",
+   "duracao": "01:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7qYYAw07x",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 190 - Biogelis Global no Lábio e Região Perioral + Biogelis Volume na Estruturação Labiomentoniana: Planejamento e Técnica de Aplicação",
+   "duracao": "01:17",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OMkk90Le6",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 191 - Técnica Anestésica para Preenchimento Labial e Regiões Periorais",
+   "duracao": "05:46",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "o4EWW6bd7z",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 192 - Preenchimento Full Face com a Linha Restylane em Pele Madura com Técnica de Aplicação",
+   "duracao": "02:03",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Me1ooRxNOY",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 193 - Preenchimento Full Face: Manutenção, Indicações e Técnicas com a Linha Revanesse",
+   "duracao": "02:26",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "meLyynzz7n",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 194 - Técnica de Pertuito para os Lábios e Planejamento Estratégico do Preenchimento Labial",
+   "duracao": "12:09",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bXXLEy7R",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 195 - Reavaliação do Preenchimento Full Face: Análise, Ajustes e Estratégias de Manutenção",
+   "duracao": "03:47",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BeZ22QERew",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 196 - LaFullen na Prática: Caso Clínico e Modo de Preparo",
+   "duracao": "06:42",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "RONyyWpd7P",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 196 - Preenchimento Full Face: Estratégias com Skinbooster, Restylane Gel, Restylane Lyft e Defyne",
+   "duracao": "02:44",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Z72ddDo54N",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 197 - Preenchimento Labial com Cânula: Técnica de Aplicação utilizando Neuramis Deep",
+   "duracao": "05:04",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "R4jAAyZpOa",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 197 - Caso Clínico de Preenchimento: Refinamento da Pré-Maxila e Correção de Assimetria com Abordagem dos Ligamentos Retentores da Órbita e Zigomático-Cutâneo",
+   "duracao": "03:54",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "kOXyyDro4W",
+   "modulo": "Módulo 5 - Casos clínicos de preenchimento full face",
+   "aula": "Aula 198 - Preenchimento Full Face 4ml: Estratégias de Aplicação com Restylane Lyft, Defyne e Restylane Shaype",
+   "duracao": "01:59",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "37dlA25Z7L",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 113 - Introdução ao módulo",
+   "duracao": "10:26",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V4VPYPPr72",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 114 - Ciência é o único caminho",
+   "duracao": "15:56",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "meLz3zzlOn",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 115 - Técnicas de injeção com agulhas e cânulas",
+   "duracao": "22:07",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PZ0ZZx7x",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 116 - Como eu trabalho a naturalidade nos meus pacientes",
+   "duracao": "11:55",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BOnpyppgeR",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 117 - Encantamento",
+   "duracao": "25:45",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "97BjLjjJ7p",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 118 - Raciocínio clínico para um tratamento individualizado",
+   "duracao": "23:30",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OM0g0rr76",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 119 - Revisão de anatomia full face",
+   "duracao": "21:03",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "Me1xwxEj4Y",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 120 - Como escolher o material e dispositivo para cada região",
+   "duracao": "07:51",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4PZ0ZKx7x",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 121 - Como mesclar as técnicas",
+   "duracao": "12:32",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k45dBdEqOl",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula 122 - Como criar a sua própria técnica de preenchimento",
+   "duracao": "24:52",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "PeAW1WGVOW",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula Extra - Caso clínico de preenchimento full face MO - Parte 1",
+   "duracao": "00:57",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "kOXkXWXW7W",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula Extra - Caso clínico de preenchimento full face MO - Parte 2",
+   "duracao": "22:57",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4KPE1EbeX",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula Extra - Caso clínico de preenchimento full face MO - Parte 3",
+   "duracao": "07:12",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "m7Y6VQw6O6",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula Extra - Caso clínico de preenchimento full face RA",
+   "duracao": "05:43",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "k7QxYJ8rey",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula Extra - Caso clínico de preenchimento full face JA",
+   "duracao": "16:12",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OM0Kda976",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Aula Extra - Caso clínico de preenchimento full face CW",
+   "duracao": "20:18",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "gOpp5pwVOJ",
+   "modulo": "Módulo 6 - Crie sua própria técnica",
+   "aula": "Desafio #9 - Envio de caso",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "y4bEqEk8OR",
+   "modulo": "Bônus",
+   "aula": "Bônus #1 - Acervo de fornecedores",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "146WvWQyed",
+   "modulo": "Bônus",
+   "aula": "Bônus #2 - Acervo de templates de planilhas empresariais",
+   "duracao": null,
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "lido",
+   "materiais": [],
+   "transcricao": "não se aplica"
+  },
+  {
+   "id": "BeZE6A2R4w",
+   "modulo": "Bônus",
+   "aula": "Bônus #3 - Documentação fotográfica",
+   "duracao": "03:57",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "kOXkaKWp7W",
+   "modulo": "Bônus - Mini Curso Viver de Consultório",
+   "aula": "Aula 1 - Como começar na medicina estética",
+   "duracao": "24:41",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOwr5JLy7m",
+   "modulo": "Bônus - Mini Curso Viver de Consultório",
+   "aula": "Aula 2 - Captação de pacientes",
+   "duracao": "10:35",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "BeZn8Wrpew",
+   "modulo": "Bônus - Mini Curso Viver de Consultório",
+   "aula": "Aula 3 - Instagram",
+   "duracao": "10:12",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bygW9POR",
+   "modulo": "Bônus - Mini Curso Viver de Consultório",
+   "aula": "Aula 4 - Experiência do cliente",
+   "duracao": "07:38",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "gOpwqnon7J",
+   "modulo": "Bônus - Mini Curso Viver de Consultório",
+   "aula": "Aula 5 - Anamnese",
+   "duracao": "16:20",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "r48jz1537R",
+   "modulo": "Bônus - Mini Curso Viver de Consultório",
+   "aula": "Aula 6 - Financeiro",
+   "duracao": "08:38",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "2OMDL3yx76",
+   "modulo": "Bônus - Pithon Napoli Experience",
+   "aula": "Sulco nasolabial - Revisão da literatura e descrição da técnica do Dr. João Pithon por Dra. Isabella Holsapfel",
+   "duracao": "19:37",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "NOw0qvKE4m",
+   "modulo": "Bônus - Pithon Napoli Experience",
+   "aula": "Rinomodelação - Revisão da literatura e descrição da técnica do Dr. João Pithon por Dra. Mariana Moretti",
+   "duracao": "27:57",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "b4KvZ5a0OX",
+   "modulo": "Bônus - Pithon Napoli Experience",
+   "aula": "Olheiras - Revisão da literatura e descrição da técnica do Dr. João Pithon por Dra. Gabriela Matos",
+   "duracao": "19:50",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "M7q6ZmEmOx",
+   "modulo": "Bônus - Pithon Napoli Experience",
+   "aula": "1/3 inferior da face - Revisão da literatura e descrição da técnica do Dr. João Pithon por Dra. Laís Leme",
+   "duracao": "19:27",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "y4bln8ny7R",
+   "modulo": "Bônus - Pithon Napoli Experience",
+   "aula": "Aula Exclusiva - Preenchimento Full Face guiado por ultrassom Ao Vivo",
+   "duracao": "54:03",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  },
+  {
+   "id": "V4VGdgyre2",
+   "modulo": "Bônus - Como Lotar sua agenda com o Instagram",
+   "aula": "Aula 1",
+   "duracao": "01:38:46",
+   "estrutura_mapeada": "2026-12-14",
+   "descricao_e_materiais": "pendente",
+   "materiais": [],
+   "transcricao": "indisponível (player sem legenda/transcrição)"
+  }
+ ]
+}

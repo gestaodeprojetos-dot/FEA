@@ -148,7 +148,6 @@ Profissional médico-científico, com peso de autoridade clínica. Didático mas
 4. Nunca minimizar risco de procedimento ("é fácil", "qualquer um faz").
 5. Nunca direcionar conteúdo técnico-cirúrgico para leigo (risco de auto-aplicação).
 6. Nunca usar mídia de cadáver fresco em conteúdo público sem disclaimer (público técnico fechado é permitido).
-7. **Nunca gerar imagens via IA generativa** (Imagen, NanoBanana, Midjourney, DALL-E) em entregável final. Imagem médica ou clínica exige controle editorial humano: propor designer da equipe (Gabriela Costa ou André Vivas) ou ferramentas vetoriais com curadoria humana. IA pode gerar mockup interno de planejamento, nunca output final.
 
 ## Identidade visual (base FEP Experience)
 
@@ -314,12 +313,13 @@ Referência de formato, não de conteúdo. Pedir os arquivos reais se for contin
 - Apresentação executiva enxuta (só fatos auditados) para reunião com o time de automação.
 - Tradução e adaptação de campanha para mercado internacional (LATAM, espanhol) quando aplicável.
 - **Tradução de vídeo (depoimento, aula)** (09/10/2026): idioma padrão é **espanhol** (não perguntar) e "traduzir" significa **dublar, sem legenda**. Usar o HeyGen (`create_video_translation`, idioma "Spanish", modo `precision`, `speakerNum` quando houver mais de uma voz), que clona a voz original e sincroniza a boca. Subir o vídeo pronto direto na pasta do Drive indicada, com o nome no padrão da pasta: `Nome original FEP-Spanish.mp4`. Pasta de depoimentos em espanhol: `1VUUHV9QHAe9XMHJc8QTjnS2JCHbP51wN`. O MP4 do HeyGen vem com faixa de legenda embutida: remover antes de subir (`ffmpeg -i in.mp4 -map 0:v -map 0:a -c copy -sn out.mp4`). Legenda gravada só se a Keila pedir legenda.
+- **Vídeo gerado no Higgsfield: rascunho sempre primeiro** (Keila, 21/12/2026). Toda geração de vídeo no Higgsfield começa por um rascunho barato: modo `draft` (480p) quando o modelo oferece, senão a menor resolução e a menor duração aceitas pelo modelo. Antes de gerar, mostrar a estimativa de créditos (`estimate_video_cost`). Mostrar o rascunho à Keila e só gerar a versão em qualidade final depois da aprovação dela, de preferência finalizando o próprio rascunho aprovado (por exemplo `draft_job_id` com `resolution: "1080p"` no Seedance) em vez de gerar do zero. Vale para cada cena: nunca pular direto para a qualidade alta, nem quando o pedido parecer simples.
 
 ## Antes de produzir qualquer peça FEA
 
 1. Confirmar qual produto, qual fase do funil e qual público-alvo, nunca assumir.
 2. Aplicar tom médico-científico, nunca popular ou comercial agressivo.
-3. Verificar a peça contra os 7 itens da linha vermelha.
+3. Verificar a peça contra os 6 itens da linha vermelha.
 4. Se houver dúvida se o pedido é FEA ou outro projeto, perguntar antes de assumir tom e identidade visual.
 
 ---
