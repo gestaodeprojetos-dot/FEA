@@ -934,3 +934,4 @@
 - 22/12 13h59 · GERAL-2310 capa do grupo do Desafio (ajuste do Leo) aguardando ok da Gabi; aprovada vai para o Doc para captação da Automação.
 - 22/12 14h08 · GERAL-2311 (Grazi: página do Combo FEB+FEBio, rascunho 2296 sem ok) e 2312 (resposta à Carol no Sucesso do Cliente: Íris não atua no Zoom do CS, só lives de lançamento; substitui 2293) aguardando ok da Keila.
 - 22/12 14h10 · Íris removida do grupo Sucesso do Cliente (confirmado no info_grupo). 2312 enviada à Carol no privado (GERAL-2313). 2314 (privado da Grazi: página do Combo + desculpa pela demora; substitui 2296) aguardando ok.
+- 22/12 14h35 · 2314 enviada à Grazi no privado. GERAL-2315: Íris fora de 3 grupos do CS (Sucesso do Cliente hoje após 12h30; Suporte Médico após 16/12; Depoimentos após 21/12). Remoção não mostra autor.
