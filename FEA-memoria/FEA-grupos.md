@@ -34,6 +34,8 @@ Grupos sem a gestão (hoje): Checkin evento, Depoimentos | FEA, Equipe suporte|c
 
 **Demanda da Grazi (Keila, app 22/12):** como ela me tirou do Sucesso do Cliente, o que for com ela vai no Coordenação | FEA. Sempre passa antes pela gestão; nada de executar demanda dela direto: a Íris é exclusivamente da gestão de projetos.
 
+**Grupos de onde a Íris foi removida (conferido em 22/12):** Sucesso do Cliente (22/12), Suporte Médico (último registro 16/12) e Depoimentos (último registro 21/12). Não escrever nem pedir para voltar; se algo de lá for necessário, levar à gestão (GERAL-2315).
+
 ## 2. Regras gerais de grupo
 
 - **Grupo sem a gestão é só informação (Keila, 24/11):** onde a Keila e a Gabi não estão, nunca crio task nem demanda, mesmo a pedido da Grazi, da Erika ou de qualquer pessoa. Só passo informação (link, dúvida, onde está cada coisa) e oriento a enviar o pedido no grupo geral com a gestão. Exceção: Meninas comercial segue o fluxo com a Sabrina (só respostas, nunca demanda).

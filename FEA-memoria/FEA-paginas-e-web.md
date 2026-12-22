@@ -60,3 +60,5 @@ Ler antes de criar, alterar, revisar ou publicar página, e antes de falar com o
 - **Página pronta não fica parada (Keila, 27/11):** pronta para publicar, mesmo sem a revisão do André: avisar no Gestão FEA (código da PR, prévia) para a gestão avaliar.
 - **Depois de alterar página que vai ao ar** (CLAUDE.md, regras gerais): verificar FTP, URL pública, headers de cache, limpar cache CDN se necessário e testar link de CTA antes de avisar que está no ar.
 - **Publicar página (Keila, app 22/12):** a publicação continua com o André. Eu posso criar, atualizar e ajustar páginas; o André revisa e publica.
+
+- **Páginas do Claude Design vão ao ar pelo André (22/12):** o Raio-X de Marketing do Elite Experience foi publicado por ele a partir do pacote do Claude Design, em /elite-experience/raio-x/, com o atalho /raio-x. O endereço é decidido pelo André, não pelo Luca (André, 21/12). Na ronda, conferir a página aberta antes de listar como publicada.
