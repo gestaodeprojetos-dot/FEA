@@ -11,6 +11,9 @@ O filtro de voz (VAD) pula silêncio e evita que o modelo "invente" fala
 import json
 import os
 import sys
+import wave
+
+import numpy as np
 
 from faster_whisper import WhisperModel
 
@@ -24,7 +27,10 @@ os.makedirs(saida, exist_ok=True)
 modelo = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8",
                       download_root=os.environ.get("FEA_MODELOS", "models"), cpu_threads=os.cpu_count())
 for wav in sys.argv[2:]:
-    segs, _ = modelo.transcribe(wav, language="pt", word_timestamps=True, initial_prompt=PROMPT,
+    # lê o WAV direto (16 kHz mono): evita depender da versão do PyAV para decodificar
+    with wave.open(wav) as w:
+        audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    segs, _ = modelo.transcribe(audio, language="pt", word_timestamps=True, initial_prompt=PROMPT,
                                 vad_filter=True, condition_on_previous_text=False)
     out = [{"start": s.start, "end": s.end, "text": s.text,
             "words": [{"s": x.start, "e": x.end, "w": x.word} for x in s.words]} for s in segs]
