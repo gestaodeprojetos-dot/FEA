@@ -930,3 +930,4 @@
 - 22/12 11h57 · 2300 enviada (versão da Keila) no Sucesso do Cliente, GERAL-2301. 2298/2299 encerradas. Aguardando resposta da Grazi sobre o impedimento de acesso ao Zoom.
 - 22/12 12h03 · 2302 (resposta à Grazi: ampliar processos exige mapeamento do CS/Suporte e mentoria, diferente de demanda avulsa) aguardando ok da Keila.
 - 22/12 12h25 · 2302 enviada (versão da Keila) no Sucesso do Cliente, GERAL-2303. Encerrada.
+- 22/12 13h33 · GERAL-2306 extratos C6 entregues à Gabi; perguntado se 'aquelas informações' era outro recorte. Aguardando retorno.
