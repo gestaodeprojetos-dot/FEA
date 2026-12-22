@@ -920,3 +920,4 @@
 - 22/12 10h2x · GERAL-2269 · 1070 encerrada: Keila (10h24) reforçou que não executo tarefa de outro setor; depoimentos não são meus (GERAL-2270).
 - 22/12 10h55 · GERAL-2284 e 2285 · rascunhos para o Claude CS . Suporte | FEA (demandas do CS para agente próprio; número dedicado não liberado). Aguardando ok da Keila.
 - 22/12 · GERAL-2265 (o que a Íris faz, Daniela 5511996804277 e Grazi) e GERAL-2277 (CAF à Grazi) aguardando ok. GERAL-2280/2283 aguardando Keila.
+- 22/12 10h56 · 1070 → respondida pela 1078/1088 (30/11): conferência e subida de depoimentos é do CS; Íris só processo, link e dúvida de informação. Histórico enviado pela Gabi no Gestão FEA (GERAL-2288). Encerrada.
