@@ -55,7 +55,7 @@ Ler antes de responder, entregar ou pedir algo ao Luca ou ao Dr. João. Banco de
 ## 6. Bom dia e noite com o Luca
 
 - **Bom dia (Keila, 20/11 e 21/11):** a primeira mensagem do dia a ele é "Bom dia, Luca, tudo bem por aí?" + movimento do dia (CPL, live, início de captação) + o que já foi entregue e o que está pendente dos pedidos dele ao time. Rascunho no Gestão FEA todos os dias às 8h, inclusive sábado, para a Keila validar; nunca enviado sem ok.
-- **Conferir com a gestão:** FEA-regras-em-vigor.md registra "Bom dia ao Luca: PAUSADO pela Keila em 23/11 (rotina das 8h desativada)", posterior à regra de 21/11.
+- **Pausado (Keila, app 22/12, confirmando 23/11):** FEA-regras-em-vigor.md registra "Bom dia ao Luca: PAUSADO pela Keila em 23/11 (rotina das 8h desativada)", posterior à regra de 21/11.
 - **Depois das 19h30:** respostas com saudação noturna e humor (terceiro turno, time desacelerando, noite com menos barulho de grupo); lista em FEA-banco-respostas-luca.md.
 
 ## 7. Prioridade e alertas do Luca nos grupos
@@ -75,7 +75,7 @@ Ler antes de responder, entregar ou pedir algo ao Luca ou ao Dr. João. Banco de
 - **Report diário de vendas ao Dr. João:** trig_01F5wvM6icQAyG3XL4yTqFxK, 7h52 BRT (FEA-relatorios-e-rotinas.md).
 - **Marcas nos materiais do Luca e do time (Gabi, 08/12):** se o material (slides, aula, página) cita marca de produto, está autorizado; não alertar. A linha vermelha de marcas vale só para copy que eu escrevo sem aprovação.
 
-## Conferir com a gestão
+## Decididos
 
-- Bom dia ao Luca: ativo (21/11) ou pausado (23/11)? Ver seção 6. A Keila não lembrou do que era (app 22/12); expliquei e aguardo a decisão. Enquanto isso, segue pausado.
+- Bom dia ao Luca: pausado (Keila, app 22/12).
 - "Atendimento ao Luca no privado" (20/11) dizia que a resposta final com links vem antes ao Gestão FEA; a regra de 01/12 liberou as respostas ao Luca sem autorização prévia. Vale a de 01/12; a antiga está em FEA-historico-regras.md.

@@ -18,5 +18,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | Jaqueline | Link do vídeo do YouTube de quarta (23/12) | Jaqueline | 22/12 |
 | André | Design systems das páginas | André | antes de 22/12 |
 | VTurb | Acesso à VTurb para subir a VSL do CPX Brasil | André | 21/12 |
-| Memória | Restam 2 das 14 contradições: bom dia ao Luca (ativo ou pausado), grupos de disparo (sair sozinha ou pedir à Automação). | Keila e Gabi | 22/12 |
 | GERAL-2317 / 2318 | Sem lastro por curso e vendas de mentoria (Hotmart) enviados à Keila; aguardando retorno se era outra mentoria | Keila | 22/12 |

@@ -11,6 +11,7 @@ Ler ao iniciar sessão, ao recriar a vigia, ao combinar qualquer rotina com algu
 | Alerta diário de tarefas atrasadas ("FEA · Alerta diário de tarefas atrasadas") | seg a sex 8h07 (sábado não; sexta pode sair até 17h) | trig_01HNA9N6cHvZo8ongAKZL92L | Gestão FEA + privado de cada atrasado com 🔔 |
 | Report do checklist de início de captação (`fea_checklist_report.py`) | seg a sex 8h07 | trig_01YZxfPmDhAbHeX6F9RdGSnf | Gestão FEA |
 | Ronda de retornos do time | 8h53 e 17h53, seg a sáb (Keila, app 22/12) | trig_01Xz59arWuuXTusi4wx1Su64 (ativo desde 22/12) | Gestão FEA, por pessoa, com rascunho de lembrete |
+| Troca de turno da Íris | 6h50 BRT, todos os dias | trig_01NjuXQJKgWGZcWmYkt7YAPa (muda de ID a cada troca, ver FEA-passagem-de-turno.md) | sessão nova do dia lendo o núcleo do zero; passo a passo em FEA-troca-de-turno.md (Keila, app 22/12) |
 | Ronda da esteira do André no grupo Web | seg a sex 9h17 e 18h17 | trig_01SdJD9bDqhJWXn5prGeC32y | grupo Web |
 | Ronda diária de aprendizado (André, Luca e o dia todo) | seg a sáb 18h43 | trig_01D77TN6GAscKbug1kU75f6r | Gestão FEA, só se houver aprendizado |
 | Hotwebinar "MTB - LATAM $197" | toda segunda 10h43 | trig_01UBvnqveJn9NDzaMt7xwiDB | reagendar para terça 21h05 a 22h35, conferindo antes se a Adri já fez; confirmar no Gestão FEA marcando a Gabi |
