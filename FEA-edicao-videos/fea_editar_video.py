@@ -870,14 +870,16 @@ def renderizar(cfg, v, previa=False):
     zooms = v.get("zoom", [])
     # HDR do iPhone (HLG/PQ, 10 bits): converter para SDR BT.709 com tonemap (Keila, 21/12/2026:
     # "o vídeo está com a tonalidade muito diferente"). Detecta pela tag do arquivo ou por "hdr": true
+    # Arquivo marcado como SDR (bt709) nunca recebe tonemap, mesmo com "hdr": true no projeto:
+    # aplicar a curva HLG em vídeo SDR deixa a pele avermelhada e saturada (caso 6mL, 22/12/2026)
+    try:
+        trc = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                              "stream=color_transfer", "-of", "csv=p=0", v["entrada"]],
+                             capture_output=True, text=True).stdout.strip()
+    except Exception:
+        trc = ""
     hdr = v.get("hdr")
-    if hdr is None:
-        try:
-            trc = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
-                                  "stream=color_transfer", "-of", "csv=p=0", v["entrada"]],
-                                 capture_output=True, text=True).stdout.strip()
-        except Exception:
-            trc = ""
+    if hdr is None or trc == "bt709":
         hdr = trc in ("arib-std-b67", "smpte2084")
     tm = (",zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=203,format=gbrpf32le,"
           "zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p") if hdr else ""

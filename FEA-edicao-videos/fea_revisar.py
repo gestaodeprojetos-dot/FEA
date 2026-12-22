@@ -205,7 +205,8 @@ def revisar(cfg, v, folhas=None):
     db, lim, ps = fe.perfil_voz(ff, mp4)
     for s, e, t in legendas:
         for rx, nome_certo, motivo in PRODUTOS_CONHECIDOS:
-            if re.search(rx, t):
+            # grafia já correta (ex.: "Yvoire Contour", "Revanesse" no fim da linha) não é erro
+            if any(m.group(0) != nome_certo for m in re.finditer(rx, t)):
                 erros.append(f"[{s:5.1f}s] \"{t}\": {motivo} (nome de produto errado na legenda)")
         for rx, motivo in PROIBIDO_LEGENDA:
             if re.search(rx, t):
