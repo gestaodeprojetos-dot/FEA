@@ -94,7 +94,7 @@ Ler antes de escrever, corrigir ou revisar copy, e antes de pedir ou entregar ar
 - **Nunca IA generativa em entregável final** (linha vermelha, CLAUDE.md). Exceção dos ebooks: não alertar sobre IA nas artes dos ebooks, porque o time usa IA nessas artes por decisão própria (Keila, 24/11).
 - **Depoimentos:** o que está na pasta de depoimentos está liberado; não perguntar à Grazi (Keila, 19/11; Gabi, 02/12).
 - **Imagem e logo recebidas em grupo** vão na hora para a pasta oficial do projeto no Drive (FEA-drive-e-documentos.md).
-- **Tradução de vídeo:** ver CLAUDE.md, mapa de entregas (HeyGen, espanhol, dublagem).
+- **Tradução de vídeo:** ver CLAUDE.md, mapa de entregas (HeyGen, espanhol, dublagem). Produto que vira Latam: eu dublo e reedito com legenda em espanhol na hora, sem esperar a Edição (gestão, app 22/12).
 
 ## 10. Ebooks
 
