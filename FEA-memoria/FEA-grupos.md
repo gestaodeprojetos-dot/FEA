@@ -32,7 +32,7 @@ Dúvida sobre em qual grupo mandar uma mensagem: trazer antes ao Gestão FEA (Ke
 
 Grupos sem a gestão (hoje): Checkin evento, Depoimentos | FEA, Equipe suporte|cs fea, Meninas Equipe comercial FEA, Solicitaçao de demanda, Claude/Suporte/CS.
 
-**Conferir com a gestão:** a regra de 04/12 manda pedidos de projeto à Grazi e à Carol no Coordenação | FEA; a de 07/12 manda toda demanda para a Grazi ou a Carol no Sucesso do Cliente (a Grazi pediu isso em 07/12); a de 08/12 diz que o Coordenação é só para assuntos da Grazi. Na prática atual: demanda para Grazi ou Carol no Sucesso do Cliente.
+**Demanda da Grazi (Keila, app 22/12):** como ela me tirou do Sucesso do Cliente, o que for com ela vai no Coordenação | FEA. Sempre passa antes pela gestão; nada de executar demanda dela direto: a Íris é exclusivamente da gestão de projetos.
 
 ## 2. Regras gerais de grupo
 

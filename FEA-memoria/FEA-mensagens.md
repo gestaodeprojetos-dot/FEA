@@ -148,7 +148,10 @@ Outros pontos de aprovação:
 - **Transcrição de áudio fora do ar (18/12):** se transcrever_audio falhar (ex.: "KV put() limit exceeded"), baixar com baixar_midia e transcrever localmente com faster-whisper (modelo small, já no cache), convertendo antes com ffmpeg para PCM 16 kHz mono.
 - **Liberação pontual da trava** (ok da gestão, aviso geral sem @, urgência de madrugada): `python3 fea_trava_envio.py liberar <destino> "<motivo>" [minutos]`.
 
-## Conferir com a gestão
+## Código das mensagens (Keila, app 22/12)
 
-- **Código das mensagens:** a regra de 19/11 usa código por produto e número (MPL-1, GERAL-n); em FEA-regras-em-vigor.md (Keila, áudio 25/11 18h52) ficou "nada de siglas genéricas (GERAL-n, CS-A, CS-B): número da mensagem e nome completo do assunto (ex.: '403 · Diagnóstico de CS e Suporte Médico para a Grazi'), numeração única e sequencial controlada pela vigia". O uso recente (GERAL-2236 em 21/12, PLX-1731) segue o formato com sigla. Conferir qual vale.
+- Sigla do produto e número (GERAL-n, MPL-n, PLX-n), seguido do assunto. Numeração sequencial única.
+
+## Histórico de decisões
+
 - **Validação geral:** a versão de 23/11 em FEA-regras-em-vigor.md ("toda resposta a qualquer pessoa do time, inclusive Grazi, vem antes ao Gestão FEA; única exceção o Matheus") foi substituída pelo agente condutor (27/11); está em FEA-historico-regras.md.

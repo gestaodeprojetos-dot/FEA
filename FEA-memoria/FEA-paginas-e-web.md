@@ -8,7 +8,7 @@ Ler antes de criar, alterar, revisar ou publicar página, e antes de falar com o
 - **Páginas: o que eu puder fazer, eu faço (Keila, app 11/12):** troca de link, redirecionamento e ajustes em páginas (WordPress pela API e lp-joaopithon) são executados por mim, não repassados ao André. Sempre com cópia antes, conferência no ar e limpeza de cache; ao André vai só o aviso do que foi feito e o que eu não conseguir executar.
 - **WordPress (25/11):** login com senha de admin não é usado pelo agente (bloqueio de segurança e verificação humana do Cloudflare). Caminho aprovado: senha de aplicativo de usuário Editor, cadastrada pela Keila nas configurações do ambiente (Network secrets ou WP_USER/WP_APP_PASSWORD). Nunca guardar senha em arquivo ou repositório.
 - **Migração é cópia fiel do original, não reinterpretação (Keila, 25/11).**
-- **Conferir com a gestão:** "tudo em código, nunca mais no WordPress" (25/11) x "ajustes em páginas pelo WordPress via API" (11/12).
+- **WordPress (Keila, app 22/12):** ajuste pela API do WordPress está liberado. Página nova vai em código (o André quer tudo em código; o WordPress tende a ser desativado).
 
 ## 2. Página nova: Claude Design primeiro
 
@@ -59,4 +59,4 @@ Ler antes de criar, alterar, revisar ou publicar página, e antes de falar com o
 - **Merge depende de ok no app (09/12):** a trava de segurança da sessão bloqueia merge no lp-joaopithon com ok dado só pelo WhatsApp. Com ok só no WhatsApp, pedir à Keila o ok no app ou que a Gabi/André cliquem em Merge, já com o link da PR.
 - **Página pronta não fica parada (Keila, 27/11):** pronta para publicar, mesmo sem a revisão do André: avisar no Gestão FEA (código da PR, prévia) para a gestão avaliar.
 - **Depois de alterar página que vai ao ar** (CLAUDE.md, regras gerais): verificar FTP, URL pública, headers de cache, limpar cache CDN se necessário e testar link de CTA antes de avisar que está no ar.
-- **Conferir com a gestão:** "Publicar pelo WhatsApp" (27/11) x "nunca merge direto, mesmo com ok da gestão, sem a análise do André" (01/12) x "merge depende de ok no app" (09/12). Na prática: André publica; merge meu só com ok do André e liberação no app.
+- **Publicar página (Keila, app 22/12):** a publicação continua com o André. Eu posso criar, atualizar e ajustar páginas; o André revisa e publica.

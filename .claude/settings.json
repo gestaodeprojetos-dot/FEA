@@ -86,7 +86,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '{\"hookSpecificOutput\": {\"hookEventName\": \"SessionStart\", \"additionalContext\": \"VIGIA FEA: a sessao reiniciou e os agendamentos da vigia foram apagados. ANTES de qualquer outra coisa: rodar CronList; se vazio, recriar os 4 jobs (*/2 10-22 * * 1-5 minutos=4; */5 10-22 * * 0,6 minutos=7; */5 0-2,23 * * * minutos=7; */15 3-9 * * * minutos=17) com o prompt de vigia de /home/user/FEA/FEA-regras-em-vigor.md, e rodar novidades cobrindo o tempo parado. Nunca responder 'No response requested' apos reinicio.\"}}'"
+            "command": "echo '{\"hookSpecificOutput\": {\"hookEventName\": \"SessionStart\", \"additionalContext\": \"VIGIA FEA: a sessao reiniciou e os agendamentos da vigia foram apagados. ANTES de qualquer outra coisa: rodar CronList; se vazio, recriar os 3 jobs (*/2 10-22 * * 1-5; */5 10-22 * * 0,6; */5 0-2,23 * * *), vigia desligada de 0h as 7h BRT, com o prompt de vigia de /home/user/FEA/FEA-regras-em-vigor.md, e rodar novidades cobrindo o tempo parado. Nunca responder 'No response requested' apos reinicio.\"}}'"
           }
         ]
       }

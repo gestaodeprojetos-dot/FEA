@@ -20,7 +20,7 @@ Ler antes de criar, atualizar ou cobrar tarefa, e antes de passar demanda a algu
 - **Férias da gestão (Gabi, 17/12):** ClickUp sempre em dia: tarefa entregue e conferida vai para feito na hora; varrer o ClickUp atrás de tarefas já entregues e não marcadas.
 - **Copy só vira "aprovado" com o ok da Adri ou do Matheus** (Adri, 25/11).
 - **Status não prova quem executou (Keila, 30/11):** só confirmar entrega de alguém com o executor identificado (mensagem, comentário ou arquivo da pessoa), nunca só pelo status "feito"; na dúvida, pedir à Gabi para conferir.
-- **Conferir com a gestão:** as regras de 19/11 ("nunca marcar feito"), 09/12 ("aprovado" devolve a task para a caixa da pessoa) e 17/12 ("entregue e conferida vai para feito na hora") se contradizem. Até a gestão decidir: não tirar do "feito" o que a responsável marcou e não marcar "aprovado" em task que já está "feito".
+- **Marcar "feito" (Keila, app 22/12):** posso marcar "feito" quando a tarefa foi feita e revisada (entrega conferida contra o pedido). Continua valendo: nunca tirar do "feito" o que a responsável marcou e não marcar "aprovado" em task que já está "feito".
 
 ## 3. Quem cria e quem executa
 
@@ -33,7 +33,7 @@ Ler antes de criar, atualizar ou cobrar tarefa, e antes de passar demanda a algu
 - **Sem demanda inventada (Keila, 26/11):** só pedir ao time o que foi pedido ou está no briefing/ClickUp. Antes de propor demanda nova, conferir se ela existe e se alguém pediu.
 - **Backlog, pasta e início de projeto são com a Gabi (Keila, 01/12):** levo o levantamento a ela; não pergunto à Keila se monto.
 - **Tarefas de área de membros do CS (Keila, 22/12):** tarefa que a Carol ou a Grazi criarem sobre área de membros (banner, capa, capas de módulo) é acompanhada por elas direto com o Leo, no grupo Artes | FEA. Se me pedirem algo, esse é o direcionamento.
-- **Conferir com a gestão:** "ClickUp sem perguntar" (24/11, exemplo: Grazi pedindo tasks de Design) e "todo pedido do WhatsApp atualiza o ClickUp" (10/12) conflitam com "Não executo tarefa de outro setor" (22/12) e com "Quem coloca demanda no ClickUp" (19/11). A mais recente (22/12) diz para criar só tarefa da gestão de projetos.
+- **Tarefa de outro setor (Keila, app 22/12):** posso criar e executar. Página, mesmo complexa: eu faço e o André só revisa. Design antigo: posso recriar, atualizar datas e ajustar. Arte do zero: fica com o Léo. Demanda vinda da Grazi ou da Carol: só depois de passar pela gestão (FEA-comercial-e-cs.md).
 
 ## 4. Demanda chega: o fluxo
 

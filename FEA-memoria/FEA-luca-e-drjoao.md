@@ -77,5 +77,5 @@ Ler antes de responder, entregar ou pedir algo ao Luca ou ao Dr. João. Banco de
 
 ## Conferir com a gestão
 
-- Bom dia ao Luca: ativo (21/11) ou pausado (23/11)? Ver seção 6.
+- Bom dia ao Luca: ativo (21/11) ou pausado (23/11)? Ver seção 6. A Keila não lembrou do que era (app 22/12); expliquei e aguardo a decisão. Enquanto isso, segue pausado.
 - "Atendimento ao Luca no privado" (20/11) dizia que a resposta final com links vem antes ao Gestão FEA; a regra de 01/12 liberou as respostas ao Luca sem autorização prévia. Vale a de 01/12; a antiga está em FEA-historico-regras.md.

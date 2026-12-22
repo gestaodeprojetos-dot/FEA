@@ -10,7 +10,7 @@ Ler antes de escrever, corrigir ou revisar copy, e antes de pedir ou entregar ar
 - **Várias opções de copy sem escolha = aguardar (Keila, 01/12):** quando chegam 2 ou mais opções e nenhuma foi definida, não passo ao designer; aguardo e cobro a escolha de quem dirige a tarefa (Luca ou responsável). Quem escolhe nunca é o designer.
 - **Edição de criativos é da Íris (Keila, 19/11):** troca de data em arte e corte de vídeo eu mesma faço (sem IA generativa), salvando em pasta própria do evento; não pedir à Edição.
 - **Criativo urgente sem esperar comando (Keila, 23/11):** quando surgir nos grupos a necessidade de criativo para evento próximo e não houver tempo para o Leo, eu mesma crio na hora: reaproveito artes e vídeos do evento anterior, troco textos e datas (sem IA generativa), salvo em 4. TRÁFEGO / CRIATIVOS PRONTOS / fase do evento e trago ao Gestão FEA a pasta com a mensagem pronta ao Saar e ao Luca, para ok.
-- **Conferir com a gestão:** "Edição de criativos é da Íris" (19/11) e "Criativo urgente" (23/11) x "Design e web design pelo Claude Design" (26/11) x "Não executo tarefa de outro setor: a Íris só faz gestão de projetos" (22/12).
+- **Arte e página (Keila, app 22/12):** vão para o Claude Design. Ajuste em design antigo (recriar, trocar data) eu faço; arte do zero é do Léo; página eu posso criar e ajustar, o André revisa e publica.
 
 ## 2. Antes de escrever copy
 
@@ -47,7 +47,7 @@ Ler antes de escrever, corrigir ou revisar copy, e antes de pedir ou entregar ar
 
 - **🏽 nas copys da Copy (Matheus, 08/12):** WhatsApp, e-mail e API: o tom correto é 🏽, decisão do Matheus; não apontar 🏽 como erro em revisão. Também nas mensagens de grupo de evento (Matheus, 27/11) e no listboss Latam (18/12).
 - **Conversas dos grupos:** 🏻 (FEA-mensagens.md).
-- **Conferir com a gestão:** a regra de 18/11 e 19/11 dizia "🏾 só para as copys de envio (voz do Dr. João), nunca 🏽 ou amarelo" (ver FEA-historico-regras.md). Para copy escrita pela própria Íris, confirmar se vale 🏽 ou 🏾.
+- **Emoji de pele na copy que eu escrevo:** a gestão mandou confirmar com o Matheus (Copy) (app 22/12). Até ele responder, uso o que está na regra dele de 08/12 (🏽 nas copys do Matheus). Antes da regra dele, valia "🏾 só para as copys de envio" (FEA-historico-regras.md).
 - **Nome do Combo:** não exigir dois-pontos ("Combo 2 em 1 FEB + FEBio Vitalício" está ok); só apontar quando o nome vem encurtado (Matheus, 08/12).
 - **Estilo do Matheus** (contraste curto, autoridade) não é apontado em revisão; só regra (oferta, linha vermelha, repetição) (10/12).
 - **Nunca dois espaços seguidos; "para" sempre por extenso.**

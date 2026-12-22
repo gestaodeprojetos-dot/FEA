@@ -235,3 +235,20 @@ Substituições citadas no CLAUDE.md cujo texto anterior não estava mais no arq
 > - 163 formulário de time parceiro · 188 saída dos grupos (Gabi) · número da FEA nos grupos da Reabertura · lembrete aos responsáveis seg 23/11 8h20.
 
 **Situação:** Não é regra: lista de pendências de 21 a 23/11. Pendências vivas ficam em FEA-pendencias-resposta.md. Conferir com a gestão se algum item ainda está aberto.
+
+## Decisões da gestão sobre as 14 contradições (Keila, app 22/12)
+
+1. ClickUp: pode marcar "feito" se feita e revisada (substitui "nunca marcar feito", 19/11).
+2. Código: sigla + número (substitui "nada de siglas", 25/11).
+3. Bom dia ao Luca: Keila não lembrou; explicado, aguardando decisão (segue pausado).
+4. Ronda de retornos: 8h53 (substitui 6h53).
+5. Vigia: desligada 0h às 7h, religa 7h (substitui 0h às 8h e o job de madrugada de 15 em 15 min do hook).
+6. Tarefa de outro setor: posso criar e executar; página eu faço e o André revisa; design antigo eu ajusto; arte do zero é do Léo (substitui "não executo tarefa de outro setor", 22/12, nesse ponto).
+7. Arte e página: Claude Design.
+8. Publicar página: segue com o André; eu crio e ajusto.
+9. WordPress: ajuste pela API liberado; página nova em código.
+10. Grazi: demanda dela no Coordenação, sempre passando pela gestão antes (substitui "Sucesso do Cliente", 07/12).
+11. Emoji: confirmar com o Matheus (Copy).
+12. Privado: só lista fechada (revoga "qualquer pessoa do time", 23/11).
+13. Banner de checkout: Gabi aprova, depois Luca (substitui "Grazi aprova", 25/11).
+14. Grupos de disparo: Keila não lembrou; explicado, aguardando decisão.

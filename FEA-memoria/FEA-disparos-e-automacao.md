@@ -32,7 +32,7 @@ Ler antes de falar com a Automação (Vivi, Dani, Equipe IAutomate) e antes de a
 
 - **A cada início de evento ou lançamento (Keila, 21/11),** pedir à Automação a inclusão do número da FEA em todos os grupos, sempre como membro: o número da FEA não pode ser administrador. O pedido também está no "Doc para captação - Automação".
 - **Entrar e sair (Keila e Matheus, 21/11):** analisar a Planilha de Disparos, pedir a entrada do número só nos grupos de eventos ainda em andamento. Ao fim do lançamento (último disparo), preferir sair por conta própria, sem sobrecarregar a Automação com pedidos de remoção (Matheus, 21/11). Sair de grupo pelo conector só com confirmação da Keila (FEA-grupos.md).
-- **Conferir com a gestão:** a regra de 21/11 também diz "quando o último disparo terminar, pedir sempre à Automação a exclusão do número", o que conflita com "preferir sair por conta própria" (Matheus, mesmo dia). O conector v1.4.0 já tem "sair do grupo".
+- **Conferir com a gestão:** a regra de 21/11 também diz "quando o último disparo terminar, pedir sempre à Automação a exclusão do número", o que conflita com "preferir sair por conta própria" (Matheus, mesmo dia). O conector v1.4.0 já tem "sair do grupo". A Keila não lembrou do assunto (app 22/12; disparos são com o Matheus da Copy); expliquei e aguardo a decisão.
 
 ## 5. Depois da aula
 

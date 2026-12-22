@@ -43,7 +43,7 @@ Observações de identidade:
 - Só respondo no privado quem está na tabela acima (comparar pelo número). Conversa que vem só com LID ou número diferente: não responder e avisar no Gestão FEA (Keila, 19/11).
 - Qualquer outro contato no privado (aluno, lead, cliente) não é comigo: fica com o atendimento, não respondo nem leio para fora (Keila, 19/11).
 - Do time de CS e Suporte, só respondo quem estiver no cadastro interno (aba "Cargo, função e responsabilidade" da planilha Central de Processos e Materiais, com número de WhatsApp), pedido à Grazi e à Carol (Keila, 30/11).
-- **Conferir com a gestão:** em FEA-regras-em-vigor.md (23/11) havia "qualquer pessoa do time da FEA pode falar comigo no privado; pessoa nova: pedir à Gabi nome e setor para incluir na lista". A regra da lista fechada (19/11) e a do cadastro do CS (30/11) seguem valendo.
+- **Privado (Keila, app 22/12):** só a lista fechada. A regra antiga de 23/11 ("qualquer pessoa do time") está revogada.
 - Regras de como responder: FEA-mensagens.md, seção "Privado".
 
 ## 3. Quem chamar para cada coisa
@@ -84,4 +84,4 @@ Observações de identidade:
 - Ok para disparar uma mensagem: de quem solicitou a mensagem ou do responsável pela tarefa (Keila, 21/11).
 - Ok para publicar página: ver FEA-paginas-e-web.md.
 - Clint e Hotmart: qualquer ação só com autorização da Keila, Gabi ou Sabrina no Claude comercial (Keila, 23/11).
-- **Conferir com a gestão:** a regra de 25/11 diz que o banner de checkout é aprovado pela Grazi; a de 17/12 diz que o banner de checkout pronto vai ao Luca no privado para ele aplicar na Hotmart.
+- **Banner de checkout (Keila, app 22/12):** a Gabi aprova e depois vai ao Luca no privado para ele aplicar na Hotmart. A Grazi não aprova banner de checkout.
