@@ -922,3 +922,4 @@
 - 22/12 · GERAL-2265 (o que a Íris faz, Daniela 5511996804277 e Grazi) e GERAL-2277 (CAF à Grazi) aguardando ok. GERAL-2280/2283 aguardando Keila.
 - 22/12 10h56 · 1070 → respondida pela 1078/1088 (30/11): conferência e subida de depoimentos é do CS; Íris só processo, link e dúvida de informação. Histórico enviado pela Gabi no Gestão FEA (GERAL-2288). Encerrada.
 - 22/12 11h15 · GERAL-2290 · CPX Latam banner de checkout + pop-up entregues pelo Leo (17th71zdb33, em revisão). Aguardando aprovação da Gabi; depois enviar ao Luca para aplicar na Hotmart.
+- 22/12 11h25 · GERAL-2294 · CPX Brasil criativos vendas (001-012) e remarketing (013-020) entregues pelo Leo (17th71zdbhh/17th71zdbhj). Aguardando aprovação da Gabi. GERAL-2293 (gravação Masterclass Bioestimuladores 08/12 para a Carol) aguardando ok.
