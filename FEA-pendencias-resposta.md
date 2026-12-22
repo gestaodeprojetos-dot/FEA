@@ -918,3 +918,5 @@
 - 22/12 10h03 · ELITE-2262 · André (privado 9h33) perguntou o que falta na tarefa Webdesigner do Elite Mentoring perpétuo; aberto só o formulário de captação da página de vendas (ELITE-1389). Perguntei à gestão se ainda é necessário. André aguardando.
 - 22/12 10h05 · GERAL-2263 · Grazi (Sucesso do Cliente 9h56) pediu conferir tasks do Leo (CAF área de membros; 18 capas módulos PLX PT/ESP sem data) e avisar no Artes. Perguntei o prazo da tarefa das capas. Grazi aguardando retorno. Atualização 10h31: rascunho GERAL-2273 (conferência das 2 tasks; falta data na das capas PLX) aguardando ok; substitui a 2271.
 - 22/12 10h2x · GERAL-2269 · 1070 encerrada: Keila (10h24) reforçou que não executo tarefa de outro setor; depoimentos não são meus (GERAL-2270).
+- 22/12 10h55 · GERAL-2284 e 2285 · rascunhos para o Claude CS . Suporte | FEA (demandas do CS para agente próprio; número dedicado não liberado). Aguardando ok da Keila.
+- 22/12 · GERAL-2265 (o que a Íris faz, Daniela 5511996804277 e Grazi) e GERAL-2277 (CAF à Grazi) aguardando ok. GERAL-2280/2283 aguardando Keila.
