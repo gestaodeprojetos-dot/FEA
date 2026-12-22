@@ -10,7 +10,7 @@ Ler ao iniciar sessão, ao recriar a vigia, ao combinar qualquer rotina com algu
 | Report diário low ticket ao Luca (dia anterior) | todo dia 8h23 | trig_01FHW4z1AAuELUxnBpmqWdZC | Luca, envio direto |
 | Alerta diário de tarefas atrasadas ("FEA · Alerta diário de tarefas atrasadas") | seg a sex 8h07 (sábado não; sexta pode sair até 17h) | trig_01HNA9N6cHvZo8ongAKZL92L | Gestão FEA + privado de cada atrasado com 🔔 |
 | Report do checklist de início de captação (`fea_checklist_report.py`) | seg a sex 8h07 | trig_01YZxfPmDhAbHeX6F9RdGSnf | Gestão FEA |
-| Ronda de retornos do time | 8h53 e 17h53, seg a sáb (Keila, app 22/12; trigger desativado desde 25/11) | trig_01ELPAaDGv1NdK28z13fKRwi | Gestão FEA, por pessoa, com rascunho de lembrete |
+| Ronda de retornos do time | 8h53 e 17h53, seg a sáb (Keila, app 22/12) | trig_01Xz59arWuuXTusi4wx1Su64 (ativo desde 22/12) | Gestão FEA, por pessoa, com rascunho de lembrete |
 | Ronda da esteira do André no grupo Web | seg a sex 9h17 e 18h17 | trig_01SdJD9bDqhJWXn5prGeC32y | grupo Web |
 | Ronda diária de aprendizado (André, Luca e o dia todo) | seg a sáb 18h43 | trig_01D77TN6GAscKbug1kU75f6r | Gestão FEA, só se houver aprendizado |
 | Hotwebinar "MTB - LATAM $197" | toda segunda 10h43 | trig_01UBvnqveJn9NDzaMt7xwiDB | reagendar para terça 21h05 a 22h35, conferindo antes se a Adri já fez; confirmar no Gestão FEA marcando a Gabi |
