@@ -917,4 +917,4 @@
 - 22/12 09h59 · GERAL-2261 · Keila questionou a sala do Zoom criada para a Daniela (aula do CS, Precificação com Paulo Heinzen, 20h). Perguntei se mantenho ou apago. Aguardando Keila.
 - 22/12 10h03 · ELITE-2262 · André (privado 9h33) perguntou o que falta na tarefa Webdesigner do Elite Mentoring perpétuo; aberto só o formulário de captação da página de vendas (ELITE-1389). Perguntei à gestão se ainda é necessário. André aguardando.
 - 22/12 10h05 · GERAL-2263 · Grazi (Sucesso do Cliente 9h56) pediu conferir tasks do Leo (CAF área de membros; 18 capas módulos PLX PT/ESP sem data) e avisar no Artes. Perguntei o prazo da tarefa das capas. Grazi aguardando retorno.
-- 22/12 10h2x · GERAL-2269 · 1070 (30/11, depoimentos da Grazi no grupo Depoimentos: conferir repetidos e subir na pasta oficial) ficou sem resposta e não foi executada. Perguntei à gestão se ainda querem. Aguardando Keila/Gabi.
+- 22/12 10h2x · GERAL-2269 · 1070 encerrada: Keila (10h24) reforçou que não executo tarefa de outro setor; depoimentos não são meus (GERAL-2270).
