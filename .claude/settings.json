@@ -90,6 +90,18 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__WhatsApp_FEA_uazapi__enviar_texto|mcp__WhatsApp_FEA_uazapi__responder_mensagem|mcp__WhatsApp_FEA_uazapi__editar_mensagem|mcp__WhatsApp_FEA_uazapi__enviar_midia",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/fea_trava_envio.py",
+            "timeout": 15
+          }
+        ]
+      }
     ]
   }
 }
