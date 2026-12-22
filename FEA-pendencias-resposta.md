@@ -19,3 +19,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | André | Design systems das páginas | André | antes de 22/12 |
 | VTurb | Acesso à VTurb para subir a VSL do CPX Brasil | André | 21/12 |
 | Memória | 14 regras contraditórias levantadas na reorganização (lista no app, 22/12) | Keila e Gabi | 22/12 |
+| GERAL-2317 / 2318 | Sem lastro por curso e vendas de mentoria (Hotmart) enviados à Keila; aguardando retorno se era outra mentoria | Keila | 22/12 |
