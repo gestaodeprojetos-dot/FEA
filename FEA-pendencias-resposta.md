@@ -926,3 +926,4 @@
 - 22/12 11h28 · GERAL-2295 · CPX Latam criativos vendas (001-010) e remarketing (011-016) entregues pelo Leo. Aguardando aprovação da Gabi.
 - 22/12 11h47 · GERAL-2291 (Zoom de hoje criado, próximos com o CS; substitui 2265/2289) enviada no Sucesso do Cliente com o texto da Keila, marcando Grazi e Daniela. Encerrada (GERAL-2297). Pendentes: 2277, 2293, 2296, 2290, 2294, 2295, ELITE-2262.
 - 22/12 11h48 · GERAL-2298 (Grazi: CS não tem acesso ao Zoom; decisão: liberar acesso ou Íris cria as salas) e 2299 (rascunho de resposta à Grazi) aguardando Keila/Gabi.
+- 22/12 11h55 · 2300 (resposta à Grazi: Zoom já é a 3ª/4ª vez, falha de processo do SC, qual o impedimento do acesso; substitui 2299) aguardando ok da Keila.
