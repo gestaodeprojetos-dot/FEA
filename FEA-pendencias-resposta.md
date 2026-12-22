@@ -924,3 +924,4 @@
 - 22/12 11h15 · GERAL-2290 · CPX Latam banner de checkout + pop-up entregues pelo Leo (17th71zdb33, em revisão). Aguardando aprovação da Gabi; depois enviar ao Luca para aplicar na Hotmart.
 - 22/12 11h25 · GERAL-2294 · CPX Brasil criativos vendas (001-012) e remarketing (013-020) entregues pelo Leo (17th71zdbhh/17th71zdbhj). Aguardando aprovação da Gabi. GERAL-2293 (gravação Masterclass Bioestimuladores 08/12 para a Carol) aguardando ok.
 - 22/12 11h28 · GERAL-2295 · CPX Latam criativos vendas (001-010) e remarketing (011-016) entregues pelo Leo. Aguardando aprovação da Gabi.
+- 22/12 11h47 · GERAL-2291 (Zoom de hoje criado, próximos com o CS; substitui 2265/2289) enviada no Sucesso do Cliente com o texto da Keila, marcando Grazi e Daniela. Encerrada (GERAL-2297). Pendentes: 2277, 2293, 2296, 2290, 2294, 2295, ELITE-2262.
