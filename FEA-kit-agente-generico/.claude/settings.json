@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\": {\"hookEventName\": \"SessionStart\", \"additionalContext\": \"VIGIA: a sessao reiniciou e os agendamentos foram apagados. ANTES de qualquer outra coisa: rodar CronList; se vazio, recriar os jobs de vigia descritos em regras-em-vigor.md e rodar novidades cobrindo o tempo parado.\"}}'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__NOME_DO_CONECTOR_WHATSAPP__enviar_texto|mcp__NOME_DO_CONECTOR_WHATSAPP__responder_mensagem|mcp__NOME_DO_CONECTOR_WHATSAPP__editar_mensagem|mcp__NOME_DO_CONECTOR_WHATSAPP__enviar_midia",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/trava_envio.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

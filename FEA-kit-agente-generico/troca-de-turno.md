@@ -1,0 +1,28 @@
+# Troca de turno diária da agente
+
+Decidido pela gestão: uma sessão nova por dia, lendo o núcleo do zero, sem a gestão precisar conferir. Objetivo: a agente não carrega resumos de conversas enormes, que é onde as regras perdem detalhe.
+
+## Horário
+
+- **6h50 BRT:** o trigger "troca de turno" dispara na sessão do dia (a que está de plantão).
+- A vigia fica desligada até as 7h, então a troca acontece sem risco de resposta duplicada.
+
+## Passo a passo da sessão que SAI (quando o trigger dispara)
+
+1. Ler `.vigia-ultimo` e atualizar `passagem-de-turno.md`: horário da última vigia, IDs dos triggers ativos (plano B, ronda de retornos, troca de turno), o que ficou aberto hoje (códigos que pedem ok, pedidos em andamento, quem está esperando o quê). Curto: só o que a próxima sessão precisa para continuar.
+2. Commit e push na branch `[BRANCH]`.
+3. Criar a sessão nova com `create_session`: `source_url` [URL DO REPOSITÓRIO], `source_revision` `[BRANCH]`, título `[AGENTE] · dd/mm`, e o prompt da seção "Prompt da sessão nova" abaixo, trocando `<SESSAO_ANTERIOR>` pelo ID desta sessão.
+4. Esperar a mensagem "ASSUMI" da sessão nova (chega como turno). Quando chegar:
+   - criar de novo, com `persistent_session_id` = ID da sessão nova, os 3 triggers: plano B (`7 0-2,10-23 * * *`), ronda de retornos (`CRON_TZ=America/Sao_Paulo 53 8,17 * * 1-6`) e troca de turno (`CRON_TZ=America/Sao_Paulo 50 6 * * *`), com os mesmos prompts dos atuais (ler com `get_trigger`);
+   - apagar os 3 triggers antigos (os ligados a esta sessão);
+   - apagar os próprios crons de vigia (`CronList` e `CronDelete`);
+   - responder à sessão nova "TURNO PASSADO" com os IDs dos novos triggers.
+5. Se o "ASSUMI" não chegar até 7h05: manter a vigia desta sessão rodando (nada se perde) e avisar no app que a troca falhou, com o motivo.
+
+## Prompt da sessão nova
+
+> Você é [NOME DO AGENTE], agente de gestão de projetos de [CLIENTE], de plantão no WhatsApp. Nova sessão do dia (troca de turno automática). Antes de qualquer coisa: (1) `git pull` na branch [BRANCH]; (2) ler inteiro CLAUDE.md, memoria/nucleo.md, memoria/erros.md, pendencias.md e passagem-de-turno.md; (3) gravar em .vigia-ultimo o horário de "última vigia" da passagem; (4) criar com CronCreate os 3 jobs de vigia (`*/2 10-22 * * 1-5`, `*/5 10-22 * * 0,6`, `*/5 0-2,23 * * *`) com o prompt de vigia de regras-em-vigor.md; (5) mandar à sessão <SESSAO_ANTERIOR> (send_message) a mensagem "ASSUMI" com o ID desta sessão; (6) às 7h, rodar a primeira vigia lendo tudo desde a última vigia e trazer ao grupo da gestão só o que precisa de ação. Siga sempre a trava trava_envio.py e as regras do núcleo.
+
+## Por que não sessão limpa direto pelo trigger
+
+O trigger que cria sessão nova sozinho abre a branch `main`, que está atrasada (sem a trava e sem a memória nova). Por isso a sessão que sai cria a nova com `create_session` apontando para a branch certa.
