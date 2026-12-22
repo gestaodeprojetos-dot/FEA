@@ -923,3 +923,4 @@
 - 22/12 10h56 · 1070 → respondida pela 1078/1088 (30/11): conferência e subida de depoimentos é do CS; Íris só processo, link e dúvida de informação. Histórico enviado pela Gabi no Gestão FEA (GERAL-2288). Encerrada.
 - 22/12 11h15 · GERAL-2290 · CPX Latam banner de checkout + pop-up entregues pelo Leo (17th71zdb33, em revisão). Aguardando aprovação da Gabi; depois enviar ao Luca para aplicar na Hotmart.
 - 22/12 11h25 · GERAL-2294 · CPX Brasil criativos vendas (001-012) e remarketing (013-020) entregues pelo Leo (17th71zdbhh/17th71zdbhj). Aguardando aprovação da Gabi. GERAL-2293 (gravação Masterclass Bioestimuladores 08/12 para a Carol) aguardando ok.
+- 22/12 11h28 · GERAL-2295 · CPX Latam criativos vendas (001-010) e remarketing (011-016) entregues pelo Leo. Aguardando aprovação da Gabi.
