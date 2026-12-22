@@ -59,3 +59,5 @@ Outros documentos de referência: "Doc para captação - Automação" modelo MPL
 - **Senha recebida no privado** nunca vai para arquivo, repositório nem mensagem (Keila, 01/12). Nunca guardar senha em arquivo ou repositório (WordPress, 25/11).
 - **Credencial enviada em texto no Claude comercial** não é guardada nem usada sem autorização da Keila (Keila, 21/11).
 - **Sem acesso não é desculpa (Keila, 25/11):** a regra é conseguir o acesso e executar: pedir na hora o acesso exato (a quem, onde cadastrar), seguir com o que der e trazer à gestão o que falta (ex.: token do Cloudflare pedido à Gabi para os redirecionamentos dos subdomínios).
+
+- **Descrições de grupo (22/12):** ficam no Drive com o título "Descrição do grupo I [produto]" (Low tickets = "Comunidade de Alunos | Dr. João Pithon", CPX, CTX, Ebook Olheiras, PLX). Antes de afirmar que um doc não existe, buscar no Drive por título e por texto.
