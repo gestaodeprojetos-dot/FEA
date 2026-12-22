@@ -931,3 +931,4 @@
 - 22/12 12h03 · 2302 (resposta à Grazi: ampliar processos exige mapeamento do CS/Suporte e mentoria, diferente de demanda avulsa) aguardando ok da Keila.
 - 22/12 12h25 · 2302 enviada (versão da Keila) no Sucesso do Cliente, GERAL-2303. Encerrada.
 - 22/12 13h33 · GERAL-2306 extratos C6 entregues à Gabi; perguntado se 'aquelas informações' era outro recorte. Aguardando retorno.
+- 22/12 13h59 · GERAL-2310 capa do grupo do Desafio (ajuste do Leo) aguardando ok da Gabi; aprovada vai para o Doc para captação da Automação.
