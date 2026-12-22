@@ -47,7 +47,7 @@ Ler antes de escrever, corrigir ou revisar copy, e antes de pedir ou entregar ar
 
 - **🏽 nas copys da Copy (Matheus, 08/12):** WhatsApp, e-mail e API: o tom correto é 🏽, decisão do Matheus; não apontar 🏽 como erro em revisão. Também nas mensagens de grupo de evento (Matheus, 27/11) e no listboss Latam (18/12).
 - **Conversas dos grupos:** 🏻 (FEA-mensagens.md).
-- **Emoji de pele na copy que eu escrevo:** a gestão mandou confirmar com o Matheus (Copy) (app 22/12). Até ele responder, uso o que está na regra dele de 08/12 (🏽 nas copys do Matheus). Antes da regra dele, valia "🏾 só para as copys de envio" (FEA-historico-regras.md).
+- **Emoji de pele na copy que eu escrevo (Matheus, privado, 22/12):** 🏽 sempre. A regra antiga "🏾 só para as copys de envio" está em FEA-historico-regras.md.
 - **Nome do Combo:** não exigir dois-pontos ("Combo 2 em 1 FEB + FEBio Vitalício" está ok); só apontar quando o nome vem encurtado (Matheus, 08/12).
 - **Estilo do Matheus** (contraste curto, autoridade) não é apontado em revisão; só regra (oferta, linha vermelha, repetição) (10/12).
 - **Nunca dois espaços seguidos; "para" sempre por extenso.**

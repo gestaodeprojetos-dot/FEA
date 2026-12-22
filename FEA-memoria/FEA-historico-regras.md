@@ -248,7 +248,7 @@ Substituições citadas no CLAUDE.md cujo texto anterior não estava mais no arq
 8. Publicar página: segue com o André; eu crio e ajusto.
 9. WordPress: ajuste pela API liberado; página nova em código.
 10. Grazi: demanda dela no Coordenação, sempre passando pela gestão antes (substitui "Sucesso do Cliente", 07/12).
-11. Emoji: confirmar com o Matheus (Copy).
+11. Emoji: 🏽 (Matheus confirmou no privado, 22/12).
 12. Privado: só lista fechada (revoga "qualquer pessoa do time", 23/11).
 13. Banner de checkout: Gabi aprova, depois Luca (substitui "Grazi aprova", 25/11).
 14. Grupos de disparo: Keila não lembrou; explicado, aguardando decisão.
