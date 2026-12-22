@@ -932,3 +932,4 @@
 - 22/12 12h25 · 2302 enviada (versão da Keila) no Sucesso do Cliente, GERAL-2303. Encerrada.
 - 22/12 13h33 · GERAL-2306 extratos C6 entregues à Gabi; perguntado se 'aquelas informações' era outro recorte. Aguardando retorno.
 - 22/12 13h59 · GERAL-2310 capa do grupo do Desafio (ajuste do Leo) aguardando ok da Gabi; aprovada vai para o Doc para captação da Automação.
+- 22/12 14h08 · GERAL-2311 (Grazi: página do Combo FEB+FEBio, rascunho 2296 sem ok) e 2312 (resposta à Carol no Sucesso do Cliente: Íris não atua no Zoom do CS, só lives de lançamento; substitui 2293) aguardando ok da Keila.
