@@ -13,8 +13,8 @@ Decidido pela Keila no app em 22/12: uma sessão nova por dia, lendo o núcleo d
 2. Commit e push na branch `claude/busy-feynman-g75iem`.
 3. Criar a sessão nova com `create_session`: `source_url` https://github.com/gestaodeprojetos-dot/fea, `source_revision` `claude/busy-feynman-g75iem`, título `Íris FEA · dd/mm`, e o prompt da seção "Prompt da sessão nova" abaixo, trocando `<SESSAO_ANTERIOR>` pelo ID desta sessão.
 4. Esperar a mensagem "ASSUMI" da sessão nova (chega como turno). Quando chegar:
-   - criar de novo, com `persistent_session_id` = ID da sessão nova, os 3 triggers: plano B (`7 0-2,10-23 * * *`), ronda de retornos (`CRON_TZ=America/Sao_Paulo 53 8,17 * * 1-6`) e troca de turno (`CRON_TZ=America/Sao_Paulo 50 6 * * *`), com os mesmos prompts dos atuais (ler com `get_trigger`);
-   - apagar os 3 triggers antigos (os ligados a esta sessão);
+   - rodar `list_triggers` e recriar, com `persistent_session_id` = ID da sessão nova, TODOS os triggers ligados a esta sessão (em 23/12 eram 11: plano B, ronda de retornos, troca de turno, checklists, low ticket ao Luca, vendas ao Dr. João, aprendizado diário, ronda do André, ronda semanal de páginas, aprendizado com a Copy, Hotwebinar), com o mesmo nome, horário e prompt. O limite de criação é de cerca de 10 por minuto: se der "rate limit", esperar 30 s e seguir;
+   - apagar os triggers antigos (os ligados a esta sessão);
    - apagar os próprios crons de vigia (`CronList` e `CronDelete`);
    - responder à sessão nova "TURNO PASSADO" com os IDs dos novos triggers.
 5. Se o "ASSUMI" não chegar até 7h05: manter a vigia desta sessão rodando (nada se perde) e avisar no app que a troca falhou, com o motivo.
