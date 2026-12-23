@@ -9,6 +9,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | André-RX | Raio-X: o André pediu (Web, 23/12 9h27) que eu avise quando o webhook estiver pronto; montando planilha + Apps Script | Íris | 23/12 |
 | GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
 |---|---|---|---|
+| GERAL-2333 | Raio-X: André (Web 9h34) acha que Apps Script não é a melhor opção; decidir Apps Script (briefing do Luca) ou Automação. 2332 segurada | Keila ou Gabi | 23/12 9h35 |
 | GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
 | GERAL-2327 | Rascunho de lembrete à Jaqueline: link do vídeo do YouTube de 23/12 (Preenchimento com 1ml) para a thumb do Leo | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2328 | Rascunho de lembrete ao André: acesso à VTurb para a VSL do CPX Brasil | Keila ou Gabi (ok) | 23/12 8h55 |
