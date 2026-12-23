@@ -1,14 +1,14 @@
 # Aula Zero: boas-vindas ao Elite Experience e aula de abertura de vendas com Priscila Toledo
 
-- **Data:** 01/12/2026 · **Duração:** 165 min de gravação (a transcrição cobre de 00:05:42 a 01:20:42, cerca de 75 min de fala) · **Quem conduz:** Dr. João Pithon (abertura e orientações do evento) e Priscila Toledo (aula de vendas; aparece no Zoom como "Priscilla"), com apoio de Daniela Dantas ("Guardiã Elite") na operação da sala · **Zoom UUID:** `wTzDbi3KTl2xzIH6ZzcFcA==`
-- **Produto/turma:** aula de aquecimento para os profissionais selecionados para o evento presencial Elite Experience (04 e 05/12/2026, São Paulo). A sala era mista: a própria Priscila se dirige a "quem chegou hoje" e a "quem está na mentoria", e diz que já conhecia parte do grupo "por conta da mentoria". O Dr. João abre perguntando à equipe se "todos que estão aqui vão para o elite mentoring" (frase ambígua na transcrição). Conclusão: não é uma aula exclusiva da turma Elite Mentoring; é a "aula zero" do Elite Experience, que funciona como porta de entrada e apresentação dos mentores da Elite Mentoring.
+- **Data:** 01/12/2026 · **Duração:** 165 min de gravação (a transcrição cobre de 00:05:42 a 01:20:42, cerca de 75 min de fala) · **Quem conduz:** Dr. João Pithon (abertura e orientações do evento) e Priscila Toledo (grafia a conferir na gravação) (aula de vendas; aparece no Zoom como "Priscilla"), com apoio de Daniela Dantas ("Guardiã Elite") na operação da sala · **Zoom UUID:** `wTzDbi3KTl2xzIH6ZzcFcA==`
+- **Produto/turma:** aula de aquecimento para os profissionais selecionados para o evento presencial Elite Experience (04 e 05/12/2026, São Paulo). A sala era mista: a própria Priscila se dirige a "quem chegou hoje" e a "quem está na mentoria", e diz que já conhecia parte do grupo "por conta da mentoria". O Dr. João abre perguntando à equipe se "todos que estão aqui vão para o elite mentoring" (frase ambígua na transcrição). Se a aula era exclusiva da turma Elite Mentoring não foi dito (conferir na gravação).
 - **Temas:** Elite Experience, check-in e credenciamento, cronograma do evento, mentores da mentoria, vendas, cinco passos da venda, rapport e empatia, mentalidade e PNL, zona de conforto, comunicação não verbal, paciente no controle, cases de sucesso e storytelling
 
 ## Resumo em 5 linhas
 
 O Dr. João dá as boas-vindas aos selecionados para o Elite Experience, explica que o evento é uma seleção de "injetores de elite" e que ele e a equipe estarão avaliando quem continua ao lado dele no projeto de 2027.
 Ele percorre o PDF de orientações: check-in obrigatório, credenciamento só na sexta (04/12), local, alimentação, traje, certificado e o cronograma dos dois dias.
-Apresenta os professores (Luca, Priscila Toledo, Vitor Natal, Flávio Gonça, Dra. Alessandra Heisen e Rodrigo Grossi), que também são citados como mentores da mentoria.
+Apresenta os professores (Luca, Priscila Toledo, Vitor Natal, Flávio Gonça (grafia a conferir na gravação), Dra. Alessandra Heisen (grafia a conferir na gravação) e Rodrigo Grossi), que também são citados como mentores da mentoria.
 Priscila Toledo dá a aula de vendas: apresenta a metodologia dos cinco passos em vendas e defende que o pensamento e a mentalidade vêm antes da técnica.
 Ela fecha com comunicação (fisiologia, tom de voz e palavras), o paciente atual que quer se sentir no controle, e a tarefa de construir a própria história e os cases de sucesso.
 
@@ -129,7 +129,7 @@ Aprender o método gera confusão no início: a pessoa sai da competência consc
 ### 11. Comunicação: fisiologia, tom de voz e palavras [01:00:54 a 01:07:15]
 
 - A comunicação funciona de forma consciente e inconsciente.
-- Números do slide, como ditos: 55 do processo de comunicação é fisiologia (postura, gestos, piscar dos olhos, expressões faciais, respiração); 38 é tonalidade (tom, timbre, volume e velocidade da voz); 7 são as palavras. A transcrição não registra "por cento", mas o contexto indica percentuais. Ela atribui o estudo a "Richard Bundler e John Grindler", pela programação neurolinguística (nomes e atribuição a conferir na gravação).
+- Números do slide, como ditos: 55 do processo de comunicação é fisiologia (postura, gestos, piscar dos olhos, expressões faciais, respiração); 38 é tonalidade (tom, timbre, volume e velocidade da voz); 7 são as palavras (unidade não dita; conferir na gravação). Ela atribui o estudo a "Richard Bundler e John Grindler", pela programação neurolinguística (nomes e atribuição a conferir na gravação).
 - Consequência prática: não atender quando não se está bem; antes, preparar o estado mental.
 - Com paciente que chega reclamando: calibração da respiração, escuta ativa e mais perguntas; muitas vezes ele se acalma só por ser acolhido.
 - Canais representacionais da experiência: visual, auditivo, cinestésico, olfativo e gustativo. Quando a experiência reúne todos, o paciente sente que "o tempo parou" e se sente pertencente.

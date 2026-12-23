@@ -1,9 +1,9 @@
 # Elite Mentoring: Marketing com Flávio Gonssa
 
-- **Data:** 07/12/2026 · **Duração:** 87 min · **Quem conduz:** Flávio Gonssa (especialista em gestão de marketing e crescimento de clínicas, convidado pelo Dr. João Pithon) · **Zoom UUID:** `GpxDp7bRQaGQV0mWkUMwiQ==`
+- **Data:** 07/12/2026 · **Duração:** 87 min · **Quem conduz:** Flávio Gonssa (grafia a conferir na gravação) (especialista em gestão de marketing e crescimento de clínicas, convidado pelo Dr. João Pithon) · **Zoom UUID:** `GpxDp7bRQaGQV0mWkUMwiQ==`
 - **Temas:** marketing de clínica, multiplicação de canais, estudo de viabilidade, meta de faturamento, ticket médio, taxa de conversão, tráfego pago, parcerias locais, eventos, programa de indicação, YouTube como canal de busca, plano de ação
 
-Observação: a gravação é uma sessão individual de consultoria (o professor com um único mentorado, que atende fora do Brasil e fala em dólares), não uma aula em grupo. A transcrição cobre de 00:11:27 a 01:14:13. Dados que identificam o mentorado (nome, clínica, cidade, faturamento atual, equipe) foram omitidos; os números mantidos são os do exemplo de cálculo usado para ensinar o método.
+Observação: a gravação é uma sessão individual de consultoria (o professor com um único mentorado), não uma aula em grupo. Os números citados são valores em moeda local do mentorado. A transcrição cobre de 00:11:27 a 01:14:13. Dados que identificam o mentorado foram omitidos; os números mantidos são tratados como exemplo de cálculo, usado para ensinar o método.
 
 ## Resumo em 5 linhas
 
@@ -17,9 +17,9 @@ A ação prioritária combinada é um programa de indicação com a base atual, 
 
 ### Abertura e apresentação do professor [00:11:27 a 00:15:41]
 
-Flávio trabalha com profissionais de harmonização facial "há pelo menos catorze anos", como especialista em gestão de marketing e crescimento de clínicas, nos bastidores "desde 2012, 2013". Diz que o Dr. João Pithon o escalou para ajudar os mentorados pelos cases que construiu; cita Igor Alves e outro nome registrado como "Tereza, escarga" (conferir na gravação). No sábado anterior esteve no Elite Experience, em São Paulo, onde apresentou o case de um doutor de Buenos Aires que começou do zero e já abre a segunda clínica.
+Flávio trabalha com profissionais de harmonização facial "há pelo menos catorze anos", como especialista em gestão de marketing e crescimento de clínicas, nos bastidores "desde 2012, 2013". Diz que o Dr. João Pithon o escalou para ajudar os mentorados pelos cases que construiu; cita Igor Alves e outro nome registrado como "Tereza, escarga" (conferir na gravação). No sábado anterior esteve no Elite Experience, em São Paulo, onde apresentou o case de um doutor que começou do zero e já abre a segunda clínica.
 
-Antes da sessão, leu o diagnóstico preenchido pelo mentorado e estudou o Instagram dele e o da clínica, porque públicos de países diferentes podem decidir sobre harmonização facial de forma muito diferente do público brasileiro.
+Antes da sessão, leu o diagnóstico preenchido pelo mentorado e estudou o Instagram dele e o da clínica.
 
 ### Premissa: marketing é maior que o Instagram [00:15:41 a 00:18:06]
 
@@ -31,9 +31,9 @@ Erro mais comum que ele vê nos profissionais de harmonização, de todos os tam
 
 Flávio confere os dados do diagnóstico com o mentorado. Os pontos de método:
 
-- Padronizar a moeda: o diagnóstico misturava moedas entre faturamento, meta e investimento; ele alinha tudo em uma só (dólares, a pedido do mentorado).
+- Padronizar a moeda: o diagnóstico misturava moedas entre faturamento, meta e investimento; ele alinha tudo em uma só (valores em moeda local do mentorado).
 - Dados necessários para começar: faturamento mensal atual, meta de faturamento, valor investido hoje e valor planejado em tráfego pago (mídia paga), ticket médio por paciente e procedimento mais realizado.
-- No caso trabalhado: meta de 40 mil dólares por mês, investimento planejado de mil dólares por mês em tráfego pago, procedimento mais feito é o Botox. O mentorado corrigiu os valores de faturamento e ticket durante a conversa (os valores atuais foram omitidos desta ficha).
+- No exemplo: meta de 40 mil por mês, investimento planejado de mil por mês em tráfego pago, procedimento mais feito é o Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md). O mentorado corrigiu os valores de faturamento e ticket durante a conversa (os valores atuais foram omitidos desta ficha).
 - Pergunta de sondagem: quando o paciente vem para o Botox, ele dá abertura para ouvir a proposta de outros tratamentos ou é só o Botox e não há mais conversa? No caso, o paciente dá abertura.
 
 ### A conta do crescimento: da meta ao número de pacientes por dia [00:24:44 a 00:27:49]
@@ -41,22 +41,22 @@ Flávio confere os dados do diagnóstico com o mentorado. Os pontos de método:
 Passo a passo ensinado:
 
 1. Faturamento atual dividido pelo ticket médio = quantidade de pacientes atendidos por mês hoje. No exemplo, o resultado foi uma média de 50 pacientes por mês (ele usa 50 e 55 em momentos diferentes).
-2. Meta de faturamento dividida pelo ticket médio = pacientes necessários por mês. No exemplo: 40 mil dólares divididos por um ticket arredondado para 300 dólares = 133 pacientes por mês.
-3. Pacientes por mês divididos pelos dias trabalhados = pacientes por dia. O mentorado não atende aos domingos; em um mês de 30 dias, tirando 4 domingos, são 26 dias. 133 divididos por 26 = 5 pacientes por dia a 300 dólares.
+2. Meta de faturamento dividida pelo ticket médio = pacientes necessários por mês. No exemplo: 40 mil divididos por um ticket arredondado para 300 = 133 pacientes por mês.
+3. Pacientes por mês divididos pelos dias trabalhados = pacientes por dia. No exemplo, sem atendimento aos domingos: em um mês de 30 dias, tirando 4 domingos, são 26 dias. 133 divididos por 26 = 5 pacientes por dia, com ticket de 300.
 
 Visto por dia, o número "fica mais interessante" e não parece difícil para quem já atende mais de 50 por mês, embora signifique mais que dobrar o volume.
 
 ### Taxa de conversão e o limite do tráfego pago [00:27:49 a 00:30:28]
 
-Conceito de taxa de conversão: segundo Flávio, em uma clínica de harmonização facial no Brasil, quando muito boa, ela pode chegar a "dez" (a transcrição omite a unidade; pelo cálculo seguinte, 10%; conferir na gravação). Ele afirma que, pelas pesquisas que fez, na cidade do mentorado esse número é menor que no Brasil.
+Conceito de taxa de conversão: segundo Flávio, em uma clínica de harmonização facial no Brasil, quando muito boa, ela pode chegar a "dez" (unidade não dita; conferir na gravação).
 
-Funil do exemplo, descendo 10% a cada etapa:
+Funil do exemplo, com os números ditos:
 
 - 13 mil pessoas impactadas por mês (o anúncio ou vídeo aparece para elas);
 - 1.300 mandam mensagem no WhatsApp da clínica;
 - 130 são agendadas pelas atendentes.
 
-Conclusão: com mil dólares por mês investidos em tráfego pago não se consegue impactar 13 mil pessoas. O tráfego pode ajudar, mas não é dele que virão todos os pacientes. A resposta é o que ele chama de multiplicação de canais.
+Conclusão: com mil por mês investidos em tráfego pago não se consegue impactar 13 mil pessoas. O tráfego pode ajudar, mas não é dele que virão todos os pacientes. A resposta é o que ele chama de multiplicação de canais.
 
 ### Multiplicação de canais e o canal parceiro [00:30:28 a 00:33:46]
 
@@ -69,11 +69,11 @@ Aviso do professor: o segredo do crescimento de uma clínica hoje é variar os c
 Definição: "uma coisa é o que a gente quer, outra coisa é o que é viável". Todo negócio deveria fazer esse estudo todos os meses para saber a chance de chegar aonde quer. Passo a passo feito ao vivo, com busca no Google:
 
 1. Quantidade de habitantes da cidade.
-2. O que é um bom salário na cidade (o mentorado respondeu: 2 mil dólares).
-3. Quantas mulheres ganham a partir desse valor. Resultado lido na tela: não há número divulgado especificamente, mas, cruzando dados, a estimativa é de cerca de 115 mil mulheres na região metropolitana ganhando a partir de 2 mil dólares por mês.
+2. O que é um bom salário na cidade (no exemplo: 2 mil por mês).
+3. Quantas mulheres ganham a partir desse valor. Resultado lido na tela: não há número divulgado especificamente, mas, cruzando dados, a estimativa do exemplo é de cerca de 115 mil mulheres ganhando a partir de 2 mil por mês.
 4. Público total dividido pelo alcance mensal necessário: 115 mil divididos por 13 mil = em até 8 meses o doutor terá falado com todas essas mulheres. Depois disso (ele fala em "décimo mês"; conferir na gravação), a comunicação passa a se repetir para quem já foi atingido.
 
-Premissa do exemplo: mulher que ganha a partir de 2 mil dólares por mês está apta a ser paciente. Conclusão: a meta é possível.
+Premissa do exemplo: mulher que ganha a partir de 2 mil por mês está apta a ser paciente. Conclusão: a meta é possível.
 
 ### Os canais do mapa de trabalho [00:37:03 a 00:45:17]
 
@@ -98,9 +98,9 @@ Mudança de mentalidade: número maior exige trabalho, esforço e lista de canai
 
 ### Parceiros e o cartão-presente [00:45:17 a 00:50:15]
 
-Exemplos de parceiros: salão de cabeleireiro, loja de roupa feminina, loja de aluguel de vestidos de noiva (principal parceira, porque a noiva pode querer um Botox ou melhorar o rosto para o casamento), concessionária de carros (apenas hipótese), escola de idiomas com maioria de alunas executivas na faixa de renda do estudo. Mais adiante cita academia e personal trainer.
+Exemplos de parceiros: salão de cabeleireiro, loja de roupa feminina, loja de aluguel de vestidos de noiva (principal parceira, porque a noiva pode querer um Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) ou melhorar o rosto para o casamento), concessionária de carros (apenas hipótese), escola de idiomas com maioria de alunas executivas na faixa de renda do estudo. Mais adiante cita academia e personal trainer.
 
-Mecânica, que ele chama de "amarrado" (combinado comercial): a dona da loja comunica às clientes que o maior parceiro dela é o doutor e entrega um cartão físico de presente, por exemplo de 50 dólares (pode ser 20 ou 30), para conhecer o trabalho dele. O cartão não paga um procedimento inteiro; a cliente terá de gastar mais. "É o cartão que vai abrir a porta." Com ticket médio na casa de 300 dólares, 50 dólares é um presente muito bom.
+Mecânica, que ele chama de "amarrado" (combinado comercial): a dona da loja comunica às clientes que o maior parceiro dela é o doutor e entrega um cartão físico de presente, por exemplo de 50 (pode ser 20 ou 30), para conhecer o trabalho dele. O cartão não paga um procedimento inteiro; a cliente terá de gastar mais. "É o cartão que vai abrir a porta." Com ticket médio na casa de 300, 50 é um presente muito bom.
 
 Argumentos: o valor do cartão tende a ser igual ou menor ao gasto em tráfego pago para possivelmente trazer um paciente, e quem recebe o cartão das mãos da parceira tem chance muito maior de virar paciente do que quem só viu um anúncio.
 
@@ -124,17 +124,17 @@ YouTube é tratado como canal de busca, mais do que rede social: as pessoas entr
 
 Sequência de etapas que Flávio diz seguir sempre: estudo de viabilidade, depois estratégia (multiplicar canais), depois plano de ação (como fazer acontecer).
 
-O mentorado propõe dar "dez" de desconto ao paciente que recomendar a clínica (a transcrição omite a unidade; pelo raciocínio de que dez indicações somam "cem" de um procedimento e resultam em um Botox grátis, trata-se de 10%; o resumo automático do Zoom registrou "10 dólares"; conferir na gravação). Flávio aprova e desdobra:
+O mentorado propõe dar "dez" de desconto ao paciente que recomendar a clínica (unidade não dita; o resumo automático do Zoom registra o valor em moeda local do mentorado; conferir na gravação). Flávio aprova e desdobra:
 
 1. **Como o paciente fica sabendo:** o doutor grava no celular um único vídeo "universal", que serve para todos (sem "bom dia", "boa tarde" ou "boa noite"). Roteiro sugerido: saudação ao "querido paciente"; presente em agradecimento por ser paciente há tanto tempo; durante o mês de dezembro, quem apresentar um novo paciente ganha 10 de presente no procedimento que escolher; chamada final ("posso contar com você?").
 2. **Envio:** a equipe de atendimento manda o vídeo a todos os pacientes pelo WhatsApp, com carinho e energia.
 3. **Monitoramento:** acompanhar quantas respostas voltam nos dias seguintes.
 4. **Cuidado com a velocidade de atendimento:** os outros canais continuam trazendo gente ao mesmo tempo; se a clínica demora a responder, as pessoas vão para outro lugar.
-5. **Mesma oferta para parceiros:** a dona do salão, as funcionárias ou a dona da loja de noivas ganham 10 a cada paciente indicado. Ele chama de estratégia "gasolina" (combustível): quem indica dez pacientes acumula 100 de um procedimento e ganha o Botox de presente, o que motiva a indicar muito. Falar "10 a cada paciente indicado" é mais atraente do que apenas "desconto para indicar".
+5. **Mesma oferta para parceiros:** a dona do salão, as funcionárias ou a dona da loja de noivas ganham 10 a cada paciente indicado. Ele chama de estratégia "gasolina" (combustível): quem indica dez pacientes acumula 100 de um procedimento e ganha o Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) de presente, o que motiva a indicar muito. Falar "10 a cada paciente indicado" é mais atraente do que apenas "desconto para indicar".
 
 Termo usado: "carteira de base" (os pacientes que o profissional já tem).
 
-Papel do tráfego pago nesse desenho: os mil dólares servem para o doutor ser visto na cidade, com um vídeo de apresentação e de pessoas que falam do trabalho dele, sem chamada para agendar, já que os pacientes chegam pelos outros canais. A percepção buscada é a de um profissional muito procurado.
+Papel do tráfego pago nesse desenho: os mil por mês servem para o doutor ser visto na cidade, com um vídeo de apresentação e de pessoas que falam do trabalho dele, sem chamada para agendar, já que os pacientes chegam pelos outros canais. A percepção buscada é a de um profissional muito procurado.
 
 Princípio de fechamento: tempo e energia. Quem treina duas vezes por semana tem um corpo; quem treina cinco tem outro.
 
@@ -172,10 +172,10 @@ A reunião é gravada por uma inteligência artificial que gera o plano de taref
 ## O que a aula NÃO cobre ou ficou em aberto
 
 - Não ensina a montar campanhas de tráfego pago (plataforma, segmentação, criativos, custo por lead).
-- O alcance que mil dólares compram não foi calculado; apenas se afirmou que não chega a 13 mil pessoas.
+- O alcance que mil por mês em tráfego pago compram não foi calculado; apenas se afirmou que não chega a 13 mil pessoas.
 - A fonte da estimativa de 115 mil mulheres não foi detalhada (número lido de uma busca feita na hora).
 - O canal eventos, apontado como o mais difícil, ficou sem plano de execução (custos, local, quem convida a especialista).
 - Regras do programa de indicação ficaram abertas: unidade do "10" (percentual ou valor; conferir na gravação), validade além de dezembro, limite de acúmulo, se o indicado também ganha algo, como registrar as indicações.
-- Aumento de ticket médio e oferta de outros tratamentos ao paciente de Botox não foram tratados.
+- Aumento de ticket médio e oferta de outros tratamentos ao paciente de Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) não foram tratados.
 - Não houve conteúdo clínico.
 - Os primeiros 11 minutos e os cerca de 13 minutos finais da gravação não têm transcrição.

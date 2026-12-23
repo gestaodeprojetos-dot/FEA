@@ -21,39 +21,33 @@ Ideia central: ter clareza do próprio lugar. Ele critica quem quer posicionar u
 
 ### 2. Fase iniciante: sem pacientes, sem dinheiro, sem estrutura [00:04:57 a 00:14:14]
 
-(conteúdo clínico: validar com a equipe médica antes de repassar)
-
 Ponto de partida dele: sem dinheiro, pacientes, estrutura ou funcionários. A resposta não é comprar curso atrás de curso, é colocar em prática com mãe, vizinho, primo, amigo, conhecido. Antes de virar referência, era preciso melhorar os resultados, ganhar confiança e postar o que fazia.
 
 - Quem não tem paciente precisa ter tempo. Quem trabalha em período duplo em outra área terá de abrir mão de alguma coisa.
 - Com tempo e sem paciente, a energia vai para a rede social; conversão vem depois.
 - Estudo ligado a conteúdo: estudar pensando no próximo paciente e no conteúdo que será gravado. Uma semana ou um mês disso não basta.
-- Poucos pacientes: marcá-los espaçados e fazer uma avaliação encantadora, explicando o que vai fazer, por que, quanto dura, se dói, e por que a pessoa precisa de toxina, preenchimento, bioestimulador e tecnologia.
-- Afirmação dele: todo mundo a partir dos vinte, vinte e cinco anos precisa de botox, preenchimento e bioestimuladores; quem não faz é porque não entendeu por que precisa.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Poucos pacientes: marcá-los espaçados e fazer uma avaliação encantadora, explicando o que vai fazer, por que, quanto dura, se dói, e por que a pessoa precisa de toxina, preenchimento, bioestimulador e tecnologia.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Afirmação dele: todo mundo a partir dos vinte, vinte e cinco anos precisa de botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md), preenchimento e bioestimuladores; quem não faz é porque não entendeu por que precisa.
 - Paciente de ticket baixo, mas com vontade de ser atendido: atender, "nem que você pague para fazer o tratamento dela". Ele fez isso no começo, mesmo no prejuízo.
 - A roda: quem faz o procedimento volta em quinze a trinta dias para reavaliação, muitas vezes faz mais (o que saiu no zero a zero vira lucro no seguinte) e traz amiga, mãe, prima. Quem diz "vou pensar" em geral não volta, muitas vezes porque faltou valor agregado antes da consulta, na rede social.
 - Quem recebe desconto vira conteúdo: de uma pessoa ele extrai vinte conteúdos, produzidos junto do atendimento.
 
 ### 3. Parceria com influenciadores e a conta do investimento em produto [00:14:14 a 00:18:42]
 
-(conteúdo clínico: validar com a equipe médica antes de repassar)
-
-No começo ele mandava mensagem para influenciadores e fazia um "dia de influencer": oferecia, por exemplo, 2 ml e um botox em troca de postagem dos dois lados.
+No começo ele mandava mensagem para influenciadores e fazia um "dia de influencer": oferecia, por exemplo, 2 ml e um botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) em troca de postagem dos dois lados.
 
 A conta, comparando com tráfego pago: em vez de investir 2 a 3 mil reais em tráfego (cujo retorno "não vem tão fácil assim"), comprar cerca de 3 mil reais de produto. Exemplo dito: preenchimento a uma média de R$ 200 o ml, 10 ml = R$ 2.000; mais botox para cerca de quatro pessoas (valor do botox dito como "duzentos" e unidades por pessoa ilegíveis: conferir na gravação). Com isso o profissional atinge muita gente, ganha casuística e vivência, e parte dessas pessoas volta pagando.
 
 Resultados relatados: muitos influenciadores continuaram como pacientes pagantes, outros não; alguns trouxeram pacientes do próprio Instagram e muitos vieram do Instagram dele, por verem que ele trabalhava todos os dias.
 
-Segundo ele, o conhecimento dos cursos online dá segurança para procedimentos básicos (cita botox, bioestimulador e preenchimentos de olheira, bigode chinês e comissura labial; trecho pouco claro na transcrição), e esses 3 mil investidos ensinam mais do que muito curso de 30 mil (valor a conferir na gravação).
+(conteúdo clínico: validar com a equipe médica antes de repassar) Segundo ele, o conhecimento dos cursos online dá segurança para procedimentos básicos (cita botox, bioestimulador e preenchimentos de olheira, bigode chinês e comissura labial; trecho pouco claro na transcrição), e esses 3 mil investidos ensinam mais do que muito curso de 30 mil (valor a conferir na gravação).
 
 ### 4. Retorno, retoque e a ordem certa: resultado antes de faturamento [00:18:42 a 00:22:15]
 
-(conteúdo clínico: validar com a equipe médica antes de repassar)
-
 - Ele faz tudo no próprio paciente; ninguém mais encosta, a não ser para limpar o rosto.
-- Todo retorno é uma nova consulta: o paciente vai para a cadeira, ele reavalia, alinha expectativa e realidade e propõe a sequência (por exemplo, bioestimulador e outro preenchimento). Se o paciente quiser, passa no financeiro e faz no mesmo dia. "Vendo muito nos retornos."
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Todo retorno é uma nova consulta: o paciente vai para a cadeira, ele reavalia, alinha expectativa e realidade e propõe a sequência (por exemplo, bioestimulador e outro preenchimento). Se o paciente quiser, passa no financeiro e faz no mesmo dia. "Vendo muito nos retornos."
 - Retoque só prejudicaria o faturamento com a agenda estourada, o que, segundo ele, ninguém do grupo tem, nem ele.
-- Modelo dele: não cobra reavaliação nem as unidades do retorno; a toxina tem um valor fixo com unidades ilimitadas. Nem todo mundo precisa fazer assim.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Modelo dele: não cobra reavaliação nem as unidades do retorno; a toxina tem um valor fixo com unidades ilimitadas. Nem todo mundo precisa fazer assim.
 - Pensar em faturamento antes da pessoa torna o crescimento lento; o investimento em quem recebeu desconto retorna em um ou dois anos.
 - Indicadores: resultados, satisfação, assertividade na avaliação, conversão e intercorrências.
 
@@ -67,32 +61,28 @@ Transição para o meio da tabela (investir na carreira):
 - Melhorar a estrutura sem dar passo maior que a perna. Ele defende clínica butique, com poucas salas muito boas, e não acredita em clínica com dez profissionais de agenda cheia: quando crescem, saem. Segundo ele, as clínicas grandes multiprofissionais de harmonização faliram ou se separaram.
 - Com duas a quatro salas, diz ele, dá para faturar R$ 1 milhão por mês.
 
-Números dele (conferir na gravação, há inconsistências na transcrição): dia de atendimento de R$ 50 a 130 mil, com dez a doze pacientes de cerca de uma hora; ticket médio dito de R$ 15 a 30 mil por pessoa; custo mensal da clínica de R$ 450 a 500 mil; oito a doze dias de atendimento por mês, o que exige ao menos R$ 50 mil por dia.
+(ponto sensível: não repassar fora da gestão até decisão, ver seção 4 do índice) Números dele (conferir na gravação, há inconsistências na transcrição): dia de atendimento de R$ 50 a 130 mil, com dez a doze pacientes de cerca de uma hora; ticket médio dito de R$ 15 a 30 mil por pessoa; custo mensal da clínica de R$ 450 a 500 mil; oito a doze dias de atendimento por mês, o que exige ao menos R$ 50 mil por dia.
 
 Marcos por fase: intermediário é ter pacientes quase todos os dias e faturar R$ 30 a 50 mil por mês, com foco em qualidade, recorrência, fidelidade e lucro. Do meio para o topo: ser referência, trabalhar muito bem a rede social, aumentar o valor. A partir de R$ 100 mil por mês o que sobra começa a ser relevante.
 
 ### 6. Pacote anual de toxina e aprendizado com toxina funcional [00:30:30 a 00:35:27]
 
-(conteúdo clínico: validar com a equipe médica antes de repassar)
+Pacote anual de botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) para gerar recorrência: ele acha complicado, porque há paciente que abusa. Ainda sugere para alguns pacientes específicos, com precificação bem pensada. O mais importante é testar, porque o que funciona em uma clínica não funciona em outra, e cumprir o compromisso até o fim.
 
-Pacote anual de botox para gerar recorrência: ele acha complicado, porque há paciente que abusa. Ainda sugere para alguns pacientes específicos, com precificação bem pensada. O mais importante é testar, porque o que funciona em uma clínica não funciona em outra, e cumprir o compromisso até o fim.
-
-Exemplo dele: tem feito muita toxina funcional (paralisias, espasmos, casos complexos) e cobrou barato para ajudar, melhorar a prática e ter conteúdo. O que não calculou: em dois meses e meio a três meses esses pacientes voltam a contrair de leve e pedem mais um pouco. Isso se repetiu em quase todos, então ele cogita mudar a precificação e a forma de atender, também pela carga emocional.
+(conteúdo clínico: validar com a equipe médica antes de repassar) Exemplo dele: tem feito muita toxina funcional (paralisias, espasmos, casos complexos) e cobrou barato para ajudar, melhorar a prática e ter conteúdo. O que não calculou: em dois meses e meio a três meses esses pacientes voltam a contrair de leve e pedem mais um pouco. Isso se repetiu em quase todos, então ele cogita mudar a precificação e a forma de atender, também pela carga emocional.
 
 Aplicação ao iniciante: se alguém quer muito um preenchimento e só pode pagar até R$ 500, fazer (1 ml, 2 ml, o botox), porque ainda não se perde dinheiro. Quase todos de quem ele cobrou barato não continuaram quando aumentou o preço, mas é preciso passar por essa pessoa; se não aceitar, ela vai com outro profissional. É algo temporário e dentro de uma estratégia.
 
 ### 7. Objeção "vou pensar", corporal e quem passa o valor [00:35:27 a 00:50:14]
 
-(conteúdo clínico: validar com a equipe médica antes de repassar)
-
 Uma mentorada do interior relata ouvir muito "vou pensar" mesmo depois de ajustar a parcela ao orçamento declarado pelo paciente. Diagnóstico e orientações do Dr. João:
 
 - Interior é diferente de capital: quando ele atendia em Florianópolis, todos diziam "vou pensar", pensavam e voltavam. Em São Paulo a pessoa vem para fazer na hora.
-- Corporal é mais difícil porque é mais caro, e o engajamento no Instagram cai quando se posta corporal. Ele vê muitos pacientes frustrados pelo descompasso entre o que querem (exemplo dito: glúteo com 300 ml de ácido hialurônico e quatro bioestimuladores) e o que querem pagar (R$ 5 mil). Por isso não gasta energia no corporal.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Corporal é mais difícil porque é mais caro, e o engajamento no Instagram cai quando se posta corporal. Ele vê muitos pacientes frustrados pelo descompasso entre o que querem (exemplo dito: glúteo com 300 ml de ácido hialurônico e quatro bioestimuladores) e o que querem pagar (R$ 5 mil). Por isso não gasta energia no corporal.
 - Teste sugerido: quando sentir que vai fechar, a própria profissional fecha; quando estiver em dúvida, não falar de valores e passar para a comercial. Motivo: a profissional é o "policial bom" e tem menos artifícios para negociar; a comercial pode pressionar mais.
 - "A minha venda foi na avaliação e não no valor final."
-- Sempre apresentar o planejamento completo e deixar opções menores (por exemplo, um botox e 1 ml): o importante é que a pessoa faça alguma coisa.
-- Exemplo de reavaliação de botox: ele explicou com calma que nada entregaria exatamente o que a paciente queria, mas que havia tratamentos para retardar a piora (equipamento transcrito como "Highpro" full face, hidroxiapatita de cálcio e 3 ml de preenchimento; nomes a conferir na gravação), indicou os 3 ml como prioridade e ela fechou os três itens. Se ele mesmo passasse os valores, acredita que nem teria oferecido o restante.
+- Sempre apresentar o planejamento completo e deixar opções menores (por exemplo, um botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) e 1 ml): o importante é que a pessoa faça alguma coisa.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Exemplo de reavaliação de botox: ele explicou com calma que nada entregaria exatamente o que a paciente queria, mas que havia tratamentos para retardar a piora (equipamento transcrito como "Highpro" full face, hidroxiapatita de cálcio e 3 ml de preenchimento; nomes a conferir na gravação), indicou os 3 ml como prioridade e ela fechou os três itens. Se ele mesmo passasse os valores, acredita que nem teria oferecido o restante.
 
 ### 8. Sazonalidade, início de 2027 e pauta quente [00:50:14 a 00:59:42]
 
@@ -100,7 +90,7 @@ Diante de um mês recorde seguido de queda forte: novembro costuma ser o melhor 
 
 Plano para janeiro, fevereiro e março (que ele prevê difíceis): contenção de custos, manter o estoque sem grandes compras, segurar a equipe e aproveitar a ociosidade para arrumar clínica, equipe e comunicação e para produzir conteúdo específico, "fora da caixinha".
 
-Pauta quente: acompanhar o que todo mundo está falando e postar rápido. Exemplo: notícia de lote falsificado de um produto (nome transcrito como "Lethibault", conferir na gravação) saiu no dia 14 e ele postou no dia seguinte. Não repostar o conteúdo dele: a audiência vai para o perfil dele, não para a clínica de quem repostou. Ele promete trazer dicas de conteúdo nas próximas mentorias.
+Pauta quente: acompanhar o que todo mundo está falando e postar rápido. Exemplo: notícia de lote falsificado de um produto (nome transcrito como "Lethibault", conferir na gravação) (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) saiu no dia 14 e ele postou no dia seguinte. Não repostar o conteúdo dele: a audiência vai para o perfil dele, não para a clínica de quem repostou. Ele promete trazer dicas de conteúdo nas próximas mentorias.
 
 ### 9. Sinal de agendamento e critério para influenciadores [00:59:42 a 01:02:56]
 
@@ -108,13 +98,11 @@ Um mentorado conta que, sem cobrar, marcava dez e apareciam três, e que passou 
 
 ### 10. Intercorrências como diferencial na comunicação [01:02:56 a 01:07:42]
 
-(conteúdo clínico: validar com a equipe médica antes de repassar)
-
-Ele gosta da ideia de mostrar que o diferencial é saber lidar com intercorrências, principalmente em formato de aula: o que são e por que acontecem. Exemplos citados: reação alérgica grave e complicações isquêmicas do preenchimento, que exigem saber fazer o diagnóstico. Explicar também que o preço um pouco maior reflete produto nobre e de qualidade.
+(conteúdo clínico: validar com a equipe médica antes de repassar) Ele gosta da ideia de mostrar que o diferencial é saber lidar com intercorrências, principalmente em formato de aula: o que são e por que acontecem. Exemplos citados: reação alérgica grave e complicações isquêmicas do preenchimento, que exigem saber fazer o diagnóstico. Explicar também que o preço um pouco maior reflete produto nobre e de qualidade.
 
 Quando o profissional é visto como referência, a comparação de preço deixa de acontecer. "A franquia não tem cara"; o profissional dá a cara. O paciente namora o perfil por semanas ou meses, então a conversão começa antes da cadeira.
 
-Na consulta, falar de intercorrência depende do perfil: com alguns ele fala de intercorrências, com outros de excessos, com homens de envelhecimento e naturalidade. É diferencial, desde que se transmita também que os tratamentos são muito seguros, sem nunca garantir.
+(conteúdo clínico: validar com a equipe médica antes de repassar) Na consulta, falar de intercorrência depende do perfil: com alguns ele fala de intercorrências, com outros de excessos, com homens de envelhecimento e naturalidade. É diferencial, desde que se transmita também que os tratamentos são muito seguros, sem nunca garantir.
 
 ### 11. Nicho, tráfego pago e a primeira contratação [01:07:42 a 01:25:21]
 
@@ -124,20 +112,18 @@ Uma mentorada com nicho facial masculino relata que tráfego pago não funcionou
 - Ele parou de mostrar antes e depois na consulta e não recomenda: é melhor trabalhar o imaginário, porque às vezes a pessoa não se identifica com os resultados.
 - Visibilidade: "Conteúdo de qualidade. Ele entrega orgânico." Acertar conteúdo e timing.
 - Primeira contratação: uma assistente exclusiva, que recebe o paciente, ajuda a gravar e responde o WhatsApp bem rápido. Não será estrategista; ela desafoga.
-- Remuneração sugerida: fixo de R$ 1.500 a 2.500 como PJ, mais R$ 10 a 30 por paciente agendado que fez procedimento (na clínica dele, cerca de R$ 10 a 15). Ele desaconselha percentual sobre o tratamento (trecho pouco claro na transcrição).
+- Remuneração sugerida: fixo de R$ 1.500 a 2.500 como PJ, mais R$ 10 a 30 por paciente agendado que fez procedimento. (ponto sensível: não repassar fora da gestão até decisão, ver seção 4 do índice) Na clínica dele, cerca de R$ 10 a 15. Ele desaconselha percentual sobre o tratamento (trecho pouco claro na transcrição).
 - Expectativa: não esperar que a mesma pessoa limpe, receba, grave e edite bem. Simplificar a função. Ele cita ter sessenta funcionários, cada um com uma função única.
 - Progressão: o próximo nível (R$ 100 a 300 mil) não se alcança sozinho. Começar com um, treinar bem, depois o segundo.
 - Demissão rápida: na dúvida, depois de uma ou duas falhas, desligar. PJ ajuda, mas exige apoio jurídico. Demitir um funcionário de R$ 3 mil com dois a três anos de casa custa R$ 12 a 13 mil.
-- Ele diz investir cerca de R$ 1 milhão por mês em marketing (conferir na gravação). Da equipe são citados Luca (estrategista) e Isa, Brian e Jaque (conteúdo e lives).
+- (ponto sensível: não repassar fora da gestão até decisão, ver seção 4 do índice) Ele diz investir cerca de R$ 1 milhão por mês em marketing (conferir na gravação). Da equipe são citados Luca (estrategista) e Isa, Brian e Jaque (conteúdo e lives).
 
 ### 12. Platô de agenda cheia, aumento de preço e segunda unidade [01:25:21 a 01:37:29]
-
-(conteúdo clínico: validar com a equipe médica antes de repassar)
 
 Um casal de mentorados com clínica no interior, agenda lotada e preço baixo há três anos pergunta como subir o ticket e se deve abrir uma segunda clínica em uma capital. Resposta:
 
 - Agenda cheia sem conseguir crescer: "tem que aumentar o teu preço".
-- Sair dos ml para as bioestimulações, tratamento complementar que o paciente deixa de lado. Paciente de três anos não tem mais o que preencher; ele indica bioestimuladores duas vezes por ano (ácido polilático, hidroxiapatita de cálcio, face e pescoço; trecho pouco claro na transcrição). Isso aumenta muito o ticket e depende da comunicação.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Sair dos ml para as bioestimulações, tratamento complementar que o paciente deixa de lado. Paciente de três anos não tem mais o que preencher; ele indica bioestimuladores duas vezes por ano (ácido polilático, hidroxiapatita de cálcio, face e pescoço; trecho pouco claro na transcrição). Isso aumenta muito o ticket e depende da comunicação.
 - Parar de dar o que antes era cortesia: quem gostou do bioestimulador agora compra.
 - Segunda clínica: "agora não é o momento". É hora de solidificar e se capitalizar.
 - Alternativa: teste com agenda de quinze em quinze dias, três dias na primeira e na terceira semana do mês.
@@ -152,15 +138,15 @@ Em dezembro "a Internet fica vazia": quem continuar postando terá espaço. A pr
 ## Perguntas e respostas da aula
 
 - **[00:16:24] Como dar benefícios no início sem virar obrigação?** Não há obrigação: avisar que é dessa vez; pode haver contrato (bloco 3).
-- **[00:17:50] Cobrar de quem ganhou botox para gerar casos?** Caso a caso: dar, dar desconto ou cobrar integral.
+- **[00:17:50] Cobrar de quem ganhou botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) para gerar casos?** Caso a caso: dar, dar desconto ou cobrar integral.
 - **[00:18:42] Você faz o retoque do botox? Isso prejudica o faturamento?** Faz tudo no próprio paciente; retorno é nova avaliação e venda (bloco 4).
 - **[00:21:43] Comentário sobre vender no retorno da toxina** (trecho pouco claro na transcrição). Ele não cobra reavaliação nem unidades do retorno.
 - **[00:30:32] Pacote anual de toxina para gerar recorrência?** Complicado, há paciente que abusa; testar com pacientes específicos (bloco 6).
 - **[00:36:35] Por que tantos pacientes dizem "vou pensar"?** Ver bloco 7.
 - **[00:51:28] Mês recorde seguido de queda forte: onde está o erro?** Sazonalidade esperada (bloco 8).
 - **[01:00:41] Como escolher o influenciador?** Pouco retorno; preferir pessoas comuns (bloco 9).
-- **[01:03:06] É agressivo usar intercorrências como diferencial?** Não; em formato de aula e transmitindo segurança (bloco 10).
-- **[01:06:18] Falar de intercorrência no fim, para quebrar objeção?** Depende do perfil do paciente, é feeling.
+- **[01:03:06] É agressivo usar intercorrências como diferencial?** (conteúdo clínico: validar com a equipe médica antes de repassar) Não; em formato de aula e transmitindo segurança (bloco 10).
+- **[01:06:18] Falar de intercorrência no fim, para quebrar objeção?** (conteúdo clínico: validar com a equipe médica antes de repassar) Depende do perfil do paciente, é feeling.
 - **[01:13:42] Vale contratar alguém exclusivo? Quanto pagar?** Sim: fixo de R$ 1.500 a 2.500 PJ mais R$ 10 a 30 por agendamento com procedimento (bloco 11).
 - **[01:19:13] Tráfego para ganhar visibilidade?** Conteúdo de qualidade entrega orgânico; acertar tema e timing.
 - **[01:29:03] Como subir o ticket e abrir segunda clínica em capital?** Aumentar preço, bioestimulação, não abrir agora; testar agenda quinzenal (bloco 12).
@@ -196,5 +182,5 @@ Em dezembro "a Internet fica vazia": quem continuar postando terá espaço. A pr
 - Contrato com influenciadores e com PJ: citados sem detalhamento.
 - Tráfego pago: só relato negativo de uma mentorada e comparação com investimento em produto.
 - Datas das próximas aulas, do evento presencial e do congresso: não informadas.
-- Números e nomes duvidosos na transcrição automática (conta do botox no bloco 3, ticket médio e faturamento diário no bloco 5, investimento em marketing, produto do lote falsificado, equipamento "Highpro"): conferir na gravação.
+- Números e nomes duvidosos na transcrição automática (conta do botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) no bloco 3, ticket médio e faturamento diário no bloco 5, investimento em marketing, produto do lote falsificado, equipamento "Highpro"): conferir na gravação.
 - A gravação tem 156 min, mas a transcrição só traz fala até 01:39:49, quando a aula é encerrada com despedida.
