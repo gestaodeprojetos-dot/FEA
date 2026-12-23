@@ -133,3 +133,7 @@ Atualizar com `python3 FEA-edicao-videos/fea_atualizar_planilha.py append ...` (
 - Transcrição sem VAD inventa "tchau"/"obrigado" em trechos silenciosos. Com VAD, palavras podem ficar "esticadas"; o script já limita a 1,2 s e quebra a legenda no início de cada frase.
 - Renderizar leva cerca de 1 min por minuto de vídeo nesta máquina (4 CPUs). Avisar a Keila do tempo estimado e usar tarefas em segundo plano.
 - Os 8 vídeos do lote "20- Full face 4mL" estão encerrados: não editar mais (pedido da Keila em 23/09/2026).
+
+## Redução de ruído de fundo (Keila, 23/12/2026)
+
+Usar **RNNoise** (`arnndn`), modelo `std.rnnn` de github.com/richardpl/arnndn-models (baixar para o scratchpad, não versionar): `highpass=f=70,arnndn=m=std.rnnn:mix=0.9`, e depois `volume=+6dB` com `alimiter` se a voz estiver baixa (pico abaixo de -8 dB). Baixa o fundo em cerca de 16 dB sem tirar palavra. **Não usar** `afftdn` + `agate`: a Keila reprovou ("ficou pior"), o som fica metalizado e as pausas com efeito de "abre e fecha". Conferir passando o áudio no `fea_transcrever.py` (nenhuma palavra pode sumir em relação ao original).
