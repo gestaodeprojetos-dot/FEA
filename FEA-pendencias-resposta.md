@@ -7,7 +7,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | Código | Assunto | Quem decide ou deve | Desde |
 | GERAL-2322 | Luca pediu à Gabi um "second brain" da mentoria (aulas ao vivo); a Gabi respondeu a ele que vai verificar para criar (21h50). Aguardando a Gabi | Gabi e Keila | 22/12 |
 | André-RX | Raio-X: o André pediu (Web, 23/12 9h27) que eu avise quando o webhook estiver pronto; montando planilha + Apps Script | Íris | 23/12 |
-| GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
+| GERAL-2321 | Análise do suporte (9 critérios, 2026 e últimos 6 meses): a Keila cobrou em 23/12 13h33; rodando desde 13h35, entrega no Gestão FEA | Íris | 23/12 |
 |---|---|---|---|
 | GERAL-2336 | Enviado ao Saar (ok da Gabi 12h16): UTMs da página do diagnóstico do Elite Mentoring (ManyChat sem UTM, pedido da Automação 23/12 12h12); depois registrar nos Links úteis e passar à Automação | Saar | 23/12 12h19 |
 | GERAL-2334 | Second brain da mentoria: ajustes aplicados no PR 173; reteste (2337) com 5 de 5 e 5 ajustes parciais; falta PR curto e conferência dos nomes na gravação | Keila ou Gabi | 23/12 13h33 |
