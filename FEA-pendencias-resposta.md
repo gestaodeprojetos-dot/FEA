@@ -5,6 +5,7 @@ Regra: todo código que pede ok entra aqui na hora; quando é respondido E execu
 Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `FEA-pendencias-arquivo.md`. Itens antigos não conferidos um a um: na ronda, revisar o arquivo e trazer para cá o que seguir aberto.
 
 | Código | Assunto | Quem decide ou deve | Desde |
+| André-RX | Raio-X: ofereci montar planilha + Apps Script do webhook; aguardando resposta do André (privado, 22/12 21h14) | André | 22/12 |
 | GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
 |---|---|---|---|
 | GERAL-2290 | CPX Latam: banner de checkout e pop-up do Leo (tarefa 17th71zdb33). Aprovado, vai ao Luca no privado para aplicar na Hotmart. Banner com "A.R.T.I:" sem o ponto final | Gabi aprovar | 22/12 11h15 |
