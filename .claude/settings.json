@@ -93,7 +93,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "mcp__WhatsApp_FEA_uazapi__enviar_texto|mcp__WhatsApp_FEA_uazapi__responder_mensagem|mcp__WhatsApp_FEA_uazapi__editar_mensagem|mcp__WhatsApp_FEA_uazapi__enviar_midia",
+        "matcher": "mcp__(WhatsApp_FEA_uazapi|c52d2baf-55d3-4f2e-885c-be6063c518a9)__(enviar_texto|responder_mensagem|editar_mensagem|enviar_midia)",
         "hooks": [
           {
             "type": "command",
