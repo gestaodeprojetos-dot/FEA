@@ -8,6 +8,9 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2322 | Luca pediu à Gabi um "second brain" da mentoria (aulas ao vivo); a Gabi respondeu a ele que vai verificar para criar (21h50). Aguardando a Gabi | Gabi e Keila | 22/12 |
 | André-RX | Raio-X: o André pediu (Web, 23/12 9h27) que eu avise quando o webhook estiver pronto; montando planilha + Apps Script | Íris | 23/12 |
 |---|---|---|---|
+| GERAL-2339 | Teste do ManyChat do Elite Mentoring (comentar EU no Instagram e preencher o formulário); depois conferir UTMs na planilha nova e avisar a Automação | Keila ou Gabi (quem faz) | 23/12 14h09 |
+| GERAL-2321c | Extração de todas as conversas da Digisac (6 meses) para o Drive, pedido da Keila 14h05; perguntei a pasta (Mapeamento de gestão ou Backup CS e Suporte 22-12); extração rodando | Keila (pasta) | 23/12 14h08 |
+| GERAL-2321b | Análise QUALITATIVA das respostas do atendimento, últimos 6 meses (Keila, Gestão FEA 14h02: "não apenas de quantidade"); rodando desde 14h05 | Íris | 23/12 |
 | GERAL-2334 | Second brain da mentoria: ajustes aplicados no PR 173; reteste (2337) com 5 de 5 e 5 ajustes parciais; falta PR curto e conferência dos nomes na gravação | Keila ou Gabi | 23/12 13h33 |
 | GERAL-2333 | Raio-X: André (Web 9h34) acha que Apps Script não é a melhor opção; decidir Apps Script (briefing do Luca) ou Automação. 2332 segurada | Keila ou Gabi | 23/12 9h35 |
 | GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
