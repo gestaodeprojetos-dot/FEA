@@ -937,3 +937,4 @@
 - 22/12 14h35 · 2314 enviada à Grazi no privado. GERAL-2315: Íris fora de 3 grupos do CS (Sucesso do Cliente hoje após 12h30; Suporte Médico após 16/12; Depoimentos após 21/12). Remoção não mostra autor.
 | GERAL-2260 | ActiveCampaign: acesso da Automação resolvido em 23/12 10h39 (a Vivi entrou com o código do Luca no grupo Webinario Latam: "deu certo") | 23/12 |
 | GERAL-2338 | Links do Elite Mentoring enviados ao Saar (ok da Keila 13h45) | 23/12 |
+| GERAL-2321 | Análise do suporte (9 critérios) entregue no Gestão FEA em 23/12 13h53: 72/100 nos dois períodos | 23/12 |
