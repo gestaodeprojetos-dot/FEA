@@ -6,13 +6,13 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 
 | Código | Assunto | Quem decide ou deve | Desde |
 | GERAL-2322 | Luca pediu à Gabi um "second brain" da mentoria (aulas ao vivo); a Gabi respondeu a ele que vai verificar para criar (21h50). Aguardando a Gabi | Gabi e Keila | 22/12 |
-| André-RX | Raio-X: ofereci montar planilha + Apps Script do webhook; aguardando resposta do André (privado, 22/12 21h14) | André | 22/12 |
+| André-RX | Raio-X: o André pediu (Web, 23/12 9h27) que eu avise quando o webhook estiver pronto; montando planilha + Apps Script | Íris | 23/12 |
 | GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
 |---|---|---|---|
+| GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
 | GERAL-2327 | Rascunho de lembrete à Jaqueline: link do vídeo do YouTube de 23/12 (Preenchimento com 1ml) para a thumb do Leo | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2328 | Rascunho de lembrete ao André: acesso à VTurb para a VSL do CPX Brasil | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2329 | Rascunho de lembrete ao André: design systems compartilhados com a conta | Keila ou Gabi (ok) | 23/12 8h55 |
-| GERAL-2330 | Rascunho de lembrete ao André: Raio-X, planilha + Apps Script do webhook | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2290 | CPX Latam: banner de checkout e pop-up do Leo (tarefa 17th71zdb33). Aprovado, vai ao Luca no privado para aplicar na Hotmart. Banner com "A.R.T.I:" sem o ponto final | Gabi aprovar | 22/12 11h15 |
 | GERAL-2294 | CPX Brasil: criativos de vendas 001 a 012 e remarketing 013 a 020 (17th71zdbhh, 17th71zdbhj). Pontos: foto do 001 pode não ser o Dr. João; "Oferta por tempo limitado" num perpétuo. Depois: planilha Criativos para Tráfego e Saar | Gabi aprovar | 22/12 11h25 |
 | GERAL-2295 | CPX Latam: criativos de vendas 001 a 010 e remarketing 011 a 016 | Gabi aprovar | 22/12 11h28 |
