@@ -33,4 +33,3 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2345 | Ronda de retornos 17h53: André (2328 VTurb e 2329 design systems seguem com rascunho aguardando ok; 2333 e ELITE-2262 dependem da gestão); Jaqueline (link 28/12, lembrar sexta) | Keila ou Gabi | 23/12 17h55 |
 | GERAL-2346 | Ronda do André 18h21: sem publicação nova; Raio-X parado esperando 2333 | Keila ou Gabi (2333) | 23/12 18h22 |
 | Ronda André pausada | Keila 23/12 18h42: ronda do André (trig_01E3JLEzNNK3NEaH83NbiXE6) pausada até 27/12; lembrete trig_01GhVSe1SBBgkeajkBbxqrYa reativa em 27/12 21h13 BRT, volta 28/12 9h17 | Íris | 23/12 18h44 |
-| GERAL-2348 | KV do Curso Presencial Demonstrativo (Ebooks): Luca pediu à Keila pegar com o André o original das 2 fotos do Dr. João; perguntei à Keila se eu peço ao André no privado | Keila | 23/12 19h00 |
