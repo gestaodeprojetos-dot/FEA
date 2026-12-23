@@ -10,7 +10,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
 |---|---|---|---|
 | GERAL-2336 | Enviado ao Saar (ok da Gabi 12h16): UTMs da página do diagnóstico do Elite Mentoring (ManyChat sem UTM, pedido da Automação 23/12 12h12); depois registrar nos Links úteis e passar à Automação | Saar | 23/12 12h19 |
-| GERAL-2334 | Second brain da mentoria: teste com 2 falhas e 11 ajustes recomendados na base; gestão decide se aplica | Keila ou Gabi | 23/12 12h12 |
+| GERAL-2334 | Second brain da mentoria: ajustes aplicados no PR 173; reteste (2337) com 5 de 5 e 5 ajustes parciais; falta PR curto e conferência dos nomes na gravação | Keila ou Gabi | 23/12 13h33 |
 | GERAL-2333 | Raio-X: André (Web 9h34) acha que Apps Script não é a melhor opção; decidir Apps Script (briefing do Luca) ou Automação. 2332 segurada | Keila ou Gabi | 23/12 9h35 |
 | GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
 | GERAL-2327 | Rascunho de lembrete à Jaqueline: link do vídeo do YouTube de 23/12 (Preenchimento com 1ml) para a thumb do Leo | Keila ou Gabi (ok) | 23/12 8h55 |
