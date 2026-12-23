@@ -21,7 +21,6 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | ELITE-2262 | Elite Mentoring: formulário da página de vendas ainda é necessário? O André espera a resposta | Keila ou Gabi | 22/12 |
 | GERAL-2306 | Extratos C6: confirmar se "aquelas informações" era esse recorte ou outro (só Pix de alunos, cruzamento com a lista sem lastro) | Gabi | 22/12 13h32 |
 | GERAL-2277 | CAF: rascunho à Grazi. Possivelmente superado (o Leo já entregou e postou no Artes marcando a Grazi): confirmar se ainda envia | Keila ou Gabi | 22/12 |
-| GERAL-2260 | ActiveCampaign: Automação sem acesso desde a troca de senha de 16/12. O Luca disse "vou fazer" às 10h10; acompanhar até a Vivi ou a Dani confirmarem o acesso | Luca | 22/12 |
 | Caso R$ 23 mil | FEPEXP: para ver se a aluna tem acesso ativo, falta o endereço do clube da FEP na Hotmart (hotmart.com/club/...) | Keila | 22/12 |
 | Jaqueline | Link do vídeo do YouTube de quarta (23/12) | Jaqueline | 22/12 |
 | André | Design systems das páginas | André | antes de 22/12 |
