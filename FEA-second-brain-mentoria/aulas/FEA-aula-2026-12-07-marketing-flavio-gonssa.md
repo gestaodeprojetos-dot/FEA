@@ -3,7 +3,7 @@
 - **Data:** 07/12/2026 · **Duração:** 87 min · **Quem conduz:** Flávio Gonssa (grafia a conferir na gravação) (especialista em gestão de marketing e crescimento de clínicas, convidado pelo Dr. João Pithon) · **Zoom UUID:** `GpxDp7bRQaGQV0mWkUMwiQ==`
 - **Temas:** marketing de clínica, multiplicação de canais, estudo de viabilidade, meta de faturamento, ticket médio, taxa de conversão, tráfego pago, parcerias locais, eventos, programa de indicação, YouTube como canal de busca, plano de ação
 
-Observação: a gravação é uma sessão individual de consultoria (o professor com um único mentorado), não uma aula em grupo. Os números citados são valores em moeda local do mentorado. A transcrição cobre de 00:11:27 a 01:14:13. Dados que identificam o mentorado foram omitidos; os números mantidos são tratados como exemplo de cálculo, usado para ensinar o método.
+Observação: a gravação é uma sessão individual de consultoria (o professor com um único mentorado), não uma aula em grupo. Os números citados são valores em moeda local do mentorado e aparecem sem símbolo de moeda de propósito: não são reais e não devem ser atribuídos a nenhuma moeda em resposta. A transcrição cobre de 00:11:27 a 01:14:13. Dados que identificam o mentorado foram omitidos; os números mantidos são tratados como exemplo de cálculo, usado para ensinar o método.
 
 ## Resumo em 5 linhas
 
@@ -34,7 +34,7 @@ Flávio confere os dados do diagnóstico com o mentorado. Os pontos de método:
 - Padronizar a moeda: o diagnóstico misturava moedas entre faturamento, meta e investimento; ele alinha tudo em uma só (valores em moeda local do mentorado).
 - Dados necessários para começar: faturamento mensal atual, meta de faturamento, valor investido hoje e valor planejado em tráfego pago (mídia paga), ticket médio por paciente e procedimento mais realizado.
 - No exemplo: meta de 40 mil por mês, investimento planejado de mil por mês em tráfego pago, procedimento mais feito é o Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md). O mentorado corrigiu os valores de faturamento e ticket durante a conversa (os valores atuais foram omitidos desta ficha).
-- Pergunta de sondagem: quando o paciente vem para o Botox, ele dá abertura para ouvir a proposta de outros tratamentos ou é só o Botox e não há mais conversa? No caso, o paciente dá abertura.
+- Pergunta de sondagem: quando o paciente vem para o Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md), ele dá abertura para ouvir a proposta de outros tratamentos ou é só o Botox e não há mais conversa? No caso, o paciente dá abertura.
 
 ### A conta do crescimento: da meta ao número de pacientes por dia [00:24:44 a 00:27:49]
 

@@ -5,7 +5,7 @@ Base de consulta do que foi ensinado nas aulas ao vivo da mentoria Elite Mentori
 ## 1. Regras de uso (ler antes de responder qualquer dúvida com esta base)
 
 1. **Só sob demanda.** Esta pasta não é lida no início de sessão nem na vigia. Abrir este índice, achar o tema e ler só a ficha (e o bloco) que responde.
-2. **Responder com a fonte.** Toda resposta cita a aula, a data e o intervalo de tempo do bloco, por exemplo: "Aula de Precificação com Paulo Heinzen, 22/12, bloco 00:15:36 a 00:17:49".
+2. **Responder com a fonte.** Toda resposta cita a aula, a data e o intervalo de tempo do bloco, por exemplo: "Aula de Precificação, 22/12, bloco 00:15:36 a 00:17:49" (sem o nome do professor enquanto a grafia estiver a conferir).
 3. **Não está na base: dizer que não está.** Nunca completar com conhecimento próprio nem deduzir. Resposta padrão: "Esse ponto não foi abordado nas aulas que tenho registradas."
 4. **"(conferir na gravação)" não é fato.** Número ou nome com essa marca só é repassado depois de conferido no trecho da gravação (Zoom UUID no cabeçalho da ficha).
 5. **Conteúdo clínico passa pela equipe médica.** Parágrafo ou item marcado "(conteúdo clínico: validar com a equipe médica antes de repassar)" nunca é respondido direto. A rota é: rascunho com a fonte no grupo Gestão FEA, com "Para liberar, ok N" (núcleo, regras 7 e 8); só depois do ok o rascunho segue para a equipe médica (equipe da Dra. Francine). Vale a linha vermelha do `CLAUDE.md`.
