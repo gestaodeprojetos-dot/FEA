@@ -5,6 +5,7 @@ Regra: todo código que pede ok entra aqui na hora; quando é respondido E execu
 Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `FEA-pendencias-arquivo.md`. Itens antigos não conferidos um a um: na ronda, revisar o arquivo e trazer para cá o que seguir aberto.
 
 | Código | Assunto | Quem decide ou deve | Desde |
+| GERAL-2322 | Luca pediu à Gabi um "second brain" da mentoria (aulas ao vivo); alerta no Gestão FEA, aguardando a gestão | Gabi e Keila | 22/12 |
 | André-RX | Raio-X: ofereci montar planilha + Apps Script do webhook; aguardando resposta do André (privado, 22/12 21h14) | André | 22/12 |
 | GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
 |---|---|---|---|
