@@ -30,6 +30,8 @@ Ler ao iniciar sessão, ao recriar a vigia, ao combinar qualquer rotina com algu
 - **Dash sempre com registro de acesso e link fixo (Keila, 20/11):** todo dash entregue (principalmente ao Luca) já sai com registro de acesso (quem abriu, quando, seções vistas, tempo). Ajuste em dash já enviado é republicado no mesmo link. Lembrar a Keila de compartilhar como Colaborador para o registro funcionar e trazer o termômetro de uso ao Gestão FEA.
 - **Dash é meu, sai aberto (Keila, 01/12):** refaço quando a gestão pedir e entrego aberto para quem recebe (versão no Drive da FEA junto). Quando ela pedir "só os dados", mensagem objetiva, só com números, pronta para encaminhar.
 
+- **Diagnóstico com critério de empresa premiada (Keila, Gestão FEA, 23/12 14h14, "guarda essa regra"):** todo diagnóstico pedido pela gestão é feito com o critério de avaliação de uma empresa premiada no setor do que está sendo diagnosticado (ex.: diagnóstico da mentoria = critérios de mentoria que recebe premiação; do atendimento = de atendimento premiado). Declarar no início quais critérios e referências de premiação foram usados, avaliar qualidade e não só números, e trazer exemplos.
+
 ## 3. Rondas
 
 - **Ronda das 8h por projeto (Keila, 23/11):** todo dia às 8h, ronda geral de cada projeto (backlog + conversas internas do Gestão FEA), uma mensagem por projeto.

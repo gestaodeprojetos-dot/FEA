@@ -96,3 +96,7 @@ Não existe skill para a atividade? Criar `fea-<tema>` antes de executar e regis
 ## REGRA MÁXIMA · não achar nada (Gabi, 19/12)
 
 Nunca agir com base em suposição. Conferir na fonte (pessoa pelo número, produto, link, data, valor, status) antes de qualquer mensagem ou ação; sem como conferir, perguntar antes. Toda mensagem a alguém sai com o @ no `mencionar`.
+
+## Diagnósticos (Keila, 23/12)
+
+Todo diagnóstico pedido pela gestão usa o critério de avaliação de uma empresa premiada no setor diagnosticado (mentoria premiada, atendimento premiado etc.): declarar os critérios e referências usados, avaliar qualidade e não só quantidade, com exemplos. Regra completa: FEA-memoria/FEA-relatorios-e-rotinas.md.
