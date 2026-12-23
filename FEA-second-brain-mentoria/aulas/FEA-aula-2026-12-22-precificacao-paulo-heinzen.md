@@ -7,7 +7,7 @@
 
 Paulo Heinzen apresenta um método em sete passos para precificar procedimentos: levantar todas as despesas fixas, calcular o custo da hora clínica, somar os custos diretos, chegar ao piso, aplicar o markup, incluir taxa de cartão e imposto e revisar. No exemplo da aula, uma toxina feminina com piso de R$ 519,46 e markup de 150% chega ao preço final de R$ 1.515,16.
 Depois da conta, a aula vira conversa sobre venda: não ter medo de passar preço, fazer avaliação global na primeira consulta e oferecer tudo o que a clínica tem.
-A Dra. Carla explica como vende tratamento por resultado, em etapas, sem discutir ml com o paciente.
+A Dra. Carla (nome a confirmar com a gestão antes de citar) explica como vende tratamento por resultado, em etapas, sem discutir ml com o paciente.
 Paulo detalha combos, desconto escalonado por volume, Clube do Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md), parcelamento, antecipação de recebíveis, consulta paga e comissão para recepção.
 Foi o último encontro da mentoria no ano; calculadora e tabela de exercício ficaram de ser enviadas pela equipe.
 
@@ -86,7 +86,7 @@ Sobre a planilha de respostas enviada antes da aula: valores médios citados de 
 
 Medo de passar preço: o medo certo é passar um valor baixo, o paciente esperar um resultado maior, ficar insatisfeito e ir ao concorrente. Quem vem só para toxina deve receber avaliação global; a secretária já pergunta a queixa principal antes e registra. Diante de "está caro, fulano faz por menos": argumentar com quantidade e qualidade do produto.
 
-### Venda por resultado e por etapas, com a Dra. Carla [00:42:47 a 01:10:53]
+### Venda por resultado e por etapas, com a Dra. Carla (nome a confirmar com a gestão antes de citar) [00:42:47 a 01:10:53]
 
 Luca apresenta Paulo como um dos que mais vendem nos cursos presenciais (FEP Experience) e chama a Dra. Carla (nome a confirmar com a gestão antes de citar), posicionada em high ticket. Pontos dela:
 
@@ -98,7 +98,7 @@ Luca apresenta Paulo como um dos que mais vendem nos cursos presenciais (FEP Exp
 - (conteúdo clínico: validar com a equipe médica antes de repassar) Não reduz a quantidade planejada de uma região. Se o paciente não pode pagar, prioriza outra região ou orienta a se organizar. Segundo ela, recusar fazer pela metade aumenta a confiança.
 - (conteúdo clínico: validar com a equipe médica antes de repassar) Divisão do full face: terço superior ou terço inferior, sempre de fora para dentro e de cima para baixo.
 - (conteúdo clínico: validar com a equipe médica antes de repassar) Começa pelo preenchimento, não pelo bioestímulo, porque o paciente é imediatista.
-- (conteúdo clínico: validar com a equipe médica antes de repassar) Protocolo dela: 2 sessões de regeneração + 3 sessões de bioestímulo (4 em paciente em uso de Monjaro), tratamento de 6 meses com reavaliação, toxina full face e platisma. Não vende bioestimulador isolado.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Protocolo dela: 2 sessões de regeneração + 3 sessões de bioestímulo (4 em paciente em uso de Monjaro (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md)), tratamento de 6 meses com reavaliação, toxina full face e platisma. Não vende bioestimulador isolado.
 - Preço: R$ 1.800 por ml, sem desconto no preenchedor, com 10 ou 50 ml; desconto existe no pacote de bioestimuladores (dica que ela atribui ao Paulo: vender os três de uma vez).
 - Primeira consulta de 2 a 3 horas, "um ritual": recepção antecipa tudo, comercial faz o briefing do que o paciente quer, a profissional conduz a consulta. Imagem pessoal e conhecimento técnico geram autoridade.
 - Mostrar na consulta caso de paciente com perfil parecido. Oferecer tudo a todos, inclusive pacientes antigos.
@@ -107,9 +107,9 @@ Luca apresenta Paulo como um dos que mais vendem nos cursos presenciais (FEP Exp
 - (conteúdo clínico: validar com a equipe médica antes de repassar) Para quem ainda vende isolado: pontos de embelezamento (malar, nariz, lábio, queixo com pré-jowl), sem exagero.
 - Paciente modelo: em vez de gastar em muitos cursos, comprar material e fazer um full face em alguém com potencial de bom resultado, fotografar bem e usar o caso para vender.
 
-(conteúdo clínico: validar com a equipe médica antes de repassar) Contraponto de Paulo [01:01:54 a 01:06:41]: a realidade da Carla não é a da maioria. Para quem está começando, iniciar pela face medial (o que o paciente vê de frente no espelho): pré-jowl, fossa piriforme, olheira, reestruturação malar. Na clínica dele tudo pode ser feito no mesmo dia: tecnologia, preenchedor, bioestimulador, regenerativo e, por último, toxina.
+(conteúdo clínico: validar com a equipe médica antes de repassar) Contraponto de Paulo [01:01:54 a 01:06:41]: a realidade da Carla (nome a confirmar com a gestão antes de citar) não é a da maioria. Para quem está começando, iniciar pela face medial (o que o paciente vê de frente no espelho): pré-jowl, fossa piriforme, olheira, reestruturação malar. Na clínica dele tudo pode ser feito no mesmo dia: tecnologia, preenchedor, bioestimulador, regenerativo e, por último, toxina.
 
-### Combos, desconto por volume e Clube do Botox [01:10:53 a 01:20:37]
+### Combos, desconto por volume e Clube do Botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) [01:10:53 a 01:20:37]
 
 Paulo é contra queda brusca de preço por ml e contra Black Friday ou promoção em tráfego pago; as condições abaixo são negociadas dentro da clínica, sem divulgar:
 
@@ -167,9 +167,9 @@ Agradecimentos. Luca informa que foi o último encontro do ano e que a agenda do
 
 - "O precificar não é chutar um valor nem copiar o concorrente." Paulo Heinzen [00:07:57]
 - "O seu tempo tem valor." Paulo Heinzen [00:15:23]
-- "É a assinatura da doutora no seu rosto." Dra. Carla, citando a fala da equipe [00:50:12]
-- "Eu não vendo o procedimento. Eu vendo o cuidado." Dra. Carla [00:52:33]
-- "A primeira consulta, gente, é um ritual." Dra. Carla [00:59:05]
+- "É a assinatura da doutora no seu rosto." Dra. Carla (nome a confirmar com a gestão antes de citar), citando a fala da equipe [00:50:12]
+- "Eu não vendo o procedimento. Eu vendo o cuidado." Dra. Carla (nome a confirmar com a gestão antes de citar) [00:52:33]
+- "A primeira consulta, gente, é um ritual." Dra. Carla (nome a confirmar com a gestão antes de citar) [00:59:05]
 - "A toxina é a porta de entrada de tudo." Paulo Heinzen [01:18:54]
 - "A gente não pode ter medo de passar preço e nem de passar tratamento." Paulo Heinzen [01:52:19]
 - "Nenhuma pergunta é tola." Paulo Heinzen [01:59:28]

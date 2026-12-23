@@ -36,11 +36,11 @@ Ponto de partida dele: sem dinheiro, pacientes, estrutura ou funcionários. A re
 
 No começo ele mandava mensagem para influenciadores e fazia um "dia de influencer": oferecia, por exemplo, 2 ml e um botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) em troca de postagem dos dois lados.
 
-A conta, comparando com tráfego pago: em vez de investir 2 a 3 mil reais em tráfego (cujo retorno "não vem tão fácil assim"), comprar cerca de 3 mil reais de produto. Exemplo dito: preenchimento a uma média de R$ 200 o ml, 10 ml = R$ 2.000; mais botox para cerca de quatro pessoas (valor do botox dito como "duzentos" e unidades por pessoa ilegíveis: conferir na gravação). Com isso o profissional atinge muita gente, ganha casuística e vivência, e parte dessas pessoas volta pagando.
+A conta, comparando com tráfego pago: em vez de investir 2 a 3 mil reais em tráfego (cujo retorno "não vem tão fácil assim"), comprar cerca de 3 mil reais de produto. Exemplo dito: preenchimento a uma média de R$ 200 o ml, 10 ml = R$ 2.000; mais botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) para cerca de quatro pessoas (valor do botox dito como "duzentos" e unidades por pessoa ilegíveis: conferir na gravação). Com isso o profissional atinge muita gente, ganha casuística e vivência, e parte dessas pessoas volta pagando.
 
 Resultados relatados: muitos influenciadores continuaram como pacientes pagantes, outros não; alguns trouxeram pacientes do próprio Instagram e muitos vieram do Instagram dele, por verem que ele trabalhava todos os dias.
 
-(conteúdo clínico: validar com a equipe médica antes de repassar) Segundo ele, o conhecimento dos cursos online dá segurança para procedimentos básicos (cita botox, bioestimulador e preenchimentos de olheira, bigode chinês e comissura labial; trecho pouco claro na transcrição), e esses 3 mil investidos ensinam mais do que muito curso de 30 mil (valor a conferir na gravação).
+(conteúdo clínico: validar com a equipe médica antes de repassar) Segundo ele, o conhecimento dos cursos online dá segurança para procedimentos básicos (cita botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md), bioestimulador e preenchimentos de olheira, bigode chinês e comissura labial; trecho pouco claro na transcrição), e esses 3 mil investidos ensinam mais do que muito curso de 30 mil (valor a conferir na gravação).
 
 ### 4. Retorno, retoque e a ordem certa: resultado antes de faturamento [00:18:42 a 00:22:15]
 
@@ -71,7 +71,7 @@ Pacote anual de botox (nome comercial: não citar em resposta sem aprovação, l
 
 (conteúdo clínico: validar com a equipe médica antes de repassar) Exemplo dele: tem feito muita toxina funcional (paralisias, espasmos, casos complexos) e cobrou barato para ajudar, melhorar a prática e ter conteúdo. O que não calculou: em dois meses e meio a três meses esses pacientes voltam a contrair de leve e pedem mais um pouco. Isso se repetiu em quase todos, então ele cogita mudar a precificação e a forma de atender, também pela carga emocional.
 
-Aplicação ao iniciante: se alguém quer muito um preenchimento e só pode pagar até R$ 500, fazer (1 ml, 2 ml, o botox), porque ainda não se perde dinheiro. Quase todos de quem ele cobrou barato não continuaram quando aumentou o preço, mas é preciso passar por essa pessoa; se não aceitar, ela vai com outro profissional. É algo temporário e dentro de uma estratégia.
+Aplicação ao iniciante: se alguém quer muito um preenchimento e só pode pagar até R$ 500, fazer (1 ml, 2 ml, o botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md)), porque ainda não se perde dinheiro. Quase todos de quem ele cobrou barato não continuaram quando aumentou o preço, mas é preciso passar por essa pessoa; se não aceitar, ela vai com outro profissional. É algo temporário e dentro de uma estratégia.
 
 ### 7. Objeção "vou pensar", corporal e quem passa o valor [00:35:27 a 00:50:14]
 
@@ -82,7 +82,7 @@ Uma mentorada do interior relata ouvir muito "vou pensar" mesmo depois de ajusta
 - Teste sugerido: quando sentir que vai fechar, a própria profissional fecha; quando estiver em dúvida, não falar de valores e passar para a comercial. Motivo: a profissional é o "policial bom" e tem menos artifícios para negociar; a comercial pode pressionar mais.
 - "A minha venda foi na avaliação e não no valor final."
 - Sempre apresentar o planejamento completo e deixar opções menores (por exemplo, um botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) e 1 ml): o importante é que a pessoa faça alguma coisa.
-- (conteúdo clínico: validar com a equipe médica antes de repassar) Exemplo de reavaliação de botox: ele explicou com calma que nada entregaria exatamente o que a paciente queria, mas que havia tratamentos para retardar a piora (equipamento transcrito como "Highpro" full face, hidroxiapatita de cálcio e 3 ml de preenchimento; nomes a conferir na gravação), indicou os 3 ml como prioridade e ela fechou os três itens. Se ele mesmo passasse os valores, acredita que nem teria oferecido o restante.
+- (conteúdo clínico: validar com a equipe médica antes de repassar) Exemplo de reavaliação de botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md): ele explicou com calma que nada entregaria exatamente o que a paciente queria, mas que havia tratamentos para retardar a piora (equipamento transcrito como "Highpro" full face, hidroxiapatita de cálcio e 3 ml de preenchimento; nomes a conferir na gravação), indicou os 3 ml como prioridade e ela fechou os três itens. Se ele mesmo passasse os valores, acredita que nem teria oferecido o restante.
 
 ### 8. Sazonalidade, início de 2027 e pauta quente [00:50:14 a 00:59:42]
 
@@ -139,7 +139,7 @@ Em dezembro "a Internet fica vazia": quem continuar postando terá espaço. A pr
 
 - **[00:16:24] Como dar benefícios no início sem virar obrigação?** Não há obrigação: avisar que é dessa vez; pode haver contrato (bloco 3).
 - **[00:17:50] Cobrar de quem ganhou botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md) para gerar casos?** Caso a caso: dar, dar desconto ou cobrar integral.
-- **[00:18:42] Você faz o retoque do botox? Isso prejudica o faturamento?** Faz tudo no próprio paciente; retorno é nova avaliação e venda (bloco 4).
+- **[00:18:42] Você faz o retoque do botox (nome comercial: não citar em resposta sem aprovação, linha vermelha 3 do CLAUDE.md)? Isso prejudica o faturamento?** Faz tudo no próprio paciente; retorno é nova avaliação e venda (bloco 4).
 - **[00:21:43] Comentário sobre vender no retorno da toxina** (trecho pouco claro na transcrição). Ele não cobra reavaliação nem unidades do retorno.
 - **[00:30:32] Pacote anual de toxina para gerar recorrência?** Complicado, há paciente que abusa; testar com pacientes específicos (bloco 6).
 - **[00:36:35] Por que tantos pacientes dizem "vou pensar"?** Ver bloco 7.
