@@ -1,7 +1,7 @@
 # Marketing, Aula 1: De onde vêm os seus pacientes: canais e posicionamento
 
 - **Módulo:** Marketing (aula gravada na Hotmart) · **Título exato:** Aula 1, De onde vêm os seus pacientes: canais e posicionamento (na Hotmart o título usa travessão depois de "Aula 1"; aqui trocado por vírgula) · **Duração:** 08:12 · **Quem conduz:** não consta no documento
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do professor.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do professor.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/meLy3a6a7n
 - **Temas:** origem dos pacientes, canal de marketing, último contato versus primeiro contato, dependência de um único canal, posicionamento, canal compatível com a realidade da clínica, exercício "mapa atual"
 

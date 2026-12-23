@@ -1,7 +1,7 @@
 # Materiais Importantes: Acervo de fornecedores
 
 - **Módulo:** Materiais Importantes (página sem vídeo na Hotmart) · **Título exato:** Acervo de fornecedores · **Duração:** sem vídeo · **Quem conduz:** não se aplica
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz o texto de descrição da página. Não há anexo.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz o texto de descrição da página. Não há anexo.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/M7qYgBrj7x
 - **Temas:** fornecedores, representantes de marcas, como conseguir contato de representante
 

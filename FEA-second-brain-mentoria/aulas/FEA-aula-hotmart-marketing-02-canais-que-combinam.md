@@ -1,7 +1,7 @@
 # Marketing, Aula 2: Os canais que combinam com a sua clínica
 
 - **Módulo:** Marketing (aula gravada na Hotmart) · **Título exato:** Aula 2, Os canais que combinam com a sua clínica (na Hotmart o título usa travessão depois de "Aula 2"; aqui trocado por vírgula) · **Duração:** 08:10 · **Quem conduz:** não consta no documento. Na legenda, em 00:21, o professor se dirige a si mesmo como "Flavio" (grafia a conferir na gravação)
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do professor.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do professor.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/R4jAW3LWOa
 - **Temas:** quatro frentes de canais, relacionamento com a base, indicações, parcerias, presença digital, anúncios, encontros presenciais, integração entre canais, exercício de duas frentes
 

@@ -1,7 +1,7 @@
 # Materiais Importantes: Anamnese
 
 - **Módulo:** Materiais Importantes (aula gravada na Hotmart) · **Título exato:** Anamnese · **Duração:** 16:25 · **Quem conduz:** Dr. João Pithon (o resumo do documento diz "Dr. João"; na legenda ele se apresenta como "Doutor João")
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do Dr. João.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do Dr. João.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/V4VyYagyO2
 - **Temas:** anamnese, recepção e análise subjetiva do paciente, pontos de conexão, filosofia de trabalho, consulta como via de mão dupla, quebra de objeções, três passos da avaliação (luzes e sombras, embelezadores, contorno), momento do espelho, explicação do procedimento, fechamento do planejamento, quem passa os valores
 

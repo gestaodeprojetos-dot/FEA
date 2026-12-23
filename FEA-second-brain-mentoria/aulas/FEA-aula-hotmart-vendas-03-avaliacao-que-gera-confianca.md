@@ -1,7 +1,7 @@
 # Vendas, Aula 3: A avaliação que gera confiança: as 5 etapas da conversa que conduz à decisão
 
 - **Módulo:** Vendas (aula gravada na Hotmart) · **Título exato:** Aula 3, A avaliação que gera confiança: as 5 etapas da conversa que conduz à decisão (na Hotmart o título usa travessão depois de "Aula 3"; aqui trocado por vírgula) · **Duração:** 08:24 · **Quem conduz:** não consta no documento
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal de quem conduz.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal de quem conduz.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/oOD5xRrQ4P
 - **Vídeo no Drive com o mesmo tema (indicado no documento):** https://drive.google.com/file/d/12doRD7LIWSzx90xKjaqV-Lo4oiESe4Ol/view
 - **Temas:** avaliação, objeção "vou pensar", cinco etapas da conversa, confiança, necessidades e objetivos do paciente, perguntas, comunicação não verbal, dúvidas e objeções, convite à decisão, treino em trio, roteiro de avaliação

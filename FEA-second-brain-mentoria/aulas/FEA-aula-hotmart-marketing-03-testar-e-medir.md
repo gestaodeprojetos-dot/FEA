@@ -1,7 +1,7 @@
 # Marketing, Aula 3: Do investimento ao resultado: como testar e medir cada ação
 
 - **Módulo:** Marketing (aula gravada na Hotmart) · **Título exato:** Aula 3, Do investimento ao resultado: como testar e medir cada ação (na Hotmart o título usa travessão depois de "Aula 3"; aqui trocado por vírgula) · **Duração:** 08:10 · **Quem conduz:** não consta no documento
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do professor.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal do professor.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/kOXyLJda4W
 - **Temas:** objetivo antes do investimento, distribuição 70, 20 e 10, custo total de uma ação, faturamento versus resultado, teste de uma ação, etapas do funil, custo por contato, custo de aquisição, exercício "teste organizado"
 

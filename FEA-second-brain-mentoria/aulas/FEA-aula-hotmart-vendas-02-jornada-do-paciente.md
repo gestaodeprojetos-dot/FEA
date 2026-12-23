@@ -1,7 +1,7 @@
 # Vendas, Aula 2: A jornada do paciente: do primeiro "oi" ao "indico você"
 
 - **Módulo:** Vendas (aula gravada na Hotmart) · **Título exato:** Aula 2, A jornada do paciente: do primeiro "oi" ao "indico você" (na Hotmart o título usa travessão depois de "Aula 2"; aqui trocado por vírgula) · **Duração:** 11:19 · **Quem conduz:** não consta no documento
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal de quem conduz.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz a legenda completa do player (português do Brasil), copiada sem correção, e um resumo em blocos feito só a partir da legenda. O player não tem transcrição separada. Conferir no vídeo antes de citar como fala literal de quem conduz.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/0OvPywX8ej
 - **Vídeo no Drive com o mesmo tema (indicado no documento):** https://drive.google.com/file/d/15ie7wXBbEGe_XOjkaVA2i65qGstblNtM/view
 - **Temas:** jornada do paciente, sete elementos de cada etapa, fricção, experiência premium, esforço do cliente e lealdade, pontos de contato, mensagem de confirmação, chegada e recepção, CRM como memória relacional, acompanhamento após o orçamento, continuidade, treino da recepção

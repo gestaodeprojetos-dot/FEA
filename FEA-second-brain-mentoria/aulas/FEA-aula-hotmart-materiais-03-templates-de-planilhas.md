@@ -1,7 +1,7 @@
 # Materiais Importantes: Acervo de templates de planilhas empresariais
 
 - **Módulo:** Materiais Importantes (página sem vídeo na Hotmart) · **Título exato:** Acervo de templates de planilhas empresariais · **Duração:** sem vídeo · **Quem conduz:** não se aplica (o texto da página está em primeira pessoa e não é assinado)
-- **Fonte:** Hotmart Club elitementoring, documento gerado pela gestão via navegador em 23/12/2026. O documento traz o texto de descrição da página e os nomes das quatro pastas do Drive. As planilhas e os arquivos dentro das pastas não foram abertos; o conteúdo deles não está nesta ficha.
+- **Fonte:** Hotmart Club do Elite Mentoring (endereço da área de membros: club/elite-mentoringfea; "elitementoring" é só o identificador do conector, não o link), documento gerado pela gestão via navegador em 23/12/2026. O documento traz o texto de descrição da página e os nomes das quatro pastas do Drive. As planilhas e os arquivos dentro das pastas não foram abertos; o conteúdo deles não está nesta ficha.
 - **Link da página:** https://hotmart.com/pt-BR/club/elite-mentoringfea/products/8795899/content/o4EW2jwZ7z
 - **Temas:** templates de planilhas, gestão empresarial do consultório, agendamento, estoque, financeiro, termos e anamnese
 
