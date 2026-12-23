@@ -939,3 +939,4 @@
 | GERAL-2338 | Links do Elite Mentoring enviados ao Saar (ok da Keila 13h45) | 23/12 |
 | GERAL-2321 | Análise do suporte (9 critérios) entregue no Gestão FEA em 23/12 13h53: 72/100 nos dois períodos | 23/12 |
 | GERAL-2336 | UTMs da página do diagnóstico do Elite Mentoring recebidas do Saar (13h56), conferidas, registradas na aba TRÁFEGO e passadas à Automação (ManyChat) às 13h59 | 23/12 |
+| GERAL-2321b/2342 | Análise qualitativa do atendimento entregue no Gestão FEA em 23/12 14h22 | 23/12 |
