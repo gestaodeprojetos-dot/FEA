@@ -8,6 +8,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2322 | Luca pediu à Gabi um "second brain" da mentoria (aulas ao vivo); a Gabi respondeu a ele que vai verificar para criar (21h50). Aguardando a Gabi | Gabi e Keila | 22/12 |
 | André-RX | Raio-X: o André pediu (Web, 23/12 9h27) que eu avise quando o webhook estiver pronto; montando planilha + Apps Script | Íris | 23/12 |
 |---|---|---|---|
+| GERAL-2340 | Diagnóstico do grupo Elite Mentoring (histórico completo) com critério de mentoria premiada, pedido da Keila 14h14; rodando | Íris | 23/12 14h16 |
 | GERAL-2339 | Teste do ManyChat do Elite Mentoring (comentar EU no Instagram e preencher o formulário); depois conferir UTMs na planilha nova e avisar a Automação | Keila ou Gabi (quem faz) | 23/12 14h09 |
 | GERAL-2321c | Extração de todas as conversas da Digisac (6 meses) para o Drive, pedido da Keila 14h05; perguntei a pasta (Mapeamento de gestão ou Backup CS e Suporte 22-12); extração rodando | Keila (pasta) | 23/12 14h08 |
 | GERAL-2321b | Análise QUALITATIVA das respostas do atendimento, últimos 6 meses (Keila, Gestão FEA 14h02: "não apenas de quantidade"); rodando desde 14h05 | Íris | 23/12 |
