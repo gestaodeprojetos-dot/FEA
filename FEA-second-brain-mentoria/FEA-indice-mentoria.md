@@ -67,8 +67,8 @@ Enquanto não houver decisão, estes trechos não são repassados a ninguém for
 | Módulo Marketing (3 aulas gravadas) | Hotmart Club `elitementoring` | O conector da Hotmart lista os títulos, mas não dá acesso ao vídeo. Precisa do arquivo ou do link das gravações |
 | Módulo Vendas (3 aulas gravadas) | Hotmart Club `elitementoring` | Idem |
 | Materiais Importantes (Diagnóstico Elite, acervo de fornecedores, templates de planilhas, Anamnese) | Hotmart Club `elitementoring` | Idem; precisa dos arquivos |
-| Elite Mentoring: Vendas com Priscilla Dantas (grafia a conferir na gravação) (17/12) | Zoom | A gravação em nuvem tem só 19 min e não tem transcrição |
-| Elite Mentoring: Marketing com Flávio Gonssa (03/12) | Zoom | Gravação de 66 min praticamente sem áudio e sem transcrição |
+| Elite Mentoring: Vendas com Priscilla Dantas (grafia a conferir na gravação) (17/12) | Zoom | Não há aula para carregar desta sala: pelo relatório de participantes do Zoom, conferido pela gestão no navegador em 23/12/2026, só uma pessoa entrou, por 18 min, e a professora não entrou. Lixeira do Zoom sem gravação excluída no último mês. Conferir com a gestão se o encontro ocorreu por outro link ou foi remarcado |
+| Elite Mentoring: Marketing com Flávio Gonssa (03/12) | Zoom | Não há aula para carregar desta sala: pelo relatório de participantes do Zoom, conferido pela gestão no navegador em 23/12/2026, só o professor entrou, por cerca de 1 hora, e nenhum mentorado entrou. Conferir com a gestão se foi remarcado |
 | Parte final da Aula Zero (01/12) | Zoom | A transcrição cobre 75 dos 165 min; conferir se houve conteúdo depois |
 | Chat das aulas (perguntas escritas) | Zoom | Não entrou nesta primeira carga |
 | Evento presencial Elite Experience (04 e 05/12/2026) | sem gravação localizada no Zoom | conferir com a gestão se existe gravação ou material |
