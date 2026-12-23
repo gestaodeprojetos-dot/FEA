@@ -26,7 +26,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2306 | Extratos C6: confirmar se "aquelas informações" era esse recorte ou outro (só Pix de alunos, cruzamento com a lista sem lastro) | Gabi | 22/12 13h32 |
 | GERAL-2277 | CAF: rascunho à Grazi. Possivelmente superado (o Leo já entregou e postou no Artes marcando a Grazi): confirmar se ainda envia | Keila ou Gabi | 22/12 |
 | Caso R$ 23 mil | FEPEXP: para ver se a aluna tem acesso ativo, falta o endereço do clube da FEP na Hotmart (hotmart.com/club/...) | Keila | 22/12 |
-| Leo e Jaqueline | Thumb de 23/12 "Preenchimento com 1ml" (GERAL-2344): Jaqueline confirmou o vídeo 17h11; pedida ao Leo com urgência 17h13; ao chegar, enviar na hora à Jaqueline. Falta também o link do vídeo de segunda 28/12 (Jaqueline) | Leo (thumb) · Jaqueline (link 28/12) | 23/12 17h13 |
+| Leo e Jaqueline | Thumb de 23/12 "Preenchimento com 1ml" (GERAL-2344): Jaqueline confirmou o vídeo 17h11; pedida ao Leo com urgência 17h13; Jaqueline 17h13: se não der hoje, fica para a próxima semana (avisado ao Leo 17h15, aguardando se faz hoje); ao chegar, enviar na hora à Jaqueline. Falta também o link do vídeo de segunda 28/12 (Jaqueline) | Leo (thumb) · Jaqueline (link 28/12) | 23/12 17h13 |
 | André | Design systems das páginas | André | antes de 22/12 |
 | VTurb | Acesso à VTurb para subir a VSL do CPX Brasil | André | 21/12 |
 | GERAL-2317 / 2318 | Sem lastro por curso e vendas de mentoria (Hotmart) enviados à Keila; aguardando retorno se era outra mentoria | Keila | 22/12 |
