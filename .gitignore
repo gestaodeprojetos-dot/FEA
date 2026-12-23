@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .env
 FEA-novo-acesso-google*.txt
+
+# Videos renderizados (pesados, ficam no Drive)
+FEA-retrospectiva-2026/*.mp4
