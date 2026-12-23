@@ -49,12 +49,22 @@ def pill(txt, fonte):
     return im
 
 
-def painel_foto(caminho, frac_y, rotulo, fonte, pos_rotulo, saida):
+def painel_foto(caminho, frac_y, rotulo, fonte, pos_rotulo, saida, zoom=1.0):
     im = ImageOps.exif_transpose(Image.open(caminho)).convert("RGBA")
     esc = 1080 / im.width
     im = im.resize((1080, round(im.height * esc)), Image.LANCZOS)
     y = round((im.height - PH) * frac_y) if im.height > PH else 0
-    im = im.crop((0, y, 1080, y + PH))
+    if zoom < 1:
+        # rosto grande demais para o painel: afasta a foto e preenche as laterais com ela desfocada
+        from PIL import ImageFilter
+        fundo = im.crop((0, y, 1080, y + PH)).filter(ImageFilter.GaussianBlur(40))
+        pq = im.resize((round(1080 * zoom), round(im.height * zoom)), Image.LANCZOS)
+        yz = max(0, min(round(y * zoom), pq.height - PH)) if pq.height > PH else 0
+        pq = pq.crop((0, yz, pq.width, yz + PH))
+        fundo.alpha_composite(pq, ((1080 - pq.width) // 2, 0))
+        im = fundo
+    else:
+        im = im.crop((0, y, 1080, y + PH))
     if pos_rotulo == "topo":
         a = im.getchannel("A")
         for yy in range(PH - FADE, PH):
@@ -134,12 +144,21 @@ def main():
             top_ref = f"[tvl{idx}]"
         else:
             top = os.path.join(tmp, f"cima{idx}.png")
-            painel_foto(j["antes"], j.get("antes_y", 0.15), rot_cima, fonte, "topo", top)
+            painel_foto(j["antes"], j.get("antes_y", 0.15), rot_cima, fonte, "topo", top, j.get("antes_zoom", 1.0))
             entradas += ["-loop", "1", "-i", top]
             top_ref = f"[{n_in}:v]"
             n_in += 1
         if j["depois"] == "video":
-            filtros.append(f"[v{k_v}]crop=1080:{PH}:0:{j.get('video_y', 480)}[b{idx}]")
+            z = j.get("video_zoom", 1.0)
+            if z < 1:
+                # afasta o vídeo (rosto inteiro no painel), laterais com o próprio vídeo desfocado
+                vy = j.get("video_y", 480)
+                filtros.append(f"[v{k_v}]split[za{idx}][zb{idx}];"
+                               f"[za{idx}]crop=1080:{PH}:0:{min(vy, 1920 - PH)},boxblur=30:2[zf{idx}];"
+                               f"[zb{idx}]scale={round(1080 * z / 2) * 2}:-2,crop=iw:{PH}:0:{round(vy * z)}[zp{idx}];"
+                               f"[zf{idx}][zp{idx}]overlay=(W-w)/2:0[b{idx}]")
+            else:
+                filtros.append(f"[v{k_v}]crop=1080:{PH}:0:{j.get('video_y', 480)}[b{idx}]")
             filtros.append(f"[b{idx}][{i_lab}:v]overlay=40:{PH - 40 - 78}[bl{idx}]")
             filtros.append(f"[{atual}][bl{idx}]overlay=0:{Y_BAIXO}:enable='{en}'[c{idx}a]")
             k_v += 1
