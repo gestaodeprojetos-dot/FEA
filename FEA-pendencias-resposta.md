@@ -29,5 +29,5 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | André | Design systems das páginas | André | antes de 22/12 |
 | VTurb | Acesso à VTurb para subir a VSL do CPX Brasil | André | 21/12 |
 | GERAL-2317 / 2318 | Sem lastro por curso e vendas de mentoria (Hotmart) enviados à Keila; aguardando retorno se era outra mentoria | Keila | 22/12 |
-| Leo | Thumb do YouTube de 28/12 "Preenchimento masculino": vídeo da Jaqueline 18h06, pedida ao Leo 18h07 para até sexta 26/12; ao chegar, enviar na hora à Jaqueline | Leo | 23/12 18h07 |
+| Leo | Thumbs do YouTube: 28/12 "Preenchimento masculino" e 30/12 "Reavaliação preenchimento" (vídeos da Jaqueline 18h06), pedidas ao Leo 18h07 e 18h08 para até sexta 26/12; ao chegar, enviar na hora à Jaqueline | Leo | 23/12 18h08 |
 | GERAL-2345 | Ronda de retornos 17h53: André (2328 VTurb e 2329 design systems seguem com rascunho aguardando ok; 2333 e ELITE-2262 dependem da gestão); Jaqueline (link 28/12, lembrar sexta) | Keila ou Gabi | 23/12 17h55 |
