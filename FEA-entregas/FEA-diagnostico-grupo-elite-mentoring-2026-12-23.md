@@ -34,7 +34,7 @@ O critério segue o que bancas de mentoria e educação executiva costumam avali
 | Prova de resultado | **5** | Um depoimento forte (faturamento de 170 a 180 mil para 220 mil no mês), mas a própria mentorada atribui o resultado ao Elite Experience e diz que ainda não começou a mentoria |
 | Comunidade e troca entre mentorados | **4** | Boas apresentações em 10 e 11/12; depois, quase só respostas curtas a chamadas ("Feito", "Respondi"); só uma pergunta aberta de mentorada, e ficou sem resposta da equipe |
 | Acompanhamento individual e metas | **3** | Nenhuma meta ou ponto de partida registrado por mentorado no grupo; duas mentoradas dizem que ainda não abriram o conteúdo, e a Hotmart confirma: 13 de 31 nunca entraram |
-| Operação e experiência | **4** | Nos dois encontros, mentorados presos na sala de espera do Zoom; em 22/12, dois pedidos de "me libera" (20h23 e 20h28) sem resposta no grupo; link da área de membros enviado em 16/12 está quebrado |
+| Operação e experiência | **4** | Nos dois encontros, mentorados presos na sala de espera do Zoom; em 22/12, dois pedidos de "me libera" (20h23 e 20h28) sem resposta no grupo |
 | Voz e padrão de comunicação | **5** | Mensagens da conta do Dr. João falam dele em terceira pessoa ("encontro com o Dr. João Pithon"), o que confunde quem está falando; "pra" em 5 mensagens da equipe |
 
 **Nota geral: 5,4 de 10.** O conteúdo e o ritual têm padrão de mentoria premiada; o acompanhamento individual, a comunidade e a operação ainda não.
@@ -51,7 +51,7 @@ O critério segue o que bancas de mentoria e educação executiva costumam avali
 
 ### 🚨 Crítico
 
-1. **Link da área de membros quebrado.** A mensagem de 16/12 aponta para `club/elite-mentoringfea`, que dá erro; o endereço certo é `club/elitementoring`. Isso pode explicar parte dos 13 que nunca entraram. Corrigir com nova mensagem no grupo e conferir os links das próximas aulas antes de enviar.
+1. **(Corrigido em 23/12, 17h40) O link da área de membros está certo.** A versão anterior deste relatório dizia que o link de 16/12 (`club/elite-mentoringfea`) estava quebrado. Está errado: esse é o endereço que funciona, e `club/elitementoring` é que dá erro (o "elitementoring" é só o nome interno usado pela Hotmart). Não trocar o link do grupo.
 2. **Ninguém da equipe responde no grupo.** A única pergunta estratégica de mentorada (19/12, sobre manter um formato de vídeo que viralizou e o risco de ofender pacientes) recebeu só "vou assistir" de outra mentorada. Em mentoria premiada, pergunta aberta tem resposta da equipe em até 24 horas úteis.
 3. **Sala de espera do Zoom travando a entrada.** Em 15/12 e 22/12, mentorados esperaram liberação no início; em 22/12, dois pedidos de liberação, 23 e 28 minutos depois do início, ficaram sem resposta. Desligar a sala de espera ou deixar uma pessoa só para liberar entrada nos primeiros 30 minutos.
 
@@ -73,7 +73,7 @@ O critério segue o que bancas de mentoria e educação executiva costumam avali
 
 | # | Ação | Dono sugerido | Prazo sugerido | Impacto |
 |---|---|---|---|---|
-| 1 | Reenviar o link certo da área de membros (`elitementoring`) com um passo a passo de acesso | Equipe da mentoria | 24/12 | Alto |
+| 1 | Reenviar no grupo o link da área de membros (`club/elite-mentoringfea`, que funciona) com um passo a passo de acesso, para quem ainda não entrou | Equipe da mentoria | 24/12 | Alto |
 | 2 | Responder a pergunta de 19/12 sobre o vídeo que viralizou (Luca ou Dr. João) | Luca | 26/12 | Alto |
 | 3 | Contato individual com quem nunca entrou na área (lista na análise da Hotmart) | CS | até 30/12 | Alto |
 | 4 | Formulário de ponto de partida: faturamento, ticket médio, pacientes por mês, meta de 90 dias | Luca e equipe | primeira semana de janeiro | Alto |

@@ -1,6 +1,6 @@
 # FEA · Análise da área de membros Hotmart: Elite Mentoring
 
-Data: 23/12/2026 · Pedido: Keila (gestão), "Analise Hotmart da mentoria" · Produto Hotmart: Elite Mentoring (id 8795899) · Área de membros: Hotmart Club `elitementoring` · Uso interno da gestão.
+Data: 23/12/2026 · Pedido: Keila (gestão), "Analise Hotmart da mentoria" · Produto Hotmart: Elite Mentoring (id 8795899) · Área de membros: `hotmart.com/pt-br/club/elite-mentoringfea` (o identificador interno da Hotmart é `elitementoring`) · Uso interno da gestão.
 
 Privacidade: nenhum nome, e-mail ou telefone de mentorado neste documento. Cada pessoa aparece como "Mentorado N", numerada só para esta análise.
 
@@ -186,7 +186,7 @@ Sem métrica, otimização é palpite.
 ## 9. Método e limites
 
 - Ferramentas usadas, só leitura, conector Hotmart: `hotmart_modules_list`, `hotmart_module_pages_list`, `hotmart_students_list` (lista geral e consulta por e-mail), `hotmart_students_overview_app`, `hotmart_student_progress_get` (10 mentorados com alguma conclusão), `hotmart_sales_history_list` (status aprovado/completo, reembolsado e cancelado). Nenhuma ação de escrita, reembolso, cancelamento, cupom ou negociação.
-- O subdomínio `elite-mentoringfea` retornou erro 404; a área real é `elitementoring`, a mesma registrada no índice da mentoria.
+- (Corrigido em 23/12, 17h40) A versão anterior dizia que `elite-mentoringfea` dava erro. Está errado: `club/elite-mentoringfea` é o endereço que funciona e `club/elitementoring` é que dá erro 404; "elitementoring" é só o identificador interno da Hotmart.
 - `hotmart_product_offers_list` retornou erro 500 duas vezes: nome e condição de cada oferta, sem dado.
 - `hotmart_students_list` só devolve 10 contas por página e o conector não aceita paginação. As demais contas foram consultadas pelo e-mail dos compradores; 5 das 37 contas ficaram sem identificação.
 - O conector não dá acesso ao vídeo nem ao texto das páginas, nem à data de publicação: a nota de conteúdo vem de títulos, tipo de página e avaliações.
