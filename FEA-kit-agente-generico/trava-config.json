@@ -1,0 +1,12 @@
+{
+  "_leia": "Configuração da trava (trava_envio.py). Número com DDI, só dígitos. Grupo com JID terminado em @g.us.",
+  "grupo_gestao": "JID_DO_GRUPO_DA_GESTAO@g.us",
+  "palavras_proibidas": {"pra": "para"},
+  "links_proibidos_por_pessoa": {"55DDDNUMERO_DO_CLIENTE": ["clickup.com"]},
+  "restritos": ["55DDDNUMERO_RESTRITO"],
+  "privados_liberados": ["55DDDNUMERO_GESTORA", "55DDDNUMERO_PESSOA_DO_TIME"],
+  "grupos_so_leitura": {"JID_DO_GRUPO@g.us": "nome do grupo"},
+  "grupos_sem_exigir_mencao": [],
+  "liberados_madrugada": [],
+  "horario_silencio": [22, 8]
+}

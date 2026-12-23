@@ -1,0 +1,85 @@
+📊 *Report perpétuos low ticket · 20/12*
+
+💰 *Total do dia*
+
+• Vendas: *64*
+
+• Faturamento: *R$ 5.504,17*
+
+• Investimento: *R$ 1.321,87* (parcial: CTX BR, CTX LATAM e Ebook Olheiras BR)
+
+• ROAS: *1,67* (só desses 3 produtos)
+
+━━━━━━━━━━━━━━
+
+📈 *Comparativo*
+
+• *vs 19/12:* vendas +10,3% · faturamento +10,4% · investimento +3,2% · ROAS de 1,65 para 1,67
+
+• *vs 13/12:* vendas −19,0% · faturamento −16,4% · investimento −7,1% · ROAS de 2,23 para 1,67
+
+• 19/12 com o dia fechado: sem mudança (58 vendas, R$ 4.984,99 e investimento de R$ 1.280,33)
+
+━━━━━━━━━━━━━━
+
+🇧🇷 *Brasil*
+
+*Total Brasil*
+• 54 vendas · R$ 4.337,88
+
+*Labial Express*
+• 24 vendas · R$ 1.656,86
+• Investimento sem dado no dash
+
+*CTX Glabela*
+• 12 vendas · R$ 804,00
+• Investimento R$ 435,06 · ROAS *1,85*
+
+*Ebook Olheiras*
+• 10 vendas · R$ 1.037,88
+• Investimento R$ 697,79 · ROAS *1,49*
+
+*Ebook Intercorrências*
+• 8 vendas · R$ 839,14
+• Investimento sem dado no dash
+
+━━━━━━━━━━━━━━
+
+🌎 *LATAM*
+
+*Total LATAM*
+• 10 vendas · R$ 1.166,29
+
+*Ebook Olheiras*
+• 3 vendas · R$ 373,03
+• Investimento sem dado no dash
+
+*CTX Glabela*
+• 3 vendas · R$ 361,01
+• Investimento R$ 189,02 · ROAS *1,91*
+
+*Labial Express*
+• 1 venda · R$ 114,24
+• Investimento sem dado no dash
+
+*Ebook Intercorrências*
+• 3 vendas · R$ 318,00
+• Investimento sem dado no dash
+
+━━━━━━━━━━━━━━
+
+🔁 *Upsell CPX*
+
+• *2 vendas* no dia (19/12: 0)
+
+1. Entrada: *CTX Glabela BR* · 11 min depois · link da API (o sck não indica versão da página)
+
+2. Entrada: *Labial Express BR* · 11 min depois · link da API (o sck não indica versão da página)
+
+• 1 das 24 compradoras do Labial Express BR levou o upsell
+
+━━━━━━━━━━━━━━
+
+⚠️ ROAS abaixo de 1,5: *Ebook Olheiras BR* (1,49)
+
+📌 O dash do tráfego só traz investimento de CTX e Ebook Olheiras BR. Labial Express, Intercorrências e Olheiras Latam ficaram sem dado de investimento.

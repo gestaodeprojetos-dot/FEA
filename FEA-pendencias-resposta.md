@@ -1,0 +1,28 @@
+# FEA · Pendências abertas (só o que ainda espera resposta ou ação)
+
+Regra: todo código que pede ok entra aqui na hora; quando é respondido E executado, sai daqui e vai, numa linha, para `FEA-pendencias-arquivo.md`. Este arquivo nunca acumula item resolvido.
+
+Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `FEA-pendencias-arquivo.md`. Itens antigos não conferidos um a um: na ronda, revisar o arquivo e trazer para cá o que seguir aberto.
+
+| Código | Assunto | Quem decide ou deve | Desde |
+| GERAL-2322 | Luca pediu à Gabi um "second brain" da mentoria (aulas ao vivo); a Gabi respondeu a ele que vai verificar para criar (21h50). Aguardando a Gabi | Gabi e Keila | 22/12 |
+| André-RX | Raio-X: o André pediu (Web, 23/12 9h27) que eu avise quando o webhook estiver pronto; montando planilha + Apps Script | Íris | 23/12 |
+| GERAL-2321 | Critérios da análise do suporte (2026 e últimos 6 meses) aguardando ok da Keila | Keila | 22/12 |
+|---|---|---|---|
+| GERAL-2333 | Raio-X: André (Web 9h34) acha que Apps Script não é a melhor opção; decidir Apps Script (briefing do Luca) ou Automação. 2332 segurada | Keila ou Gabi | 23/12 9h35 |
+| GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
+| GERAL-2327 | Rascunho de lembrete à Jaqueline: link do vídeo do YouTube de 23/12 (Preenchimento com 1ml) para a thumb do Leo | Keila ou Gabi (ok) | 23/12 8h55 |
+| GERAL-2328 | Rascunho de lembrete ao André: acesso à VTurb para a VSL do CPX Brasil | Keila ou Gabi (ok) | 23/12 8h55 |
+| GERAL-2329 | Rascunho de lembrete ao André: design systems compartilhados com a conta | Keila ou Gabi (ok) | 23/12 8h55 |
+| GERAL-2290 | CPX Latam: banner de checkout e pop-up do Leo (tarefa 17th71zdb33). Aprovado, vai ao Luca no privado para aplicar na Hotmart. Banner com "A.R.T.I:" sem o ponto final | Gabi aprovar | 22/12 11h15 |
+| GERAL-2294 | CPX Brasil: criativos de vendas 001 a 012 e remarketing 013 a 020 (17th71zdbhh, 17th71zdbhj). Pontos: foto do 001 pode não ser o Dr. João; "Oferta por tempo limitado" num perpétuo. Depois: planilha Criativos para Tráfego e Saar | Gabi aprovar | 22/12 11h25 |
+| GERAL-2295 | CPX Latam: criativos de vendas 001 a 010 e remarketing 011 a 016 | Gabi aprovar | 22/12 11h28 |
+| GERAL-2310 | Desafio Full Face 02/27: capa do grupo de WhatsApp (ajuste do Leo, 17th71zee5c). Aprovada, vai para o Doc para captação da Automação | Gabi aprovar | 22/12 13h59 |
+| ELITE-2262 | Elite Mentoring: formulário da página de vendas ainda é necessário? O André espera a resposta | Keila ou Gabi | 22/12 |
+| GERAL-2306 | Extratos C6: confirmar se "aquelas informações" era esse recorte ou outro (só Pix de alunos, cruzamento com a lista sem lastro) | Gabi | 22/12 13h32 |
+| GERAL-2277 | CAF: rascunho à Grazi. Possivelmente superado (o Leo já entregou e postou no Artes marcando a Grazi): confirmar se ainda envia | Keila ou Gabi | 22/12 |
+| Caso R$ 23 mil | FEPEXP: para ver se a aluna tem acesso ativo, falta o endereço do clube da FEP na Hotmart (hotmart.com/club/...) | Keila | 22/12 |
+| Jaqueline | Link do vídeo do YouTube de quarta (23/12) | Jaqueline | 22/12 |
+| André | Design systems das páginas | André | antes de 22/12 |
+| VTurb | Acesso à VTurb para subir a VSL do CPX Brasil | André | 21/12 |
+| GERAL-2317 / 2318 | Sem lastro por curso e vendas de mentoria (Hotmart) enviados à Keila; aguardando retorno se era outra mentoria | Keila | 22/12 |
