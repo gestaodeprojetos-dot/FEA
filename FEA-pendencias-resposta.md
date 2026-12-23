@@ -16,7 +16,6 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2334 | Second brain da mentoria: ajustes aplicados no PR 173; reteste (2337) com 5 de 5 e 5 ajustes parciais; falta PR curto e conferência dos nomes na gravação | Keila ou Gabi | 23/12 13h33 |
 | GERAL-2333 | Raio-X: André (Web 9h34) acha que Apps Script não é a melhor opção; decidir Apps Script (briefing do Luca) ou Automação. 2332 segurada | Keila ou Gabi | 23/12 9h35 |
 | GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
-| GERAL-2327 | Rascunho de lembrete à Jaqueline: link do vídeo do YouTube de 23/12 (Preenchimento com 1ml) para a thumb do Leo | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2328 | Rascunho de lembrete ao André: acesso à VTurb para a VSL do CPX Brasil | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2329 | Rascunho de lembrete ao André: design systems compartilhados com a conta | Keila ou Gabi (ok) | 23/12 8h55 |
 | GERAL-2290 | CPX Latam: banner de checkout e pop-up do Leo (tarefa 17th71zdb33). Aprovado, vai ao Luca no privado para aplicar na Hotmart. Banner com "A.R.T.I:" sem o ponto final | Gabi aprovar | 22/12 11h15 |
@@ -27,7 +26,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2306 | Extratos C6: confirmar se "aquelas informações" era esse recorte ou outro (só Pix de alunos, cruzamento com a lista sem lastro) | Gabi | 22/12 13h32 |
 | GERAL-2277 | CAF: rascunho à Grazi. Possivelmente superado (o Leo já entregou e postou no Artes marcando a Grazi): confirmar se ainda envia | Keila ou Gabi | 22/12 |
 | Caso R$ 23 mil | FEPEXP: para ver se a aluna tem acesso ativo, falta o endereço do clube da FEP na Hotmart (hotmart.com/club/...) | Keila | 22/12 |
-| Jaqueline | Link do vídeo do YouTube de quarta (23/12) | Jaqueline | 22/12 |
+| Jaqueline | Thumb de 23/12 não feita (GERAL-2344): perguntei 17h12 se o vídeo do Drive de 21/12 é o certo; confirmando, pedir ao Leo na hora | Jaqueline | 23/12 17h12 |
 | André | Design systems das páginas | André | antes de 22/12 |
 | VTurb | Acesso à VTurb para subir a VSL do CPX Brasil | André | 21/12 |
 | GERAL-2317 / 2318 | Sem lastro por curso e vendas de mentoria (Hotmart) enviados à Keila; aguardando retorno se era outra mentoria | Keila | 22/12 |
