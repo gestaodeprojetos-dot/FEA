@@ -74,3 +74,7 @@ Arte feita pelo Claude no Claude Design entra no ClickUp como task normal (subta
 ## Atualização
 
 Toda regra nova, erro apontado ou padrão aprovado sobre artes e criativos entra aqui na hora, com data e autor, e também no `CLAUDE.md`, com commit.
+
+## Thumbs do YouTube: não esperar link prometido (erro 82, 23/12)
+
+Vídeo com data na semana e link que a Jaqueline disse que ia mandar: perguntar a ela no privado na véspera e, havendo vídeo no Drive, pedir a thumb ao Leo na hora. Entrega do Leo vai direto à Jaqueline, sem aprovação. Prazo combinado com a Jaqueline em 23/12: thumbs de 28 e 30/12 até segunda, antes das 20h.

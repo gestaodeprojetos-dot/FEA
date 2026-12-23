@@ -86,3 +86,7 @@ Antes de dizer que um produto (perpétuo, lançamento, masterclass, VSL, upsell)
 2. Drive na estrutura dos outros produtos, Brasil e Latam separados, nenhum arquivo solto; fluxo ManyChat e toda copy na pasta de copy; pesquisa e depoimentos separados por mercado.
 3. ClickUp com pasta e backlog (Brasil e Latam).
 Conferir os três abrindo cada item, não de memória.
+
+## Dado pessoal só em pasta conferida (23/12)
+
+Antes de subir extração, exportação ou planilha com nome, telefone ou e-mail de aluno, conferir as permissões da pasta de destino. A pasta Mapeamento de gestão abre para 33 contas do Drive compartilhado (agências e freelas incluídos): dado pessoal só em subpasta fechada para a gestão, com ok da Keila; sem ok, o arquivo fica no servidor, fora do repositório.

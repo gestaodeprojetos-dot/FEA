@@ -47,6 +47,7 @@ Ler antes de criar, alterar, revisar ou publicar página, e antes de falar com o
 - **Em toda página migrada,** perguntar ao André se a URL muda e se o tráfego precisa atualizar (Keila, 01/12).
 - **Página existe? Conferir todos os domínios:** antes de afirmar que uma página não existe, procurar no repo lp-joaopithon, no joaopithon.com.br, nos subdomínios (eb, pg, pl, ctx, fep, feb, iff, fef, bio) e nos Links úteis | Perpétuo.
 - **Conferir a entrega antes de dizer que falta:** abrir a URL antes de dizer que uma página falta (tarefa aberta no ClickUp não prova nada).
+- **Link quebrado só com teste meu (erro 83, 23/12):** antes de afirmar que um link está quebrado ou de sugerir trocar um endereço, abrir os dois endereços eu mesma (curl ou Playwright) e anotar o código de resposta. Identificador de conector (ex.: Hotmart `elitementoring`) não é endereço de página: a área de membros do Elite Mentoring é `hotmart.com/pt-br/club/elite-mentoringfea`. Achado de agente sobre link não vai à gestão sem esse teste.
 
 ## 5. PR e publicação
 
