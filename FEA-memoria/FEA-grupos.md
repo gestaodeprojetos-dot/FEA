@@ -21,6 +21,7 @@ Dúvida sobre em qual grupo mandar uma mensagem: trazer antes ao Gestão FEA (Ke
 | Ebooks | 120363257863452363@g.us | Gerson e equipe de diagramação | todo pedido ou entrega vem ao Gestão FEA com resposta pronta; depois do ok, respondo marcando a pessoa | Keila ou Gabi |
 | GERAL \| FEA | 120363420585873187@g.us | time todo | toda mensagem sai com todos marcados (mencionar_todos) (Keila, 10/12) | conforme o assunto |
 | Automações | 120363259883567437@g.us | Vivi, Dani, Copy | demandas de automação; mensagem com copy de disparo validada antes com o Matheus | Matheus |
+| Elite Mentoring (avisos dos mentorados) | 120363428342239068@g.us | 52 participantes: mentorados e equipe | SÓ OBSERVAR, nunca enviar nada (Keila, Claude . Dr João, 23/12 13h40 e 13h59): entrei para conhecer o comportamento dos mentorados e a dinâmica das perguntas, para o second brain da mentoria. Travado em grupos_so_leitura | gestão |
 | Copy \| FEA | (sem JID registrado) | Matheus, Adri | retorno de evento, lançamento ou projeto para a Copy; marcar sempre Matheus e Adri juntos; respostas simples ao Matheus (link, doc, informação) saem direto | conforme o assunto |
 | Artes \| FEA | (sem JID registrado) | Leo | demandas de arte estática; o CS acompanha ali as tarefas de área de membros com o Leo | |
 | Web \| FEA | (sem JID registrado) | André | demandas de página à vista; ronda da esteira do André | |

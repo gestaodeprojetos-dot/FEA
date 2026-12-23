@@ -1,18 +1,26 @@
 {
   "_leia": "Configuração da trava de envio da Íris (fea_trava_envio.py). Número com DDI, só dígitos. Atualizar aqui quando a gestão liberar ou retirar alguém.",
   "gestao_fea": "120363432442225090@g.us",
-  "luca": ["5511960759355"],
-  "restritos_grazi_carol": ["557598047971", "5521976351409"],
+  "luca": [
+    "5511960759355"
+  ],
+  "restritos_grazi_carol": [
+    "557598047971",
+    "5521976351409"
+  ],
   "privados_liberados": [
     "553191581433",
     "5514991278094",
-    "555481097142", "555592045105",
-    "555384841867", "555581157312",
+    "555481097142",
+    "555592045105",
+    "555384841867",
+    "555581157312",
     "555191521964",
     "558182309754",
     "5514996197964",
     "553599311109",
-    "5548984289839", "554884289839",
+    "5548984289839",
+    "554884289839",
     "5521999284987",
     "5511960759355",
     "557598047971",
@@ -26,11 +34,16 @@
   "_privados": "Keila, Gabi, Matheus (2), Adri (2), Saar, Vivi, Dani, André, Leo (2), Júlio Couto, Luca, Grazi, Carol, Jaqueline, Mayara, Dr. João, Sabrina, Erika",
   "grupos_so_leitura": {
     "120363400720741095@g.us": "FEA Academy (comunidade, 79 pessoas)",
-    "120363402820340754@g.us": "FEA Academy (comunidade)"
+    "120363402820340754@g.us": "FEA Academy (comunidade)",
+    "120363428342239068@g.us": "Elite Mentoring (avisos dos mentorados): só observar, nunca enviar (Keila, 23/12)"
   },
   "grupos_sem_exigir_mencao": [
     "120363430503627291@g.us"
   ],
-  "liberados_madrugada": ["555481097142", "555592045105", "5511999694158"],
+  "liberados_madrugada": [
+    "555481097142",
+    "555592045105",
+    "5511999694158"
+  ],
   "_madrugada": "Matheus (exceção de 26/11) e Dr. João (report de vendas 7h52)."
 }
