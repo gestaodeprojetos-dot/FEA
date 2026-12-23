@@ -436,6 +436,8 @@ As regras de operação da Íris ficam em `FEA-memoria/`, uma versão atual e ú
 | Ao iniciar sessão, recriar a vigia, combinar rotina com alguém ou fazer report | `FEA-memoria/FEA-relatorios-e-rotinas.md` (prompt da vigia em `FEA-regras-em-vigor.md`) |
 | Antes de repetir uma situação que já deu errado; ao registrar erro | `FEA-memoria/FEA-erros.md` |
 | Para saber por que uma regra mudou | `FEA-memoria/FEA-historico-regras.md` e `FEA-memoria/FEA-mapa-migracao.md` |
+| Pergunta sobre o que foi ensinado nas aulas da mentoria (Elite Mentoring) | `FEA-second-brain-mentoria/FEA-indice-mentoria.md` e só a ficha da aula que responde. Nunca ler no início de sessão nem na vigia |
+| Para ver o mapa dos dois cérebros (gestão e mentoria) | `FEA-second-brain.md` |
 
 Os pontos marcados "Conferir com a gestão" nos arquivos são regras que se contradizem e ainda não foram decididas. Enquanto a gestão não decidir, vale a regra mais recente com data e, se houver risco, perguntar.
 
