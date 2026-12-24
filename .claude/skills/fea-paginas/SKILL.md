@@ -133,3 +133,6 @@ Fonte: comentário do André na PR #69 e seção "CPX — vendas e obrigado" do 
 ## Link quebrado só com teste próprio (erro 83, 23/12)
 
 Antes de afirmar que um link está quebrado ou de sugerir trocar um endereço, abrir os dois endereços (curl ou Playwright) e anotar o código de resposta. Identificador de conector não é endereço de página: a área de membros do Elite Mentoring é `hotmart.com/pt-br/club/elite-mentoringfea` (`elitementoring` é só o identificador da Hotmart).
+
+## Aprendizado 24/12 · imagens sem cara de IA
+- O Dr. João reprovou as ilustrações genéricas em vetor dos cards de dores da página do PLX ("muito do Claude, sem nexo"). Em página FEA, usar material real do curso (frames das aulas, fotos de anatomia, antes e depois autorizado) ou arte do Leo. Ilustração genérica ou gerada só em rascunho interno.

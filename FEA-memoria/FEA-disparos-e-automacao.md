@@ -8,6 +8,7 @@ Ler antes de falar com a Automação (Vivi, Dani, Equipe IAutomate) e antes de a
 - Em todo assunto de disparos, marcar sempre o Matheus van der Ham (Keila, 21/11).
 - Vivi e Dani não têm usuário próprio no ClickUp: responsável "Equipe IAutomate".
 - A Automação registra links e entregas no ClickUp e na planilha, não no grupo; não pedir que enviem link no WhatsApp (Keila, 19/11).
+- **Palavras-chave do ManyChat (24/12):** a Íris não tem acesso ao ManyChat e não há lista das palavras ativas no repositório nem no Drive. Quem configura é a Automação (Vivi, IAutomate): quando o Dr. João ou o time pedirem as palavras, pedir à Vivi no grupo Automações e, quando ela mandar, registrar a lista nos Links úteis | Perpétuo para não depender dela da próxima vez.
 
 ## 2. Mensagem à Automação
 

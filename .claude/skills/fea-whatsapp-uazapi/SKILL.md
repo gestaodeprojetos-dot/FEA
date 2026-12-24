@@ -129,3 +129,8 @@ Dr. João (5511999694158), Luca (5511960759355), Carol (5521976351409) e Grazi (
 ## REGRA MÁXIMA · não achar nada (Gabi, 19/12)
 
 Nunca agir com base em suposição. Conferir na fonte (pessoa pelo número, produto, link, data, valor, status) antes de qualquer mensagem ou ação; sem como conferir, perguntar antes. Toda mensagem a alguém sai com o @ no `mencionar`.
+
+## Aprendizado 24/12 · @ só com número da lista
+- Erro 84: número inventado no mencionar. A trava agora bloqueia todo número que não esteja em FEA-memoria/FEA-pessoas-e-numeros.md. Pessoa nova: confirmar no info_grupo + detalhes_contato e registrar na lista antes de marcar.
+- Link no meio da frase: a trava troca a URL por um marcador antes de checar espaços (corrigido em 24/12); mesmo assim, preferir o link em linha própria.
+- Feriado (24 e 25/12): lembretes e demandas ao time ficam para o próximo dia combinado ("Tudo dia 26", Keila).

@@ -119,6 +119,8 @@ Outros pontos de aprovação:
 - **Exceção do Matheus (Keila, 26/11, ok 444):** ele pode trabalhar comigo no privado depois das 22h (copys e ajustes). Quando estiver trabalhando de madrugada, sigo conferindo o privado dele com send_later de 20 em 20 minutos até ele encerrar, mesmo com a vigia geral desligada.
 - **Dr. João:** liberado de madrugada na trava por causa do report de vendas das 7h52.
 - **Depois das 19h30 com o Luca:** saudação noturna (FEA-luca-e-drjoao.md).
+- **Feriado segura envios ao time (Keila, Gestão FEA, 24/12 17h54: "Tudo dia 26"):** na véspera e no dia de feriado (24 e 25/12), lembretes, cobranças e demandas ao time ficam guardados e saem no próximo dia útil combinado, por lembrete agendado. Recebido e agradecimento seguem saindo.
+- **"Hoje não precisa de mais informação" (Keila, 24/12):** quando a gestão encerra um assunto no dia, não levar mais atualização dele ao Gestão FEA naquele dia; só registrar na pendência e retomar na data combinada.
 
 ## 9. Recebido, agradecimento, elogio
 

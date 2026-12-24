@@ -100,3 +100,6 @@ Nunca agir com base em suposição. Conferir na fonte (pessoa pelo número, prod
 ## Diagnósticos (Keila, 23/12)
 
 Todo diagnóstico pedido pela gestão usa o critério de avaliação de uma empresa premiada no setor diagnosticado (mentoria premiada, atendimento premiado etc.): declarar os critérios e referências usados, avaliar qualidade e não só quantidade, com exemplos. Regra completa: FEA-memoria/FEA-relatorios-e-rotinas.md.
+
+## Aprendizado 24/12 · base de valor dos reports
+- Report low ticket ao Luca: valor bruto (purchase.price), câmbio open.er-api.com. Report ao Dr. João: valor líquido (comissão PRODUCER). Nunca trocar a base sem decisão da gestão. Ao delegar o report a um agente, dizer a base explicitamente.
