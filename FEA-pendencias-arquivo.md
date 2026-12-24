@@ -941,3 +941,4 @@
 | GERAL-2336 | UTMs da página do diagnóstico do Elite Mentoring recebidas do Saar (13h56), conferidas, registradas na aba TRÁFEGO e passadas à Automação (ManyChat) às 13h59 | 23/12 |
 | GERAL-2321b/2342 | Análise qualitativa do atendimento entregue no Gestão FEA em 23/12 14h22 | 23/12 |
 | GERAL-2348 | Fotos do KV: a Keila mandou as 2 imagens no Ebooks 19h01 (resolvido sem o André); a pedido da Gabi, salvas na pasta ELITE MENTORING do Drive 19h03 | 23/12 |
+| Thumbs YouTube 28 e 30/12 | Entregues pelo Leo 21h05 e enviadas à Jaqueline 21h06 | 23/12 |
