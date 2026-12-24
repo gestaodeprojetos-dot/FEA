@@ -68,3 +68,4 @@ Toda entrega entra aqui na hora em que é feita, com o link do Drive. Sessão no
 | 23/12/2026 | Ronda de aprendizado: 6 aprendizados registrados (critério premiado, Elite Mentoring só observar, erros 81 a 83, dado pessoal em pasta conferida) | GERAL-2347 | FEA-memoria e skills fea-paginas, fea-organizacao, fea-artes |
 | 23/12/2026 | 2 imagens do Dr. João (KV) salvas na pasta ELITE MENTORING, pedido da Gabi | GERAL-2348 | https://drive.google.com/drive/folders/11i8oYauC4wXK21ORK_-RSTODy0TuK4n8 |
 | 23/12/2026 | Thumbs YouTube 28/12 (Preenchimento masculino) e 30/12 (Reavaliação preenchimento), Leo, enviadas à Jaqueline | Jaqueline | https://drive.google.com/drive/folders/1vRPwiHf0dHJ40Jdbyu06ZSGgvMwtimt- |
+| 24/12/2026 | Report diário de vendas de 23/12 ao Dr. João (86 vendas: R$ 20.698,13 + US$ 274,85; acumulado 1 a 23/12: 2.159 vendas, R$ 757.609,60 + US$ 16.380,92) | GERAL-2349 | privado do Dr. João |
