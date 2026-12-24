@@ -62,7 +62,7 @@ def checar(tool, inp, cfg):
     destino = inp.get("destino", "")
     mencionar = [so_digitos(m) for m in (inp.get("mencionar") or [])]
     todos = bool(inp.get("mencionar_todos"))
-    sem_url = URL_RE.sub("", texto)
+    sem_url = URL_RE.sub("URL", texto)
 
     # 1. Escrita FEA (vale para qualquer destino, inclusive edição)
     if PRA_RE.search(sem_url):
