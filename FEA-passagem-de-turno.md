@@ -1,10 +1,10 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
 - **Data:** 24/12/2026 (troca de turno 6h50 BRT)
-- **Sessão que sai:** session_0117TgWWEbWvmdZDSA1obaHd
+- **Sessão que sai:** session_0117TgWWEbWvmdZDSA1obaHd · **Sessão que assumiu:** session_0117TgWUDBspccSqKCcc6eGn (ASSUMI 6h53)
 - **Última vigia (UTC):** 2026-12-24T02:51:24Z (vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
-- **Triggers ligados à sessão de plantão (ligados à sessão que sai, session_0117TgWWEbWvmdZDSA1obaHd):** plano B trig_018XJMTPzbjSWJDprRpZD6R8 · ronda de retornos trig_0173MGyJHyqNSDG6ZdDYgEhk · troca de turno trig_01ECQvWFuMrcEDgCeoZBE3o2 · checklists de captação trig_01ARNi42oPRxhirJQXkpeRQ1 · low ticket ao Luca trig_01VvxWpJWLdsmLfYjfYRowmu · vendas ao Dr. João trig_01Hh35ER2gtEu5YH2h2NNYND · aprendizado diário trig_01Ti2CAoqFSB6rRgsiyezryN · ronda do André trig_01E3JLEzNNK3NEaH83NbiXE6 (PAUSADA até 27/12 pela Keila; reativação agendada trig_01GhVSe1SBBgkeajkBbxqrYa) · ronda semanal de páginas trig_01DWPRmBVt1woB7ED9TuP2uy · aprendizado com a Copy trig_01TSsAz3e5PtaGv7pV8XkUdH · Hotwebinar semanal trig_01VTzUTXCv8oHK2FtP6KGShZ
-- **Lembrete agendado (send_later, preso à sessão que sai):** trig_01GhVSe1SBBgkeajkBbxqrYa reativa a ronda do André em 27/12 21h13 BRT; recriar na sessão nova junto com os demais
+- **Triggers ligados à sessão de plantão (session_0117TgWUDBspccSqKCcc6eGn, desde 24/12 6h53):** plano B trig_012nosrtwubuVyMj9V8hrSn2 · ronda de retornos trig_01Dh2T3WVrCYTWw2nndSvNyp · troca de turno trig_01PBwoewt8du93oHZHXiXpt6 · checklists de captação trig_01EBxbgeP4y1urtbyr6nJC26 · low ticket ao Luca trig_01PFA6Jm4MtiT9Cv4eRz6MdZ · vendas ao Dr. João trig_01RhAdUjMvRZvoUWETjU3tkT · aprendizado diário trig_01AgJL6utTAeYRPU1jVjYYsR · ronda semanal de páginas trig_01S3XsthUPnKvdpQRQwQecRo · aprendizado com a Copy trig_016gkynhKwxMTamrDV2biVaU · Hotwebinar semanal trig_01JUShWsPLjBBSveucfQhWuk · ronda do André trig_01E3JLEzNNK3NEaH83NbiXE6 (PAUSADA até 27/12 pela Keila, desligada e ainda presa à sessão antiga session_0117TgWWEbWvmdZDSA1obaHd)
+- **Lembrete agendado (único, ligado a esta sessão):** trig_01NqXPmSwQTc6p9oQ5TkSPdL em 27/12 21h13 BRT recria a ronda do André nesta sessão (volta 28/12 9h17) e apaga a original
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
 - **Recesso:** Elite Mentoring em recesso de 24/12 a 04/01 (aviso da equipe no grupo); o grupo segue só observar
 
