@@ -106,6 +106,20 @@ def checar(tool, inp, cfg):
             f'python3 fea_trava_envio.py liberar {destino} "ok N"'
         )
 
+    # 5b. Número no mencionar precisa estar confirmado em FEA-pessoas-e-numeros.md (erros 81 e 84)
+    try:
+        with open(os.path.join(BASE, "FEA-memoria", "FEA-pessoas-e-numeros.md"), encoding="utf-8") as f:
+            pessoas_txt = f.read()
+    except OSError:
+        pessoas_txt = ""
+    if pessoas_txt:
+        for m in mencionar:
+            if m and m not in pessoas_txt:
+                erros.append(
+                    f"Número {m} no mencionar não está em FEA-memoria/FEA-pessoas-e-numeros.md. "
+                    "Confirme no info_grupo + detalhes_contato e registre antes de marcar (número só confirmado)."
+                )
+
     # 6. Mensagem em grupo do time sai com o @ de alguém
     if eh_grupo and not gestao and destino not in cfg["grupos_sem_exigir_mencao"]:
         if not mencionar and not todos and not liberado(destino):

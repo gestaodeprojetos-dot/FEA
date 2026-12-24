@@ -20,6 +20,7 @@ Lista técnica que a trava usa: `FEA-trava-config.json` (atualizar junto quando 
 | Dani (Danielly Agrela) | Automação | 5514996197964 (confirmado pela Keila, 19/11) | sem usuário próprio no ClickUp (Equipe IAutomate) | sim, com validação |
 | André Vivas | Web | 553599311109 | | sim, direto, resumo depois no Gestão FEA (Gabi, 27/11) |
 | Leo Quirino | Artes (só arte estática) | 5548984289839 (Business, desde 25/11) | no WhatsApp aparece como 554884289839, LID 214495767076873; para marcar usar 554884289839. O antigo 554891411391 foi desativado e saiu de todos os grupos | sim, direto (Keila, 01/12) |
+| Isabela Naomi Kuroda Costa | Social Media | 5511964143232 (confirmado no info_grupo do Automações + detalhes_contato, 24/12) | | grupo; privado não liberado |
 | Júlio Couto (Julio Cesar de Souza Couto) | Automações Send Flow | 5521999284987 | | sim, com validação |
 | Grazi (Graziele Gomes de Almeida) | Head de CS | 557598047971 | | perfil restrito (FEA-comercial-e-cs.md) |
 | Carol | CS / Suporte | 5521976351409 | | perfil restrito igual ao da Grazi (Keila, 23/11) |
