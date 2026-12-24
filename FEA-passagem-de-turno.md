@@ -25,3 +25,8 @@
 - Regras novas: diagnóstico com critério de empresa premiada; grupo Elite Mentoring só observar (trava bloqueia); link quebrado só com teste meu; dado pessoal só em pasta conferida; thumb não espera link prometido. Erros 81, 82 e 83 em FEA-erros.md
 - Second brain da mentoria com 14 fichas (merge 3db79fb): só sob demanda
 - A sessão reiniciou 2 vezes em 23/12 (crons apagados); o plano B e o SessionStart recriam
+
+## 24/12 (sessão session_0117TgWUDBspccSqKCcc6eGn)
+
+- Keila 17h54: "Tudo dia 26". Lembretes à Vivi (2355a, ManyChat), ao André (2328 VTurb, 2329 design systems), demanda do PLX (2353) e pergunta à Jaqueline (link de 28/12) saem só em 26/12, pelo lembrete único trig_01QhJs3Lkx1eEd56cyfEVy65 (9h13 BRT). Em 25/12 não enviar nada ao time.
+- Erro 84 (número inventado no mencionar): a trava agora barra número que não está em FEA-pessoas-e-numeros.md.
