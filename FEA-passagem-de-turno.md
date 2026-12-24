@@ -1,23 +1,27 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
-- **Data:** 23/12/2026 (troca de turno 6h50 BRT)
-- **Sessão que sai:** session_0117TgWTyGiAR9V4SivDdDXp
-- **Última vigia (UTC):** 2026-12-23T02:10:33Z (vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
-- **Sessão de plantão (assumiu 23/12 6h53):** session_0117TgWWEbWvmdZDSA1obaHd
-- **Triggers ligados à sessão de plantão (TURNO PASSADO 23/12):** plano B trig_018XJMTPzbjSWJDprRpZD6R8 · ronda de retornos trig_0173MGyJHyqNSDG6ZdDYgEhk · troca de turno trig_01ECQvWFuMrcEDgCeoZBE3o2 · checklists de captação trig_01ARNi42oPRxhirJQXkpeRQ1 · low ticket ao Luca trig_01VvxWpJWLdsmLfYjfYRowmu · vendas ao Dr. João trig_01Hh35ER2gtEu5YH2h2NNYND · aprendizado diário trig_01Ti2CAoqFSB6rRgsiyezryN · ronda do André trig_01E3JLEzNNK3NEaH83NbiXE6 (PAUSADA até 27/12 pela Keila; reativação agendada trig_01GhVSe1SBBgkeajkBbxqrYa) · ronda semanal de páginas trig_01DWPRmBVt1woB7ED9TuP2uy · aprendizado com a Copy trig_01TSsAz3e5PtaGv7pV8XkUdH · Hotwebinar semanal trig_01VTzUTXCv8oHK2FtP6KGShZ
+- **Data:** 24/12/2026 (troca de turno 6h50 BRT)
+- **Sessão que sai:** session_0117TgWWEbWvmdZDSA1obaHd
+- **Última vigia (UTC):** 2026-12-24T02:51:24Z (vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
+- **Triggers ligados à sessão de plantão (ligados à sessão que sai, session_0117TgWWEbWvmdZDSA1obaHd):** plano B trig_018XJMTPzbjSWJDprRpZD6R8 · ronda de retornos trig_0173MGyJHyqNSDG6ZdDYgEhk · troca de turno trig_01ECQvWFuMrcEDgCeoZBE3o2 · checklists de captação trig_01ARNi42oPRxhirJQXkpeRQ1 · low ticket ao Luca trig_01VvxWpJWLdsmLfYjfYRowmu · vendas ao Dr. João trig_01Hh35ER2gtEu5YH2h2NNYND · aprendizado diário trig_01Ti2CAoqFSB6rRgsiyezryN · ronda do André trig_01E3JLEzNNK3NEaH83NbiXE6 (PAUSADA até 27/12 pela Keila; reativação agendada trig_01GhVSe1SBBgkeajkBbxqrYa) · ronda semanal de páginas trig_01DWPRmBVt1woB7ED9TuP2uy · aprendizado com a Copy trig_01TSsAz3e5PtaGv7pV8XkUdH · Hotwebinar semanal trig_01VTzUTXCv8oHK2FtP6KGShZ
+- **Lembrete agendado (send_later, preso à sessão que sai):** trig_01GhVSe1SBBgkeajkBbxqrYa reativa a ronda do André em 27/12 21h13 BRT; recriar na sessão nova junto com os demais
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
-- **Outros triggers da conta seguem como estão** (ronda do André no Web 9h17 e 18h17, ronda de aprendizado, ronda da Copy, report de vendas ao Dr. João): conferir com list_triggers se algum está preso à sessão que sai.
+- **Recesso:** Elite Mentoring em recesso de 24/12 a 04/01 (aviso da equipe no grupo); o grupo segue só observar
 
 ## Aberto (detalhe em FEA-pendencias-resposta.md)
 
-- GERAL-2321: critérios da análise do suporte (9 critérios, 2026 e últimos 6 meses) aguardando "ok 2321" da Keila. Com o ok, rodar com dados do Digisac.
-- André-RX: Raio-X do Elite Experience no ar, mas webhook null, telão inexistente, QR e testes pendentes. Ofereci montar planilha + Apps Script; aguardando o André.
-- GERAL-2322: Luca pediu à Gabi um second brain da mentoria; a Gabi disse que vai verificar. Só acompanhar.
-- GERAL-2317/2318: sem lastro e vendas de mentoria enviados à Keila; aguardando se era outra mentoria.
-- Aprovações da Gabi: 2290, 2294, 2295, 2310, ELITE-2262.
+- GERAL-2343: extração das conversas da Digisac (23.742 atendimentos, em /home/user/fea-export-digisac, fora do repo, com dados pessoais): aguarda ok da Keila para subir numa subpasta fechada só para ela e a Gabi. A pasta Mapeamento de gestão abre para 33 contas. Atenção: a extração fica só no servidor da sessão que sai; se a sessão nova não tiver a pasta, refazer a extração depois do ok (scripts no scratchpad da sessão antiga não ficam)
+- GERAL-2340: diagnóstico do grupo Elite Mentoring entregue (5,4/10, item 1 corrigido: link certo é club/elite-mentoringfea). Faltam os 4 materiais omitidos e a conversa de 02/11 a 09/12
+- GERAL-2341: análise Hotmart da mentoria entregue (4,1/10); resgate dos 13 que nunca entraram depende da gestão; formulários dos mentorados: pedir acesso
+- GERAL-2339: quem faz o teste do ManyChat (comentar EU); depois conferir UTMs e avisar a Automação
+- GERAL-2333 e 2332: Raio-X, Apps Script ou Automação; o André espera
+- GERAL-2328 e 2329: rascunhos de lembrete ao André (VTurb e design systems) aguardando ok
+- ELITE-2262, 2290, 2294, 2295, 2310 (aprovações da Gabi), 2306, 2277, 2317, 2318, caso R$ 23 mil, 2322
+- Ronda do André PAUSADA até 27/12 (Keila); volta 28/12 9h17
+- Thumbs do YouTube de 28 e 30/12 já entregues à Jaqueline
 
-## Lembretes do dia anterior (22/12)
+## Lembretes de 23/12
 
-- Decisões novas da gestão estão em FEA-memoria (14 contradições decididas, emoji 🏽, bom dia ao Luca pausado, saio sozinha dos grupos de disparo, demanda da Grazi no Coordenação passando pela gestão).
-- Erro de 22/12: descrição de grupo respondida sem buscar no Drive. Docs "Descrição do grupo I [produto]".
-- A sessão reiniciou 3 vezes na noite de 22/12 (vigia parada até 1h); o plano B recria.
+- Regras novas: diagnóstico com critério de empresa premiada; grupo Elite Mentoring só observar (trava bloqueia); link quebrado só com teste meu; dado pessoal só em pasta conferida; thumb não espera link prometido. Erros 81, 82 e 83 em FEA-erros.md
+- Second brain da mentoria com 14 fichas (merge 3db79fb): só sob demanda
+- A sessão reiniciou 2 vezes em 23/12 (crons apagados); o plano B e o SessionStart recriam
