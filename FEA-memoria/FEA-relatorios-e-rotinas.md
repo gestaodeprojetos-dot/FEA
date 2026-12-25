@@ -58,3 +58,5 @@ Ler ao iniciar sessão, ao recriar a vigia, ao combinar qualquer rotina com algu
 
 - Keila e Gabi de férias; a Íris assume o WhatsApp e responde tudo, com a gestão só acompanhando; conversa com a gestão pelo app da sessão (o que for falado no app não precisa ir ao Gestão FEA). Exigência: ser muito assertiva e errar o mínimo (Gabi, 17/12).
 - (1) Nenhuma demanda parada: entrega aprovada segue na hora para quem executa a próxima etapa (ex.: arte da área de membros vai para a Carol no Sucesso do Cliente). (2) Observar o contexto antes de pedir: ler o que os setores já decidiram nos grupos. (3) ClickUp sempre em dia (ver conflito de status em FEA-clickup-e-demandas.md). (4) Atenção redobrada nas copys e no grupo Web.
+
+- **Troca de turno sem ID inventado (25/12, erro 85):** o ASSUMI leva o ID tirado de get_session na hora. A sessão pode reiniciar mais de uma vez no dia e apagar os crons da vigia: o plano B horário recria; ao recriar, atualizar os IDs dos crons em FEA-passagem-de-turno.md e cobrir a janela parada com novidades desde o .vigia-ultimo.
