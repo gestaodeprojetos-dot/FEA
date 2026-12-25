@@ -1,7 +1,7 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
 - **Data:** 25/12/2026 (troca de turno 6h50 BRT)
-- **Sessão que sai:** session_0117TgWUDBspccSqKCcc6eGn · **Sessão que assumiu:** (preencher no ASSUMI)
+- **Sessão que sai:** session_0117TgWUDBspccSqKCcc6eGn · **Sessão que assumiu:** session_0117TgWSwcEHUfzaVejmoU87 (ASSUMI 25/12 6h55 BRT; crons 74378b11, eb87e5a3, 1300059d)
 - **Última vigia (UTC):** 2026-12-25T02:50:10Z (vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
 - **Triggers ligados à sessão de plantão (session_0117TgWUDBspccSqKCcc6eGn, desde 24/12 6h53):** plano B trig_012nosrtwubuVyMj9V8hrSn2 · ronda de retornos trig_01Dh2T3WVrCYTWw2nndSvNyp · troca de turno trig_01PBwoewt8du93oHZHXiXpt6 · checklists de captação trig_01EBxbgeP4y1urtbyr6nJC26 · low ticket ao Luca trig_01PFA6Jm4MtiT9Cv4eRz6MdZ · vendas ao Dr. João trig_01RhAdUjMvRZvoUWETjU3tkT · aprendizado diário trig_01AgJL6utTAeYRPU1jVjYYsR · ronda semanal de páginas trig_01S3XsthUPnKvdpQRQwQecRo · aprendizado com a Copy trig_016gkynhKwxMTamrDV2biVaU · Hotwebinar semanal trig_01JUShWsPLjBBSveucfQhWuk · ronda do André trig_01E3JLEzNNK3NEaH83NbiXE6 (PAUSADA até 27/12 pela Keila, desligada e ainda presa à sessão antiga session_0117TgWWEbWvmdZDSA1obaHd)
 - **Lembrete agendado (único, ligado a esta sessão):** trig_01NqXPmSwQTc6p9oQ5TkSPdL em 27/12 21h13 BRT recria a ronda do André nesta sessão (volta 28/12 9h17) e apaga a original
