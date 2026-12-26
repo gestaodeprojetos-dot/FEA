@@ -39,3 +39,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | Ronda 26/12 8h53 (GERAL-2366) | Ronda de retornos: nenhum retorno novo do time desde 25/12 17h53. Pendências do feriado saem às 9h13 (trig_01WX8yDGpmmmzcwNVRHdGyPY). Dependem da gestão: 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343 | Keila ou Gabi | 26/12 8h55 |
 
 | GERAL-2367 | Relato das pendências do feriado enviado ao Gestão FEA 26/12 9h15 (Vivi, André 2328 e 2329; Jaqueline sem envio) | Íris (acompanhar respostas) | 26/12 9h15 || GERAL-2372 | Keila (13h28) perguntou o investimento de dezembro em cada ebook; recebido 13h31; levantando no dash do tráfego | Íris | 26/12 13h31 |
+| Ronda 26/12 17h53 (GERAL-2373) | Ronda de retornos: time sem pendência comigo. Com a gestão: CPX-2369 (VTurb), PLX-2368, 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343 | Keila ou Gabi | 26/12 17h54 |
