@@ -38,4 +38,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | Ronda 25/12 17h53 | Ronda de retornos no feriado: nenhum retorno do time desde as 8h53 (só mensagens de Natal). No dia, o Luca perguntou a ascensão low ticket para o CPX (GERAL-2360), respondido às 16h44. Pendências seguem para 26/12 9h13 (trig_01LQfhVhNt8iuKPfZ3FMt3Uk). Sem mensagem no Gestão FEA | Íris (26/12) | 25/12 17h54 |
 | Ronda 26/12 8h53 (GERAL-2366) | Ronda de retornos: nenhum retorno novo do time desde 25/12 17h53. Pendências do feriado saem às 9h13 (trig_01WX8yDGpmmmzcwNVRHdGyPY). Dependem da gestão: 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343 | Keila ou Gabi | 26/12 8h55 |
 
-| GERAL-2367 | Relato das pendências do feriado enviado ao Gestão FEA 26/12 9h15 (Vivi, André 2328 e 2329; Jaqueline sem envio) | Íris (acompanhar respostas) | 26/12 9h15 |
+| GERAL-2367 | Relato das pendências do feriado enviado ao Gestão FEA 26/12 9h15 (Vivi, André 2328 e 2329; Jaqueline sem envio) | Íris (acompanhar respostas) | 26/12 9h15 || GERAL-2372 | Keila (13h28) perguntou o investimento de dezembro em cada ebook; recebido 13h31; levantando no dash do tráfego | Íris | 26/12 13h31 |

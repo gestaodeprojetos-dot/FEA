@@ -944,3 +944,4 @@
 | Thumbs YouTube 28 e 30/12 | Entregues pelo Leo 21h05 e enviadas à Jaqueline 21h06 | 23/12 |
 
 - 26/12 11h11 · GERAL-2354 e 2355 resolvidos: Júlio passou as palavras-chave do ManyChat (10h48, Automações); repassadas à Isabela e ao Dr. João (Web).
+- 26/12 · GERAL-2372 respondido à Keila: investimento dez Ebook Olheiras BR R$ 17.305,61 (ROAS ~1,39); demais ebooks sem dado no dash; card Investimento Meta R$ 19.555,34 diverge.
