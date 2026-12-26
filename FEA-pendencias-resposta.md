@@ -17,7 +17,7 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2333 | Raio-X: André (Web 9h34) acha que Apps Script não é a melhor opção; decidir Apps Script (briefing do Luca) ou Automação. 2332 segurada | Keila ou Gabi | 23/12 9h35 |
 | GERAL-2332 | Raio-X: implantar o Apps Script (conta gestaodeprojetos) e mandar a URL /exec; depois testo e passo ao André com o ajuste text/plain | Keila ou Gabi | 23/12 9h33 |
 | GERAL-2328 / CPX-2369 | VTurb da VSL do CPX Brasil: lembrete enviado 26/12 9h14; André respondeu 9h21 que não é ele quem sobe vídeos e não tem acesso. Perguntado à Keila (CPX-2369) quem sobe e libera; André avisado que retorno | Keila | 23/12 8h55 |
-| GERAL-2329 | Lembrete ao André (design systems no Claude Design) ENVIADO no privado 26/12 9h14; aguardando resposta do André | André | 23/12 8h55 |
+| GERAL-2329 | Design systems: André respondeu 26/12 9h22 que todos os já criados estão acessíveis na conta. Conferido nos artefatos tipo Design System: aparecem só "Design System" (vazio) e "Full Face · IFF5". Conferir no Claude Design na próxima página e avisar o André se faltar algum | Íris | 23/12 8h55 |
 | GERAL-2290 | CPX Latam: banner de checkout e pop-up do Leo (tarefa 17th71zdb33). Aprovado, vai ao Luca no privado para aplicar na Hotmart. Banner com "A.R.T.I:" sem o ponto final | Gabi aprovar | 22/12 11h15 |
 | GERAL-2294 | CPX Brasil: criativos de vendas 001 a 012 e remarketing 013 a 020 (17th71zdbhh, 17th71zdbhj). Pontos: foto do 001 pode não ser o Dr. João; "Oferta por tempo limitado" num perpétuo. Depois: planilha Criativos para Tráfego e Saar | Gabi aprovar | 22/12 11h25 |
 | GERAL-2295 | CPX Latam: criativos de vendas 001 a 010 e remarketing 011 a 016 | Gabi aprovar | 22/12 11h28 |
