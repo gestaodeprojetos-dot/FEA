@@ -44,3 +44,7 @@
 - Vigia até 23h50 BRT sem nada que peça ação: só mensagens de Natal (Franciele no comercial, Letícia no GERAL), não respondidas (feriado e depois das 22h).
 - Ronda de aprendizado com a Copy de 24/12: nenhuma copy minha no dia.
 - 25/12: feriado, nada ao time. 26/12 9h13: lembrete trig_01QhJs3Lkx1eEd56cyfEVy65 solta as pendências.
+
+## TURNO PASSADO (26/12 6h56)
+
+Triggers agora ligados a session_0117TgWVfceFKeCwEhZtmsXk (conferido em list_triggers): plano B trig_01UBjd6qTtrdGaLq66zdvY6w · ronda de retornos trig_01DPd1ZxqgtJFgkZj3mLdxcx · troca de turno trig_01Ptm5xXoThm185aLvfXLSaZ · checklists trig_01EkgVxuct6ympktBtLSD2ym · ronda semanal de páginas trig_01Nhde6ZGzpemHMEYmJhJ3Gk · aprendizado com a Copy trig_01VER5mVMXaAua3Jd3JK6mwd · Hotwebinar trig_01JSfaGJb1UGo5yLEorgEXeg · aprendizado diário trig_01Y4ZWHaWG5WCVsxDxa2mw3W · vendas ao Dr. João trig_012iugaAUMMNmMU9Wrfyb6Y4 · low ticket ao Luca trig_016CoksaeoQfFzzj7EueR1bV · pendências de 26/12 (9h13) trig_01WX8yDGpmmmzcwNVRHdGyPY · recriar ronda do André (27/12 21h13) trig_01HxHZr2pPgKYKgpC5nCFNXg. Crons de vigia desta sessão: 2374eda8, ccd2061d, 0f496084.
