@@ -9,6 +9,7 @@ Ler antes de falar com a Automação (Vivi, Dani, Equipe IAutomate) e antes de a
 - Vivi e Dani não têm usuário próprio no ClickUp: responsável "Equipe IAutomate".
 - A Automação registra links e entregas no ClickUp e na planilha, não no grupo; não pedir que enviem link no WhatsApp (Keila, 19/11).
 - **Palavras-chave do ManyChat (24/12):** a Íris não tem acesso ao ManyChat e não há lista das palavras ativas no repositório nem no Drive. Quem configura é a Automação (Vivi, IAutomate): quando o Dr. João ou o time pedirem as palavras, pedir à Vivi no grupo Automações e, quando ela mandar, registrar a lista nos Links úteis | Perpétuo para não depender dela da próxima vez.
+- **Palavras-chave ativas do ManyChat (Júlio Couto, Automações, 26/12 10h48):** livros e ebooks: LIVRO (Intercorrências), EBOOK (Olheiras). Cursos: CTX, CPX, PLX, FEP (Preenchimento), FEB (Botox), FEF (Fios), FEPX (FEP Experience), COMBO (FEB + FEBio), EU (Elite Mentoring). Fora de uso até o texto ser atualizado: BIO, LABIAL, PROTOCOLO, WORKSHOP. Quem respondeu foi o Júlio, não a Vivi: pedido de palavra-chave pode ir à Automação marcando os dois. Pendente: registrar a lista nos Links úteis | Perpétuo.
 
 ## 2. Mensagem à Automação
 

@@ -159,3 +159,4 @@ Outros pontos de aprovação:
 - **Validação geral:** a versão de 23/11 em FEA-regras-em-vigor.md ("toda resposta a qualquer pessoa do time, inclusive Grazi, vem antes ao Gestão FEA; única exceção o Matheus") foi substituída pelo agente condutor (27/11); está em FEA-historico-regras.md.
 
 - **Horário citado vem do registro (25/12, erro 86):** todo horário escrito em mensagem ("respondido às...", "pedido às...") sai da data do envio ou da mensagem (UTC menos 3 h para BRT), nunca de cabeça.
+- **Horário: ler antes, escrever depois (26/12, erros 87 e 88):** antes de escrever a confirmação com horário, rodar ler_mensagens no destino, pegar a data do envio e converter (UTC menos 3 h). A confirmação só é escrita depois dessa leitura, nunca no mesmo bloco do envio.
