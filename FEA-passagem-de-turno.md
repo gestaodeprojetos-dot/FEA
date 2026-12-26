@@ -1,12 +1,20 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
-- **Data:** 25/12/2026 (troca de turno 6h50 BRT)
-- **Sessão que sai:** session_0117TgWUDBspccSqKCcc6eGn · **Sessão que assumiu:** session_0117TgWSwcEHUfzaVejmoU87 (ASSUMI 25/12 6h55 BRT; crons 74378b11, eb87e5a3, 1300059d)
-- **Última vigia (UTC):** 2026-12-25T02:50:10Z (vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
-- **Triggers ligados à sessão de plantão (session_0117TgWUDBspccSqKCcc6eGn, desde 24/12 6h53):** plano B trig_012nosrtwubuVyMj9V8hrSn2 · ronda de retornos trig_01Dh2T3WVrCYTWw2nndSvNyp · troca de turno trig_01PBwoewt8du93oHZHXiXpt6 · checklists de captação trig_01EBxbgeP4y1urtbyr6nJC26 · low ticket ao Luca trig_01PFA6Jm4MtiT9Cv4eRz6MdZ · vendas ao Dr. João trig_01RhAdUjMvRZvoUWETjU3tkT · aprendizado diário trig_01AgJL6utTAeYRPU1jVjYYsR · ronda semanal de páginas trig_01S3XsthUPnKvdpQRQwQecRo · aprendizado com a Copy trig_016gkynhKwxMTamrDV2biVaU · Hotwebinar semanal trig_01JUShWsPLjBBSveucfQhWuk · ronda do André trig_01E3JLEzNNK3NEaH83NbiXE6 (PAUSADA até 27/12 pela Keila, desligada e ainda presa à sessão antiga session_0117TgWWEbWvmdZDSA1obaHd)
-- **Lembrete agendado (único, ligado a esta sessão):** trig_01NqXPmSwQTc6p9oQ5TkSPdL em 27/12 21h13 BRT recria a ronda do André nesta sessão (volta 28/12 9h17) e apaga a original
+- **Data:** 26/12/2026 (troca de turno 6h50 BRT)
+- **Sessão que sai:** session_0117TgWSwcEHUfzaVejmoU87 · **Sessão que assumiu:** (preencher no ASSUMI)
+- **Última vigia (UTC):** 2026-12-26T02:50:20Z (vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
+- **Triggers ligados à sessão que sai (session_0117TgWSwcEHUfzaVejmoU87):** plano B trig_01KWXMhH3jft3nSJVRtZfHQj · ronda de retornos trig_01LAFszLcEvYoePW1WsgX8w8 · troca de turno trig_01McBaaUPuraAn3sTTwz7Y93 · checklists trig_01MHFXkC8cwbLtNYA6fuWdZ4 · ronda semanal de páginas trig_01LRvYCE3wRB2NH56v4NW3AR · aprendizado com a Copy trig_01Jo3C73MDokGHKbUXmatkHn · Hotwebinar trig_01Bzsn9qDagnm97r4wDdAZGq · aprendizado diário trig_01GqCmRPWJ1hS3YW6TzoLyU6 · vendas ao Dr. João trig_01W6GKPn8V9R1QJEo73aG1wj · low ticket ao Luca trig_0197hgAesdoZZTgsMT6FxhBQ · pendências de 26/12 (único, HOJE 9h13) trig_01LQfhVhNt8iuKPfZ3FMt3Uk · recriar ronda do André (único, 27/12 21h13) trig_01Nufpbw42qZ85kK2pcEh8jG. Ronda do André original trig_01E3JLEzNNK3NEaH83NbiXE6 segue desligada
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
-- **Recesso:** Elite Mentoring em recesso de 24/12 a 04/01 (aviso da equipe no grupo); o grupo segue só observar
+- **Recesso:** Elite Mentoring em recesso de 24/12 a 04/01; o grupo segue só observar
+- **26/12 (sábado):** às 9h13 o trigger único solta as pendências seguradas do feriado (Vivi ManyChat 2355a, André 2328 e 2329, PLX 2353, Jaqueline link de 28/12). Feriado acabou: time volta a receber mensagens em horário comercial
+
+## 25/12 (feriado) · resumo
+
+- Reports das 8h saíram normalmente: vendas ao Dr. João (GERAL-2357) e low ticket ao Luca (GERAL-2359, 30 min atrasado). A Keila não respondeu à pergunta de segurar os reports no feriado.
+- Luca perguntou três coisas no privado, todas respondidas e registradas: ascensão low ticket para o CPX (GERAL-2360), CPA e ROAS desde o upsell de 17/12 (GERAL-2362; ROAS defensável 1,84, geral 4,25 inflado por produtos sem custo no dash) e vendas do Natal (GERAL-2363; 43% abaixo de 24/12 no mesmo horário).
+- A transcrição automática de áudio do uazapi estourou o limite diário (25/12 19h19); transcrevi com faster-whisper local (pip install faster-whisper; converter com ffmpeg para PCM 16 kHz antes, o av da instalação não abre mp3).
+- A sessão reiniciou 4 vezes (crons sumiram); o plano B recriou e eu cobri as janelas paradas, sem mensagem perdida.
+- Aprendizados (GERAL-2361): erros 85 (ID de sessão de memória) e 86 (horário de cabeça); CPX Latam = produto 6702892.
 
 ## Aberto (detalhe em FEA-pendencias-resposta.md)
 
@@ -36,7 +44,3 @@
 - Vigia até 23h50 BRT sem nada que peça ação: só mensagens de Natal (Franciele no comercial, Letícia no GERAL), não respondidas (feriado e depois das 22h).
 - Ronda de aprendizado com a Copy de 24/12: nenhuma copy minha no dia.
 - 25/12: feriado, nada ao time. 26/12 9h13: lembrete trig_01QhJs3Lkx1eEd56cyfEVy65 solta as pendências.
-
-## 25/12 · triggers recriados nesta sessão (session_0117TgWSwcEHUfzaVejmoU87), conferidos em list_triggers
-
-plano B trig_01KWXMhH3jft3nSJVRtZfHQj · ronda de retornos trig_01LAFszLcEvYoePW1WsgX8w8 · troca de turno trig_01McBaaUPuraAn3sTTwz7Y93 · checklists trig_01MHFXkC8cwbLtNYA6fuWdZ4 · ronda semanal de páginas trig_01LRvYCE3wRB2NH56v4NW3AR · aprendizado com a Copy trig_01Jo3C73MDokGHKbUXmatkHn · Hotwebinar trig_01Bzsn9qDagnm97r4wDdAZGq · aprendizado diário trig_01GqCmRPWJ1hS3YW6TzoLyU6 · vendas ao Dr. João trig_01W6GKPn8V9R1QJEo73aG1wj · low ticket ao Luca trig_0197hgAesdoZZTgsMT6FxhBQ · pendências de 26/12 (único, 26/12 9h13) trig_01LQfhVhNt8iuKPfZ3FMt3Uk · recriar ronda do André (único, 27/12 21h13) trig_01Nufpbw42qZ85kK2pcEh8jG. Os IDs antigos acima deste bloco já não existem. Ronda do André original trig_01E3JLEzNNK3NEaH83NbiXE6 segue desligada. Crons de vigia desta sessão: 6ed72587, 08513017, 10e68057 (recriados pelo plano B às 22h12; a sessão reiniciou quatro vezes em 25/12).
