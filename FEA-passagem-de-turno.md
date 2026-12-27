@@ -25,3 +25,7 @@
 - Pendente meu: registrar a lista do ManyChat nos Links úteis | Perpétuo.
 - Ronda do André volta 28/12 9h17 (trig_01HxHZr2pPgKYKgpC5nCFNXg recria em 27/12 21h13).
 - Hoje é domingo: sem report de checklists; reports de vendas (7h52) e low ticket (8h23) seguem.
+
+## TURNO PASSADO (27/12 6h55)
+
+Triggers ligados a session_0117TgWSs4P4JP4LYHZvCp6E (conferido em list_triggers): plano B trig_01Q1p3KJ2nSeLtRhzwEEH7Pn · ronda de retornos trig_01B4aYwuu7R9tCkJALysjm3t · troca de turno trig_01CSRPoyf43pHZmJveW3C2vc · checklists trig_0186skbCkvbbfeKGDek4n2HT · páginas semanal trig_01HDoZaJJTiU4z3yR2GhErLu · aprendizado Copy trig_01NsoSdzQkz6Jxo1JLYuzdMm · Hotwebinar trig_01Q1dLR9j4wi42L9vBT3znJY · aprendizado diário trig_01CKzUDgoEvX8xLDZEkPTySN · vendas Dr. João trig_01PFueamEkRCztE8pmqKspHF · low ticket Luca trig_01Qx1mLgWf1ecGz2bLg4BtdM · recriar ronda do André trig_019LrZPvNj5HWaG1czN1G2Sy. Os 11 antigos foram apagados.
