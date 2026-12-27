@@ -52,3 +52,8 @@ Grazi (Graziele, head de CS) e Carol (CS/Suporte) estão liberadas no privado co
 - **Zoom só a pedido da Keila ou da Gabi (Keila, 22/12):** link de Zoom para aula de mentoria, aula do CS e demandas de CS e Suporte é do próprio time deles; eu só crio sala quando a Keila ou a Gabi pedirem.
 - **Regras da sala do Zoom (Gabi, 07/12, com as regras da Grazi):** tópico = nome oficial do evento; data e hora do briefing, fuso de São Paulo; não recorrente; ID gerado automaticamente (nunca o pessoal); sem modelo; senha de acesso desmarcada (link sem ?pwd=); sala de espera marcada (seguir portal web); sem exigir autenticação; Zoom AI e resumo automático desmarcados; vídeo do anfitrião e participantes desligado; áudio telefone e computador; chat antes e depois marcado; ingressar a qualquer momento marcado; mudo na entrada marcado; gravação automática na nuvem; impedir captura de tela marcado. Salvar, conferir "Informações da Reunião", link no formato https://us06web.zoom.us/j/<ID> sem senha, anotar ID e link. Skill: criar-link-zoom-evento.
 - **Em dia de evento,** pedido ao CS que não é do evento fica para o próximo dia útil (Keila, 04/12).
+
+## Materiais do Elite Mentoring que a Sabrina pede (Sabrina, Claude comercial, 27/12: "já deixa salvo para quando lhe solicitar")
+
+- Copys de confirmação (mensagens 1 a 1 da sessão estratégica, da Adri): https://docs.google.com/document/d/1m86bLGFBquvmJrfIKuE1b8K3ZdDXpe4X7SnRRH794Wo/edit
+- Apresentação da call (escopo da mentoria, ajustada pelo Leo, aprovada por ela em 30/11; PPTX e PDF, 23 slides): https://drive.google.com/drive/folders/1LvXyi8JMvahrAd_o0xJkbDLV-G1ECXyF
