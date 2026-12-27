@@ -42,3 +42,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | Ronda 26/12 17h53 (GERAL-2373) | Ronda de retornos: time sem pendência comigo. Com a gestão: CPX-2369 (VTurb), PLX-2368, 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343 | Keila ou Gabi | 26/12 17h54 |
 | GERAL-2375 | Report de vendas de 26/12 enviado ao Dr. João 7h53 (70 vendas, R$ 9.410,23 + US$ 271,83; acumulado = enviado até 25/12 + 26/12, sem recalcular o mês) | Íris (só registro) | 27/12 7h54 |
 | GERAL-2376 | Report low ticket de 26/12 enviado ao Luca 8h32 (48 vendas, R$ 4.001,56, ROAS 1,74; Olheiras BR ROAS 0,93) | Íris (só registro) | 27/12 8h33 |
+| COMERCIAL-2377/2378 | Sabrina pediu copys de confirmação (Adri, doc 1m86bLGF...) e apresentação da call do Elite Mentoring (pasta 1LvXyi8J...); enviados 19h04 depois do aviso da Keila. Se o doc não abrir, liberar acesso | Íris (acompanhar) | 27/12 19h04 |
