@@ -1,7 +1,7 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
 - **Data:** 27/12/2026 (troca de turno 6h50 BRT, domingo)
-- **Sessão que sai:** session_0117TgWVfceFKeCwEhZtmsXk · **Sessão que assumiu:** (preencher no ASSUMI)
+- **Sessão que sai:** session_0117TgWVfceFKeCwEhZtmsXk · **Sessão que assumiu:** session_0117TgWSs4P4JP4LYHZvCp6E (ASSUMI 6h54 BRT; crons da vigia 82784dba, 10a6d891, a16e2014)
 - **Última vigia (UTC):** 2026-12-27T02:45:55Z (23h45 BRT de 26/12; vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
 - **Triggers ligados à sessão que sai (session_0117TgWVfceFKeCwEhZtmsXk):** plano B trig_01UBjd6qTtrdGaLq66zdvY6w · ronda de retornos trig_01DPd1ZxqgtJFgkZj3mLdxcx · troca de turno trig_01Ptm5xXoThm185aLvfXLSaZ · checklists trig_01EkgVxuct6ympktBtLSD2ym · ronda semanal de páginas trig_01Nhde6ZGzpemHMEYmJhJ3Gk · aprendizado com a Copy trig_01VER5mVMXaAua3Jd3JK6mwd · Hotwebinar trig_01JSfaGJb1UGo5yLEorgEXeg · aprendizado diário trig_01Y4ZWHaWG5WCVsxDxa2mw3W · vendas ao Dr. João trig_012iugaAUMMNmMU9Wrfyb6Y4 · low ticket ao Luca trig_016CoksaeoQfFzzj7EueR1bV · recriar ronda do André (único, 27/12 21h13 BRT) trig_01HxHZr2pPgKYKgpC5nCFNXg
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
