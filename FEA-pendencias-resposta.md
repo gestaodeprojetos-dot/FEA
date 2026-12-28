@@ -53,3 +53,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2386 | Hotwebinar MTB - LATAM $197 reagendado para 29/12 21h05 a 22h35 (estava 22/12); Adri avisada no Gestão Keila 10h50 (regra nova da Gabi: sempre) | Íris (só registro) | 28/12 10h45 |
 | Ronda 28/12 17h53 (GERAL-2387) | Ronda de retornos: time sem pendência comigo (Adri confirmou Hotwebinar 12h57). Com a gestão, sem resposta no dia: CPX-2369, PLX-2368, COMERCIAL-2379, 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343, 2374 | Keila ou Gabi | 28/12 17h54 |
 | GERAL-2388 | Ronda do André 28/12 18h18 no Web: sem publicação nova desde a manhã; Desafio vendas 04/01 sem copy e checkout; VTurb com a gestão (CPX-2369) | Íris (acompanhar) | 28/12 18h18 |
+| GERAL-2389 | Aprendizados de 28/12 enviados ao Gestão FEA 18h44 (Hotwebinar avisa Adri; @ pelo telefone; inventário com o repositório; vigia parada às 7h07) | Íris (só registro) | 28/12 18h44 |
