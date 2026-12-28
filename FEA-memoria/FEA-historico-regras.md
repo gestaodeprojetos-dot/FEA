@@ -252,3 +252,4 @@ Substituições citadas no CLAUDE.md cujo texto anterior não estava mais no arq
 12. Privado: só lista fechada (revoga "qualquer pessoa do time", 23/11).
 13. Banner de checkout: Gabi aprova, depois Luca (substitui "Grazi aprova", 25/11).
 14. Grupos de disparo: eu saio sozinha, avisando o Matheus antes.
+- 28/12: Hotwebinar, linha da rotina: antes confirmava só no Gestão FEA marcando a Gabi; agora também avisa a Adri no Gestão Keila, sempre (Gabi, 28/12).

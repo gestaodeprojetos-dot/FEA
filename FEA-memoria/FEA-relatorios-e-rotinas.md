@@ -14,7 +14,7 @@ Ler ao iniciar sessão, ao recriar a vigia, ao combinar qualquer rotina com algu
 | Troca de turno da Íris | 6h50 BRT, todos os dias | trig_01NjuXQJKgWGZcWmYkt7YAPa (muda de ID a cada troca, ver FEA-passagem-de-turno.md) | sessão nova do dia lendo o núcleo do zero; passo a passo em FEA-troca-de-turno.md (Keila, app 22/12) |
 | Ronda da esteira do André no grupo Web | seg a sex 9h17 e 18h17 | trig_01SdJD9bDqhJWXn5prGeC32y | grupo Web |
 | Ronda diária de aprendizado (André, Luca e o dia todo) | seg a sáb 18h43 | trig_01D77TN6GAscKbug1kU75f6r | Gestão FEA, só se houver aprendizado |
-| Hotwebinar "MTB - LATAM $197" | toda segunda 10h43 | trig_01UBvnqveJn9NDzaMt7xwiDB | reagendar para terça 21h05 a 22h35, conferindo antes se a Adri já fez; confirmar no Gestão FEA marcando a Gabi |
+| Hotwebinar "MTB - LATAM $197" | toda segunda 10h43 | trig_01PQjdv7TZHy2MKWfKRaFgPX (desde 28/12) | reagendar para terça 21h05 a 22h35, conferindo antes se a Adri já fez; confirmar no Gestão FEA marcando a Gabi e SEMPRE avisar a Adri no grupo Gestão Keila (120363311670705900@g.us) com data, horário e link do painel (Gabi, 28/12) |
 | Plano B horário da vigia | :10 de cada hora | trig_012tHRnpRofTB1HMYXPStUoR | recria a vigia de sessão |
 | Vigia durável (5 agendamentos, 8h a 23h) | :07, :17, :27, :47, :57 | trig_017UDU4vUo9nJqspmrkrK7Pk, trig_01Mopha2om9idkkgWd2azGQS, trig_01FKyqxs59a8oH2NQwnUWu3e, trig_01QMzMLWg5G5RUp6qV4MhV5i, trig_016pf2YdvvC2T5dSJRA1GCGt | leitura de 10 em 10 minutos com o Plano B (:37 na versão de 28/11) |
 
