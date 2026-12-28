@@ -107,6 +107,7 @@ Outros pontos de aprovação:
 - **REGRA MÁXIMA · toda mensagem a alguém sai com o @ (Gabi, 19/12):** em qualquer grupo, inclusive um simples "obrigada", sai com `mencionar` e o @número no início; sem marcação a mensagem não chega a ninguém. Antes de enviar: tem destinatário? Está no `mencionar`? Sem número confirmado, descobrir com info_grupo + detalhes_contato.
 - **Um @ só, sem repetir o nome (Keila, 02/12):** marcada uma vez, com o @ no início; o nome não se repete na mensagem (nada de "@André, oi, André!" nem @ no início e no fim). Quando marco o @, não escrevo o nome junto (Keila, 23/11).
 - **Marcação no lugar do nome (Keila, 21/11 e 30/11):** escrever o @número (ou o @LID que o grupo mostra) no ponto do nome, uma vez só, e conferir que o número também está em `mencionar`. "@Carol" escrito com nome não marca: o conector acrescenta o @número no fim e a mensagem fica com dois @.
+- **@ da Keila no Gestão FEA (28/12):** o texto usa o LID dela (@7262840049830); no `mencionar` vai o mesmo LID ("7262840049830"), nunca o telefone. Com o telefone no `mencionar`, o conector acrescenta outro @ no fim (aconteceu em GERAL-2380 e 2381, editadas).
 - **Editar mensagem não cria marcação:** se esquecer, reenviar marcando e apagar a mensagem sem marcação (Keila, 19/11).
 - **Número só confirmado:** nunca escrever número não confirmado; mensagem com número errado: apagar e reenviar.
 - **Grupo Copy:** marcar sempre Matheus van der Ham e Adri juntos. **Saar:** chamado de "Saar" e sempre marcado (Keila, 18/11). **GERAL | FEA:** mencionar_todos.
