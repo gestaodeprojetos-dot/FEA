@@ -45,3 +45,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | COMERCIAL-2377/2378 | Sabrina pediu copys de confirmação (Adri, doc 1m86bLGF...) e apresentação da call do Elite Mentoring (pasta 1LvXyi8J...); enviados 19h04 depois do aviso da Keila. Se o doc não abrir, liberar acesso | Íris (acompanhar) | 27/12 19h04 |
 | COMERCIAL-2379 | Gabi (Claude comercial 20h25): "ela falou com a Antonella" e "salvou?". Respondido 21h11: links salvos; perguntado o que fazer sobre a Antonella (sem contexto) | Gabi | 27/12 21h11 |
 | GERAL-2380 | Report de vendas de 27/12 enviado ao Dr. João 7h53 (46 vendas, R$ 6.042,77 + US$ 440,18; acumulado = enviado até 26/12 + 27/12: 2.451 vendas, R$ 803.059,51 + US$ 17.772,98) | Íris (só registro) | 28/12 7h54 |
+| GERAL-2381 | Checklist de captação do Desafio Full Face 02/27 enviado 28/12 8h12: 2 de 18, sem mudança; travadas 1, 2 e 4 (Luca, Leo/Adri/Matheus, Gabi) | Íris (só registro) | 28/12 8h12 |
