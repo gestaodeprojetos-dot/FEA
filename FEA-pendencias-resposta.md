@@ -47,3 +47,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2380 | Report de vendas de 27/12 enviado ao Dr. João 7h53 (46 vendas, R$ 6.042,77 + US$ 440,18; acumulado = enviado até 26/12 + 27/12: 2.451 vendas, R$ 803.059,51 + US$ 17.772,98) | Íris (só registro) | 28/12 7h54 |
 | GERAL-2381 | Checklist de captação do Desafio Full Face 02/27 enviado 28/12 8h12: 2 de 18, sem mudança; travadas 1, 2 e 4 (Luca, Leo/Adri/Matheus, Gabi) | Íris (só registro) | 28/12 8h12 |
 | GERAL-2382 | Report low ticket de 27/12 enviado ao Luca 8h35 (38 vendas, R$ 3.611,66, ROAS 1,40; CTX BR ROAS 0,82; 2 upsells CPX) | Íris (só registro) | 28/12 8h36 |
+| Ronda 28/12 8h53 (GERAL-2383) | Ronda de retornos: time sem pendência comigo (thumbs 28 e 30/12 já com a Jaqueline). Com a gestão: CPX-2369, PLX-2368, COMERCIAL-2379 (Antonella confirmou os materiais), 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343, 2374 | Keila ou Gabi | 28/12 8h55 |
