@@ -24,3 +24,7 @@
 - CPX-2369 (VTurb), PLX-2368, GERAL-2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343, 2340, 2341, 2339, 2306, 2277, caso R$ 23 mil, 2317/2318, 2322: seguem com a gestão.
 - Pendente meu: registrar a lista do ManyChat nos Links úteis | Perpétuo.
 - Hoje é segunda: checklists 8h07, ronda de retornos 8h53, ronda semanal de páginas 9h23, ronda do André 9h17, Hotwebinar 10h43.
+
+## Triggers ligados à sessão de 28/12 (session_0117TgWWc6q6JXkYPNCqpvVE), recriados pela sessão que saiu às 6h54
+
+Plano B (:07) trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos (8h53 e 17h53) trig_01GQCHd4fDiQYWQYNspj79i9 · troca de turno (6h50) trig_01VrJBB17gcCSdhTGDimqvVG · checklists (8h07, dias úteis) trig_01LrLnzsZjbKPdJnvAnMbqam · ronda semanal de páginas (seg 9h23) trig_01CS4Vkaxjq4kfzMwHXcKqi9 · aprendizado com a Copy (23h) trig_011Ua3oGJNzESzPupzN192qf · Hotwebinar MTB Latam (seg 10h43) trig_01PQjdv7TZHy2MKWfKRaFgPX · aprendizado diário (18h43) trig_01QVJk3Qg2XjWn1VmfEubaGd · vendas ao Dr. João (7h52) trig_01J2YLGfT1SABP5gmbruTy9h · low ticket ao Luca (8h23) trig_01F5hfSMzAeCrK69LbrsJixw · ronda do André (seg a sex 9h17 e 18h17) trig_01TkYbxyCC5LiSMB2XTbQvQc
