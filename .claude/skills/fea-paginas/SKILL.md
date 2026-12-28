@@ -136,3 +136,6 @@ Antes de afirmar que um link está quebrado ou de sugerir trocar um endereço, a
 
 ## Aprendizado 24/12 · imagens sem cara de IA
 - O Dr. João reprovou as ilustrações genéricas em vetor dos cards de dores da página do PLX ("muito do Claude, sem nexo"). Em página FEA, usar material real do curso (frames das aulas, fotos de anatomia, antes e depois autorizado) ou arte do Leo. Ilustração genérica ou gerada só em rascunho interno.
+
+## Inventário de páginas (28/12)
+Na ronda semanal, o lp.joaopithon.com.br não tem sitemap: conferir os commits da semana no repositório lp-joaopithon e incluir no inventário toda página nova.

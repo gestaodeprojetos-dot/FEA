@@ -65,3 +65,4 @@ Ler antes de criar, alterar, revisar ou publicar página, e antes de falar com o
 - **Publicar página (Keila, app 22/12):** a publicação continua com o André. Eu posso criar, atualizar e ajustar páginas; o André revisa e publica.
 
 - **Páginas do Claude Design vão ao ar pelo André (22/12):** o Raio-X de Marketing do Elite Experience foi publicado por ele a partir do pacote do Claude Design, em /elite-experience/raio-x/, com o atalho /raio-x. O endereço é decidido pelo André, não pelo Luca (André, 21/12). Na ronda, conferir a página aberta antes de listar como publicada.
+- **Ronda semanal de páginas inclui o repositório (28/12):** o lp.joaopithon.com.br não tem sitemap; na ronda semanal do inventário, conferir os commits da semana no repositório lp-joaopithon (gh api repos/oandrevivas/lp-joaopithon/commits) e incluir as páginas novas (ex.: Raio-X do Elite Experience, que ficou 6 dias fora do inventário).
