@@ -1,12 +1,20 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
-- **Data:** 28/12/2026 (troca de turno 6h50 BRT, segunda-feira)
-- **Sessão que sai:** session_0117TgWSs4P4JP4LYHZvCp6E · **Sessão que assumiu:** session_0117TgWWc6q6JXkYPNCqpvVE (ASSUMI 6h53 BRT; vigia criada: 1b8a171f, 0f556658, c010320a)
-- **Última vigia (UTC):** 2026-12-29T00:08:12Z (21h08 BRT de 28/12; ver nota de 28/12 abaixo)
-- **Triggers ligados à sessão que sai (session_0117TgWSs4P4JP4LYHZvCp6E):** plano B trig_01Q1p3KJ2nSeLtRhzwEEH7Pn · ronda de retornos trig_01B4aYwuu7R9tCkJALysjm3t · troca de turno trig_01CSRPoyf43pHZmJveW3C2vc · checklists trig_0186skbCkvbbfeKGDek4n2HT · ronda semanal de páginas trig_01HDoZaJJTiU4z3yR2GhErLu · aprendizado com a Copy trig_01NsoSdzQkz6Jxo1JLYuzdMm · Hotwebinar trig_01Q1dLR9j4wi42L9vBT3znJY · aprendizado diário trig_01CKzUDgoEvX8xLDZEkPTySN · vendas ao Dr. João trig_01PFueamEkRCztE8pmqKspHF · low ticket ao Luca trig_01Qx1mLgWf1ecGz2bLg4BtdM · ronda do André (seg a sex 9h17 e 18h17) trig_01R1z3KDxSrLyHqrKwZuhAkV
-- **Triggers recriados para a sessão nova (session_0117TgWWc6q6JXkYPNCqpvVE), TURNO PASSADO 6h54, conferido em list_triggers:** plano B trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos trig_01GQCHd4fDiQYWQYNspj79i9 · troca de turno trig_01VrJBB17gcCSdhTGDimqvVG · checklists trig_01LrLnzsZjbKPdJnvAnMbqam · ronda semanal de páginas trig_01CS4Vkaxjq4kfzMwHXcKqi9 · aprendizado com a Copy trig_011Ua3oGJNzESzPupzN192qf · Hotwebinar trig_01PQjdv7TZHy2MKWfKRaFgPX · aprendizado diário trig_01QVJk3Qg2XjWn1VmfEubaGd · vendas ao Dr. João trig_01J2YLGfT1SABP5gmbruTy9h · low ticket ao Luca trig_01F5hfSMzAeCrK69LbrsJixw · ronda do André trig_01TkYbxyCC5LiSMB2XTbQvQc
+- **Data:** 29/12/2026 (troca de turno 6h50 BRT, terça-feira)
+- **Sessão que sai:** session_0117TgWWc6q6JXkYPNCqpvVE · **Sessão que assumiu:** (preencher ao receber o ASSUMI)
+- **Última vigia (UTC):** 2026-12-29T02:51:07Z (23h51 BRT de 28/12; vigia desligada de 0h às 7h)
+- **Triggers ligados à sessão que sai (session_0117TgWWc6q6JXkYPNCqpvVE):** plano B trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos trig_01GQCHd4fDiQYWQYNspj79i9 · troca de turno trig_01VrJBB17gcCSdhTGDimqvVG · checklists trig_01LrLnzsZjbKPdJnvAnMbqam · ronda semanal de páginas trig_01CS4Vkaxjq4kfzMwHXcKqi9 · aprendizado com a Copy trig_011Ua3oGJNzESzPupzN192qf · Hotwebinar trig_01PQjdv7TZHy2MKWfKRaFgPX · aprendizado diário trig_01QVJk3Qg2XjWn1VmfEubaGd · vendas ao Dr. João trig_01J2YLGfT1SABP5gmbruTy9h · low ticket ao Luca trig_01F5hfSMzAeCrK69LbrsJixw · ronda do André trig_01TkYbxyCC5LiSMB2XTbQvQc
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
 - **Recesso:** Elite Mentoring em recesso de 24/12 a 04/01; o grupo segue só observar
+
+## Aberto hoje (29/12) · detalhe em FEA-pendencias-resposta.md
+
+- GERAL-2390: prazo das copys do Desafio (páginas do Zoom, oferta FEP, onboarding) perguntado à gestão; depois avisar André e Copy.
+- GERAL-2391: Ebooks, projeto do Gerson com opções de fotos aprovado pelo Dr. João (28/12 21h43), aguardando a opinião do Luca; Gerson confirmou 22h36 que espera.
+- Hotwebinar MTB Latam hoje 29/12 21h05 a 22h35 (GERAL-2386).
+- Com a gestão: GERAL-2374 (plano B a cada 15 min), COMERCIAL-2379 (Antonella), CPX-2369, PLX-2368, 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343.
+- Pendente meu: registrar a lista do ManyChat nos Links úteis | Perpétuo.
+- Noite de 28/12: vigia caiu às 22h00 (worker reiniciado), recriada 22h08 sem perda; aprendizado com a Copy 23h sem copy minha no dia (silêncio).
 
 ## 27/12 · resumo
 
