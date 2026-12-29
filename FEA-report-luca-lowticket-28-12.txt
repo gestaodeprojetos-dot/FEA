@@ -1,0 +1,93 @@
+📊 *Report perpétuos low ticket · 28/12*
+
+💰 *Total do dia*
+
+• Vendas: *44*
+
+• Faturamento: *R$ 4.008,93*
+
+• Investimento: *R$ 1.258,52* (parcial: CTX BR, CTX LATAM e Ebook Olheiras BR)
+
+• ROAS: *1,94* (só desses 3 produtos)
+
+━━━━━━━━━━━━━━
+
+📈 *Comparativo*
+
+• *vs 27/12:* vendas +15,8% · faturamento +10,9% · investimento −6,8% · ROAS de 1,40 para 1,94
+
+• *vs 21/12:* vendas −10,2% · faturamento −7,0% · investimento +5,4% · ROAS de 1,08 para 1,94
+
+• 27/12 com o dia fechado: seguem 38 vendas; faturamento de R$ 3.614,05 (era R$ 3.611,66, diferença só do câmbio de 28/12 nos valores LATAM); o dash atualizou o investimento para R$ 1.349,80 (era R$ 1.347,90), e o ROAS seguiu em 1,40
+
+━━━━━━━━━━━━━━
+
+🇧🇷 *Brasil*
+
+*Total Brasil*
+• 33 vendas · R$ 2.734,71
+
+*Labial Express*
+• 5 vendas · R$ 335,00
+• Investimento sem dado no dash
+
+*CTX Glabela*
+• 13 vendas · R$ 875,73
+• Investimento R$ 395,48 · ROAS *2,21*
+
+*Ebook Olheiras*
+• 12 vendas · R$ 1.202,32
+• Investimento R$ 648,23 · ROAS *1,85*
+
+*Ebook Intercorrências*
+• 3 vendas · R$ 321,66
+• Investimento sem dado no dash
+
+━━━━━━━━━━━━━━
+
+🌎 *LATAM*
+
+*Total LATAM*
+• 11 vendas · R$ 1.274,22
+
+*Ebook Olheiras*
+• 5 vendas · R$ 580,42
+• Investimento sem dado no dash
+
+*CTX Glabela*
+• 3 vendas · R$ 358,94
+• Investimento R$ 214,81 · ROAS *1,67*
+
+*Labial Express*
+• 3 vendas · R$ 334,85
+• Investimento sem dado no dash
+
+*Ebook Intercorrências*
+• Nenhuma venda no dia
+• Investimento sem dado no dash
+
+• Valores LATAM convertidos para real pelo câmbio de 28/12 da ExchangeRate-API (open.er-api.com): US$ 1 = R$ 5,6668 · MXN 1 = R$ 0,2847 · PEN 1 = R$ 1,6212 · COP 1 = R$ 0,00166 · CLP 1 = R$ 0,00558; o mesmo câmbio foi usado nos valores LATAM de 27/12 do comparativo (21/12 segue com os valores do report daquele dia)
+
+━━━━━━━━━━━━━━
+
+🔁 *Upsell CPX*
+
+• *1 upsell* no dia (27/12: 2)
+
+1. Entrada: *Ebook Olheiras BR* (compra de 28/12, às 18h13) · cerca de 3 horas e 57 minutos depois (237 min) · página de upsell original (/cpx/upsell, origem UPSELL-CPX), oferta rt0cwo9r, R$ 297,00 à vista no Pix
+
+• Nenhuma das 5 pessoas que compraram o Labial Express BR levou o upsell
+
+• Das 12 pessoas que compraram o Ebook Olheiras BR, 1 levou o upsell
+
+• Nenhuma das 13 pessoas que compraram o CTX Glabela BR levou o upsell
+
+• Nenhuma das 3 pessoas que compraram o Ebook Intercorrências BR levou o upsell
+
+• A Hotmart mostra 1 venda do produto no dia, um upsell novo; nenhuma parcela de compra antiga entrou no dia
+
+━━━━━━━━━━━━━━
+
+⚠️ ROAS abaixo de 1,5: nenhum produto com investimento no dash ficou abaixo de 1,5 no dia (CTX Glabela BR 2,21 · Ebook Olheiras BR 1,85 · CTX Glabela LATAM 1,67)
+
+📌 O dash do tráfego só traz investimento de CTX e Ebook Olheiras BR. Labial Express, Intercorrências e Olheiras Latam ficaram sem dado de investimento.
