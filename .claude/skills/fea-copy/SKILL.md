@@ -24,7 +24,7 @@ Copy com autoridade médico-científica, segura do ponto de vista regulatório, 
 1. **Confirmar produto, fase do funil, público e estágio de consciência.** Nunca assumir. Brasil ou Latam no título.
 2. **Conferir divergências antes de escrever**: briefing do evento x pedido x vídeo do Luca (se houver) x planejamento anual. Divergência vai ao Matheus antes de escrever (Keila, 23/11).
 3. **Reaproveitar o evento anterior igual.** Evento repetido não espera briefing: atualizar a partir dos docs do anterior, com o que não estiver definido como [A CONFIRMAR] (Keila, 26/11). Oferta ainda sem definição: modelar pelo último evento igual antes de uma campanha especial (ex.: MPL de junho, antes da Black), valores como [A CONFIRMAR].
-4. **Links**: usar os redirecionadores fixos (ex.: aula-zoom, mtb-wpp) no lugar de "(a criar)" ou [A CONFIRMAR], para a copy não travar esperando link final (Keila, 26/11).
+4. **Links**: usar os redirecionadores fixos (ex.: aula-zoom, mtb-wpp) no lugar de "(a criar)" ou [A CONFIRMAR], para a copy não travar esperando link final (Keila, 26/11). Copy reaproveitada de evento anterior: abrir cada link antes de entregar e conferir que cai na página do evento atual (data e UTM); feb-wpp e feb-email da MTB 01/27 ainda abriam a página de agosto (29/12, GERAL-2398).
 5. **Produto ofertado**: peça de venda e remarketing é sempre do produto ofertado no evento, conforme o briefing (ex.: Masterclass em Bioestimulador 12/26 vende o **Combo 2 em 1: FEB + FEBio Vitalício**, em negrito, nunca a FEB ou a FEBio isolada).
 6. **Escrever** no tom FEA (abaixo) e aplicar a linha vermelha.
 7. **Avaliar** com o framework de 10 critérios antes de entregar.
