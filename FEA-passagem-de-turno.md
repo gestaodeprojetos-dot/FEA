@@ -2,7 +2,7 @@
 
 - **Data:** 28/12/2026 (troca de turno 6h50 BRT, segunda-feira)
 - **Sessão que sai:** session_0117TgWSs4P4JP4LYHZvCp6E · **Sessão que assumiu:** session_0117TgWWc6q6JXkYPNCqpvVE (ASSUMI 6h53 BRT; vigia criada: 1b8a171f, 0f556658, c010320a)
-- **Última vigia (UTC):** 2026-12-28T02:52:17Z (23h52 BRT de 27/12; vigia desligada de 0h às 7h BRT; a primeira vigia das 7h cobre a noite inteira desde esse horário)
+- **Última vigia (UTC):** 2026-12-29T00:08:12Z (21h08 BRT de 28/12; ver nota de 28/12 abaixo)
 - **Triggers ligados à sessão que sai (session_0117TgWSs4P4JP4LYHZvCp6E):** plano B trig_01Q1p3KJ2nSeLtRhzwEEH7Pn · ronda de retornos trig_01B4aYwuu7R9tCkJALysjm3t · troca de turno trig_01CSRPoyf43pHZmJveW3C2vc · checklists trig_0186skbCkvbbfeKGDek4n2HT · ronda semanal de páginas trig_01HDoZaJJTiU4z3yR2GhErLu · aprendizado com a Copy trig_01NsoSdzQkz6Jxo1JLYuzdMm · Hotwebinar trig_01Q1dLR9j4wi42L9vBT3znJY · aprendizado diário trig_01CKzUDgoEvX8xLDZEkPTySN · vendas ao Dr. João trig_01PFueamEkRCztE8pmqKspHF · low ticket ao Luca trig_01Qx1mLgWf1ecGz2bLg4BtdM · ronda do André (seg a sex 9h17 e 18h17) trig_01R1z3KDxSrLyHqrKwZuhAkV
 - **Triggers recriados para a sessão nova (session_0117TgWWc6q6JXkYPNCqpvVE), TURNO PASSADO 6h54, conferido em list_triggers:** plano B trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos trig_01GQCHd4fDiQYWQYNspj79i9 · troca de turno trig_01VrJBB17gcCSdhTGDimqvVG · checklists trig_01LrLnzsZjbKPdJnvAnMbqam · ronda semanal de páginas trig_01CS4Vkaxjq4kfzMwHXcKqi9 · aprendizado com a Copy trig_011Ua3oGJNzESzPupzN192qf · Hotwebinar trig_01PQjdv7TZHy2MKWfKRaFgPX · aprendizado diário trig_01QVJk3Qg2XjWn1VmfEubaGd · vendas ao Dr. João trig_01J2YLGfT1SABP5gmbruTy9h · low ticket ao Luca trig_01F5hfSMzAeCrK69LbrsJixw · ronda do André trig_01TkYbxyCC5LiSMB2XTbQvQc
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
@@ -28,3 +28,11 @@
 ## Triggers ligados à sessão de 28/12 (session_0117TgWWc6q6JXkYPNCqpvVE), recriados pela sessão que saiu às 6h54
 
 Plano B (:07) trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos (8h53 e 17h53) trig_01GQCHd4fDiQYWQYNspj79i9 · troca de turno (6h50) trig_01VrJBB17gcCSdhTGDimqvVG · checklists (8h07, dias úteis) trig_01LrLnzsZjbKPdJnvAnMbqam · ronda semanal de páginas (seg 9h23) trig_01CS4Vkaxjq4kfzMwHXcKqi9 · aprendizado com a Copy (23h) trig_011Ua3oGJNzESzPupzN192qf · Hotwebinar MTB Latam (seg 10h43) trig_01PQjdv7TZHy2MKWfKRaFgPX · aprendizado diário (18h43) trig_01QVJk3Qg2XjWn1VmfEubaGd · vendas ao Dr. João (7h52) trig_01J2YLGfT1SABP5gmbruTy9h · low ticket ao Luca (8h23) trig_01F5hfSMzAeCrK69LbrsJixw · ronda do André (seg a sex 9h17 e 18h17) trig_01TkYbxyCC5LiSMB2XTbQvQc
+
+## 28/12 · resumo (sessão session_0117TgWWc6q6JXkYPNCqpvVE)
+
+- Reports das 8h: Dr. João 7h53 (GERAL-2380, 46 vendas, R$ 6.042,77 + US$ 440,18; acumulado dez 2.451, R$ 803.059,51 + US$ 17.772,98) e Luca 8h35 (GERAL-2382, 38 vendas, R$ 3.611,66, ROAS 1,40; CTX BR 0,82).
+- Checklist Desafio (2381), rondas de retornos (2383, 2387), André (2384, 2388), páginas semanal (2385: Raio-X incluído), Hotwebinar 29/12 21h05 (2386, Adri avisada no Gestão Keila, regra nova da Gabi), aprendizados (2389).
+- GERAL-2390: André perguntou 19h11 se as páginas do Zoom, oferta FEP e onboarding do Desafio têm copy; não têm (pausadas/a fazer). Perguntado à gestão o prazo; aguardando.
+- Vigia sumiu 3 vezes (antes das 7h07, 19h56 a 20h07, 20h16 a 21h07); recriada pelo plano B, nada perdido. Regra do @: escrever @telefone no texto.
+- Repositório oandrevivas/lp-joaopithon anexado à sessão (leitura via gh api).
