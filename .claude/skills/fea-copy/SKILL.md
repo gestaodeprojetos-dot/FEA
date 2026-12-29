@@ -52,7 +52,7 @@ Transcrever o vídeo, criar o doc com variações no padrão, atualizar a Planil
 - **Nunca "pra", sempre "para"**, inclusive em textos internos e mensagens de automação.
 - **Zero travessão** (em-dash) e nenhuma palavra-tell (sinceramente, basicamente, simplesmente, na verdade), nem cadência staccato de IA.
 - Nunca dois espaços seguidos.
-- **Emoji**: tom 🏾 (👇🏾, 👉🏾) só nas copys de envio (voz do Dr. João); nunca 🏽 ou amarelo. Nas conversas dos grupos, tom claro 🏻. Em doc de outra pessoa, não troco emoji que o dono escolheu (Matheus manteve 🏽 no doc do Elite Experience, 25/11).
+- **Emoji**: tom 🏽 (👇🏽, 👉🏽) em toda copy de WhatsApp, e-mail e API, decisão do Matheus (08/12 e 22/12). Ao editar doc com 🏾 (modelo de evento anterior), trocar todo 🏾 por 🏽 (erro 90, 29/12). Nas conversas dos grupos, tom claro 🏻. A regra antiga do 🏾 está em FEA-memoria/FEA-historico-regras.md.
 - "Envio", nunca "mando".
 
 ## Padrão de proposta do Claude no doc (Keila, 18/11, com print)
