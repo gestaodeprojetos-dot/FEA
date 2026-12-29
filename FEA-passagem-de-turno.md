@@ -45,3 +45,4 @@ Plano B (:07) trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos (8h53 e 17h53) 
 - GERAL-2390: André perguntou 19h11 se as páginas do Zoom, oferta FEP e onboarding do Desafio têm copy; não têm (pausadas/a fazer). Perguntado à gestão o prazo; aguardando.
 - Vigia sumiu 3 vezes (antes das 7h07, 19h56 a 20h07, 20h16 a 21h07); recriada pelo plano B, nada perdido. Regra do @: escrever @telefone no texto.
 - Repositório oandrevivas/lp-joaopithon anexado à sessão (leitura via gh api).
+- **Ronda do André pausada até 03/01, volta em 04/01** (Keila, Gestão FEA 29/12 20h07; não avisar ninguém da pausa). Esta sessão não conseguiu editar o trigger trig_01RFXKisBgqgJ3MXbSHA7eFR (limite de linhagem); até 04/01 o disparo das 9h17 e 18h17 não faz nada. Sessão seguinte: se puder, colocar a pausa no prompt do trigger.
