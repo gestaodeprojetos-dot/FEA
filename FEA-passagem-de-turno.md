@@ -1,12 +1,22 @@
 # FEA · Passagem de turno (atualizada pela sessão que sai, às 6h50)
 
-- **Data:** 29/12/2026 (troca de turno 6h50 BRT, terça-feira)
-- **Sessão que sai:** session_0117TgWWc6q6JXkYPNCqpvVE · **Sessão que assumiu:** session_0117TgWTt5v932VkcLtRevPZ (ASSUMI 06h53 BRT; vigia 80d03ef7, 1e8326c7, 2aaa7e52; TURNO PASSADO 6h54)
-- **Última vigia (UTC):** 2026-12-29T02:51:07Z (23h51 BRT de 28/12; vigia desligada de 0h às 7h)
-- **Triggers ligados à sessão que sai (session_0117TgWWc6q6JXkYPNCqpvVE):** plano B trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos trig_01GQCHd4fDiQYWQYNspj79i9 · troca de turno trig_01VrJBB17gcCSdhTGDimqvVG · checklists trig_01LrLnzsZjbKPdJnvAnMbqam · ronda semanal de páginas trig_01CS4Vkaxjq4kfzMwHXcKqi9 · aprendizado com a Copy trig_011Ua3oGJNzESzPupzN192qf · Hotwebinar trig_01PQjdv7TZHy2MKWfKRaFgPX · aprendizado diário trig_01QVJk3Qg2XjWn1VmfEubaGd · vendas ao Dr. João trig_01J2YLGfT1SABP5gmbruTy9h · low ticket ao Luca trig_01F5hfSMzAeCrK69LbrsJixw · ronda do André trig_01TkYbxyCC5LiSMB2XTbQvQc
-- **Triggers recriados para a sessão nova (session_0117TgWTt5v932VkcLtRevPZ), antigos apagados:** plano B trig_01T3XMs8gApcBEm2Frbwoyv8 · ronda de retornos trig_01UrkF3RmxSQ2uWb5oCAqCoj · troca de turno trig_016nD13t1XXUs3aM7uRvjjC1 · checklists trig_01S9EEftSAKykTs5zPkf2a3S · ronda semanal de páginas trig_01XV9fiiDKoRxarCJKkK57NA · aprendizado com a Copy trig_01EabroqUqbRRJsFuu5zhzfJ · Hotwebinar trig_01Khgz8hE4sFu2wdHUk3pRjR · aprendizado diário trig_01DH7hLvAsRiYsCnU9U2eesX · vendas ao Dr. João trig_01DoqmWDsNA8dKHe2Z8caQjy · low ticket ao Luca trig_011VqME5AsXJVs8z2vMo7pLi · ronda do André trig_01RFXKisBgqgJ3MXbSHA7eFR
+- **Data:** 30/12/2026 (troca de turno 6h50 BRT, quarta-feira)
+- **Sessão que sai:** session_0117TgWTt5v932VkcLtRevPZ · **Sessão que assume:** (a preencher)
+- **Última vigia (UTC):** 2026-12-30T02:50:58Z (23h50 BRT de 29/12; vigia desligada de 0h às 7h)
+- **Triggers ligados à sessão que sai (session_0117TgWTt5v932VkcLtRevPZ):** plano B trig_01T3XMs8gApcBEm2Frbwoyv8 · ronda de retornos trig_01UrkF3RmxSQ2uWb5oCAqCoj · troca de turno trig_016nD13t1XXUs3aM7uRvjjC1 · checklists trig_01S9EEftSAKykTs5zPkf2a3S · ronda semanal de páginas trig_01XV9fiiDKoRxarCJKkK57NA · aprendizado com a Copy trig_01EabroqUqbRRJsFuu5zhzfJ · Hotwebinar trig_01Khgz8hE4sFu2wdHUk3pRjR · aprendizado diário trig_01DH7hLvAsRiYsCnU9U2eesX · vendas ao Dr. João trig_01DoqmWDsNA8dKHe2Z8caQjy · low ticket ao Luca trig_011VqME5AsXJVs8z2vMo7pLi · ronda do André trig_01RFXKisBgqgJ3MXbSHA7eFR (PAUSADA até 03/01, ver abaixo)
 - **Caminho:** o repositório clona em /home/user/fea; os prompts dos triggers usam /home/user/FEA. Ao assumir, criar o atalho `ln -sfn /home/user/fea /home/user/FEA`
 - **Recesso:** Elite Mentoring em recesso de 24/12 a 04/01; o grupo segue só observar
+- **Limite de linhagem:** a sessão session_0117TgWTt5v932VkcLtRevPZ chegou ao limite (profundidade 8) e não consegue criar sessão nem criar ou editar triggers. Se a troca de turno falhar por isso, a vigia segue nela e a Keila precisa abrir uma sessão nova pelo app.
+
+## Aberto (29/12) · detalhe em FEA-pendencias-resposta.md
+
+- **Ronda do André PAUSADA até 03/01, volta em 04/01** (Keila, Gestão FEA 29/12 20h07, GERAL-2402; não avisar ninguém). Colocar a pausa no prompt do trigger da ronda do André, se a sessão nova puder.
+- **GERAL-2404:** PR 70 (oandrevivas/lp-joaopithon) com os 3 ajustes do Luca no hero do Elite Experience, enviado ao André no Web 20h47; tarefa ClickUp 17th71zfpy2 sem prazo (Keila). Aguarda o André publicar; depois avisar o Luca.
+- **GERAL-2399a / 2399b:** lembretes ao Luca (Ebooks, GERAL-2391) e ao Matheus (pontos 1 a 3 da COPY-2397b) aguardam ok.
+- **GERAL-2398:** links feb-wpp e feb-email da MTB 01/27 aguardam ok. **GERAL-2400:** onboarding-FEB 404 sem tarefa; aguarda ok e prazo.
+- Com a gestão: 2395a, 2390, 2374, COMERCIAL-2379, CPX-2369, PLX-2368, 2333, ELITE-2262, 2290, 2294, 2295, 2310, 2343.
+- Elite Experience 2: 18, 19 e 20/02/2027 em São Paulo (Luca no Elite Mentoring, 29/12); página lp.joaopithon.com.br/elite-experience/.
+- Vigia caiu 2 vezes por reinício (21h20 a 22h11 e 0h a 6h50); recriada sem perda.
 
 ## Aberto hoje (29/12) · detalhe em FEA-pendencias-resposta.md
 
