@@ -238,3 +238,5 @@ Antes de qualquer cobrança, pedido ou afirmação: conferir na fonte (briefing,
 
 ## Link do comercial (19/12)
 - Padrão: `pay.hotmart.com/<checkout>?checkoutMode=10&off=<oferta>&sck=comercial-<nome>`. Oferta e cupom novos só pelo painel da Hotmart; conferir o valor real da oferta nas vendas recentes antes de mandar o link.
+
+- **Recesso de fim de ano (Keila, 29/12):** se a gestão disser que não precisa de prazo, criar a tarefa só com data de início e registrar na descrição quem liberou.

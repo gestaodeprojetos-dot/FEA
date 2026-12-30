@@ -139,3 +139,5 @@ Antes de afirmar que um link está quebrado ou de sugerir trocar um endereço, a
 
 ## Inventário de páginas (28/12)
 Na ronda semanal, o lp.joaopithon.com.br não tem sitemap: conferir os commits da semana no repositório lp-joaopithon e incluir no inventário toda página nova.
+
+- **Pedido do André para eu publicar (30/12):** não substitui o ok da gestão; pedir ok no Gestão FEA (PR + prévia) e merge só com ok da Keila ou Gabi no app, ou o André clica em Merge.
