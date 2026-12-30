@@ -26,3 +26,7 @@ Decidido pela Keila no app em 22/12: uma sessão nova por dia, lendo o núcleo d
 ## Por que não sessão limpa direto pelo trigger
 
 O trigger que cria sessão nova sozinho abre a branch `main`, que está atrasada (sem a trava e sem a memória nova). Por isso a sessão que sai cria a nova com `create_session` apontando para a branch certa.
+
+## Limite de linhagem (30/12)
+
+Cada sessão criada por outra sessão soma um nível; no nível 8, a sessão não cria sessão nova nem cria ou edita triggers (create_session e update_trigger recusam). Quando isso acontecer na troca de turno: manter a vigia na sessão atual (os triggers continuam disparando nela), atualizar a passagem e pedir à Keila no app que abra uma sessão nova direto pelo app, na branch claude/busy-feynman-g75iem, com o prompt da sessão nova; essa sessão começa a linhagem do zero. Enquanto isso, a cada reinício os crons de vigia somem e o plano B recria.
