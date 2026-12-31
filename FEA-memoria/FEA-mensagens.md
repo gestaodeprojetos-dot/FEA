@@ -161,3 +161,6 @@ Outros pontos de aprovação:
 
 - **Horário citado vem do registro (25/12, erro 86):** todo horário escrito em mensagem ("respondido às...", "pedido às...") sai da data do envio ou da mensagem (UTC menos 3 h para BRT), nunca de cabeça.
 - **Horário: ler antes, escrever depois (26/12, erros 87 e 88):** antes de escrever a confirmação com horário, rodar ler_mensagens no destino, pegar a data do envio e converter (UTC menos 3 h). A confirmação só é escrita depois dessa leitura, nunca no mesmo bloco do envio. Vale também para o horário anotado em FEA-pendencias-resposta.md: em 29/12 quatro linhas saíram com horário estimado (13h31, 13h40, 13h48, 13h53) e foram corrigidas pelo ler_mensagens.
+
+- **Marcação em grupo (31/12):** no texto, escrever o @ com o NÚMERO de telefone (ex.: @553191581433), nunca o código interno (LID) do WhatsApp; com LID a ferramenta acrescenta outra marcação no fim e a pessoa aparece marcada duas vezes. Na edição de mensagem a marcação não é refeita.
+- **Horário em confirmação (31/12, repetido):** antes de escrever "enviado às Xh" no Gestão FEA, ler o horário do envio com ler_mensagens (UTC menos 3 h); nunca usar o horário estimado do relógio da sessão.

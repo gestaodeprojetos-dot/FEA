@@ -81,3 +81,5 @@ Ler antes de responder, entregar ou pedir algo ao Luca ou ao Dr. João. Banco de
 - "Atendimento ao Luca no privado" (20/11) dizia que a resposta final com links vem antes ao Gestão FEA; a regra de 01/12 liberou as respostas ao Luca sem autorização prévia. Vale a de 01/12; a antiga está em FEA-historico-regras.md.
 
 - **Número pedido pelo Luca: resposta direta e objetiva (Keila, Gestão FEA 31/12 12h29, substitui a de 12h06):** pergunta direta recebe só o número que responde, numa frase, sem explicações nem quadro (ex.: "Luca, o GMV histórico da empresa na Hotmart é R$ 47.279.082,92 (de novembro de 2021 até hoje)."). Quadro completo só se ele pedir detalhe; os detalhes ficam guardados para a pergunta seguinte.
+
+- **Conversa da gestão não vai ao Luca (Keila, 31/12 12h32):** nunca dizer ao Luca que a gestão está conversando ou avaliando o pedido dele; a ele vão só o recebido, a resposta e, se houver, a correção.

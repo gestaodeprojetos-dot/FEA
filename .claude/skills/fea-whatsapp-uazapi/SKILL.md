@@ -135,3 +135,9 @@ Nunca agir com base em suposição. Conferir na fonte (pessoa pelo número, prod
 - Erro 84: número inventado no mencionar. A trava agora bloqueia todo número que não esteja em FEA-memoria/FEA-pessoas-e-numeros.md. Pessoa nova: confirmar no info_grupo + detalhes_contato e registrar na lista antes de marcar.
 - Link no meio da frase: a trava troca a URL por um marcador antes de checar espaços (corrigido em 24/12); mesmo assim, preferir o link em linha própria.
 - Feriado (24 e 25/12): lembretes e demandas ao time ficam para o próximo dia combinado ("Tudo dia 26", Keila).
+
+## Regras de 31/12
+
+- Marcação: @ com o número de telefone no texto, nunca o LID (senão marca duas vezes).
+- Horário de envio citado em confirmação: sempre lido com ler_mensagens.
+- Edição de mensagem (editar_mensagem) só vale por cerca de 15 minutos; usar para corrigir erro de texto ou marcação logo após o envio.

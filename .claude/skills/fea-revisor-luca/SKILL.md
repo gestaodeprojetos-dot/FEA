@@ -87,3 +87,9 @@ Todo erro que o Luca, o André ou a gestão apontarem numa entrega já revisada 
 ## Resposta ao Luca sem autorização (Keila, 01/12)
 
 Mensagens ao Luca saem direto, sem rascunho no Gestão FEA. Antes de enviar: abrir o link, doc ou página do que ele pediu e conferir que está certo e atualizado. Link deduzido vai dito como tal e é registrado na planilha de links.
+
+## Regras de 31/12
+
+- Número que o Luca pergunta: resposta direta, numa frase, sem quadro nem explicação; detalhe só se ele pedir (Keila, 31/12).
+- Total da Hotmart: dizer se é bruto ou líquido; o summary é líquido (comissão), o bruto sai somando purchase.price do history; validar um mês contra o report diário antes de enviar (erros 91 e 92).
+- Nunca mencionar ao Luca conversas internas da gestão sobre o pedido dele.
