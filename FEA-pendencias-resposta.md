@@ -79,3 +79,4 @@ Histórico completo até 22/12 (937 linhas, abertas e resolvidas misturadas): `F
 | GERAL-2411 | Aprendizados 30/12 enviados no Gestão FEA 18h44: tarefa sem prazo no recesso, publicar só com ok da gestão, limite de linhagem na troca de turno | Keila (ciência) | 30/12 18h44 |
 | GERAL-2412 | Checklist Desafio 31/12 no Gestão FEA: 2 de 18, sem mudança (ClickUp conferido) | Keila (ciência) | 31/12 8h11 |
 | GERAL-2413 | Report de vendas 30/12 ao Dr. João às 8h17 (58 vendas, R$ 9.038,91 + US$ 173,37; dezembro 2.656 vendas, R$ 832.208,21 + US$ 20.103,53). Atraso por erro meu (timestamp do ano errado), registrado em FEA-erros | Keila (ciência) | 31/12 8h18 |
+| GERAL-2414 | Report low ticket 30/12 ao Luca 8h30: 42 vendas, R$ 3.594,25, ROAS 1,52; alerta Olheiras BR 1,29 e CTX LATAM 0,93 | Keila (ciência) | 31/12 8h30 |
