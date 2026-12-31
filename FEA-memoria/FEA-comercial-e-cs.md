@@ -57,3 +57,4 @@ Grazi (Graziele, head de CS) e Carol (CS/Suporte) estão liberadas no privado co
 
 - Copys de confirmação (mensagens 1 a 1 da sessão estratégica, da Adri): https://docs.google.com/document/d/1m86bLGFBquvmJrfIKuE1b8K3ZdDXpe4X7SnRRH794Wo/edit
 - Apresentação da call (escopo da mentoria, ajustada pelo Leo, aprovada por ela em 30/11; PPTX e PDF, 23 slides): https://drive.google.com/drive/folders/1LvXyi8JMvahrAd_o0xJkbDLV-G1ECXyF
+- **Timestamp da Hotmart (31/12, erro 91):** antes de qualquer consulta por data, gerar os milissegundos com `datetime(ano corrente, mês, dia, tzinfo=-3)` e converter de volta para conferir; dado estranho é primeiro suspeita de filtro meu, só depois da Hotmart.
