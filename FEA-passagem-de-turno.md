@@ -56,3 +56,9 @@ Plano B (:07) trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos (8h53 e 17h53) 
 - Vigia sumiu 3 vezes (antes das 7h07, 19h56 a 20h07, 20h16 a 21h07); recriada pelo plano B, nada perdido. Regra do @: escrever @telefone no texto.
 - Repositório oandrevivas/lp-joaopithon anexado à sessão (leitura via gh api).
 - **Ronda do André pausada até 03/01, volta em 04/01** (Keila, Gestão FEA 29/12 20h07; não avisar ninguém da pausa). Esta sessão não conseguiu editar o trigger trig_01RFXKisBgqgJ3MXbSHA7eFR (limite de linhagem); até 04/01 o disparo das 9h17 e 18h17 não faz nada. Sessão seguinte: se puder, colocar a pausa no prompt do trigger.
+
+## Atualização 31/12 6h50 (troca de turno falhou de novo)
+- create_session recusado outra vez (limite de linhagem 8). A vigia continua nesta sessão (session_0117TgWTt5v932VkcLtRevPZ); crons recriados às 6h50 (sessão reiniciou entre 23h50 e 6h50).
+- Última vigia antes da janela desligada: 02:50:47Z (23h50 de 30/12).
+- 30/12 noite: alertas automáticos de desconexão no SendFlow (iPhone 11 - 2 às 22h00, iPhone 11 às 22h20) no grupo Automações - FEA API; sem disparo programado conhecido, não avisado (regra 21/11).
+- Para a troca voltar a funcionar, a Keila precisa abrir uma sessão nova pelo app.
