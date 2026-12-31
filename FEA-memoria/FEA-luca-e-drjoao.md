@@ -80,4 +80,4 @@ Ler antes de responder, entregar ou pedir algo ao Luca ou ao Dr. João. Banco de
 - Bom dia ao Luca: pausado (Keila, app 22/12).
 - "Atendimento ao Luca no privado" (20/11) dizia que a resposta final com links vem antes ao Gestão FEA; a regra de 01/12 liberou as respostas ao Luca sem autorização prévia. Vale a de 01/12; a antiga está em FEA-historico-regras.md.
 
-- **Número pedido pelo Luca vai completo e diagramado (Keila, Gestão FEA 31/12 12h06):** resposta com dado (ex.: GMV) leva o quadro inteiro, inclusive reembolsos e chargebacks, em blocos com título em negrito, emoji de seção, separador ━━━━━━━━━━━━ e linha em branco entre itens, no padrão dos reports diários.
+- **Número pedido pelo Luca: resposta direta e objetiva (Keila, Gestão FEA 31/12 12h29, substitui a de 12h06):** pergunta direta recebe só o número que responde, numa frase, sem explicações nem quadro (ex.: "Luca, o GMV histórico da empresa na Hotmart é R$ 47.279.082,92 (de novembro de 2021 até hoje)."). Quadro completo só se ele pedir detalhe; os detalhes ficam guardados para a pergunta seguinte.
