@@ -1,0 +1,103 @@
+📊 *Report perpétuos low ticket · 31/12*
+
+💰 *Total do dia*
+
+• Vendas: *30*
+
+• Faturamento: *R$ 2.790,09*
+
+• Investimento: *R$ 1.164,17* (parcial: CTX BR, CTX LATAM e Ebook Olheiras BR)
+
+• ROAS: *1,16* (só desses 3 produtos)
+
+━━━━━━━━━━━━━━
+
+📈 *Comparativo*
+
+• *vs 30/12:* vendas −28,6% · faturamento −22,4% · investimento −2,7% · ROAS de 1,52 para 1,16
+
+• *vs 24/12:* vendas estáveis (30 nos dois dias) · faturamento −1,6% · investimento +6,7% · ROAS de 1,29 para 1,16
+
+• 30/12 com o dia fechado: seguem 42 vendas; faturamento de R$ 3.595,44 (era R$ 3.594,25, diferença só do câmbio de 31/12 nos valores LATAM); o dash atualizou o investimento para R$ 1.196,68 (era R$ 1.195,92), e o ROAS seguiu em 1,52
+
+• 24/12 conferido hoje na Hotmart: 30 vendas (o report daquele dia trazia 31), porque 1 venda do Ebook Olheiras BR (R$ 97,00) não aparece mais como aprovada ou completa na Hotmart; faturamento de R$ 2.836,78 com o câmbio de 31/12 (era R$ 2.926,27); o dash mostra investimento de R$ 1.091,57 (era R$ 1.090,35), e o ROAS foi de 1,38 para 1,29
+
+━━━━━━━━━━━━━━
+
+🇧🇷 *Brasil*
+
+*Total Brasil*
+• 21 vendas · R$ 1.768,90
+
+*Labial Express*
+• 4 vendas · R$ 277,72
+• Investimento sem dado no dash
+
+*CTX Glabela*
+• 7 vendas · R$ 496,92
+• Investimento R$ 361,84 · ROAS *1,37*
+
+*Ebook Olheiras*
+• 5 vendas · R$ 490,10
+• Investimento R$ 606,89 · ROAS *0,81*
+
+*Ebook Intercorrências*
+• 5 vendas · R$ 504,16
+• Investimento sem dado no dash
+
+━━━━━━━━━━━━━━
+
+🌎 *LATAM*
+
+*Total LATAM*
+• 9 vendas · R$ 1.021,19
+
+*Ebook Olheiras*
+• 1 venda · R$ 136,28
+• Investimento sem dado no dash
+
+*CTX Glabela*
+• 3 vendas · R$ 365,44
+• Investimento R$ 195,44 · ROAS *1,87*
+
+*Labial Express*
+• 3 vendas · R$ 287,18
+• Investimento sem dado no dash
+
+*Ebook Intercorrências*
+• 2 vendas · R$ 232,29
+• Investimento sem dado no dash
+
+• Valores LATAM convertidos para real pelo câmbio de 31/12 da ExchangeRate-API (open.er-api.com): US$ 1 = R$ 5,7174 · MXN 1 = R$ 0,2855 · PEN 1 = R$ 1,6321 · COP 1 = R$ 0,00164 · CLP 1 = R$ 0,00559; o mesmo câmbio foi usado nos valores LATAM de 30/12 e de 24/12 do comparativo
+
+━━━━━━━━━━━━━━
+
+🔁 *Upsell CPX*
+
+• *5 upsells* no dia (30/12: 1)
+
+1. Entrada: *Labial Express BR* (compra de 31/12, às 1h21) · cerca de 6 minutos depois (6 min) · página de upsell versão E (/cpx/upsell-e), oferta ugzaamhx, R$ 317,97 no cartão em 3x
+
+2. Entrada: *Ebook Intercorrências BR* (compra de 31/12, às 11h12) · cerca de 4 minutos depois (4 min) · página de upsell versão C (/cpx/upsell-c), oferta ugzaamhx, R$ 317,97 no cartão em 3x
+
+3. Entrada: *Ebook Olheiras BR* (compra de 31/12, às 15h38) · cerca de 16 minutos depois (16 min) · página de upsell sem letra de versão (/cpx/upsell), venda registrada via API com a marcação UPSELL-CPX, oferta ugzaamhx, R$ 368,64 no cartão em 12x
+
+4. Entrada: *Ebook Intercorrências BR* (compra de 31/12, às 16h18) · cerca de 4 minutos depois (4 min) · página de upsell versão C (/cpx/upsell-c), oferta ugzaamhx, no parcelamento Hotmart em 12x; entrou no dia só a 1ª parcela, de R$ 30,72
+
+5. Entrada: *Ebook Olheiras BR* (compra de 31/12, às 17h36) · cerca de 4 minutos depois (4 min) · página de upsell versão D (/cpx/upsell-d), oferta ugzaamhx, R$ 368,64 no cartão em 12x
+
+• Das 4 pessoas que compraram o Labial Express BR, 1 levou o upsell
+
+• Das 5 pessoas que compraram o Ebook Olheiras BR, 2 levaram o upsell
+
+• Nenhuma das 7 pessoas que compraram o CTX Glabela BR levou o upsell
+
+• Das 5 pessoas que compraram o Ebook Intercorrências BR, 2 levaram o upsell
+
+• A Hotmart mostra 5 vendas do produto no dia, todas upsells com compra de entrada no mesmo dia; não houve venda do time comercial nem parcela de compra antiga. Faturamento bruto do upsell no dia: R$ 1.403,94 (fora do total low ticket acima)
+
+━━━━━━━━━━━━━━
+
+⚠️ ROAS abaixo de 1,5: *Ebook Olheiras BR* (0,81, com R$ 606,89 investidos e 5 vendas) · *CTX Glabela BR* (1,37, com R$ 361,84 investidos e 7 vendas)
+
+📌 O dash do tráfego só traz investimento de CTX e Ebook Olheiras BR. Labial Express, Intercorrências e Olheiras Latam ficaram sem dado de investimento.
