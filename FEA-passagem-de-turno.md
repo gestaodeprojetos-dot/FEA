@@ -62,3 +62,6 @@ Plano B (:07) trig_01U79u4hVsjvFXsDf3wzSHJC · ronda de retornos (8h53 e 17h53) 
 - Última vigia antes da janela desligada: 02:50:47Z (23h50 de 30/12).
 - 30/12 noite: alertas automáticos de desconexão no SendFlow (iPhone 11 - 2 às 22h00, iPhone 11 às 22h20) no grupo Automações - FEA API; sem disparo programado conhecido, não avisado (regra 21/11).
 - Para a troca voltar a funcionar, a Keila precisa abrir uma sessão nova pelo app.
+
+## Atualização 01/01/2027 06h50 BRT
+Troca de turno falhou de novo: create_session recusado (limite de linhagem 8). A vigia segue nesta sessão (session_0117TgWTt5v932VkcLtRevPZ). A Keila precisa abrir uma sessão nova pelo app para a troca funcionar. Madrugada de 31/12 para 01/01: só felicitações de ano novo (Dr. João no Ebooks, imagem do Alexandre no Elite Mentoring), nada operacional.
