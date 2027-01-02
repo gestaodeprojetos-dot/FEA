@@ -73,6 +73,7 @@ Ler antes de responder, entregar ou pedir algo ao Luca ou ao Dr. João. Banco de
 - **Ebooks do Dr. João (21/12):** o código dos ebooks (artefatos FeBio, FEP, FEB etc.) não está na sessão da Íris; daqui eles abrem só como imagens. Quando ele mandar ajustes no grupo "Claude . Dr João": transcrevo, organizo por tema (indicação, marcas, material complementar) e confirmo com ele o que entra; o material consolidado vai à Gabi no Gestão FEA, ela aplica e envia o link; depois eu confiro as páginas alteradas contra o pedido. Registro em FEA-ebook-bioestimuladores-ajustes-drjoao.md.
 - **Criativos do Elite Experience (Keila, 17/11):** quando o Dr. João (ou o Dr Joao Vitor) mandar em qualquer grupo uma pasta ou vídeos de criativos do Elite Experience, pegar o link, listar os arquivos e mandar (send_message) para a sessão "Edição Criativos Elite Experience" (`session_0117TgWTukdoZrzBap5FqCsq`), depois avisar no Gestão FEA que foi para edição.
 - **Report diário de vendas ao Dr. João:** trig_01F5wvM6icQAyG3XL4yTqFxK, 7h52 BRT (FEA-relatorios-e-rotinas.md).
+- **Report separa compras novas e parcelas (Dr. João, 02/01, GERAL-2427):** na Hotmart, `purchase.recurrency_number` >= 2 (parcelamento Hotmart ou assinatura) é parcela ou recorrência; sem o campo ou igual a 1 é compra nova. Mostrar as duas linhas no report.
 - **Marcas nos materiais do Luca e do time (Gabi, 08/12):** se o material (slides, aula, página) cita marca de produto, está autorizado; não alertar. A linha vermelha de marcas vale só para copy que eu escrevo sem aprovação.
 
 ## Decididos
